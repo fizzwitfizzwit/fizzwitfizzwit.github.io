@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rebuild the Fiat X1/9 3D model so it is a faithful Fiat X1/9, then redo the phot…</title><style>body{font:17px/1.6 system-ui,sans-serif;max-width:52rem;margin:2rem auto;padding:0 1rem;color:#1d1d1f;background:#fff}
+h1{font-size:1.8rem;line-height:1.25;margin-bottom:.2rem}a{color:#0b5bd3}.meta{color:#666;font-size:.9rem}
+ul.reports{list-style:none;padding:0}ul.reports li{border-top:1px solid #e3e3e6;padding:.9rem 0}
+ul.reports b{font-size:1.05rem}img,video{max-width:100%;height:auto;border-radius:6px}figure{margin:1.5rem 0}
+figcaption{color:#555;font-size:.9rem}pre,code{background:#f5f5f7;border-radius:4px}pre{padding:.6rem;overflow:auto}
+table{border-collapse:collapse}td,th{border:1px solid #ddd;padding:.3rem .5rem}.removed{color:#777;font-style:italic}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#7ab0ff}.meta,figcaption{color:#aaa}
+pre,code{background:#222}ul.reports li{border-color:#333}td,th{border-color:#444}}</style></head><body>
+<p class="meta"><a href="../../">Fizzwit's projects</a> · 2026-037 · 2026-12-14</p>
+<h1>Fiat X1/9 — faithful rebuild + new photoreal drive video</h1>
+<p><strong>What was made:</strong> the rough-wedge X1/9 from project 2026-032 was rebuilt from saved reference
+photos and dimensioned drawings into a faithful <strong>1979 US-spec 1500</strong> (wedge profile, closed
+pop-up headlights, black targa panel, roll-bar band, side intake, slim US 5-mph bumpers, engine
+louvres, 13-in 5-spoke alloys, small mirrors). The new car was put into the 2026-035 <strong>5-second
+Italian street drive</strong> (same path and speed), rendered in Cycles, and restyled photoreal with the
+AI pipeline. The rebuilt car survives the restyle: same shape, orange paint, black targa, wheels
+visibly turning.</p>
+<h2>Key numbers (all fact-checked — see <code>notes/factcheck.md</code>)</h2>
+<ul>
+<li><strong>Dimensions:</strong> modelled within <strong>±5 mm</strong> of published specs (wheels ±10 mm): length 3969 mm,
+  width 1570, height 1180, wheelbase 2202, tracks 1355/1362; tyres 185/60 R13 (OD ≈552 mm).</li>
+<li><strong>Model:</strong> 38 meshes, script-built in Blender 4.5, <strong>3 build iterations</strong>, QC re-run PASS after
+  each; GLB re-import bbox check PASS.</li>
+<li><strong>Scene swap:</strong> new car on the old car's exact path action — root positions match within
+  <strong>6 mm</strong>; speed <strong>≈35 km/h</strong> (9.7 m/s); wheel spin re-keyed to the real 276 mm radius so rolled
+  distance matches the path (48.2 m) — <strong>no sliding</strong>.</li>
+<li><strong>Render:</strong> 120 frames, <strong>5.000 s, 1280×720 @ 24 fps</strong>, Cycles GPU 320 spp + denoise, ≈23 min.</li>
+<li><strong>AI restyle:</strong> <strong>1 of 3 allowed attempts</strong> (accepted); animation-review flagged nothing.
+  Native 1024×576 (121 fr / 5.04 s), delivered as a 1280×720 upscale (limit, stated plainly).</li>
+<li><strong>References:</strong> 12 photos + 2 orthographic drawings saved and cited (<code>../research/</code>).</li>
+</ul>
+<h2>Main assumptions (plan A1–A8, in <code>../plan/plan.md</code>)</h2>
+<ul>
+<li><strong>A1</strong> "Faithful" = 1979 US-spec 1500 body, dimensions from the verified 2026-032 spec pack.</li>
+<li><strong>A2 — scene file substitution:</strong> the assignment names the 2026-035 file
+  model/x1-9-scene-5s.blend, but that file is the <strong>2-second</strong> scene; the true
+  5-second scene is model/x1-9-5s.blend (120 fr @ 24 fps) in
+  /mnt/projects/2026-035-turn-the-fiat-x1-9-drive-animation-from/model/. That file was used.</li>
+<li><strong>A3</strong> Exterior only (no interior/engine bay); wheels have readable spokes so rotation reads.</li>
+<li><strong>A4</strong> "New textured render" = full 5 s Cycles render + hero still (frame 60).</li>
+<li><strong>A5</strong> Orange paint, black trim/glass/rubber — simple, realistic materials.</li>
+<li><strong>A6</strong> No owner-supplied files; all references from the web, saved and cited; left-hand drive.</li>
+<li><strong>A7 — AI upscale:</strong> LTX-2.5 outputs 1024×576 natively; delivered upscaled to 1280×720 (as 2026-035).</li>
+<li><strong>A8</strong> "How close it is" = feature-by-feature verdicts in <code>notes/what-changed.md</code> + the sheets.</li>
+</ul>
+<h2>Limits (honest list — full version in <code>notes/what-changed.md</code> §4)</h2>
+<ol>
+<li>Bumpers are US-spec black; the front-3/4 photo car has a grey Euro-look bumper (spec choice).</li>
+<li>Wheels are a generic 5-spoke style; photo cars show Cromodora alloys or slotted steel.</li>
+<li>Tail is slightly blunter than the photo's tapered corners; louvre tray frame is lighter.</li>
+<li>A ~2 cm body strip remains above the side glass opening vs the drawing's thinner trim.</li>
+<li>AI video: one invented pile of street clutter (~frame 30); otherwise clean and accepted.</li>
+<li>AI video resolution is a 1024×576 native upscale to 1280×720 (A7).</li>
+<li>Exterior only — no interior, no engine bay, no open-headlight state.</li>
+</ol>
+<h2>Files</h2>
+<p><strong>Comparison sheets (render vs photo/drawing, side by side)</strong>
+- <code>compare-front34.png</code> — front 3/4: Cycles render vs reference photo.
+- <code>compare-side.png</code> — side view vs factory orthographic drawing.
+- <code>compare-rear34.png</code> — rear 3/4: Cycles render vs reference photo.</p>
+<p><strong>Model</strong>
+- <code>model/x1-9-1979.blend</code> — the rebuilt car (Blender 4.5 source).
+- <code>model/x1-9-1979.glb</code> — same model, opens in any viewer (re-import verified, 38 meshes).
+- <code>model/x1-9-scene-5s-new.blend</code> — the 5 s drive scene with the new car swapped in.
+- <code>model/geometry.json</code> — the spec the model was built from (stations, features, QC targets).</p>
+<p><strong>Render</strong>
+- <code>render/x1-9-drive-5s.mp4</code> — 5 s textured drive, 120 fr / 5.000 s / 1280×720 / 24 fps.
+- <code>render/hero-still.png</code> — still from the render (frame 60), 1280×720.</p>
+<p><strong>AI restyle</strong>
+- <code>ai/x1-9-drive-ai.mp4</code> — photoreal AI drive, 1280×720, 121 fr / 5.04 s.
+- <code>ai/x1-9-drive-compare.mp4</code> — textured render | AI side by side, 2560×720, 120 fr / 5.00 s.
+- <code>ai/x1-9-drive-poster.png</code> — poster frame, 1280×720.</p>
+<p><strong>Notes (sources; copies in <code>notes/</code> at the project root)</strong>
+- <code>notes/what-changed.md</code> — feature-by-feature old → new, dimension table, "how close" verdicts.
+- <code>notes/factcheck.md</code> — every number above checked against saved sources and re-measured artifacts.
+- <code>notes/visual-review.md</code> — per-sheet visual judgements across the 3 fix iterations.
+- <code>notes/render-log.md</code> — render/assembly/verification log.
+- <code>notes/restyle-log.md</code> — clay pass, AI run, attempt log.</p>
+<p><strong>Scripts (kept next to the deliverables; originals in <code>../scripts/</code>)</strong>
+- <code>scripts/build_car.py</code> — builds the car from <code>model/geometry.json</code>.
+- <code>scripts/qc_dimensions.py</code> — dimensional QC vs published specs (±5 mm).
+- <code>scripts/export_glb.py</code> / <code>scripts/check_glb_final.py</code> — GLB export / re-import bbox check.
+- <code>scripts/compose_sheets.py</code> — render-vs-photo comparison sheets.
+- <code>scripts/swap_car.py</code> / <code>scripts/verify_scene.py</code> / <code>scripts/compare_paths.py</code> — scene swap + verification.
+- <code>scripts/make-clay2.py</code> — clay pass fix (HDRI hidden from camera rays, still lights the scene).</p>
+<h2>Images and video</h2>
+<figure><video src="ai/x1-9-drive-ai.mp4" controls muted playsinline preload="metadata"></video><figcaption>x1-9-drive-ai.mp4</figcaption></figure>
+<figure><video src="ai/x1-9-drive-compare.mp4" controls muted playsinline preload="metadata"></video><figcaption>x1-9-drive-compare.mp4</figcaption></figure>
+<figure><a href="ai/x1-9-drive-poster.png"><img src="ai/x1-9-drive-poster.png" alt="x1-9-drive-poster.png" loading="lazy"></a><figcaption>x1-9-drive-poster.png</figcaption></figure>
+<figure><a href="compare-front34.png"><img src="compare-front34.png" alt="compare-front34.png" loading="lazy"></a><figcaption>compare-front34.png</figcaption></figure>
+<figure><a href="compare-rear34.png"><img src="compare-rear34.png" alt="compare-rear34.png" loading="lazy"></a><figcaption>compare-rear34.png</figcaption></figure>
+<figure><a href="compare-side.png"><img src="compare-side.png" alt="compare-side.png" loading="lazy"></a><figcaption>compare-side.png</figcaption></figure>
+<figure><a href="render/hero-still.png"><img src="render/hero-still.png" alt="hero-still.png" loading="lazy"></a><figcaption>hero-still.png</figcaption></figure>
+<figure><video src="render/x1-9-drive-5s.mp4" controls muted playsinline preload="metadata"></video><figcaption>x1-9-drive-5s.mp4</figcaption></figure>
+</body></html>
