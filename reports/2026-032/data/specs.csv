@@ -1,0 +1,91 @@
+variant,year,spec,value,unit,source
+all,1972-1989,wheelbase,2202,mm,src-01;src-04;src-05;src-06;src-08
+1.3 Series I,1972-1978,length,3830,mm,src-01;src-05
+1.5 world-spec,1979-1989,length,3960,mm,src-01
+1.5 US-spec,1979-1989,length,3969,mm,src-01;src-06;src-08
+all,1972-1989,width,1570,mm,src-01;src-04;src-05;src-06;src-08
+1.3,1972-1978,height,1170,mm,src-01;src-05
+1.5,1979-1989,height,1180,mm,src-01;src-08
+1.3,1972-1978,track_front,1335,mm,src-01
+1.3,1972-1978,track_rear,1343,mm,src-01
+1.5 world-spec,1979-1989,track_front,1350,mm,src-01;src-08
+1.5 world-spec,1979-1989,track_rear,1350,mm,src-01;src-08
+1.5 US-spec,1980-1989,track_front,1355,mm,src-01
+1.5 US-spec,1980-1989,track_rear,1362,mm,src-01
+1.5 US (drawing reference),1979-1989,front_overhang,1011,mm,src-08
+1.5 US (drawing reference),1979-1989,rear_overhang,756,mm,src-08
+1.3,all years,kerb_weight_dry,880,kg,src-01
+1.5,all years,kerb_weight_dry,920,kg,src-01
+all,1972-1989,kerb_weight_range,880-966,kg,src-05
+US 1.3,1974,curb_weight,1933,lb,src-01
+US 1.3,1975,curb_weight,2085,lb,src-01
+US 1.3,1976,curb_weight,1970,lb,src-01
+US 1.3,1977,curb_weight,1955,lb,src-01
+US 1.3,1978,curb_weight,1955,lb,src-01
+US 1.5,1979,curb_weight,2040,lb,src-01
+US 1.5,1980,curb_weight,2060,lb,src-01;src-04
+US 1.5,1981,curb_weight,2040,lb,src-01
+US 1.5,1982,curb_weight,2120,lb,src-01
+US 1.5,1983,curb_weight,2120,lb,src-01
+US 1.5,1984,curb_weight,2130,lb,src-01
+US 1.5,1986,curb_weight,2150,lb,src-06
+US 1.5,1987,curb_weight,2210,lb,src-01
+US 1.5,1988,curb_weight,2110,lb,src-01
+1.3 128.AS,1972-1978,displacement,1290,cc,src-01;src-05
+1.3 128.AS,1972-1978,bore_x_stroke,86.0 x 55.5,mm,src-01
+1.3 128.AS,1972-1978,power,75 PS (55 kW; 74 hp) @ 6000 rpm,PS,src-01;src-05
+1.3 128.AS,1972-1978,torque,97 N*m @ 3400 rpm,N*m,src-01
+1.3 128.AS,1972-1978,compression,8.9:1,ratio,src-01
+1.3 128.AS,1972-1978,induction,Weber 32 DMTR 22 downdraft carburetor,,src-01
+1.3 128.AS,1972-1978,transmission,4-speed manual,,src-01
+1.5 world-spec 138.A2,1979-1989,displacement,1498,cc,src-01;src-05
+1.5 world-spec 138.A2,1979-1989,bore_x_stroke,86.4 x 63.9,mm,src-01
+1.5 world-spec 138.A2,1979-1989,power,85 PS (63 kW; 84 hp) @ 6000 rpm,PS,src-01;src-05
+1.5 world-spec 138.A2,1979-1989,torque,118 N*m @ 3200 rpm,N*m,src-01
+1.5 world-spec 138.A2,1979-1989,compression,9.2:1,ratio,src-01
+1.5 world-spec 138.A2,1979-1989,induction,Weber 34 DATR7/250 downdraft carburetor,,src-01
+1.5 world-spec 138.A2,1979-1989,transmission,5-speed manual,,src-01
+1.5 US-spec 138.A4,1980-1989,displacement,1498,cc,src-01;src-04;src-06
+1.5 US-spec 138.A4,1980-1989,power,75 hp SAE (56 kW; 76 PS) @ 5500 rpm,hp,src-01;src-06
+1.5 US-spec 138.A4,1980-1989,torque,108 N*m @ 3000 rpm,N*m,src-01;src-06
+1.5 US-spec 138.A4,1980-1989,compression,8.5:1,ratio,src-01;src-04;src-06
+1.5 US-spec 138.A4,1980-1989,induction,Bosch L-Jetronic fuel injection,,src-01;src-06
+1.5 US-spec 138.A4,1980-1989,transmission,5-speed manual,,src-01
+"1.5 US (carbureted, conceptcarz 1980 page)",1980,power_alternate,66 BHP @ 5250 rpm; 103 N*m @ 3000 rpm,,src-04
+1.3,1972-1978,top_speed,170,km/h,src-01
+1.5,1979-1989,top_speed,185,km/h,src-01
+1.5 US,1986,0-60_mph,12.4,s,src-06
+1.3,1972-1978,fuel_consumption_at_90kmh,6.1 L/100km (38.6 mpg-US),L/100km,src-01
+1.5 US,1984-1989,epa_fuel_mileage,20 city / 26 hwy / 22 combined,mpg,src-01
+1.5 US,1986,fuel_mileage_conceptcarz,26 city / 37 hwy / 30 combined,mpg,src-06
+all,all,standard_wheel,4.5J x 13 stamped steel (alloy optional),in,src-01
+all,all,tire_sizes,145/80 R13; 165/70 R13; 185/60 R13,,src-01
+US,1987+,wheels_speedline,Speedline "phone dial" 13-in with Pirelli P3 185/60 R13,,src-01
+US,1984,wheels_cromodora,Cromodora CD-179 "Trons" (optional),,src-01
+all,all,fuel_tank,47.7 L (10.5 imp / 12.6 US gal),L,src-01
+all,all,layout,transverse mid-engine rear-wheel drive,,src-01
+all,all,body_style,2-seater targa (removable hardtop stores in front trunk),,src-01
+all,all,construction,steel unibody,,src-01
+all,all,engine_origin,Fiat 128 SOHC by Aurelio Lampredi,,src-01
+all,1972-1982,manufacturer,Fiat,,src-01
+all,1982-1989,manufacturer,Bertone (Bertone X1/9),,src-01
+all,1972-1982,production_units,140500 (approx),units,src-01
+all,1982-1989,production_units,19500 (approx),units,src-01
+all,1972-1989,production_total,160000 (approx),units,src-01
+all,1972-1989,us_share,about two thirds of total,,src-01
+all,1980,annual_units,14993,units,src-04
+all,1986,annual_units,1482,units,src-06
+US,1974,base_price,4167,USD,src-01
+US,1975,base_price,4608,USD,src-01
+US,1976,base_price,4947,USD,src-01
+US,1977,base_price,5195,USD,src-01
+US,1978,base_price,5700,USD,src-01
+US,1979,base_price,7379,USD,src-01
+US,1980,base_price,8190,USD,src-01;src-04
+US,1981,base_price,8997,USD,src-01
+US,1982,base_price,10990,USD,src-01
+US,1983,base_price,10990,USD,src-01
+US,1984,base_price,13990,USD,src-01
+US,1986,base_price,14000 (approx),USD,src-06
+US,1987,base_price,11330,USD,src-01
+US,1988,base_price,12690,USD,src-01

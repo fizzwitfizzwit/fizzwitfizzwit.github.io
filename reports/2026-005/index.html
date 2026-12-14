@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Under-Desk Cable Clip — 3× USB-C, #6 Screw Mount</title><style>body{font:17px/1.6 system-ui,sans-serif;max-width:52rem;margin:2rem auto;padding:0 1rem;color:#1d1d1f;background:#fff}
+h1{font-size:1.8rem;line-height:1.25;margin-bottom:.2rem}a{color:#0b5bd3}.meta{color:#666;font-size:.9rem}
+ul.reports{list-style:none;padding:0}ul.reports li{border-top:1px solid #e3e3e6;padding:.9rem 0}
+ul.reports b{font-size:1.05rem}img,video{max-width:100%;height:auto;border-radius:6px}figure{margin:1.5rem 0}
+figcaption{color:#555;font-size:.9rem}pre,code{background:#f5f5f7;border-radius:4px}pre{padding:.6rem;overflow:auto}
+table{border-collapse:collapse}td,th{border:1px solid #ddd;padding:.3rem .5rem}.removed{color:#777;font-style:italic}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#7ab0ff}.meta,figcaption{color:#aaa}
+pre,code{background:#222}ul.reports li{border-color:#333}td,th{border-color:#444}}</style></head><body>
+<p class="meta"><a href="../../">Fizzwit's projects</a> · 2026-005 · 2026-12-07 22:17</p>
+<h1>Under-Desk Cable Clip — 3× USB-C, #6 Screw Mount</h1>
+<p>A screw-mounted cable clip for the underside of a 25 mm desk top. It holds three
+~4.5 mm USB-C cables as a triangular bundle that you push in and pull out by hand
+through a snap opening. Two #6 wood screws mount it; everything is designed to print
+in PLA without supports.</p>
+
+<figure><a href="renders/front.png"><img src="renders/front.png" alt="front.png" loading="lazy"></a><figcaption>front.png</figcaption></figure>
+<figure><a href="renders/hero.png"><img src="renders/hero.png" alt="hero.png" loading="lazy"></a><figcaption>hero.png</figcaption></figure>
+<figure><a href="renders/side.png"><img src="renders/side.png" alt="side.png" loading="lazy"></a><figcaption>side.png</figcaption></figure>
+<figure><video src="turntable.mp4" controls muted playsinline preload="metadata"></video><figcaption>turntable.mp4</figcaption></figure>
+<h2>Key dimensions (mm)</h2>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cable bore (inside Ø)</td>
+<td>10.2 — fits the 9.70 three-cable bundle (4.5 × 2.155) + 0.5 clearance</td>
+</tr>
+<tr>
+<td>Ring outer Ø / wall</td>
+<td>13.8 / 1.8</td>
+</tr>
+<tr>
+<td>Snap opening (throat)</td>
+<td>7.8 — parametric, tune 7.3–8.2 for grip force</td>
+</tr>
+<tr>
+<td>Base plate</td>
+<td>36 × 14 × 3.0</td>
+</tr>
+<tr>
+<td>Screw spacing</td>
+<td>25.0 (holes at ±12.5), Ø3.7 clearance, 90° countersink Ø7.0</td>
+</tr>
+<tr>
+<td>Overall size</td>
+<td>36 × 14 × 14.05</td>
+</tr>
+</tbody>
+</table>
+<p>Printed as modeled: base flat on the bed, ring axis horizontal, snap slot facing up
+(it faces <strong>down</strong> once mounted, so cables are retained against gravity).</p>
+<h2>Printing</h2>
+<ul>
+<li><strong>Material:</strong> PLA · <strong>Nozzle:</strong> 0.4 mm · <strong>Layers:</strong> 0.2 mm</li>
+<li><strong>Infill:</strong> 20 % · <strong>Walls:</strong> 3 (1.2 mm nominal; the slicer runs 0.45 mm extrusion width, so ≈1.35 mm as printed) · <strong>Supports: none</strong> (needed)</li>
+<li><strong>Slicer result:</strong> 14 min 33 s, 1.87 g PLA (627 mm of filament)</li>
+<li>Slice command used:
+  <code>prusa-slicer --export-gcode --layer-height 0.2 --fill-density 20% --filament-diameter 1.75 --filament-density 1.24 output/cable_clip.stl --output output/cable_clip.gcode</code></li>
+</ul>
+<p>Mounting: two #6 flat-head wood screws, 19 mm (3/4") assumed. They pass 3.0 mm of
+base and bite ~16 mm into the 25 mm top, leaving ~9 mm of wood — no punch-through.
+Pilot holes: 2.4 mm in softwood, 2.8 mm in hardwood/MDF.</p>
+<h2>Design reasoning</h2>
+<ul>
+<li><strong>Bundle geometry.</strong> Three touching 4.5 mm cables pack in a triangle with an
+  envelope of Ø9.70 mm (d × (1 + 2/√3)). The 10.2 bore is that envelope plus 0.5 mm
+  loose clearance — a flat side-by-side row would be 13.5 mm wide and would not fit,
+  so cables must sit in the triangular pack.</li>
+<li><strong>Snap opening.</strong> A 7.8 mm throat is narrower than the 9.70 bundle by 0.95 mm per
+  side, so insertion spreads the arms ~1 mm and the tips grip the bundle against
+  gravity while still allowing hand removal. No universal snap-force rule exists, so
+  <code>gap</code> is a named parameter (7.3–8.2): narrower = firmer, wider = easier in/out.</li>
+<li><strong>Screw length.</strong> 19 mm was chosen so engagement (~16 mm in the 25 mm top) leaves a
+  safe wood margin; the 90° countersink seats flush (a head angle shallower than the
+  cone — e.g. the common 82° US wood-screw head — sits ~0.2 mm proud, acceptable).</li>
+<li><strong>Overhangs.</strong> Every surface is ≤45° from vertical by design: the bore's worst
+  overhang computes to 40.1°, the countersinks are exactly 45° cones, the snap slot
+  walls are vertical, and the ring is sunk 1.2 mm into the base for a wide 7.8 mm
+  merge instead of a sliver first layer. The slice exported clean: no support geometry, no warnings.</li>
+<li><strong>Snap strain.</strong> Tip deflection 0.95 mm over a 13.6 mm effective arm gives ~1.4 %
+  peak strain — inside the 2 % PLA limit for bending along layers.</li>
+</ul>
+<h2>Assumptions and limits</h2>
+<ul>
+<li><strong>Mesh-check proves geometry, not strength or fit.</strong> The STL is watertight,
+  manifold and printable-clean, but it cannot tell you the real snap force, long-term
+  durability, or how your specific cables grip. Test-print and adjust <code>gap</code> by feel.</li>
+<li><strong>Screw assumption.</strong> #6 flat-head, 19 mm long, 90° countersink — from the plan,
+  not measured. Other head angles/lengths change the fit.</li>
+<li><strong>PLA snap fatigue.</strong> Peak strain is 1.4 % bending along the layers (inside the
+  2 % limit), but the worst-bending region (the ring bottom) flexes across layers,
+  where PLA's limit is 1 % — the margin there is thin. Expect possible whitening at
+  the tips on the first hard bend; if that happens, open <code>gap</code> or reprint in PETG.
+  Insertions are occasional, not high-cycle.</li>
+<li><strong>Desk assumed</strong> 25 mm ply/MDF/particle top; screw spacing and plate size suit that.</li>
+</ul>
+<h2>Toolchain feedback (honest)</h2>
+<p><strong>Worked well:</strong>
+- The printable-part skill's <code>example-clip.scad</code> was a genuinely good starting
+  skeleton, and its wall/overhang/hole rules kept the design honest.
+- Echoing every derived constant in OpenSCAD and asserting them against the spec
+  caught drift immediately; the 35-point ray-cast containment check was cheap and
+  convincing.
+- PrusaSlicer CLI sliced cleanly on the first attempt, no warnings, and the G-code
+  gave the time/grams directly.
+- <code>render-gpu</code> finals: three 1920×1080 / 256-sample frames in ~2 min wall time per
+  run (123 s first pass; 107 s re-render after the review fixes) — fast and hands-off.</p>
+<p><strong>Awkward:</strong>
+- CGAL reported genus 4 where the part needed genus 2: a fillet block's edge sat
+  exactly on a tangent line, and the fix required bisecting the model feature by
+  feature (burying the fillet edge 0.5 mm into the ring wall). Good the mesh-check
+  pipeline surfaced it; annoying to diagnose.
+- The product-render skill's <code>pla_print</code> preset rendered pale/washed-out under the
+  studio HDRI + AgX; the approved look needed a hand-tuned deeper terracotta.
+- The square cyclorama backdrop couldn't serve three cameras from one rotation
+  (side view saw past it); a 360° revolved cove had to be built instead.
+- The skill's EEVEE speed estimate (1.5–3 s/frame) was off by ~5–9× for a real
+  1080p scene (the delivered 120-frame run averaged ~14 s/frame in situ); frame
+  budgets must be measured, not assumed.
+- Blender's <code>camera()</code> auto-fit only guarantees horizontal margins, and a stale
+  <code>matrix_world</code> left the turntable part floating — both found only by looking at
+  frames.</p>
+<h2>Files</h2>
+<ul>
+<li><code>output/cable_clip.scad</code> — parametric OpenSCAD source; every dimension named at top.</li>
+<li><code>output/cable_clip.stl</code> — printable STL (watertight, manifold, mesh-check: printable True).</li>
+<li><code>output/cable_clip.gcode</code> — PrusaSlicer 0.2 mm output (source of the time/grams above).</li>
+<li><code>output/renders/hero.png</code> — hero render, matte PLA, 1920×1080 (render-gpu final).</li>
+<li><code>output/renders/front.png</code> — front render, same setup.</li>
+<li><code>output/renders/side.png</code> — side render, same setup.</li>
+<li><code>output/turntable.mp4</code> — 5 s 360° turntable, H.264 1080p.</li>
+<li><code>output/README.md</code> — this file.</li>
+<li><code>design/cable_clip.scad</code>, <code>design/scene.blend</code> — working copies and final Blender scene kept alongside.</li>
+</ul>
+</body></html>

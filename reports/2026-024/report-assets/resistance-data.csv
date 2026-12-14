@@ -1,0 +1,7 @@
+panel,label,share_pct,sources
+total,Hull friction,80,pmc-wbt.txt
+total,Aerodynamic (above WL),13,pmc-wbt.txt
+total,Wave-making,7,pmc-wbt.txt
+aero,Oars,50,pmc-wbt.txt
+aero,Rower body,35,pmc-wbt.txt
+aero,Boat + riggers,15,pmc-wbt.txt

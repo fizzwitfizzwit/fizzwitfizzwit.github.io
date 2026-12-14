@@ -1,0 +1,17 @@
+{
+ "dataset": "Unemployment by sex and age - monthly data",
+ "source": "ESTAT",
+ "updated": "2026-12-02T11:00:00+0100",
+ "params": {
+  "format": "JSON",
+  "lang": "en",
+  "startperiod": "2000-01",
+  "endperiod": "2026-12",
+  "geo": "EU27_2020",
+  "unit": "PC_ACT",
+  "sex": "T",
+  "s_adj": "SA",
+  "age": "TOTAL"
+ },
+ "rows": 322
+}

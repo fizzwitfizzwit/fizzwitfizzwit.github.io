@@ -1,0 +1,25 @@
+label,seconds,time,date,event,verified,sources
+M1x,390.74,6:30.74,2017,World Cup II final Poznan - Robbie Manson (NZL),yes,wiki-world-bests.txt;pmc-wbt.txt
+M2-,368.50,6:08.50,2012,London Olympics heat Dorney - Bond/Murray (NZL),yes,wiki-world-bests.txt;pmc-wbt.txt
+M2+,393.26,6:33.26,2014,World Championships final Amsterdam - Bond/Murray/Shepherd (NZL) [REPORTED: single source],reported-single-source,wiki-world-bests.txt
+M2x,359.72,5:59.72,2014,World Championships semi Amsterdam - Sinkovic/Sinkovic (CRO),yes,wiki-world-bests.txt;pmc-wbt.txt
+M4-,337.86,5:37.86,2012,World Cup II heat Lucerne - Triggs Hodge/James/Reed/Gregory (GBR),yes,wiki-world-bests.txt;pmc-wbt.txt
+M4+,358.96,5:58.96,1991,World Championships final Vienna - Ungemach/Eichholz/Weyrauch/Rabe/Dederding (GER) [REPORTED: single source],reported-single-source,wiki-world-bests.txt
+M4x,332.03,5:32.03,2021-07-28,Tokyo Olympics final - Uittenbogaard/Wiersma/Wieten/Metsemakers (NED),yes,wiki-world-bests.txt;pmc-wbt.txt
+M8+,317.75,5:17.75,2026-08-30,World Championships final Amsterdam/Bosbaan - Rienks et al cox De Vries (NED); beat GBR by 0.06; prev WBT 5:18.68 Poznan 2017,yes,wiki-world-bests.txt;row360-ned-eight.txt;row360-amsterdam-finale.txt;pmc-wbt.txt
+LM1x,399.56,6:39.56,2024-08-18,World Championships heat St Catharines - Niels Torre (ITA); rowed Filippi F15,yes,wiki-world-bests.txt;filippi-wrc2024.txt
+LM2-,382.91,6:22.91,2014,World Championships final Amsterdam - Niepmann/Tramer (SUI),yes,wiki-world-bests.txt;pmc-wbt.txt
+LM2x,365.33,6:05.33,2021-07-28,Tokyo Olympics semi - McCarthy/O'Donovan (IRL),yes,wiki-world-bests.txt;pmc-wbt.txt
+LM4-,343.16,5:43.16,2014,World Championships semi Amsterdam - Winther Jorgensen et al (DEN) [REPORTED: single source],reported-single-source,wiki-world-bests.txt
+LM4x,342.75,5:42.75,2014,World Championships final Amsterdam - Konsolas/Giannaros/Magdanis/Konsolas (GRE),yes,wiki-world-bests.txt;pmc-wbt.txt
+LM8+,330.24,5:30.24,1992,World Championships heat Montreal - Altena et al cox Kaska (GER) [REPORTED: single source],reported-single-source,wiki-world-bests.txt
+W1x,427.71,7:07.71,2002,World Championships final Seville - Rumyana Neykova (BUL),yes,wiki-world-bests.txt;pmc-wbt.txt
+W2-,407.11,6:47.11,2023-06-24,Holland Beker final Amsterdam - McIntyre/Morrison (AUS) [REPORTED: single source; PMC had 6:47.41 Tokyo 2021],reported-single-source,wiki-world-bests.txt
+W2x,397.31,6:37.31,2014,World Championships semi Amsterdam - Aldersey/Kehoe (AUS),yes,wiki-world-bests.txt;pmc-wbt.txt
+W4-,374.36,6:14.36,2014,World Championships final Amsterdam - Prendergast/Pratt/Gowler/Bevan (NZL),yes,wiki-world-bests.txt;pmc-wbt.txt
+W4x,365.13,6:05.13,2021-07-28,Tokyo Olympics final - Chen Yunxia/Zhang Ling/Lu Yang/Cui Xiaotong (CHN),yes,wiki-world-bests.txt;pmc-wbt.txt
+W8+,351.88,5:51.88,2026-08-30,World Championships final Amsterdam/Bosbaan - Druga et al cox Petreanu (ROU); 1.11 s under prev WBT 5:52.99 Tokyo 2021,yes,wiki-world-bests.txt;row360-amsterdam-finale.txt;pmc-wbt.txt
+LW1x,443.36,7:23.36,2022-07-09,World Cup III final Lucerne - Imogen Grant (GBR),yes,wiki-world-bests.txt;pmc-wbt.txt
+LW2-,437.02,7:17.02,2024-08-24,World Championships final St Catharines - Sobocinska/Welna (POL) [REPORTED: single source; PMC had 7:18.32 1997],reported-single-source,wiki-world-bests.txt
+LW2x,400.47,6:40.47,2023-06-17,World Cup II semi Varese - Craig/Grant (GBR) [REPORTED: single source; PMC had 6:41.36 Tokyo 2021],reported-single-source,wiki-world-bests.txt
+LW4x,375.95,6:15.95,2014,World Championships final Amsterdam - Kraaijkamp/Woerner/Head/Paulis (NED),yes,wiki-world-bests.txt;pmc-wbt.txt

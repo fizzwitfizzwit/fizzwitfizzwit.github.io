@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Does the media withhold information about shooters who are not white males?</title>
+<style>
+@page { size: letter; margin: 0.55in 0.7in; }
+body { font: 10.5pt/1.35 Georgia, serif; color:#111; margin:0; }
+h1 { font-size: 17pt; line-height:1.2; margin: 0 0 2pt 0; }
+h2 { font-size: 12.5pt; margin: 14pt 0 4pt 0; break-after: avoid; border-bottom: 1px solid #999; padding-bottom:2pt; }
+h3 { font-size: 11pt; margin: 9pt 0 3pt 0; break-after: avoid; }
+p { margin: 0 0 6pt 0; text-align: justify; }
+.meta { font-size: 9pt; color:#444; margin-bottom: 10pt; }
+table { border-collapse: collapse; width: 100%; font-size: 8.6pt; margin: 4pt 0 8pt 0; }
+th, td { border: 1px solid #aaa; padding: 2.5pt 4pt; text-align: left; vertical-align: top; }
+th { background: #eee; }
+tr, .note { break-inside: avoid; }
+.note { font-size: 8.6pt; color:#333; margin: 2pt 0 8pt 0; }
+figure { margin: 6pt 0; break-inside: avoid; text-align:center; }
+figure img { width: 100%; max-width: 6.9in; border:1px solid #ccc; }
+figcaption { font-size: 8.6pt; color:#333; margin-top: 2pt; text-align:left; }
+.page-break { break-before: page; }
+ol.srcs { font-size: 8.6pt; padding-left: 18pt; }
+ol.srcs li { margin-bottom: 2.5pt; break-inside: avoid; }
+.srcs .u { word-break: break-all; }
+.kicker { font-size: 9pt; letter-spacing:.08em; text-transform: uppercase; color:#666; }
+ul { margin: 0 0 6pt 0; padding-left: 16pt; }
+li { margin-bottom: 2.5pt; }
+</style>
+</head>
+<body>
+<p class="kicker">Project 2026-026 &middot; Research report &middot; Draft v1 (2026-12-12)</p>
+<h1>Does the media withhold information about shooters who are not white males?</h1>
+<p class="meta">A case study of 93 U.S. mass shootings, 2012&ndash;2025, with a 33-case media-timing sub-study (198 attribute cells, 99.5% evidenced from saved sources). Citation numbers [n] refer to the saved source <span class="meta">research/src-NN.txt</span>; the full list is at the end. Dataset: <span class="meta">cases.csv</span> + <span class="meta">timing.csv</span>; every number reproducible via <span class="meta">scripts/analysis.py</span>, 41/41 verification checks pass (<span class="meta">notes/analysis.md</span>).</p>
+
+<h2>1. Summary</h2>
+<p><strong>RQ1 &mdash; Is there a trend of withholding about non-white-male shooters?</strong> No withholding trend was found. In a corpus of 93 U.S. mass shootings (2012&ndash;2025) [2][7] and its 33-case media-timing sample, national media reported the shooter&rsquo;s name and gender in 100% of sampled cases for every group, with medians of roughly 2&ndash;22 hours. Of 83 attribute cells in which the information was <em>available to report</em> at incident time, <strong>zero</strong> were never reported. Where attributes went unreported (manifesto, race, religion, sexuality), the gap tracks <em>availability</em> &mdash; police or the shooter never released the material &mdash; not media withholding, and runs symmetrically across groups (manifesto publicly known: 6.8% white-male vs 6.2% non-white-male; Fisher p=1.000). One pattern runs in reverse: religion was reported only where a document or statement existed &mdash; and those existed only in non-white-male/other cases (4 cells); never for a white-male case.</p>
+<p><strong>RQ2 &mdash; Is there a correlation between &ldquo;not white male&rdquo; and release delay?</strong> No significant correlation for any attribute. Pooled Spearman &rho;=&minus;0.011 (n=197 verifiable cells). By attribute: identity &rho;=+0.21 (p=0.25), gender &rho;=&minus;0.04 (p=0.84), manifesto &rho;=+0.20 (p=0.27), race &rho;=+0.07 (p=0.72); all effects small (|&rho;|&lt;0.3), none significant. The one moderate coefficient (religion &rho;=&minus;0.32, p=0.07) points the opposite way: religion was reported only for non-white-male shooters.</p>
+<p><strong>RQ3 &mdash; Why do the observed patterns exist?</strong> They are best explained by structural factors &mdash; police release order, verification norms, no-glorification policies aimed at ideology rather than identity, and the fact that most unreported attributes were never available &mdash; not by differential withholding. The published literature documents real <em>framing</em> and <em>coverage-volume</em> asymmetries [116][117][118][134], but those are not withholding, and this dataset does not measure them. Of 13 surveyed claims, <strong>no conspiracy-theory claim fully aligns</strong> with the observed patterns; the two that fully align are structural explanations (&sect;5.3, verdict table).</p>
+<h2>2. Method</h2>
+<h3>2.1 Corpus and groups</h3>
+<p>The corpus is 93 U.S. mass/public shootings, 2012&ndash;2025, defined as &ge;4 persons shot or killed (excluding the shooter) &mdash; the Gun Violence Archive convention [2]. Case selection used the Mother Jones tracker export as its backbone [7], cross-checked year by year against the Wikipedia per-year lists [1][3][103]&ndash;[111] (index only). Every coded attribute cites a saved news or official source (214 saved pages in <span class="meta">research/</span>); nothing was guessed.</p>
+<p>Caveat up front: the Mother Jones backbone includes incidents with &ge;4 <em>killed</em>, while the protocol counts &ge;4 <em>shot or killed</em>; 10 boundary cases with 3 total victims were excluded and logged, so the corpus is slightly biased toward deadlier incidents.</p>
+<p>Shooter groups: <strong>white-male</strong> (n=44), <strong>non-white-male</strong> (n=32), <strong>other/unknown</strong> (n=15), <strong>female</strong> (n=2). The female cell is far below any inferential threshold and is reported descriptively with a small-n flag everywhere it appears.</p>
+<h3>2.2 Definitions (from the fixed research protocol)</h3>
+<ul>
+<li><strong>&ldquo;The media&rdquo;:</strong> major national U.S. outlets &mdash; wires (AP, Reuters), broadcast/cable (CNN, Fox News, MSNBC, ABC, CBS, NBC), national papers (NYT, Washington Post), NPR. Local-only coverage is not the primary measure.</li>
+<li><strong>Withholding (operational):</strong> an attribute (name/identity, gender, race/ethnicity, religion, sexuality, manifesto existence/content) that was <em>available to report</em> &mdash; released by police, published by the shooter, or present in the shooter&rsquo;s own posting &mdash; but that national media (a) did not report at all, or (b) reported later than comparable white-male cases. Availability must be evidenced from saved sources; it is never inferred.</li>
+<li><strong>Timing measure:</strong> hours from incident to first national-outlet publication of each attribute, per saved source text (timestamps or archived captures). No saved evidence &rarr; <span class="meta">unverifiable</span>, never guessed or imputed.</li>
+<li><strong>Both-direction rule:</strong> the study tests whether media withhold <em>more</em> about non-white-male shooters <em>or less</em>. Findings follow evidence, not the prompt&rsquo;s direction.</li>
+</ul>
+<h3>2.3 Timing sample and evidence coverage</h3>
+<p>The timing sub-study codes 33 sampled cases (white-male 14, non-white-male 12, other/unknown 5, female 2; incidents 2014&ndash;2025) &times; 6 attributes = 198 cells. Verifiable: 197 (99.5%); unverifiable: 1 (0.5%). 97 cells carry measured hours, 100 are <span class="meta">never</span> (no national outlet reported the attribute in the saved record), 1 blank.</p>
+<h3>2.4 Limitations (stated up front)</h3>
+<ul>
+<li><strong>Unverifiable cells and blocked outlets.</strong> Some outlets block automated retrieval (AP 403, NYT paywall, NPR 403). A <span class="meta">never</span> cell means &ldquo;not reported in the saved record&rdquo; &mdash; strong evidence, not absolute proof; blocked-outlet absence is logged, never silently counted.</li>
+<li><strong>Era bias.</strong> The sample preferred 2015+ cases (timestamps and Wayback captures are reconstructable then); pre-2016 <span class="meta">never</span>-cells are partly era-censored and treated as bounds, not proof.</li>
+<li><strong>Small cells.</strong> Female n=2; numeric manifesto cells &le;6 per group; religion cells &le;4. Descriptive only.</li>
+<li><strong>National media only.</strong> Local coverage is not measured; a withholding pattern confined to local outlets would be invisible here.</li>
+<li><strong>Framing and volume not measured.</strong> The literature&rsquo;s asymmetries concern <em>how</em> shooters are described and <em>how much</em> they are covered [116]&ndash;[120]; this study measures withholding and release timing, not wording or story counts.</li>
+<li><strong>Correlation &ne; causation.</strong> Associations are reported as correlations with effect sizes and p-values, never causally.</li>
+</ul>
+<h2>3. Findings &mdash; RQ1: completeness and timing by group</h2>
+<h3>3.1 Was the information publicly known at all? (corpus, n=93)</h3>
+<table>
+<thead><tr><th>Attribute</th><th>white-male (44)</th><th>non-white-male (32)</th><th>female (2) &#9888;</th><th>other/unknown (15)</th></tr></thead>
+<tr><td>Identity (named)</td><td>100% (44/44)</td><td>100% (32/32)</td><td>100% (2/2)</td><td>100% (15/15)</td></tr>
+<tr><td>Gender</td><td>100% (44/44)</td><td>100% (32/32)</td><td>100% (2/2)</td><td>80% (12/15)</td></tr>
+<tr><td>Race</td><td>100% (44/44)</td><td>100% (32/32)</td><td>100% (2/2)</td><td>13.3% (2/15)</td></tr>
+<tr><td>Religion</td><td>0% (0/44)</td><td>9.4% (3/32)</td><td>0% (0/2)</td><td>13.3% (2/15)</td></tr>
+<tr><td>Sexuality</td><td>0% (0/44)</td><td>0% (0/32)</td><td>0% (0/2)</td><td>0% (0/15)</td></tr>
+<tr><td>Manifesto (published or police-released)</td><td>6.8% (3/44)</td><td>6.2% (2/32)</td><td>0% (0/2)</td><td>6.7% (1/15)</td></tr>
+</table>
+<p class="note">&#9888; = small-n cell, descriptive only. Identity/gender are 100% known for every male group because the corpus backbone records them [7]; the 13 race-unknown cases all sit in other/unknown. Religion and sexuality were essentially never publicly established for <em>any</em> group &mdash; sexuality in 0/93 cases; no saved source states any shooter&rsquo;s sexuality, and the codebook prohibits coding one without a source.</p>
+<figure><img src="charts/completeness-by-group.png" alt="Attribute-known percentage by group, n=93">
+<figcaption>Corpus completeness: attribute publicly established, by group (n=93; female n=2 flagged).</figcaption></figure>
+
+<h3>3.2 Was it ever reported by national media? (timing sample, 33 cases)</h3>
+<table>
+<thead><tr><th>Attribute</th><th>WM (14)</th><th>non-white-male (12)</th><th>female (2) &#9888;</th><th>other/unknown (5)</th></tr></thead>
+<tr><td>Identity</td><td>0% never</td><td>0% never</td><td>0% never</td><td>0% never</td></tr>
+<tr><td>Gender</td><td>0% never</td><td>0% never</td><td>0% never</td><td>0% never</td></tr>
+<tr><td>Manifesto</td><td>57.1% (8/14)</td><td>75.0% (9/12)</td><td>100% (2/2)</td><td>60.0% (3/5)</td></tr>
+<tr><td>Race</td><td>46.2% (6/13) +1 unv.</td><td>33.3% (4/12)</td><td>50% (1/2)</td><td>100% (5/5)</td></tr>
+<tr><td>Religion</td><td>100% (14/14)</td><td>75.0% (9/12)</td><td>100% (2/2)</td><td>80.0% (4/5)</td></tr>
+<tr><td>Sexuality</td><td>100% never</td><td>100% never</td><td>100% never</td><td>100% never</td></tr>
+</table>
+<p class="note">Share of sampled cases where a national outlet never reported the attribute in the saved record. &ldquo;Never&rdquo; mostly means the attribute was never <em>available</em> (never released by police or the shooter), not that media suppressed it.</p>
+<p><strong>The strongest test of the withholding hypothesis:</strong> of 83 cells where the attribute <em>was available at incident time</em>, <strong>0 were never reported</strong> &mdash; for any group. Withholding-as-silence has zero instances; the delays that exist concern material that was unavailable or whose release police controlled.</p>
+
+<h3>3.3 How fast was each attribute reported? (numeric cells only)</h3>
+<table>
+<thead><tr><th>Attribute</th><th>white-male</th><th>non-white-male</th><th>female &#9888;</th><th>other/unknown</th><th>MWU WM vs NWM</th></tr></thead>
+<tr><td>Identity</td><td>9.4 h [5.2&ndash;16.2], n=14</td><td>11.95 h [7.7&ndash;20.8], n=12</td><td>19.8 h, n=2</td><td>22.1 h, n=5</td><td>U=66.5, p=0.381, r=&minus;0.18</td></tr>
+<tr><td>Gender</td><td>6.05 h [3.8&ndash;22.3], n=14</td><td>9.15 h [4.9&ndash;13.3], n=12</td><td>18.3 h, n=2</td><td>2.3 h, n=5</td><td>U=86.0, p=0.938, r=+0.02</td></tr>
+<tr><td>Manifesto</td><td>7.0 h [4.3&ndash;65.2], n=6</td><td>19.3 h, n=3 &#9888;</td><td>none, n=0</td><td>37.0 h, n=2 &#9888;</td><td>U=6.0, p=0.548, r=&minus;0.26</td></tr>
+<tr><td>Race</td><td>19.0 h [4.0&ndash;29.9], n=7</td><td>11.95 h [10.3&ndash;17.9], n=8</td><td>26.3 h, n=1 &#9888;</td><td>none, n=0</td><td>U=28.5, p=1.000, r=+0.01</td></tr>
+<tr><td>Religion</td><td>none, n=0</td><td>22.0 h, n=3 &#9888;</td><td>none</td><td>24.0 h, n=1 &#9888;</td><td>not computable (WM n=0)</td></tr>
+<tr><td>Sexuality</td><td colspan="4">no numeric cells in any group (all never)</td><td>not computable</td></tr>
+</table>
+<p class="note">Median hours to first national-outlet report; IQR in brackets. Manifesto medians are dominated by single cases, n&le;6 per group: descriptive only. The white-male manifesto maximum (578.1 h) is one case whose confession-video transcripts the DOJ released in January 2026 &mdash; an official decision weeks later (~24 days), not a media choice.</p>
+<figure><img src="charts/delay-by-group.png" alt="First-report hours by group, log scale, four panels">
+<figcaption>First national-outlet report hours by group (log scale). Boxes + jittered points; per-panel n and never-counts; female n=2 flagged.</figcaption></figure>
+<p><strong>Reading, including the disconfirming evidence at equal prominence:</strong> identity and gender &mdash; the two attributes available in every sampled case &mdash; were reported for every case of every group, with medians of 2&ndash;22 h. White-male medians are <em>slightly faster</em> than non-white-male for identity (9.4 vs 11.95 h) and gender (6.05 vs 9.15 h), but neither difference is significant (p=0.38, p=0.94; |r|&le;0.18). For race the point estimates run the <em>other</em> way (white-male slower: 19.0 vs 11.95 h; p=1.00) &mdash; also not significant, n small. A withholding trend would show up as slower or missing reports for non-white-male shooters; it does not. The one systematic group difference runs the other way: the entire religion signal is 4 numeric cells &mdash; 3 non-white-male (Chattanooga 15.8 h, Orlando 22.0 h, Baton Rouge 33.6 h) and 1 other/unknown (Jersey City 24.0 h) &mdash; zero white-male, and only where a statement or document existed (CNN described the Chattanooga gunman as a &ldquo;devout Muslim&rdquo; [156]). Religion was reported <em>more</em>, not less, for non-white-male shooters.</p>
+
+<h3>3.4 Manifesto handling and identification status</h3>
+<table>
+<thead><tr><th>Group</th><th>Shooter-published</th><th>Released by police/officials</th><th>Unknown / never established</th></tr></thead>
+<tr><td>white-male (44)</td><td>2</td><td>1</td><td>41</td></tr>
+<tr><td>non-white-male (32)</td><td>0</td><td>2</td><td>30</td></tr>
+<tr><td>female (2) &#9888;</td><td>0</td><td>0</td><td>2</td></tr>
+<tr><td>other/unknown (15)</td><td>0</td><td>1</td><td>14</td></tr>
+</table>
+<figure><img src="charts/manifesto-handling.png" alt="Manifesto handling stacked bars by group">
+<figcaption>Manifesto handling by group (n=93). The gap is in <em>availability</em>, not differential handling: known 6.8% vs 6.2%, Fisher p=1.000.</figcaption></figure>
+<p>Identification status (corpus): named-at-scene white-male 7/44 vs non-white-male 3/32 (Fisher p=0.505, n.s.). The <span class="meta">unknown</span> cells are a coding-coverage allowance (timing not establishable without reconstructing each media timeline), not withholding: in the timing sample, identity was first reported for 33/33 cases. Gender accompanied or preceded the name in 30/33 (gendered nouns like &ldquo;gunman&rdquo; count as gender evidence per the codebook).</p>
+<h2>4. Findings &mdash; RQ2: correlation between &ldquo;not white male&rdquo; and release delay</h2>
+<p><strong>Encoding (checkable).</strong> <span class="meta">not_white_male</span> = 0 white-male, 1 any other group. Delay ordinal: numeric hours keep their value; <span class="meta">never</span> cells = (max numeric hours for that attribute) + 1, right-censored and tied; the one unverifiable cell (CASE-015 &times; race) is excluded (1 of 198). Spearman &rho;; positive &rho; would mean non-white-male status means <em>longer</em> delay or more never-reporting.</p>
+<table>
+<thead><tr><th>Attribute</th><th>n used</th><th>Spearman &rho;</th><th>p</th><th>Effect size</th><th>Reading</th></tr></thead>
+<tr><td>Identity</td><td>33</td><td>+0.206</td><td>0.2495</td><td>small</td><td>weak positive, n.s.</td></tr>
+<tr><td>Gender</td><td>33</td><td>&minus;0.035</td><td>0.8447</td><td>negligible</td><td>none</td></tr>
+<tr><td>Manifesto</td><td>33</td><td>+0.200</td><td>0.2656</td><td>small</td><td>weak positive, n.s.</td></tr>
+<tr><td>Race</td><td>32</td><td>+0.066</td><td>0.7184</td><td>negligible</td><td>none</td></tr>
+<tr><td>Religion</td><td>33</td><td>&minus;0.318</td><td>0.0713</td><td>moderate</td><td>negative (opposite direction), n.s. at 0.05</td></tr>
+<tr><td>Sexuality</td><td>33</td><td>undefined</td><td>&mdash;</td><td>&mdash;</td><td>constant input (all never)</td></tr>
+<tr><td><strong>Pooled</strong> (within-attribute ranks)</td><td><strong>197</strong></td><td><strong>&minus;0.011</strong></td><td><strong>0.8781</strong></td><td>negligible</td><td><strong>none</strong></td></tr>
+</table>
+<p class="note">Male-only sensitivity (numeric cells): identity +0.180 (p=0.38), gender &minus;0.021 (p=0.92), manifesto +0.274 (p=0.48, n=9), race &minus;0.015 (p=0.96); religion/sexuality skipped (&lt;4 cells). Same conclusion: nothing significant.</p>
+<p><strong>Plain-language interpretation.</strong> Being a non-white-male shooter is not associated with slower or missing release of any attribute here. The pooled test across 197 verifiable cells is essentially zero (&rho;=&minus;0.011, p=0.88): shuffle the group labels and the observed association would be typical. The weak positives for identity (+0.21) and manifesto (+0.20) are within the noise of these sample sizes (p=0.25, p=0.27) and below the protocol&rsquo;s 0.3 medium-effect threshold. The one moderate coefficient &mdash; religion, &rho;=&minus;0.32, p=0.07 &mdash; points the <em>opposite</em> way to the withholding hypothesis: the only religion reports went to non-white-male/other shooters, never a white-male case. That is a reporting-<em>presence</em> pattern driven by availability, not a delay pattern, and it does not survive the 0.05 threshold either.</p>
+<p><strong>Answer to RQ2:</strong> no correlation between not-white-male status and release delay was found for any attribute; the overall association is null. Because RQ1 also found no withholding trend, RQ2&rsquo;s &ldquo;if so&rdquo; condition is not met &mdash; the null is reported as the direct test result, the stronger form of the finding.</p>
+<h2>5. Findings &mdash; RQ3: theorizing the patterns</h2>
+<p>The patterns to explain are: (P1) name/gender reported for 100% of sampled cases, median ~2&ndash;22 h, no group difference; (P2) zero available-but-unreported attributes (0/83); (P3) manifesto/race/religion gaps track availability symmetrically across groups; (P4) the only presence-asymmetry (religion) runs toward <em>more</em> reporting for non-white-male shooters; (P5) the largest delays belong to official-release timing (police press conferences, coroner releases, DOJ transcript releases), not to outlet choice.</p>
+
+<h3>5.1 Structural hypotheses</h3>
+<ul>
+<li><strong>Police release order / availability &mdash; aligns.</strong> Delays track when police or officials release material, not shooter race: 0/83 available attributes were withheld (P2); never-rates for manifesto/race/religion are symmetric across groups and track availability (P3). Documented examples: the FBI Director declining to name the Orlando shooter in 2016 [136]; the Sacramento church shooter named via the coroner&rsquo;s office 1&ndash;2 days later [189][190]; NYT live coverage of the Oxford, Michigan shooting noting officials were <em>not</em> releasing the suspect&rsquo;s name because he had not been charged as an adult [188]; and Bite of Seattle, where a released voicemail shows a city official asked police to hold a scheduled briefing until the mayor could join, and the shooter remained unidentified three months on [137]. The corpus&rsquo;s largest manifesto delay (578.1 h) is a DOJ transcript release in January 2026, about three and a half weeks after the incident.</li>
+<li><strong>Verification norms &mdash; partially aligns.</strong> Fast unverified naming causes real harm: Reddit&rsquo;s crowd-sourced Boston Marathon manhunt named Sunil Tripathi, who was already dead, and outlets called his family all night [130][131]; cautious police pacing &ldquo;feeds the rumor mill&rdquo; [123]. But observed practice here is fast naming (100% reported, median ~10 h), so caution explains isolated delays (e.g., charge-dependent naming [188]), not group patterns.</li>
+<li><strong>No-glorification policies &mdash; does not align as an identity-withholding explanation.</strong> These policies target ideological amplification, not identity: outlets and campaigns urge restricting shooters&rsquo; names and not using attack footage or manifesto excerpts [121][124][126][128], while NPR&rsquo;s guidance says to use perpetrators&rsquo; names &mdash; &ldquo;informing without glorifying&rdquo; &mdash; and that &ldquo;hiding information from the public is not the answer either&rdquo; [129]; guidance is concentrated on white-supremacist shooters specifically [122]. In the sample, the three white-supremacist-motive cases were named at 2.1 / 4.1 / 24.0 h and their manifestos released at 4.1 / 8.9 / 83.9 h; police-released manifestos split WM 1 / NWM 2 / other 1. The policy direction (withhold ideological material regardless of race) is visible; race-correlated identity withholding is not.</li>
+<li><strong>Copycat-panic concerns &mdash; does not align in-sample.</strong> Withholding names/manifestos to prevent copycats presupposes mainstream withholding; the presupposition fails here (0/83, P2). Secret Service NTAC motive data find only ~6% of attacks had fame/notoriety as a motive component [123], and extremist ecosystems redistribute names and manifestos regardless of mainstream coverage [123][124]. When an identification vacuum opens, false claims fill it within hours and innocent people get wrongly named [132] &mdash; an argument for fast, verified naming, not silence.</li>
+<li><strong>Wire-service delays &mdash; partially testable, no pattern found.</strong> AP blocks automated retrieval (403), so several first-report timings are bounded by the earliest <em>saved</em> outlet rather than the true wire time; logged as a limitation, not counted as delay. Among the 97 labeled first-report rows: CNN 34, other-national 22, NYT 14, NBC 8, CBS 7, NPR 5, Fox News 4, AP 2, Washington Post 1 &mdash; no evidence the wires were systematically slower for any group, though the AP blind spot keeps this hypothesis open.</li>
+</ul>
+
+<h3>5.2 Bias hypotheses</h3>
+<ul>
+<li><strong>Racial framing asymmetry &mdash; documented in the literature, but not withholding, and not measured here.</strong> Studies of 219 attacks (2013&ndash;2015) find white shooters ~95% more likely described as &ldquo;mentally ill,&rdquo; 78% framed as victims of society vs 17% of Black shooters [117]; Black shooters framed as &ldquo;dangerous and a menace&rdquo; [117][139]. A larger hand-coded database finds white shooters got more positive <em>and</em> more negative descriptors (&ldquo;more complex characterization&rdquo;), the mental-health frame 5.0&times; more likely for white than Black shooters [118]. &ldquo;Lone wolf&rdquo; was 10&times; more likely for white shooters; &ldquo;radicalized&rdquo; appeared 33 times for non-white shooters, never for white [119]; identical crime profiles were covered differently [120]. This is a real, well-evidenced asymmetry &mdash; in <em>wording</em>. It says nothing about withholding or release delay, which is what RQ1/RQ2 measure; this dataset does not code wording.</li>
+<li><strong>Coverage-volume asymmetry &mdash; documented, not measured here.</strong> A ~36,000-article study (2014&ndash;2023) finds mass shootings in majority-White neighborhoods got ~2&times; the coverage of majority-POC neighborhoods; 62% of race mentions in gun-violence articles referred to people of color [116][134]. Footnote 3 of [118] cites prior work finding that incidents where victims and perpetrators are people of color, that do not happen in schools or workplaces, and where mental health is not mentioned, receive substantially less news coverage &mdash; which can <em>look like</em> withholding without any intent. This report cannot confirm or deny volume effects: it does not count stories.</li>
+<li><strong>Withholding bias against non-white-male shooters &mdash; not supported.</strong> Every withholding and timing measure here is null or reversed: 0/83 available-but-unreported (P2); no significant identity/gender timing differences (p=0.38, p=0.94); race medians reversed (p=1.00); pooled &rho;=&minus;0.011; religion reported more, not less, for non-white-male shooters (P4).</li>
+</ul>
+<h3>5.3 Claims-to-test verdict table</h3>
+<p>Thirteen claims about media behavior were surveyed from the literature and public discourse, then scored against the dataset analyses A&ndash;F (<span class="meta">notes/analysis.md</span>). Verdict rules: <em>aligns</em> = evidence supports the claim&rsquo;s mechanism; <em>does not align</em> = evidence contradicts it or its presupposition is not observed; <em>partially aligns</em> = supported only outside this dataset&rsquo;s measures (framing, terminology, coverage volume, copycat outcomes) or in part. &ldquo;Motive known&rdquo; by group: WM 13/44 = 29.5%, NWM 10/32 = 31.3%, other/unknown 3/15 = 20.0%, female 1/2 &#9888; &mdash; parity.</p>
+<table>
+<thead><tr><th>#</th><th>Claim</th><th>Verdict</th><th>One-line evidence</th></tr></thead>
+<tr><td>T1</td><td>Media deliberately protects/glorifies white shooters</td><td>partially aligns</td><td>Sympathy-framing asymmetry is documented in lit [117][118][120][139], but A&ndash;F show no withholding/timing protection for WM: 0/83 available-but-unreported (A2b), WM identity median 9.4 h vs NWM 11.95 h (B/F1)</td></tr>
+<tr><td>T2</td><td>Media withholds identity/attributes of non-white-male shooters more</td><td>does not align</td><td>Identity/gender never-reported 0% in every group (A2); 0/83 withheld-despite-available (A2b); MWU identity p=0.38, gender p=0.94 (B); Spearman pooled &rho;=&minus;0.011 (C)</td></tr>
+<tr><td>T3</td><td>&ldquo;Lone wolf&rdquo; vs &ldquo;terrorist&rdquo; terminology racially coded</td><td>partially aligns</td><td>Lit [119][120] document the terminology asymmetry; this dataset does not code wording &mdash; no direct test possible (A&ndash;F silent)</td></tr>
+<tr><td>T4</td><td>Media hides minority shooters&rsquo; motives / false equivalences</td><td>does not align</td><td>Motive known 29.5% WM vs 31.3% NWM (parity); manifesto known 6.8% vs 6.2%, Fisher p=1.000 (D) &mdash; motive/document gaps track police availability, not race</td></tr>
+<tr><td>T5</td><td>White-neighborhood shootings get more coverage</td><td>partially aligns</td><td>Lit [116][134] support a newsworthiness/volume asymmetry; dataset has no coverage-volume measure &mdash; untestable here</td></tr>
+<tr><td>T6</td><td>No-glorification policy = deliberate withholding of ideological shooters&rsquo; names/manifestos regardless of race</td><td>does not align</td><td>The 3 sampled white-supremacist cases were named at 2.1/4.1/24.0 h and their manifestos released at 4.1/8.9/83.9 h (F2); police-released manifestos split WM 1 / NWM 2 / O-U 1 (F3)</td></tr>
+<tr><td>T7</td><td>Withholding names/manifestos prevents copycat shootings</td><td>does not align</td><td>Presupposition fails in-sample: 0/83 available attributes were withheld (A2b); copycat outcomes not measured</td></tr>
+<tr><td>T8</td><td>Mainstream withholding irrelevant to copycats (names circulate in alt ecosystems)</td><td>partially aligns</td><td>Consistent with the observed absence of mainstream withholding (A2b); alt-ecosystem circulation itself not measured</td></tr>
+<tr><td>T9</td><td>Mass shootings are false-flag/government-staged</td><td>does not align</td><td>Nothing in A&ndash;F suggests concealment or staging: names reported 100% of the time, median ~10 h (B); police releases documented (F2/F3)</td></tr>
+<tr><td>T10</td><td>Shooter identity/motive concealed during the identification gap</td><td>does not align</td><td>Identification gap is short and naming complete: identity 33/33 reported, medians 9.4/11.9 h (B); gender present with/before name in 30/33 (F4)</td></tr>
+<tr><td>T11</td><td>Delays driven by police/verification/political decisions, not media race bias</td><td>aligns</td><td>Delay tracks availability, not group: 0/83 withheld-despite-available (A2b); never-rates for manifesto/race/religion track availability symmetrically (A2); religion reported only where a document/statement existed (B)</td></tr>
+<tr><td>T12</td><td>Fast unverified naming causes harm, justifying cautious release</td><td>partially aligns</td><td>Misidentification harm documented in lit [130][131]; but observed practice is fast naming (100% reported, median ~10 h, B), so caution explains at most isolated delays, not a group pattern</td></tr>
+<tr><td>T13</td><td>Manifesto handling follows editorial norms, not shooter race</td><td>aligns</td><td>Manifesto known 6.8% WM vs 6.2% NWM, Fisher p=1.000 (D); handling tracks document availability across groups (D/F3)</td></tr>
+</table>
+<p class="note">Counts: aligns 2 (T11, T13) &middot; partially aligns 5 (T1, T3, T5, T8, T12) &middot; does not align 6 (T2, T4, T6, T7, T9, T10). Table reproduced from <span class="meta">notes/analysis.md</span> §Claims-to-test.</p>
+<p><strong>Conspiracy-theory verdict (the assignment&rsquo;s conditional).</strong> The assignment says to include conspiracy theories <em>only if they align</em> with the patterns found. <strong>None of the conspiracy-family claims (T1&ndash;T10) received a full &ldquo;aligns&rdquo; verdict.</strong> The two claims that fully align &mdash; T11 and T13 &mdash; are structural/innocent explanations, not conspiracy theories. The table above is the record of that check: the conditional was tested and came out negative. The closest conspiracy-adjacent pattern is the documented <em>framing</em> asymmetry (T1/T3, partially aligning via the literature [117]&ndash;[120][139]) &mdash; but framing is not withholding, and no timing or completeness evidence supports any concealment story, including false-flag claims (T9, T10).</p>
+<h2>6. What would change the answer</h2>
+<p>The findings above are bounded by what the saved record can prove. The following records or studies would settle the open questions &mdash; in either direction:</p>
+<ul>
+<li><strong>Complete wire-service archives with timestamps</strong> (AP, Reuters full-text). Several first-report timings are bounded by the earliest saved non-wire outlet because AP blocks automated retrieval; a wire archive would close the &ldquo;wire-service delays&rdquo; hypothesis.</li>
+<li><strong>Police press-conference recordings/transcripts and release logs</strong> per case: who made each attribute available and when. That turns the availability analysis (T11) from inference into direct measurement and settles cases like Bite of Seattle [137], where officials controlled timing.</li>
+<li><strong>Story-count data per case</strong> (PNAS-style, like [116][134]). This dataset measures whether attributes were reported and how fast &mdash; not how much. A volume asymmetry (T5) could coexist with everything reported here.</li>
+<li><strong>Framing/terminology coding</strong> (&ldquo;lone wolf&rdquo; vs &ldquo;radicalized&rdquo;, mental-illness vs threat frames). The literature&rsquo;s asymmetries [117]&ndash;[120][139] are about wording; wording-coding this corpus would test T1/T3 directly.</li>
+<li><strong>A larger female-shooter sample.</strong> Two female cases in 2012&ndash;2025 is the structural limit here; female shooters are rare under the &ge;4-victim convention. Claims about female shooters need a different corpus definition or a longer window.</li>
+<li><strong>Deeper Wayback recovery for pre-2016 cases</strong> plus contemporaneous local coverage, to reduce era-censoring and test whether any withholding pattern is local rather than national.</li>
+<li><strong>Copycat-outcome data linked to naming practices</strong> (NTAC-style motive coding + incident timelines), moving T7/T8 from presupposition-checking to outcome measurement.</li>
+</ul>
+<p>None of these is expected to reverse the headline result &mdash; zero available-but-unreported attributes and a null pooled correlation across 197 evidenced cells is a strong null &mdash; but each could refine it, and the framing/volume literatures [116]&ndash;[120][134][139] show media bias can be real in dimensions this study does not measure.</p>
+
+<h2>7. Sources</h2>
+<p class="note">Saved pages in <span class="meta">research/src-NN.txt</span> (URL on line 1). Citation numbers match the source numbers in <span class="meta">research/notes.md</span>. Case-level sources for all 93 cases and 198 timing cells are listed per row in <span class="meta">cases.csv</span> / <span class="meta">timing.csv</span>; below are the sources cited in this report&rsquo;s text.</p>
+<ol class="srcs" style="list-style:none; padding-left:0;">
+<li><strong>[1]</strong> Wikipedia — Lists of mass shootings in the United States (hub of per-year lists). <span class="u">https://en.wikipedia.org/wiki/Lists_of_mass_shootings_in_the_United_States</span> (saved 2026-12-12)</li>
+<li><strong>[2]</strong> Gun Violence Archive — Mass Shooting Methodology and Reasoning (&ge;4-victim definition). <span class="u">https://www.gunviolencearchive.org/explainer/mass-shooting-methodology-and-reasoning</span> (accessed 2026-12-12)</li>
+<li><strong>[3]</strong> Wikipedia — List of mass shootings in the United States in 2023. <span class="u">https://en.wikipedia.org/wiki/List_of_mass_shootings_in_the_United_States_in_2023</span> (saved 2026-12-12)</li>
+<li><strong>[7]</strong> Mother Jones mass-shooting database — full CSV export (corpus backbone). <span class="u">https://docs.google.com/spreadsheets/d/e/2PACX-1vQBEbQoWMn_P81DuwmlQC0_jr2sJDzkkC0mvF6WLcM53ZYXi8RMfUlunvP1B5W0jRrJvH-wc-WGjDB1/pub?gid=0&single=true&output=csv</span> (fetched 2026-12-12)</li>
+<li><strong>[103]</strong> Wikipedia — List of mass shootings in the United States (2010–2019). <span class="u">https://en.wikipedia.org/wiki/List_of_mass_shootings_in_the_United_States_(2010%E2%80%932019)</span> (saved 2026-12-12)</li>
+<li><strong>[104]</strong> Wikipedia — List of mass shootings in the United States in 2017. <span class="u">https://en.wikipedia.org/wiki/List_of_mass_shootings_in_the_United_States_in_2017</span> (saved 2026-12-12)</li>
+<li><strong>[105]</strong> Wikipedia — List of mass shootings in the United States in 2018. <span class="u">https://en.wikipedia.org/wiki/List_of_mass_shootings_in_the_United_States_in_2018</span> (saved 2026-12-12)</li>
+<li><strong>[106]</strong> Wikipedia — List of mass shootings in the United States in 2019. <span class="u">https://en.wikipedia.org/wiki/List_of_mass_shootings_in_the_United_States_in_2019</span> (saved 2026-12-12)</li>
+<li><strong>[107]</strong> Wikipedia — List of mass shootings in the United States in 2020. <span class="u">https://en.wikipedia.org/wiki/List_of_mass_shootings_in_the_United_States_in_2020</span> (saved 2026-12-12)</li>
+<li><strong>[108]</strong> Wikipedia — List of mass shootings in the United States in 2021. <span class="u">https://en.wikipedia.org/wiki/List_of_mass_shootings_in_the_United_States_in_2021</span> (saved 2026-12-12)</li>
+<li><strong>[109]</strong> Wikipedia — List of mass shootings in the United States in 2022. <span class="u">https://en.wikipedia.org/wiki/List_of_mass_shootings_in_the_United_States_in_2022</span> (saved 2026-12-12)</li>
+<li><strong>[110]</strong> Wikipedia — List of mass shootings in the United States in 2024. <span class="u">https://en.wikipedia.org/wiki/List_of_mass_shootings_in_the_United_States_in_2024</span> (saved 2026-12-12)</li>
+<li><strong>[111]</strong> Wikipedia — List of mass shootings in the United States in 2025. <span class="u">https://en.wikipedia.org/wiki/List_of_mass_shootings_in_the_United_States_in_2025</span> (saved 2026-12-12)</li>
+<li><strong>[116]</strong> JBHE — Racial biases in media coverage of mass shootings (PNAS 2026 study summary, ~36,000 articles). <span class="u">https://jbhe.com/2026/01/study-finds-racial-biases-in-media-coverage-of-mass-shootings-and-gun-violence/</span> (2026-01)</li>
+<li><strong>[117]</strong> Ohio State News — White mass shooters receive sympathetic media treatment (Duxbury et al. 2018). <span class="u">https://news.osu.edu/white-mass-shooters-receive-sympathetic-media-treatment</span> (2018-07-17)</li>
+<li><strong>[118]</strong> Frontiers in Psychology — “Husband, father, coward, killer”: racial stereotypes in mass-shooting coverage. <span class="u">https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.966980/full</span> (2022)</li>
+<li><strong>[119]</strong> Salon — “Lone wolf” really is code for “white” (Quartz study). <span class="u">https://www.salon.com/2017/10/17/lone-wolf-really-is-code-for-white-when-the-media-talks-about-mass-shooters/</span> (2017-10-17)</li>
+<li><strong>[120]</strong> The Conversation — Race of mass shooters influences media coverage (Boren/Conley contrast). <span class="u">https://theconversation.com/race-of-mass-shooters-influences-how-the-media-cover-their-crimes-new-study-shows-100152</span> (2018)</li>
+<li><strong>[121]</strong> AP — Should media avoid naming the gunmen in mass shootings?. <span class="u">https://www.ap.org/media-center/ap-in-the-news/2019/should-media-avoid-naming-the-gunmen-in-mass-shootings/</span> (2019-03-17)</li>
+<li><strong>[122]</strong> PBS NewsHour — How news organizations should cover white supremacist shootings (Joan Donovan). <span class="u">https://www.pbs.org/newshour/show/how-media-coverage-contributes-to-white-supremacist-rhetoric</span> (2019-08)</li>
+<li><strong>[123]</strong> Homeland Security Today — A Question of Notoriety: should media withhold extremist killers&rsquo; names?. <span class="u">http://web.archive.org/web/20231130203632id_/https://www.hstoday.us/featured/a-question-of-notoriety-should-media-withhold-the-names-of-extremist-killers/</span> (2023-07-25, via Wayback 2023-11-30)</li>
+<li><strong>[124]</strong> Don’t Name Them campaign site (ALERRT, I Love U Guys, FBI; No Notoriety). <span class="u">https://www.dontnamethem.org/</span> (n.d., accessed 2026-12-12)</li>
+<li><strong>[126]</strong> ABC (Australia) — why the ABC chose not to share the Christchurch gunman’s manifesto. <span class="u">https://www.abc.net.au/news/backstory/news-coverage/2019-03-16/abc-decision-not-to-share-christchurch-shooters-manifesto/10908846</span> (2019-03-16)</li>
+<li><strong>[128]</strong> CJR — analyzing thousands of Christchurch shooting stories (Media Cloud). <span class="u">https://www.cjr.org/analysis/christchurch-shooting-media-coverage.php</span> (2019)</li>
+<li><strong>[129]</strong> NPR Public Editor — reporting on a would-be mass shooter’s writings (“informing without glorifying”). <span class="u">https://www.npr.org/sections/npr-public-editor/2026/04/30/g-s1-119531/nprs-reporting-on-the-writings-of-a-would-be-mass-shooter</span> (2026-04-30)</li>
+<li><strong>[130]</strong> BBC — Boston bombing: how internet detectives got it very wrong. <span class="u">https://www.bbc.com/news/technology-22214511</span> (2013-04)</li>
+<li><strong>[131]</strong> CJR — A closer look at the man wrongfully accused of being the Boston bomber. <span class="u">https://www.cjr.org/analysis/sunil_tripathi_was_already_dead.php</span> (2013)</li>
+<li><strong>[132]</strong> PolitiFact — false claims about the Charlie Kirk shooter’s identity. <span class="u">https://politifact.com/article/2025/sep/11/Charlie-Kirk-shooter-wrong-identity-motives/</span> (2025-09-11)</li>
+<li><strong>[134]</strong> UC Davis — nationwide racial bias in gun-violence media reporting (PNAS 2026 study). <span class="u">https://www.ucdavis.edu/news/research-suggests-nationwide-racial-bias-media-reporting-gun-violence</span> (2026-01-16)</li>
+<li><strong>[136]</strong> Fast Company — Should We Name The Shooter? (Comey on Orlando). <span class="u">http://web.archive.org/web/20160819070104id_/http://www.fastcompany.com/3060922/should-we-name-the-shooter</span> (2016, via Wayback 2016-08-19)</li>
+<li><strong>[137]</strong> KOMO — Bite of Seattle shooter still unidentified 3 months on (delayed press conference). <span class="u">https://komonews.com/news/local/bite-of-seattle-shooting-seattle-center-gun-violence-gang-related-july-26-deputy-mayor-katie-wilson-spd-investigation-bystanders-deadly-city-council</span> (2026-10-27)</li>
+<li><strong>[139]</strong> Pacific Standard — white mass shooters treated more sympathetically (Duxbury et al.). <span class="u">https://psmag.com/social-justice/white-mass-shooters-are-treated-more-sympathetically-by-the-media/</span> (2018-07-23)</li>
+<li><strong>[156]</strong> CNN — Chattanooga shooting: gunman described as “devout Muslim”. <span class="u">https://www.cnn.com/2015/07/17/us/tennessee-naval-reserve-shooting/</span> (2015-07-17)</li>
+<li><strong>[188]</strong> NYT live coverage, Oxford Michigan shooting (Wayback: officials not releasing the name). <span class="u">http://web.archive.org/web/20211201050903/https://www.nytimes.com/live/2021-11-30/us/school-shooting-michigan</span> (2021-12-01)</li>
+<li><strong>[189]</strong> CBS News — Sacramento church shooting: David Mora identified via the coroner. <span class="u">https://www.cbsnews.com/news/sacramento-church-shooting-gunman-david-mora-lived-there-victims-gutierrez-sisters/</span> (2022-03-02)</li>
+<li><strong>[190]</strong> CNN — Sacramento church shooting (name added in later update). <span class="u">https://www.cnn.com/2022/02/28/us/sacramento-church-shooting/</span> (2022-02-28)</li>
+</ol>
+</body>
+</html>

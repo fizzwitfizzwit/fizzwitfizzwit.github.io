@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Record-setting rowing sculls &amp; an improved carbon-fibre 1x for a 195.6 cm / 99.8 kg rower</title>
+<style>
+  @page { size: letter; margin: 0.6in 0.7in 0.7in 0.7in; }
+  * { box-sizing: border-box; }
+  body { font: 10pt/1.4 Georgia, "Times New Roman", serif; color: #16202b; margin: 0; }
+  header { border-bottom: 3px solid #1f6fb2; padding-bottom: 10px; margin-bottom: 14px; }
+  header h1 { font: bold 19pt/1.25 Georgia, serif; margin: 0 0 4px 0; color: #10263c; }
+  header .sub { font-size: 10.5pt; color: #44586c; }
+  header .meta { font-size: 8.5pt; color: #6b7a89; margin-top: 6px; }
+  h2 { font: bold 13.5pt/1.3 Georgia, serif; color: #10263c; margin: 20px 0 8px;
+       border-bottom: 1.5px solid #c8d6e2; padding-bottom: 3px; break-after: avoid; }
+  h3 { font: bold 11pt/1.3 Georgia, serif; color: #1f4e79; margin: 13px 0 5px; break-after: avoid; }
+  p { margin: 6px 0; }
+  ul, ol { margin: 6px 0 6px 20px; padding: 0; }
+  li { margin: 3px 0; }
+  table { border-collapse: collapse; width: 100%; font-size: 8.6pt; margin: 8px 0; }
+  th { background: #10263c; color: #fff; text-align: left; padding: 4px 6px; font-weight: bold; }
+  td { border-bottom: 1px solid #d5dee6; padding: 3.5px 6px; vertical-align: top; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) { background: #f2f6fa; }
+  td.num, th.num { text-align: right; white-space: nowrap; }
+  .cite { color: #1f6fb2; font-size: 0.82em; vertical-align: super; white-space: nowrap; }
+  .fig { margin: 10px 0; text-align: center; break-inside: avoid; }
+  .fig img { max-width: 100%; height: auto; border: 1px solid #c8d6e2; }
+  .fig .cap { font-size: 8.3pt; color: #44586c; text-align: left; margin-top: 4px; }
+  .callout { background: #eef4fa; border-left: 4px solid #1f6fb2; padding: 8px 12px;
+             margin: 10px 0; font-size: 9.3pt; break-inside: avoid; }
+  .warn { background: #fbf3e6; border-left: 4px solid #d98e2b; }
+  .note { font-size: 8.6pt; color: #44586c; }
+  .page-break { break-before: page; }
+  .kpis { display: flex; gap: 10px; margin: 10px 0; }
+  .kpi { flex: 1; border: 1px solid #c8d6e2; border-top: 3px solid #1f6fb2; padding: 7px 9px;
+         break-inside: avoid; }
+  .kpi .v { font: bold 14pt/1.2 Georgia, serif; color: #10263c; }
+  .kpi .l { font-size: 8pt; color: #44586c; margin-top: 2px; }
+  ol.src { font-size: 8.4pt; }
+  ol.src li { margin: 2.5px 0; }
+  .two-col { column-count: 2; column-gap: 22px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Record-Setting Rowing Sculls &mdash; and an Improved Carbon-Fibre Single Scull for a 195.6&nbsp;cm / 99.8&nbsp;kg Rower</h1>
+  <div class="sub">Research report and design rationale &mdash; Project 2026-024</div>
+  <div class="meta">Compiled 2026-12-12 &middot; All facts cited to sources saved in <code>research/</code> (URL on line 1 of each file); citation keys [S&ndash;] map to the source list at the end. Design figures from <code>design/geometry.json</code> (stage-3 spec, machine-checked).</div>
+</header>
+
+<h2>1 &nbsp;Executive summary</h2>
+<p><b>What we found.</b> Rowing keeps no world records &mdash; conditions vary too much &mdash; so World Rowing
+recognises <i>world-best times</i> (WBT) over the standard 2,000&nbsp;m course, on courses that have hosted a
+World Championships, Olympics or World Cup since 1980<span class="cite">[S1]</span>. We compiled all 24 current
+class WBTs from two independent saved sources where possible
+(<span class="cite">[S1][S2]</span>; table &sect;2, chart <code>chart-wbt.png</code>). The record-setting
+<i>builder</i> set that the saved evidence supports is <b>Empacher</b> (DE, est. 1923; first plastic skiff 1956,
+first plastic Olympic gold 1972<span class="cite">[S6][S7]</span>), <b>Filippi</b> (IT, est. 1980; the LM1x WBT
+6:39.56 was rowed in a Filippi F15 in 2024<span class="cite">[S5][S1]</span>; 72.9% of the 2026 Worlds fleet<span class="cite">[S32]</span>)
+and <b>Hudson</b> (CA, est. 1981; early pre-preg carbon pioneer<span class="cite">[S10]</span>), with WinTech the
+world's largest volume builder<span class="cite">[S13]</span> and Swift, Vespoli and Nelo as real but
+record-unlinked houses<span class="cite">[S13][S14][S15][S16]</span>. Several brand names in the original brief
+(Veseli, Top Row, FZR, Rapid, Livak, Petrool) could not be verified as racing-shell builders and are treated
+as non-existent or misremembered (&sect;6).</p>
+<p><b>Why they are fast.</b> At race speed the resistance budget is dominated by hull friction
+(&asymp;80%), with aerodynamics &asymp;13% (half of it the oars) and wave-making only &asymp;7%&nbsp;<span class="cite">[S2]</span>;
+Hudson's own software-based prediction (Flotilla, towing-tank-confirmed trim) gives 88/12 friction/wave for a four at 5.5&nbsp;m/s<span class="cite">[S12]</span>.
+Shells therefore run <i>above</i> classical hull speed (this design: Froude &asymp;0.58 at the 5.12&nbsp;m/s design point vs the 0.40 hull-speed point<span class="cite">[S20][S36]</span>)
+because ultra-slender hulls (L/B &asymp;28&ndash;30, DERIVED<span class="cite">[S38]</span>) keep the wave system small. Every gram of wetted surface and
+every fairing matters: +1% speed costs +2.9&ndash;3.7% power<span class="cite">[S2]</span>.</p>
+<p><b>What we designed.</b> A carbon-fibre single scull sized for an extremely muscular 1.956&nbsp;m / 99.8&nbsp;kg
+rower &mdash; 8.42&nbsp;m LOA (above the Empacher R01 8.37&nbsp;m mould reserved for 100&ndash;120&nbsp;kg rowers<span class="cite">[S29]</span>),
+0.280&nbsp;m waterline beam, 0.1118&nbsp;m design draft, 123.0&nbsp;kg design displacement, 14.6&nbsp;kg boat
+(PASS vs the 14.2&nbsp;kg minimum with wireless instrumentation<span class="cite">[S23]</span>), zero-rocker deep
+hull with volume at the feet<span class="cite">[S16]</span>, aerofoil wing riggers (&minus;1% total drag,
+wind-tunnel<span class="cite">[S21]</span>) and deliberately club-level gearing (2.625). Full dimensions, layup
+and compliance in &sect;4; drawings and renders in &sect;5.</p>
+
+<div class="kpis">
+  <div class="kpi"><div class="v">8.42 m</div><div class="l">LOA &mdash; weight-scaled mould line for 99.8 kg rower [S29][S36]</div></div>
+  <div class="kpi"><div class="v">123.0 kg</div><div class="l">design displacement, verified by Simpson integration [S36]</div></div>
+  <div class="kpi"><div class="v">14.6 kg</div><div class="l">boat mass vs 14 kg rule min (14.2 w/ wireless) [S23]</div></div>
+  <div class="kpi"><div class="v">80 / 13 / 7 %</div><div class="l">friction / aero / wave resistance split [S2]</div></div>
+  <div class="kpi"><div class="v">2.625</div><div class="l">gearing kept at club level on purpose [S27][S37]</div></div>
+</div>
+
+<h2 class="page-break">2 &nbsp;Record-setting sculls by class</h2>
+
+<h3>2.1 &nbsp;How "world best times" work</h3>
+<p>Rowing has <b>no world records</b>: weather and water vary too much, so World Rowing (formerly FISA)
+recognises world-best times set over the standard 2,000&nbsp;m course<span class="cite">[S1]</span>. A WBT must be
+rowed on a regatta course that has previously hosted the World Championships, the Olympic Games or a World Cup
+<b>since 1980</b><span class="cite">[S1]</span>, with certified courses and the professional timing team used at
+all World Rowing regattas and the Olympic regatta (WIGE data)<span class="cite">[S30]</span>. The rule bites: fast
+times at the 2005 World Championships (Nagara River, Kaizu) were declared ineligible because a typhoon-driven
+current made the course unrepresentative<span class="cite">[S1]</span>. Lightweight limits: men crew average
+&le;70&nbsp;kg (no rower &gt;72.5&nbsp;kg), women 57&nbsp;kg average (59&nbsp;kg max)<span class="cite">[S1]</span>.
+Elite crews race at roughly 4.5&ndash;5.5&nbsp;m/s; a Hudson designer's towing-tank data show a typical shell trims
+about 12&nbsp;mm bow-up at race pace and sinks about 5&nbsp;mm under way<span class="cite">[S12]</span>.</p>
+
+<h3>2.2 &nbsp;Current world-best times, all classes</h3>
+<p>Table from <code>research/world-bests.csv</code><span class="cite">[S35]</span>, cross-checked against the
+saved Wikipedia table<span class="cite">[S1]</span> and the peer-reviewed PMC table of WBTs current to end-2022<span class="cite">[S2]</span>;
+the 2026 eight marks are additionally cross-checked by two Row-360 reports<span class="cite">[S3][S4]</span>.
+Rows marked <i>REPORTED</i> rest on a single saved source and are presented as reported, not fact.</p>
+
+<table>
+<thead><tr><th>Class</th><th class="num">Time</th><th>Crew / nation</th><th>Date</th><th>Event / venue</th><th>Verification &amp; sources</th></tr></thead>
+<tbody>
+<tr><td>M1x</td><td class="num">6:30.74</td><td>Robbie Manson (NZL)</td><td>2017</td><td>World Cup II final, Pozna&#324;</td><td>2 src [S1][S2]</td></tr>
+<tr><td>M2&minus;</td><td class="num">6:08.50</td><td>Bond / Murray (NZL)</td><td>2012</td><td>London OG heat, Dorney</td><td>2 src [S1][S2]</td></tr>
+<tr><td>M2&#43;</td><td class="num">6:33.26</td><td>Bond / Murray / Shepherd (NZL)</td><td>2014</td><td>World Champs final, Amsterdam</td><td><i>REPORTED</i> [S1]</td></tr>
+<tr><td>M2x</td><td class="num">5:59.72</td><td>M. &amp; V. Sinkovi&#263; (CRO)</td><td>2014</td><td>World Champs semi, Amsterdam</td><td>2 src [S1][S2]</td></tr>
+<tr><td>M4&minus;</td><td class="num">5:37.86</td><td>Triggs Hodge / James / Reed / Gregory (GBR)</td><td>2012</td><td>World Cup II heat, Lucerne</td><td>2 src [S1][S2]</td></tr>
+<tr><td>M4&#43;</td><td class="num">5:58.96</td><td>Ungemach / Eichholz / Weyrauch / Rabe / Dederding (GER)</td><td>1991</td><td>World Champs final, Vienna</td><td><i>REPORTED</i> [S1]</td></tr>
+<tr><td>M4x</td><td class="num">5:32.03</td><td>Uittenbogaard / Wiersma / Wieten / Metsemakers (NED)</td><td>28 Jul 2021</td><td>Tokyo OG final</td><td>2 src [S1][S2]</td></tr>
+<tr><td>M8&#43;</td><td class="num"><b>5:17.75</b></td><td>Rienks et al., cox De Vries (NED)</td><td>30 Aug 2026</td><td>World Champs final, Amsterdam (Bosbaan)</td><td>2+ src [S1][S3][S4]</td></tr>
+<tr><td>LM1x</td><td class="num">6:39.56</td><td>Niels Torre (ITA) &mdash; rowed a <b>Filippi F15</b></td><td>18 Aug 2024</td><td>World Champs heat, St. Catharines</td><td>2 src [S1][S5]</td></tr>
+<tr><td>LM2&minus;</td><td class="num">6:22.91</td><td>Niepmann / Tram&egrave;r (SUI)</td><td>2014</td><td>World Champs final, Amsterdam</td><td>2 src [S1][S2]</td></tr>
+<tr><td>LM2x</td><td class="num">6:05.33</td><td>McCarthy / O'Donovan (IRL)</td><td>28 Jul 2021</td><td>Tokyo OG semi</td><td>2 src [S1][S2]</td></tr>
+<tr><td>LM4&minus;</td><td class="num">5:43.16</td><td>Winther J&oslash;rgensen et al. (DEN)</td><td>2014</td><td>World Champs semi, Amsterdam</td><td><i>REPORTED</i> [S1]</td></tr>
+<tr><td>LM4x</td><td class="num">5:42.75</td><td>Konsolas / Giannaros / Magdanis / Konsolas (GRE)</td><td>2014</td><td>World Champs final, Amsterdam</td><td>2 src [S1][S2]</td></tr>
+<tr><td>LM8&#43;</td><td class="num">5:30.24</td><td>Altena et al., cox Kaska (GER)</td><td>1992</td><td>World Champs heat, Montreal</td><td><i>REPORTED</i> [S1]</td></tr>
+<tr><td>W1x</td><td class="num">7:07.71</td><td>Rumyana Neykova (BUL)</td><td>2002</td><td>World Champs final, Seville</td><td>2 src [S1][S2]</td></tr>
+<tr><td>W2&minus;</td><td class="num">6:47.11</td><td>McIntyre / Morrison (AUS)</td><td>24 Jun 2023</td><td>Holland Beker final, Amsterdam</td><td><i>REPORTED</i> [S1]</td></tr>
+<tr><td>W2x</td><td class="num">6:37.31</td><td>Aldersey / Kehoe (AUS)</td><td>2014</td><td>World Champs semi, Amsterdam</td><td>2 src [S1][S2]</td></tr>
+<tr><td>W4&minus;</td><td class="num">6:14.36</td><td>Prendergast / Pratt / Gowler / Bevan (NZL)</td><td>2014</td><td>World Champs final, Amsterdam</td><td>2 src [S1][S2]</td></tr>
+<tr><td>W4x</td><td class="num">6:05.13</td><td>Chen Yunxia / Zhang Ling / L&uuml; Yang / Cui Xiaotong (CHN)</td><td>28 Jul 2021</td><td>Tokyo OG final</td><td>2 src [S1][S2]</td></tr>
+<tr><td>W8&#43;</td><td class="num"><b>5:51.88</b></td><td>Drug&#259; et al., cox Petreanu (ROU)</td><td>30 Aug 2026</td><td>World Champs final, Amsterdam</td><td>2+ src [S1][S3]</td></tr>
+<tr><td>LW1x</td><td class="num">7:23.36</td><td>Imogen Grant (GBR)</td><td>9 Jul 2022</td><td>World Cup III final, Lucerne</td><td>2 src [S1][S2]</td></tr>
+<tr><td>LW2&minus;</td><td class="num">7:17.02</td><td>Soboci&#324;ska / Welna (POL)</td><td>24 Aug 2024</td><td>World Champs final, St. Catharines</td><td><i>REPORTED</i> [S1]</td></tr>
+<tr><td>LW2x</td><td class="num">6:40.47</td><td>Craig / Grant (GBR)</td><td>17 Jun 2023</td><td>World Cup II semi, Varese</td><td><i>REPORTED</i> [S1]</td></tr>
+<tr><td>LW4x</td><td class="num">6:15.95</td><td>Kraaijkamp / Woerner / Head / Paulis (NED)</td><td>2014</td><td>World Champs final, Amsterdam</td><td>2 src [S1][S2]</td></tr>
+</tbody>
+</table>
+<p class="note">The 2026 Amsterdam final moved both eight marks: M8&#43; 5:18.68 (Pozna&#324; 2017<span class="cite">[S2][S6]</span>)
+&rarr; 5:17.75 (&minus;0.93&nbsp;s), and W8&#43; 5:52.99 (Tokyo 2021) &rarr; 5:51.88 (&minus;1.11&nbsp;s) &mdash; the saved sources'
+arithmetic reproduces both cuts exactly, and Row-360 reports the W8&#43; cut as
+"slashed 1.11 seconds"<span class="cite">[S3]</span>. Venue/weather coupling is visible in the record:
+12 of the 20 WBTs of the PMC era share just two courses (Sea Forest/Tokyo, Bosbaan/Amsterdam), and at Amsterdam
+2026 "the crosswind took a rest and, with tail conditions, several crews set new world best times"<span class="cite">[S2][S3]</span>.</p>
+
+<div class="fig">
+  <img src="report-assets/chart-wbt.png" alt="World-best times by class, horizontal bars">
+  <div class="cap"><b>Figure 1.</b> All 24 current world-best times over 2,000&nbsp;m, sorted fastest to slowest.
+  Blue = confirmed by 2+ saved sources; grey = REPORTED (single source). Data: <code>research/world-bests.csv</code><span class="cite">[S35]</span>
+  (derived from [S1][S2][S3][S4][S5]); chart values verified equal to the CSV by <code>scripts/make_report_charts.py</code>.</div>
+</div>
+
+<h3>2.3 &nbsp;Builders and their record boats</h3>
+<ul>
+<li><b>Empacher</b> (Bootswerft Empacher GmbH, Eberbach, DE). Founded 18&nbsp;Dec&nbsp;1923 by Willy Empacher;
+moved to Eberbach 1947; first racing shells 1952<span class="cite">[S6][S7]</span>. With BASF built the world's
+first plastic (polyester) rowing skiff in 1956<span class="cite">[S6][S7]</span>; at Munich 1972 the
+"Bodensee-Vierer" won the first gold in a plastic boat and the first race-worthy sandwich/honeycomb-built boat<span class="cite">[S6][S7]</span>;
+the K82 eight (1987/88) won Seoul 1988 gold<span class="cite">[S6]</span>. Carbon wing riggers from the late
+1990s; autoclave for carbon prepreg from 2011; racing boats only since 2008<span class="cite">[S6]</span>.
+Empacher's own site displays the M8&#43; WBT 5:18.68 (Pozna&#324; 2017), implying an Empacher-built boat, but the
+saved sources do not name the crew/boat explicitly &rarr; builder link REPORTED<span class="cite">[S6]</span>.
+Its R01 single is the 8.37&nbsp;m mould line this design scales from (&sect;4)<span class="cite">[S29]</span>.</li>
+<li><b>Filippi</b> (Cantiere Navale Filippi, Donoratico, IT). Founded 1980 by Lido Filippi; &gt;1,100 boats/year<span class="cite">[S8]</span>.
+<b>Verified record-boat link:</b> Niels Torre set the LM1x WBT 6:39.56 in a <b>Filippi F15</b> at the 2024 World
+Championships<span class="cite">[S5][S1]</span>. At the 2026 Amsterdam Worlds 255 Filippi boats started &mdash;
+72.9% of the entered fleet &mdash; taking 48 medals including 10 world titles in LA28 Olympic classes<span class="cite">[S32]</span>.
+Construction history Kevlar &rarr; fiberglass &rarr; carbon, now monolithic construction with a patented
+expanding active foam core (25&nbsp;kg/m&sup3;) and dual-pressure moulding &mdash; a builder claim<span class="cite">[S9]</span>.
+The Sinkovi&#263; brothers' M2x WBT is <i>not</i> attributed to Filippi in any saved source: their coach's interview
+&mdash; hosted on Filippi's own site &mdash; recounts the brothers' titles but never names a boat brand<span class="cite">[S33]</span>.</li>
+<li><b>Hudson Boat Works</b> (Ontario, CA). Founded 1981 by Jack Coughlan and Hugh Hudson; among the
+first builders of pre-preg carbon composite shells (early 1990s)<span class="cite">[S10]</span>. Its
+Ultimate SHARK Predator 1x size range directly confirms the market gap this design fills: U1.42 (8.2&nbsp;m)
+for 86&ndash;100&nbsp;kg rowers, U1.42&#43; for 97&ndash;111&nbsp;kg, U1.51 (9.0&nbsp;m) for 108&ndash;130&nbsp;kg
+&mdash; a 99.8&nbsp;kg rower sits at the top of the standard range<span class="cite">[S11]</span>. Every hull is
+flexed on an in-house bend test to validate torsional and longitudinal stiffness<span class="cite">[S10]</span>.</li>
+<li><b>WinTech Racing</b> (CN, per World Rowing's list; "US design roots" is stage-1-note REPORTED<span class="cite">[S39]</span>) &mdash; "the world's largest rowing shell manufacturer" per World
+Rowing's supplier list<span class="cite">[S13]</span>; no WinTech boat tied to a specific WBT in any saved source
+(corporate history REPORTED, store pages returned HTTP 403).</li>
+<li><b>Swift Racing</b> &mdash; 30 moulds from 1x to 8&#43;, &gt;1,000 boats sold in 2013, distributors in
+40&#43; countries<span class="cite">[S13][S14]</span>; no WBT link saved.</li>
+<li><b>Vespoli</b> (New Haven, US) &mdash; founded 1980 by Mike Vespoli; origins in importing British Carbocraft
+honeycomb-composite shells<span class="cite">[S15]</span>.</li>
+<li><b>Nelo</b> &mdash; its single scull is a radically different hull experiment (&sect;2.4)<span class="cite">[S16]</span>.</li>
+<li><b>Concept2</b> (US) makes racing <i>oars</i> (Dreissigacker) and ergs, not racing shells<span class="cite">[S13]</span>.</li>
+</ul>
+<p class="note">Volume builders without a saved record-boat link: Pocock, Sykes, Van Dusen, Peinert, St&auml;mpfli,
+Maas, Cucchietti, Salani, Schellenbacher, King Racing, plus Chinese builders Kanghua, Liangjin, Pei Sheng<span class="cite">[S31][S13]</span>.
+Brief names that could NOT be verified as racing-shell builders: Veseli, Top Row, FZR, Rapid, Livak, Novak,
+Magid, Petrool (&sect;6)<span class="cite">[S39]</span>.</p>
+
+<h3>2.4 &nbsp;Hull-design and construction milestones</h3>
+<ol>
+<li><b>Outriggers + narrower hulls</b> (19th c.): oarlocks moved outboard so hulls could narrow toward the
+minimum buoyancy/stability limit; longer, narrower team-racing hulls<span class="cite">[S17]</span>.</li>
+<li><b>Sliding seat</b> (19th c.): roller seats from c.&nbsp;1880 let rowers use their legs &mdash;
+the stroke lengthened hugely (Hanlan's dominance)<span class="cite">[S17]</span>.</li>
+<li><b>Paper shells</b> (1870s): first composite shells, papier-m&acirc;ch&eacute;, sold worldwide<span class="cite">[S17]</span>.</li>
+<li><b>Plywood / honeycomb / fiberglass</b> era; Empacher's first plywood racing boat 1953, moulded
+cedar-veneer vacuum construction in the 1960s<span class="cite">[S17][S6]</span>.</li>
+<li><b>First plastic skiff 1956</b> (Empacher&#43;BASF) and <b>first plastic Olympic gold + first sandwich-built
+race boat 1972</b><span class="cite">[S6][S7]</span>.</li>
+<li><b>Carbon-fibre standard:</b> modern shells are CFRP in honeycomb/sandwich form; "the best shells are
+characterised by their stiffness" &mdash; no flex, no wasted force<span class="cite">[S17]</span>; Hudson among
+the first pre-preg carbon builders (early '90s)<span class="cite">[S10]</span>; Filippi: carbon "revolutionized
+hull lamination&hellip; end of the era of wooden hulls"<span class="cite">[S9]</span>.</li>
+<li><b>Wing riggers:</b> Empacher aluminium/carbon wing riggers late 1990s with frameless high-strength hulls<span class="cite">[S6]</span>;
+Hudson's first full-fleet composite + aluminium wing-rigger conversion<span class="cite">[S10]</span>; Filippi
+Aliante rigger<span class="cite">[S9]</span>.</li>
+<li><b>K82 (1987/88)</b> &mdash; landmark Empacher eight; Seoul 1988 gold<span class="cite">[S6]</span>.</li>
+<li><b>Rules shape design:</b> rowing permits "unlimited freedom in the length, beam and shape of a shell, with
+the only limitation being the overall weight"; single-class boats vary by a metre or more in length for the same
+rower weight<span class="cite">[S12]</span>.</li>
+<li><b>Monolithic foam-core construction</b> (Filippi, current): expanding active foam core, fused one-piece
+components, less carbon/resin for equal or better rigidity &mdash; builder claim<span class="cite">[S9]</span>.</li>
+<li><b>The Nelo experiment</b> (c.&nbsp;2020): shorter, flatter-bottomed, kayak-derived hull that sits lower and
+"dolphins" less; a flow-mechanics professor quoted believes it "could in principle be faster"; used as a training
+tool, not a proven racer &mdash; single source + opinion<span class="cite">[S16]</span>.</li>
+</ol>
+
+<h2 class="page-break">3 &nbsp;Why fast: hydrodynamics and aerodynamics</h2>
+
+<h3>3.1 &nbsp;The resistance budget &mdash; friction dominates</h3>
+<p>Wind-tunnel-based data (Kleshnev/Filter, cited in the PMC performance study) split resistance at race speed
+into hull friction &asymp;<b>80%</b>, aerodynamic (above waterline) &asymp;<b>13%</b> and wave-making &asymp;<b>7%</b>;
+within the aero share the oars are 50%, the rower's body 35%, boat&#43;riggers 15%<span class="cite">[S2]</span>.
+Hudson's independent prediction for a four at 5.5&nbsp;m/s &mdash; 88% friction / 12% wave &mdash; tells the same
+story<span class="cite">[S12]</span>. A headwind can multiply the aero share up to 4&times;; a sufficient tailwind
+zeroes it<span class="cite">[S2]</span>. Because friction dominates, <b>length is an optimisation</b>: shorter
+hulls minimise wetted surface, longer hulls minimise wave-making<span class="cite">[S12]</span>, and a snippet-level
+reading of Scragg &amp; Nelson (1993) found total resistance at racing speeds insensitive to waterline length
+&mdash; consistent with the friction-dominated budget<span class="cite">[S38]</span>.</p>
+<div class="fig">
+  <img src="report-assets/chart-resistance.png" alt="Resistance budget panels">
+  <div class="cap"><b>Figure 2.</b> Resistance budget at race speed (&asymp;5.1&nbsp;m/s): total split
+  (left) and the aerodynamic share's internal split (right). Data: <code>report-assets/resistance-data.csv</code>
+  from [S2], cross-check [S12]; shares verified to sum to 100% per panel.</div>
+</div>
+<p>Order-of-magnitude friction estimate at the design point (DERIVED, flagged uncertain): with V&nbsp;=&nbsp;5.12&nbsp;m/s
+and L<sub>WL</sub>&nbsp;&asymp;&nbsp;7.9&nbsp;m, Re&nbsp;&asymp;&nbsp;4&times;10<sup>7</sup>; ITTC-57
+C<sub>F</sub>&nbsp;=&nbsp;0.075/(log&sub;10;Re&minus;2)&sup2;&nbsp;&asymp;&nbsp;0.0024<span class="cite">[S20]</span>;
+shear stress &asymp;&nbsp;31&nbsp;Pa; with wetted surface S&nbsp;&asymp;&nbsp;2.5&ndash;3.5&nbsp;m&sup2;<span class="cite">[S19][S38]</span>,
+R<sub>friction</sub>&nbsp;&asymp;&nbsp;80&ndash;110&nbsp;N and total resistance &asymp;&nbsp;100&ndash;140&nbsp;N,
+i.e. hull power &asymp;&nbsp;500&ndash;700&nbsp;W at 5.12&nbsp;m/s. This sits at/above plausible elite sustained
+mechanical power, so the absolutes are uncertain; the <i>percentage budget</i>, not these numbers, drives design
+trade-offs<span class="cite">[S38]</span>. The leverage is steep: +1% boat speed needs +2.9&ndash;3.7% power, so a
+1% drag cut &asymp; 0.3% speed &asymp; ~6&nbsp;m over 2,000&nbsp;m at the same effort<span class="cite">[S2]</span>.</p>
+
+<h3>3.2 &nbsp;Froude number and hull form</h3>
+<p>Fn&nbsp;=&nbsp;V/&radic;(g&middot;L<sub>WL</sub>)<span class="cite">[S20]</span>. At 5.12&nbsp;m/s on a
+7.9&nbsp;m waterline, Fn&nbsp;&asymp;&nbsp;0.58 (0.62&ndash;0.68 at 5.5&ndash;6.0&nbsp;m/s). The "Fn 0.3&ndash;0.45" figure
+quoted in the stage brief is the <i>hull-speed</i> region (classical hull speed V&nbsp;=&nbsp;1.34&radic;L(ft) knots
+corresponds to Fn&nbsp;&asymp;&nbsp;0.40<span class="cite">[S20]</span>) &mdash; racing shells run above it because
+they are ultra-slender (L/B&nbsp;&asymp;&nbsp;28&ndash;30, low block coefficient), which keeps the wave system
+small enough that wave-making stays &asymp;7%<span class="cite">[S2][S38]</span>. Consequences used by builders:</p>
+<ul>
+<li><b>Fine ends, near-prismatic midship:</b> low C<sub>P</sub>/C<sub>B</sub> with minimum wetted surface for the
+required volume<span class="cite">[S18][S19]</span>.</li>
+<li><b>Section-shape trade:</b> the semi-circle has least wetted area but least stability; flat-parabolic is the
+most stable at only +6% wetted area &mdash; the right family for a rower whose centre of gravity sits ~30&nbsp;cm
+above the waterline<span class="cite">[S19]</span>.</li>
+<li><b>Trim and sink:</b> at race pace the boat trims ~12&nbsp;mm bow-up and sinks ~5&nbsp;mm (midship waveform
+trough + Bernoulli suction under the curved bottom); dock trim should be ~12&nbsp;mm bow-down so hydrodynamic trim
+levels it<span class="cite">[S12]</span>.</li>
+<li><b>Where the volume goes:</b> "a deep hull, long bow, no rocker and maximum volume at the feet" reduces wave
+creation; a consistent waterline ("engaged bow") kills the bow wave that robs speed at the finish<span class="cite">[S16]</span>.</li>
+<li><b>Stability posture:</b> a loaded racing 1x is statically "unstable" (measured club 1x: CofG +30&nbsp;cm,
+metacentre +3.2&nbsp;cm above waterline &mdash; CofG above MC); rowers control it dynamically and with the oars.
+Do not chase static positive stability; keep CofG low and beam at the stability floor<span class="cite">[S19][S12]</span>.</li>
+<li><b>Verification stack used in the industry:</b> towing tank + empirical/wave theories + unsteady CFD, plus
+production bend-test stands for torsional/longitudinal stiffness<span class="cite">[S12][S10]</span>.</li>
+</ul>
+
+<h3>3.3 &nbsp;Aerodynamics</h3>
+<p>With aero &asymp;13% of total resistance<span class="cite">[S2]</span>, the boat-side measures are small but
+free: <b>aerofoil wing riggers cut total shell drag ~1%</b> vs tubular riggers (wind-tunnel, builder-cited)<span class="cite">[S21]</span>;
+a <b>lower seat deck</b> reduces the rower's frontal area<span class="cite">[S21]</span>; Filippi shapes rigger
+geometry for crosswind flow<span class="cite">[S9]</span>. For a 195.6&nbsp;cm rower the body is the largest single
+controllable aero item (frontal area ~10&ndash;15% above an average elite's &mdash; ASSUMPTION<span class="cite">[S38]</span>),
+so the low deck/seat matter slightly more on this boat. The hull stays smooth below the waterline but <b>no
+riblets or boundary-layer devices</b> are permitted<span class="cite">[S28]</span>; blade feathering discipline is
+the rower's job &mdash; the boat's job is to keep oar-axis drag low<span class="cite">[S38]</span>.</p>
+
+<h2 class="page-break">4 &nbsp;The design: a carbon-fibre 1x for 1.956&nbsp;m / 99.8&nbsp;kg</h2>
+
+<h3>4.1 &nbsp;The rower and the mission</h3>
+<p>The target rower is 6&nbsp;ft&nbsp;5&nbsp;in (195.6&nbsp;cm), 220&nbsp;lb (99.8&nbsp;kg) &mdash; far larger than the
+~1.90&nbsp;m / 85&ndash;90&nbsp;kg "typical elite sculler" baseline this design brief assumes (ASSUMPTION,
+no saved source; the sourced anchors are the mould tables: Empacher's largest 1x mould (R01) targets
+100&ndash;120&nbsp;kg<span class="cite">[S29]</span> and Hudson's standard 1x range ends at 111&nbsp;kg (U1.42&#43;)
+before its 9.0&nbsp;m U1.51<span class="cite">[S11]</span>). Heavier crews sink the hull deeper and <i>lose</i>
+stability because the added weight is high and moveable: "if you are heavier than the weight class the boat is
+designed for&hellip; the shell may now be too unstable" (Killing, via Hudson)<span class="cite">[S12]</span>. The
+design case is therefore ~10&ndash;15% more volume than a 90&nbsp;kg-rower shell (DERIVED), placed in this order of
+evidence: <b>longer waterline first</b> (Empacher scales length with rower weight: 7.40&nbsp;m at 50&ndash;65&nbsp;kg
+up to 8.37&nbsp;m at 100&ndash;120&nbsp;kg<span class="cite">[S29]</span> &mdash; cheapest drag per litre while wave-making
+stays ~7%<span class="cite">[S2]</span>), <b>volume at the feet/midship</b> (deep hull, long bow, no rocker<span class="cite">[S16]</span>),
+and <b>beam last</b>, only as stability demands &mdash; 0.28&nbsp;m waterline follows the Empacher R01/R11 line for
+100&ndash;120&nbsp;kg rowers<span class="cite">[S29]</span>, and Hudson's notes require the minimum internal width and
+minimum stability the targeted crew can handle<span class="cite">[S12]</span>.
+Hudson's own size chart jumps from U1.42 (86&ndash;100&nbsp;kg) to U1.42&#43;/U1.51 (97&ndash;130&nbsp;kg)<span class="cite">[S11]</span>,
+confirming the market gap this boat fills.</p>
+
+<h3>4.2 &nbsp;Principal dimensions (from <code>design/geometry.json</code>)</h3>
+<table>
+<thead><tr><th>Parameter</th><th class="num">Value</th><th>Band / rule</th><th>Basis</th></tr></thead>
+<tbody>
+<tr><td>LOA</td><td class="num">8.42 m</td><td>8.37&ndash;8.45 target; &ge;7.20 rule</td><td>Empacher R01 8.37 m mould for 100&ndash;120 kg [S29]; +5 cm ASSUMPTION for leg length; rule min [S28]</td></tr>
+<tr><td>Waterline beam (max)</td><td class="num">0.2802 m</td><td>0.28 (+0.29 option)</td><td>Empacher R01/R11 0.28 m [S29]; measured club 1x 0.27 m [S19]; stability floor [S12]</td></tr>
+<tr><td>L<sub>WL</sub></td><td class="num">7.947 m</td><td>7.9&ndash;8.0 ASSUMPTION</td><td>LOA &minus; 0.47 m overhangs; length scales with rower weight [S29]</td></tr>
+<tr><td>Draft (design load)</td><td class="num">0.1118 m</td><td>10&ndash;13 cm ASSUMPTION</td><td>solved so displaced volume = 0.1230 m&sup3; exactly [S36]</td></tr>
+<tr><td>Depth midship</td><td class="num">0.380 m</td><td>&mdash;</td><td>low flush deck for aero [S21]</td></tr>
+<tr><td>Rocker</td><td class="num">zero amidships</td><td>flat keel x=1.40&ndash;6.20 m</td><td>"deep hull, long bow, no rocker" [S16]; rises 0.125 m stern / 0.155 m bow</td></tr>
+<tr><td>L/B (WL)</td><td class="num">28.4</td><td>28&ndash;30 plausible</td><td>DERIVED 7.947/0.2802; ultra-slender keeps waves small [S2][S20]</td></tr>
+<tr><td>Block coefficient C<sub>B</sub></td><td class="num">0.494</td><td>0.45&ndash;0.52</td><td>V/(L&middot;B&middot;T); definitions [S18]</td></tr>
+<tr><td>Max submerged section</td><td class="num">202 cm&sup2;</td><td>160&ndash;220 cm&sup2;</td><td>plateau x&asymp;2.6&ndash;4.7 m (feet/seat); measured club 1x max 220 cm&sup2; [S19]</td></tr>
+<tr><td>Section shape</td><td class="num">flat-parabolic-ish</td><td>w(z) &prop; (&hairsp;(&Delta;z/t)&hairsp;)^0.55</td><td>most stable at +6% wetted area vs semi-circle [S19]</td></tr>
+<tr><td>Wetted surface</td><td class="num">&asymp;2.8 m&sup2;</td><td>2.5&ndash;3.5 ASSUMPTION</td><td>from section geometry [S19][S38]</td></tr>
+<tr><td>Design displacement</td><td class="num">123.0 kg</td><td>0.1230 m&sup3; fresh water</td><td>rower 99.8 + boat 14.6 + oars 8.2 + 0.4 allowance [S36]</td></tr>
+<tr><td>Boat mass</td><td class="num">14.6 kg</td><td>&ge;14 kg rule (14.2 wireless)</td><td>shell 9.4 + riggers 2.4 + track/seat/foot 1.6 + fittings 0.8 + hardware 0.4 [S23][S36]</td></tr>
+</tbody>
+</table>
+<p class="note">Every row passes the stage-3 sanity checks (Simpson displacement 123.00 kg; trapezoid re-integration
+from the emitted 17-station table 122.995&nbsp;kg, &minus;0.004%; L/B, C<sub>B</sub>, section and rule bands all
+inside target<span class="cite">[S36][S37]</span>).</p>
+
+<h3>4.3 &nbsp;Rigging, scaled for long legs and broad shoulders</h3>
+<table>
+<thead><tr><th>Item</th><th class="num">Value</th><th>WR range / rule</th><th>Label</th></tr></thead>
+<tbody>
+<tr><td>Track length (x 4.18&rarr;4.96 m)</td><td class="num">0.78 m</td><td>70&ndash;75 normal; 85 extreme [S24]</td><td>ASSUMPTION: long legs, inside extreme</td></tr>
+<tr><td>Track placement</td><td class="num">0.66 m</td><td>&ge;0.65 m to swivel face [S24]</td><td>PASS by 1 cm</td></tr>
+<tr><td>Seat travel (catch 4.20 &rarr; finish 4.96)</td><td class="num">0.76 m</td><td>GDR 72 / Adam 80 cm [S26]</td><td>ASSUMPTION: between standards</td></tr>
+<tr><td>Seat height above WL (loaded)</td><td class="num">0.11 m</td><td>measured club 1x 11 cm [S19]</td><td>low for CofG + aero [S21]</td></tr>
+<tr><td>Swivel plane / span</td><td class="num">x 4.30 m, &plusmn;0.80 m</td><td>spread 156&ndash;160 cm [S24]</td><td>span 1.60 m = top of WR range + ASSUMPTION (broad shoulders)</td></tr>
+<tr><td>Swivel height above seat</td><td class="num">0.165 m</td><td>16&ndash;18 cm [S24]</td><td>ASSUMPTION: lower half = low rig, low CofG</td></tr>
+<tr><td>Oar overall / inboard / outboard</td><td class="num">3.02 / 0.90 / 2.12 m</td><td>inboard 85&ndash;90 [S24]; = half-span + 9&ndash;11 cm [S25]</td><td>ASSUMPTION: +5 cm limbs; check 0.80+0.10=0.90 &check;</td></tr>
+<tr><td>Overlap (handle-to-handle)</td><td class="num">0.20 m</td><td>18&ndash;22 cm [S24]</td><td>DERIVED 2&times;(0.90&minus;0.80)</td></tr>
+<tr><td>Gearing (FISA/Adam)</td><td class="num">2.625</td><td>W1x class avg 2.5 [S27]</td><td>ASSUMPTION: kept at club level 2.6&ndash;2.8 on purpose (&sect;4.6)</td></tr>
+<tr><td>Foot stretcher</td><td class="num">41&deg;, heel x 3.95</td><td>38&ndash;42&deg;, 15&ndash;18 cm [S24]</td><td>ASSUMPTION: upper-half angle/height for long legs; quick-release mandatory [S28]</td></tr>
+</tbody>
+</table>
+<p class="note">The fore-aft chain is derived kinematically, not copied: the rower faces the stern; at the catch the
+seat sits ~0.10&nbsp;m aft of the swivel face and at the finish ~0.66&nbsp;m forward of it, which is exactly what the
+&ge;0.65&nbsp;m track-placement rule accommodates; hip-to-foot at the finish &asymp;1.05&nbsp;m matches a ~1.0&nbsp;m
+leg for 1.956&nbsp;m height (knee 95&deg;&rarr;160&deg;)<span class="cite">[S37]</span>.</p>
+
+<div class="fig">
+  <img src="report-assets/chart-dimensions.png" alt="Hull side profile and submerged area">
+  <div class="cap"><b>Figure 3.</b> Side profile from the emitted station table and the submerged-area curve:
+  zero rocker amidships (flat keel x=1.40&ndash;6.20&nbsp;m) and the 202&nbsp;cm&sup2; max-section plateau under the
+  feet/seat cluster. Data: <code>design/geometry.json</code><span class="cite">[S36]</span>; chart values verified
+  equal to the JSON by <code>scripts/make_report_charts.py</code>.</div>
+</div>
+
+<h3>4.4 &nbsp;Unique features, each tied to a cited fact</h3>
+<ol>
+<li><b>Weight-scaled mould line for a 195.6&nbsp;cm / 99.8&nbsp;kg rower</b> &mdash; LOA 8.42&nbsp;m above the
+Empacher R01 8.37&nbsp;m mould reserved for 100&ndash;120&nbsp;kg rowers<span class="cite">[S29]</span>; Hudson's
+size chart confirms the gap<span class="cite">[S11]</span>.</li>
+<li><b>Zero-rocker, deep, long-bow hull with volume at the feet</b> &mdash; implements the competing-hull expert
+prescription directly<span class="cite">[S16]</span>; flat keel x=1.40&ndash;6.20&nbsp;m, max section under the footwell<span class="cite">[S36]</span>.</li>
+<li><b>Flat-parabolic midship sections</b> &mdash; most-stable family at only +6% wetted area vs the semi-circle<span class="cite">[S19]</span>,
+the right trade for a CofG ~30&nbsp;cm above the waterline<span class="cite">[S19]</span>.</li>
+<li><b>Club-level gearing kept deliberately (2.625)</b> &mdash; within &plusmn;5% of 2.6&ndash;2.8 instead of
+over-geering: a 220&nbsp;lb rower generates more force per stroke than the handbook-average athlete the WR ranges
+assume<span class="cite">[S27][S37]</span>.</li>
+<li><b>Aerofoil wing riggers, prepreg + foam core</b> &mdash; &minus;1% total drag vs tubular (wind-tunnel)<span class="cite">[S21]</span>;
+foam core (25&nbsp;kg/m&sup3;) gives stiffness at less weight<span class="cite">[S9]</span>.</li>
+<li><b>Low flush deck + low seat (11&nbsp;cm above WL)</b> &mdash; cuts rower frontal area<span class="cite">[S21]</span>
+and keeps CofG low against the measured club-1x balance<span class="cite">[S19]</span>.</li>
+<li><b>Rig trimmed to rule-exact track placement</b> &mdash; 0.66&nbsp;m vs the &ge;0.65&nbsp;m requirement<span class="cite">[S24]</span>,
+with the kinematic closure documented (&sect;4.3) so the geometry is auditable.</li>
+<li><b>Full rule-compliance envelope designed in from the start</b> (&sect;4.5)<span class="cite">[S23][S28]</span>.</li>
+</ol>
+
+<h3>4.5 &nbsp;Carbon layup schedule and rule compliance</h3>
+<p>Fibre baseline T700S-class PAN carbon: 4,900&nbsp;MPa tensile, 230&nbsp;GPa modulus, 1.80&nbsp;g/cm&sup3;,
+ILSS 69&nbsp;MPa at 60% fibre volume<span class="cite">[S22]</span>. Orientation logic: 0&deg; UD tapes along the
+hull for longitudinal bending stiffness; &plusmn;45&deg; plies for torsional stiffness and shear webbing &mdash;
+the two axes are verified separately on production hulls (Hudson bend tests<span class="cite">[S10]</span>);
+autoclave curing exists precisely to "use more unidirectional carbon fibre"<span class="cite">[S21]</span>.
+The schedule itself is standard composite-laminate practice (ASSUMPTION<span class="cite">[S37]</span>).</p>
+<table>
+<thead><tr><th>Zone</th><th>Plies (orientation)</th><th class="num">Nominal thickness</th><th>Function</th></tr></thead>
+<tbody>
+<tr><td>Bottom shell (keel + bilge planks)</td><td>2&times; UD 0&deg; longitudinal + 1&times; &plusmn;45&deg; cross</td><td class="num">0.60 mm</td><td>longitudinal bending + torsion</td></tr>
+<tr><td>Bilge turn</td><td>&plusmn;45&deg; quadaxial</td><td class="num">0.30 mm</td><td>shear webbing around the turn</td></tr>
+<tr><td>Sides / topsides</td><td>0/&plusmn;45&deg; hybrid weave</td><td class="num">0.45 mm</td><td>balanced, impact resistance</td></tr>
+<tr><td>Deck (flush, low)</td><td>&plusmn;45&deg; base + UD 0&deg; cap</td><td class="num">0.35 mm</td><td>stiffness, low aero profile</td></tr>
+<tr><td>Keel strip + gunwale caps</td><td>UD 0&deg; high-modulus (ASSUMPTION)</td><td class="num">0.25 mm</td><td>stiffener strips</td></tr>
+<tr><td>Rigger pads / mounts (&times;2)</td><td>local 0/&plusmn;45&deg; build-up over foam core 25 kg/m&sup3;</td><td class="num">1.5&ndash;2.0 mm</td><td>load path rower&rarr;rigger&rarr;water [S9]</td></tr>
+<tr><td>Track beds + footstretcher mounts</td><td>local 0/&plusmn;45&deg; build-up</td><td class="num">1.5&ndash;2.0 mm</td><td>point loads into shell</td></tr>
+</tbody>
+</table>
+<p>Process: prepreg + autoclave (or vacuum/pressure cure) for hull and riggers &mdash; Empacher carbon wing riggers
+are "carbon prepreg under high pressure"<span class="cite">[S29]</span>; Hudson uses "entirely pre-preg carbon in
+every hull and carbon rigger"<span class="cite">[S10]</span>. Mass check: ~12&nbsp;m&sup2; skin &times; 0.5&nbsp;mm
+&times; 1.55&nbsp;g/cm&sup3; laminate &asymp; 9.3&nbsp;kg, inside the 8.5&ndash;9.5&nbsp;kg shell target<span class="cite">[S36][S37]</span>.</p>
+<p><b>Rule compliance (World Rowing / FISA):</b> minimum boat weight 14&nbsp;kg (14.2&nbsp;kg with wireless
+instrumentation, 14.8&nbsp;kg wired)<span class="cite">[S23]</span> &rarr; <b>14.6&nbsp;kg PASSES</b> (covers the
+wireless case; the "~27&nbsp;kg for 1x" figure circulating in the brief is the <i>2x</i> minimum &mdash; corrected
+in stage 2<span class="cite">[S23][S38]</span>). LOA 8.42&nbsp;m &ge; 7.20&nbsp;m rule minimum<span class="cite">[S28]</span>.
+Bow ball 50&nbsp;mm (&ge;40&nbsp;mm rule)<span class="cite">[S28]</span>; blade thickness 3.0&nbsp;mm (&ge;3&nbsp;mm)<span class="cite">[S28]</span>;
+quick-release foot stretchers fitted<span class="cite">[S28]</span>; no riblets/boundary-layer devices &mdash; smooth hull<span class="cite">[S28]</span>;
+production plaque states builder, year, design crew weight 99.8&nbsp;kg and boat weight 14.6&nbsp;kg<span class="cite">[S28]</span>.
+No rudder in singles (steer by oar pressure); an optional tiny fixed tracking fin is <b>not</b> fitted in the base
+spec<span class="cite">[S17][S16]</span>. Flooded-flotation and GZ-at-heel checks are stage-4 verification items
+(&sect;6)<span class="cite">[S37]</span>.</p>
+
+<h3>4.6 &nbsp;Improvements over stock record shells &mdash; and expected effect</h3>
+<table>
+<thead><tr><th>Improvement</th><th>vs stock</th><th>Expected effect</th><th>Evidence</th></tr></thead>
+<tbody>
+<tr><td>+5 cm LOA / +volume at feet for 99.8 kg</td><td>a 90 kg-rower shell pushed under by an overloaded crew</td><td>runs at design draft 11.2 cm instead of being pushed under; stability at the rower's real mass</td><td>[S12][S16]</td></tr>
+<tr><td>Aerofoil wing riggers</td><td>tubular riggers</td><td>~1% total shell drag reduction (wind-tunnel)</td><td>[S21]</td></tr>
+<tr><td>Zero rocker + consistent waterline ("engaged bow")</td><td>rockered hulls skip/lightly in the bow wave at the finish</td><td>less wave-making resistance (wave share only ~7% at Fn&asymp;0.58)</td><td>[S16][S2]</td></tr>
+<tr><td>Prepreg/autoclave UD-dominant layup</td><td>infusion/press-moulded shells</td><td>more 0&deg; fibre where bending lives &rarr; stiffness-to-weight; flex wastes energy and spoils blade feel</td><td>[S21][S10][S17]</td></tr>
+<tr><td>Foam-cored monolithic-style riggers/seat decks</td><td>jointed aluminium parts</td><td>less energy dispersion at rigger/seat junctions</td><td>[S9]</td></tr>
+<tr><td>Deliberate club-level gearing (2.625)</td><td>over-geared rigs for strong rowers</td><td>lower peak load per stroke, cleaner extraction at race rates</td><td>[S27][S37] ASSUMPTION</td></tr>
+<tr><td>Low deck/seat</td><td>higher cockpit coamings</td><td>smaller frontal area &rarr; less aero drag (aero &asymp;13% of resistance)</td><td>[S21][S2]</td></tr>
+</tbody>
+</table>
+<p class="note">No row above claims a numeric performance figure except the builder-cited ~1% rigger drag number;
+everything else is qualitative, per the stage brief<span class="cite">[S37]</span>.</p>
+
+<h2 class="page-break">5 &nbsp;The boat: renders and drawings</h2>
+<p>Full-size 2560&times;1440 Cycles renders (hero profile 2560&times;800) and the five orthographic drawing sheets ship alongside this report
+(<code>output/renders/</code>, <code>output/drawings/</code>); the reduced versions below are embedded here.
+The drawings are generated from the same <code>design/geometry.json</code> as the model, so dimensions cannot
+drift between report, drawings and model<span class="cite">[S36]</span>.</p>
+
+<div class="fig">
+  <img src="report-assets/render-hero-profile.jpg" alt="Hero profile render">
+  <div class="cap"><b>Figure 4.</b> Hero profile &mdash; the whole boat: 8.42&nbsp;m carbon hull, low flush deck,
+  wing riggers, oars at the catch. Matches drawing sheet 01 (side elevation).</div>
+</div>
+<div class="fig">
+  <img src="report-assets/render-hero-34.jpg" alt="Hero three-quarter render">
+  <div class="cap"><b>Figure 5.</b> Three-quarter view &mdash; sheer line, deck camber and rigger load path.</div>
+</div>
+<div class="fig">
+  <img src="report-assets/render-feature-rigger.jpg" alt="Feature render: aerofoil wing rigger">
+  <div class="cap"><b>Figure 6.</b> Feature highlight &mdash; aerofoil wing rigger, oarlock and oar at the catch:
+  the &minus;1% drag item<span class="cite">[S21]</span> and the foam-cored load path<span class="cite">[S9]</span>.</div>
+</div>
+<div class="fig">
+  <img src="report-assets/drawing-side.jpg" alt="Drawing sheet 01: side elevation">
+  <div class="cap"><b>Figure 7.</b> Drawing sheet 01 &mdash; side elevation with dimensions (LOA, L<sub>WL</sub>,
+  draft, track span, sheer heights), generated from <code>design/geometry.json</code><span class="cite">[S36]</span>.</div>
+</div>
+<div class="fig">
+  <img src="report-assets/drawing-sections.jpg" alt="Drawing sheet 04: cross sections">
+  <div class="cap"><b>Figure 8.</b> Drawing sheet 04 &mdash; true cross sections at the stations of the station table:
+  flat-parabolic midship family and the fine ends behind/before it<span class="cite">[S19][S36]</span>.</div>
+</div>
+
+<h2>6 &nbsp;Limits and assumptions</h2>
+<h3>6.1 &nbsp;Research limits</h3>
+<ul>
+<li><b>No world records exist in rowing</b>; "best times" are World Rowing WBTs, and several headline marks rest
+on a single saved source and are labelled REPORTED throughout (&sect;2.2)<span class="cite">[S1][S2]</span>.</li>
+<li><code>worldrowing.com/athletes/best-times/</code> is a JavaScript app that could not be fetched; this
+fact-check pass therefore relied on the two saved sources <span class="cite">[S1][S2]</span>, which agree on
+every double-sourced row<span class="cite">[S39]</span>.</li>
+<li>The Hudson "fastest 2k ever seen (5:19.85)" claim (Athens 2004) does not appear in any saved WBT list and is
+<b>not repeated as fact</b><span class="cite">[S10][S39]</span>.</li>
+<li>The brief's "Bled as record venue" is unsupported (Bled appears only as a regatta-service gallery entry)<span class="cite">[S39]</span>;
+"pointy/burned-in sterns", "shark nose", "UHV", "concave" and "waist" hull trends found <b>no rowing-shell
+source</b> &mdash; the closest verified fact is Hudson's SHARK design family<span class="cite">[S34][S11][S39]</span>.</li>
+<li>Unverifiable brief names treated as non-existent/misremembered: Veseli, Top Row, FZR, Rapid, Livak, Novak,
+Magid, Petrool<span class="cite">[S39]</span>. WinTech corporate history is REPORTED (store 403s)<span class="cite">[S13][S39]</span>.</li>
+<li>The Scragg &amp; Nelson (1993) conclusion is used at snippet level only (full text blocked)<span class="cite">[S38][S39]</span>;
+Filter's "System Crew &mdash; Boat" lecture PDF was Cloudflare-blocked and not saved<span class="cite">[S39]</span>.</li>
+<li>Weather explains much WBT variance (12/20 marks share two courses); WBT-relative training targets are
+condition-bound<span class="cite">[S2]</span>.</li>
+</ul>
+<h3>6.2 &nbsp;Design assumptions (carried from the spec register)</h3>
+<ol>
+<li>L<sub>WL</sub> &asymp; 7.95&nbsp;m (LOA &minus; 0.47&nbsp;m overhangs); +5&nbsp;cm LOA stretch over the R01 mould
+for leg length<span class="cite">[S37]</span>.</li>
+<li>Mass split: oars ~4.1&nbsp;kg each; fittings ~1.2&nbsp;kg; riggers ~2.4&nbsp;kg pair; hull shell 9.4&nbsp;kg
+(band 8.5&ndash;9.5)<span class="cite">[S37]</span>.</li>
+<li>Wetted surface ~2.8&nbsp;m&sup2; (band 2.5&ndash;3.5); skin ~0.5&nbsp;mm average over ~12&nbsp;m&sup2;<span class="cite">[S37]</span>.</li>
+<li>Rigging upper-band targets (span 1.60, inboard 0.90, oar 3.02, track 0.78, travel 0.76, stretcher 41&deg;)
+are ASSUMPTIONs inside WR bands<span class="cite">[S24][S37]</span>.</li>
+<li>Layup orientation schedule = standard CLT practice; higher-modulus strips ASSUMPTION (no rowing-specific
+source); stiffness target is <i>relative</i> to a record-winning 1x &mdash; no absolute published figures<span class="cite">[S37]</span>.</li>
+<li>Rower frontal area +10&ndash;15% vs average elite; handle forces ~1000+&nbsp;N are context only (no saved
+source)<span class="cite">[S37]</span>.</li>
+<li>Flooded-flotation (seat &le;5&nbsp;cm under WL with crew aboard) and GZ at 10&ndash;15&deg; heel are
+stage-4 verification items, not yet closed<span class="cite">[S28][S37]</span>.</li>
+<li>Blade dimensions (2.02&times;0.205&nbsp;m, &asymp;0.20&nbsp;m&sup2;) ASSUMPTION M1x-class; only the &ge;3&nbsp;mm
+thickness is rule-bound<span class="cite">[S28][S37]</span>.</li>
+<li>The friction absolutes (500&ndash;700&nbsp;W hull power) sit at/above plausible elite sustained power &mdash;
+treat S and the form factor as uncertain; the percentage budget drives trade-offs<span class="cite">[S38]</span>.</li>
+<li>Final boat setup follows the builder's manual; CAD ergonomics verification at stage 4<span class="cite">[S37]</span>.</li>
+</ol>
+
+<h2>Sources (saved in <code>research/</code>; URL on line 1 of each file)</h2>
+<ol class="src two-col">
+<li id="s1">[S1] <code>wiki-world-bests.txt</code> &mdash; Wikipedia, "List of world best times in rowing" (retrieved 2026-12-12).</li>
+<li>[S2] <code>pmc-wbt.txt</code> &mdash; Front Sports Act Living (2023), "Quantifying on-water performance in rowing" (Kleshnev/Filter data; Table 1 WBTs; Table 2 trials).</li>
+<li>[S3] <code>row360-amsterdam-finale.txt</code> &mdash; Row-360, 2026 World Championships Amsterdam final report.</li>
+<li>[S4] <code>row360-ned-eight.txt</code> &mdash; Row-360, Dutch men's eight world-best report.</li>
+<li>[S5] <code>filippi-wrc2024.txt</code> &mdash; Filippi, 2024 World Championships results (Torre LM1x, F15).</li>
+<li>[S6] <code>empacher-about.txt</code> &mdash; Empacher company history page.</li>
+<li>[S7] <code>wiki-empacher.txt</code> &mdash; Wikipedia, Empacher.</li>
+<li>[S8] <code>wiki-filippi.txt</code> &mdash; Wikipedia, Filippi (promotional-banner flagged; claims treated critically).</li>
+<li>[S9] <code>filippi-config.txt</code> &mdash; Filippi construction/technology page (monolithic, foam core, Aliante).</li>
+<li>[S10] <code>hud-cutting-edge.txt</code> &mdash; Rowing&amp;Sculling (Mar 2016), Hudson feature.</li>
+<li>[S11] <code>hud-usp.txt</code> &mdash; Hudson Ultimate SHARK Predator 1x size range.</li>
+<li>[S12] <code>hud-bites-width.txt</code> &mdash; Hudson designer Steve Killing technical notes (trim, drag split, rules).</li>
+<li>[S13] <code>wr-suppliers.txt</code> &mdash; World Rowing supplier list (2014).</li>
+<li>[S14] <code>swift-racing-shells.txt</code> &mdash; Swift Racing shells page.</li>
+<li>[S15] <code>wiki-vespoli.txt</code> &mdash; Wikipedia, Vespoli.</li>
+<li>[S16] <code>nelo-review.txt</code> &mdash; Nelo single-scull review (hull experiment; expert comment).</li>
+<li>[S17] <code>wiki-racing-shell.txt</code> &mdash; Wikipedia, Racing shell (history, construction).</li>
+<li>[S18] <code>wiki-prismatic-coefficient.txt</code> &mdash; Wikipedia, prismatic/block coefficient definitions.</li>
+<li>[S19] <code>balance-rowing-boats.txt</code> &mdash; Rowing-boat balance/section study (measured club 1x; Dudhia method).</li>
+<li>[S20] <code>usna-resistance-ch7.txt</code> &mdash; US Naval Academy ship-resistance text, ch. 7 (Froude, ITTC-57).</li>
+<li>[S21] <code>vandusen-wing-riggers.txt</code> &mdash; Van Dusen wing-rigger wind-tunnel note (builder-cited).</li>
+<li>[S22] <code>torayca-t700s.txt</code> &mdash; Toray T700S carbon fibre datasheet summary.</li>
+<li>[S23] <code>wr-equipment-compliance.txt</code> &mdash; World Rowing equipment rules / minimum boat weights (fetched 2026-12-12).</li>
+<li>[S24] <code>wr-basic-rigging.txt</code> &mdash; World Rowing basic rigging handbook excerpt.</li>
+<li>[S25] <code>wr-intermediate-rigging.txt</code> &mdash; World Rowing intermediate rigging excerpt.</li>
+<li>[S26] <code>wr-gdr-adam.txt</code> &mdash; World Rowing GDR/Adam seat-travel standards.</li>
+<li>[S27] <code>wr-rigging-survey.txt</code> &mdash; World Rowing rigging survey (gearing definitions).</li>
+<li>[S28] <code>fisa-rulebook.txt</code> &mdash; FISA/World Rowing rulebook, Bye-Laws R39 (sculls).</li>
+<li>[S29] <code>empacher-racing-single.txt</code> &mdash; Empacher racing single (R01) product page.</li>
+<li>[S30] <code>wr-u23-wbt.txt</code> &mdash; World Rowing U23 WBT standard (course certification, WIGE timing).</li>
+<li>[S31] <code>wiki-boat-manufacturers.txt</code> &mdash; Wikipedia list of boat manufacturers.</li>
+<li>[S32] <code>filippi-2026-results.txt</code> &mdash; Filippi 2026 Amsterdam Worlds results.</li>
+<li>[S33] <code>filippi-bralic.txt</code> &mdash; Filippi site, coach Nikola Brali&#263; interview.</li>
+<li>[S34] <code>hud-anatomy.txt</code> &mdash; Hudson "SHARK Anatomy" marketing page.</li>
+<li>[S35] <code>world-bests.csv</code> &mdash; machine-readable WBT table (derived from [S1]&ndash;[S5]); chart source.</li>
+<li>[S36] <code>design/geometry.json</code> &mdash; stage-3 spec geometry master (checked by <code>design/gen_geometry.py</code>).</li>
+<li>[S37] <code>notes/design-spec.md</code> + <code>notes/design-brief.md</code> &mdash; internal stage-2/3 spec and assumption registers.</li>
+<li>[S38] <code>notes/design-brief.md</code> &sect;&sect;2,7,9,10 &mdash; resistance budget, aero, claim verification, assumptions.</li>
+<li>[S39] <code>notes/research-boats.md</code> + <code>research/notes.md</code> &mdash; stage-1 research notes: verification status, gaps, blocked sources.</li>
+</ol>
+
+<p class="note" style="margin-top:14px">Project 2026-024 &middot; report compiled 2026-12-12 &middot; charts generated by
+<code>scripts/make_report_charts.py</code> from cited CSV/JSON and verified against them &middot; companion files:
+<code>output/report.pdf</code>, <code>output/drawings/</code>, <code>output/model/</code>, <code>output/renders/</code>.</p>
+
+</body>
+</html>

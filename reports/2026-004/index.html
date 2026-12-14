@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>An Energy-Efficient Contemporary House — Leelanau County, Michigan — client presentation</title>
+<style>
+  :root{
+    --ink:#202b33; --mut:#5f6d77; --acc:#8a5a2b; --line:#d9dee2; --paper:#ffffff;
+    --steel:#3c4a54;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:#888}
+  @page{size:1280px 720px;margin:0}
+  .slide{
+    position:relative;width:1280px;height:720px;overflow:hidden;background:var(--paper);
+    color:var(--ink);font-family:"Nimbus Sans","DejaVu Sans",Arial,Helvetica,sans-serif;
+    page-break-after:always;break-after:page;
+  }
+  .slide:last-child{page-break-after:auto;break-after:auto}
+  /* ---------- shared chrome ---------- */
+  .pad{position:absolute;inset:0;padding:44px 56px 64px}
+  .kicker{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+  h1{font-size:33px;line-height:1.12;margin:8px 0 0;letter-spacing:-.012em;font-weight:700}
+  .lede{font-size:17px;line-height:1.45;color:var(--mut);margin:10px 0 0;max-width:900px}
+  .foot{
+    position:absolute;left:56px;right:56px;bottom:20px;display:flex;justify-content:space-between;
+    align-items:baseline;font-size:11px;color:var(--mut);border-top:1px solid var(--line);padding-top:8px;
+    letter-spacing:.04em;
+  }
+  .foot b{color:var(--ink);font-weight:700}
+  .fig{position:absolute;left:56px;right:56px;top:158px;bottom:66px;display:flex;align-items:center;justify-content:center}
+  .fig img{max-width:100%;max-height:100%;object-fit:contain}
+  .caption{position:absolute;left:56px;right:56px;bottom:64px;font-size:12.5px;color:var(--mut)}
+  /* ---------- hero slides ---------- */
+  .hero img.bg{position:absolute;inset:0;width:1280px;height:720px;object-fit:cover}
+  .hero .scrim{position:absolute;inset:0;
+    background:linear-gradient(to top,rgba(8,12,16,.86) 0%,rgba(8,12,16,.42) 34%,rgba(8,12,16,0) 62%)}
+  .hero .txt{position:absolute;left:56px;right:56px;bottom:64px;color:#fff}
+  .hero .kicker{color:#e8c39a}
+  .hero h1{font-size:44px;color:#fff}
+  .hero .lede{color:#e6ebef;max-width:980px}
+  .hero .foot{color:#cfd6db;border-top-color:rgba(255,255,255,.28)}
+  .hero .foot b{color:#fff}
+  /* ---------- bullet lists ---------- */
+  ul.bl{margin:14px 0 0;padding:0;list-style:none}
+  ul.bl li{position:relative;padding-left:22px;font-size:17px;line-height:1.42;color:var(--mut);margin-bottom:10px}
+  ul.bl li::before{content:"";position:absolute;left:0;top:9px;width:10px;height:2px;background:var(--acc)}
+  ul.bl li strong{color:var(--ink);font-weight:700}
+  /* ---------- two column ---------- */
+  .cols{position:absolute;inset:0;padding:44px 56px 64px;display:flex;gap:36px}
+  .cols .colL{width:400px;flex:0 0 400px}
+  .cols .colR{flex:1;position:relative}
+  .cols .colR img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+  /* ---------- stat grids ---------- */
+  .stats{position:absolute;left:56px;right:56px;top:170px;display:grid;grid-template-columns:1fr 1fr;gap:18px 28px}
+  .stat{border:1px solid var(--line);border-left:4px solid var(--acc);padding:14px 18px 12px}
+  .stat .t{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+  .stat .v{font-size:21px;font-weight:700;margin-top:5px;letter-spacing:-.01em}
+  .stat .d{font-size:13.5px;color:var(--mut);margin-top:4px;line-height:1.35}
+  /* ---------- bar charts ---------- */
+  .bars{position:absolute;left:56px;right:56px;top:168px}
+  .bar{display:flex;align-items:center;margin-bottom:13px}
+  .bar .lab{flex:0 0 330px;font-size:14.5px;color:var(--ink)}
+  .bar .lab small{display:block;color:var(--mut);font-size:12px}
+  .bar .track{flex:1;height:20px;background:#eef1f3;position:relative}
+  .bar .fill{position:absolute;left:0;top:0;bottom:0;background:var(--steel)}
+  .bar .fill.hot{background:var(--acc)}
+  .bar .val{flex:0 0 120px;text-align:right;font-size:14.5px;font-weight:700;color:var(--ink)}
+  .axis{display:flex;margin-top:2px}
+  .axis .lab{flex:0 0 330px}
+  .axis .track{flex:1;display:flex;justify-content:space-between;font-size:11px;color:var(--mut)}
+  /* ---------- floor strip ---------- */
+  .strip{position:absolute;left:56px;right:56px;top:150px;height:400px;display:flex;justify-content:center}
+  .strip img{max-height:400px;max-width:100%;object-fit:contain}
+  .fcaps{position:absolute;left:56px;right:56px;top:560px;display:flex;gap:24px}
+  .fcap{flex:1;border-top:2px solid var(--ink);padding-top:8px}
+  .fcap .t{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+  .fcap .d{font-size:13px;color:var(--mut);line-height:1.35;margin-top:3px}
+  .fcap:nth-child(1){flex:745}.fcap:nth-child(2){flex:756}.fcap:nth-child(3){flex:1167}
+  /* ---------- asks ---------- */
+  .asks{position:absolute;left:56px;right:56px;top:170px;display:flex;gap:24px}
+  .ask{flex:1;border:1px solid var(--line);border-top:4px solid var(--acc);padding:16px 18px}
+  .ask .n{font-size:26px;font-weight:700;color:var(--acc)}
+  .ask .t{font-size:17px;font-weight:700;margin-top:6px}
+  .ask .d{font-size:13.5px;color:var(--mut);line-height:1.4;margin-top:6px}
+  /* ---------- appendix ---------- */
+  .appx h1{font-size:26px}
+  table.t{border-collapse:collapse;width:100%;margin-top:12px}
+  table.t th{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);
+    text-align:left;border-bottom:2px solid var(--ink);padding:5px 8px;font-weight:700}
+  table.t td{font-size:12.5px;padding:5px 8px;border-bottom:1px solid var(--line);color:var(--ink)}
+  table.t td.num,table.t th.num{text-align:right}
+  table.t tr.hl td{background:#f4ede4;font-weight:700}
+  .note{font-size:12px;color:var(--mut);margin-top:10px;line-height:1.4}
+  .twocol{display:flex;gap:40px;position:absolute;left:56px;right:56px;top:120px;bottom:64px}
+  .twocol>div{flex:1}
+  ol.ass{margin:10px 0 0;padding-left:20px}
+  ol.ass li{font-size:12.5px;color:var(--mut);line-height:1.4;margin-bottom:7px}
+  ol.ass li strong{color:var(--ink)}
+</style>
+</head>
+<body>
+
+<!-- ============ 1 · TITLE ============ -->
+<section class="slide hero">
+  <img class="bg" src="img/01-sw-exterior-golden.png" alt="Southwest exterior at golden hour">
+  <div class="scrim"></div>
+  <div class="txt">
+    <div class="kicker">First design meeting · Client presentation</div>
+    <h1>An Energy-Efficient Contemporary House</h1>
+    <p class="lede">Hillside site, Leelanau County, Michigan — three floors of about 1,000 sq ft,
+    all-electric, built for a cold climate and a $2,000,000 budget.</p>
+  </div>
+  <div class="foot"><span><b>Project 2026-004</b> · efficient contemporary house, Leelanau County MI</span><span>01</span></div>
+</section>
+
+<!-- ============ 2 · THE SITE ============ -->
+<section class="slide">
+  <div class="cols">
+    <div class="colL">
+      <div class="kicker">The site</div>
+      <h1>A west-facing hillside with the sky and the sunset open</h1>
+      <ul class="bl">
+        <li>West-southwest hillside at <strong>719.9 ft</strong>, mapped from USGS LiDAR.</li>
+        <li>Ground falls away to the west: the <strong>250–280°</strong> sunset and view corridor is open.</li>
+        <li>Walk-out basement and deck face the downhill slope.</li>
+      </ul>
+    </div>
+    <div class="colR"><img src="img/site-plan.png" alt="Site plan with LiDAR contours"></div>
+  </div>
+  <div class="caption" style="top:auto;bottom:64px">Site plan — LiDAR contours, 2-ft interval. Contour detail from 2015 leaf-off survey.</div>
+  <div class="foot"><span><b>Project 2026-004</b> · the site</span><span>02</span></div>
+</section>
+
+<!-- ============ 3 · THE IDEA ============ -->
+<section class="slide hero">
+  <img class="bg" src="img/02-south-approach.png" alt="South facade from the downhill approach">
+  <div class="scrim"></div>
+  <div class="txt">
+    <div class="kicker">The idea</div>
+    <h1>One simple gable, doing four jobs</h1>
+    <p class="lede">Steel-clad gable on an exposed-CMU walk-out basement: glass to the south sun,
+    a large deck below, a level observation platform at the west sunset end.</p>
+  </div>
+  <div class="foot"><span><b>Project 2026-004</b> · the idea</span><span>03</span></div>
+</section>
+
+<!-- ============ 4 · FLOOR BY FLOOR ============ -->
+<section class="slide">
+  <div class="pad">
+    <div class="kicker">The house floor by floor</div>
+    <h1>Three floors, each about 1,000 sq ft</h1>
+  </div>
+  <div class="strip"><img src="img/floors-strip.png" alt="Basement, first and second floor plans"></div>
+  <div class="fcaps">
+    <div class="fcap"><div class="t">Basement · ≈886 sq ft</div>
+      <div class="d">Family living, flex room, utility — our suggestion, not a client requirement. No bedrooms.</div></div>
+    <div class="fcap"><div class="t">First floor</div>
+      <div class="d">Great room, kitchen, dining; owner suite — one bedroom, one bathroom.</div></div>
+    <div class="fcap"><div class="t">Second floor</div>
+      <div class="d">Two bedrooms, one bathroom; gallery hall opens to the observation platform.</div></div>
+  </div>
+  <div class="foot"><span><b>Project 2026-004</b> · floor by floor</span><span>04</span></div>
+</section>
+
+<!-- ============ 5 · MATERIALS ============ -->
+<section class="slide">
+  <div class="pad" style="padding-bottom:0">
+    <div class="kicker">Materials</div>
+    <h1>Simple raw materials, honest finishes</h1>
+    <p class="lede">Exposed CMU below, galvanized corrugated steel above, timber only where touched daily.</p>
+  </div>
+  <div class="fig" style="top:176px;bottom:58px"><img src="img/materials-board.png" alt="Materials board"></div>
+  <div class="foot"><span><b>Project 2026-004</b> · materials</span><span>05</span></div>
+</section>
+
+<!-- ============ 6 · WHY THESE WINDOWS ============ -->
+<section class="slide">
+  <div class="cols" style="gap:44px">
+    <div class="colL" style="width:760px;flex:0 0 760px">
+      <div class="kicker">Why these windows</div>
+      <h1>The most south glass per dollar</h1>
+      <p class="lede">One glass package does the work: <strong>PassiveSun — U-0.28, SHGC 0.54, VT 0.61</strong>, in stock sizes only.</p>
+      <div class="bars" style="position:static;top:auto;left:auto;right:auto;margin-top:26px">
+        <div class="bar"><div class="lab" style="flex:0 0 250px">6080 gliding slider<small>fixed glass to the deck</small></div><div class="track"><div class="fill hot" style="width:35%"></div></div><div class="val" style="flex:0 0 96px">~$63/ft²</div></div>
+        <div class="bar"><div class="lab" style="flex:0 0 250px">4046 picture<small>13.5 ft² of collector</small></div><div class="track"><div class="fill hot" style="width:37%"></div></div><div class="val" style="flex:0 0 96px">~$67/ft²</div></div>
+        <div class="bar"><div class="lab" style="flex:0 0 250px">3040 picture<small>8.4 ft²</small></div><div class="track"><div class="fill hot" style="width:44%"></div></div><div class="val" style="flex:0 0 96px">~$80/ft²</div></div>
+        <div class="bar"><div class="lab" style="flex:0 0 250px">3030 casement<small>egress + ventilation only</small></div><div class="track"><div class="fill" style="width:50%"></div></div><div class="val" style="flex:0 0 96px">~$90/ft²</div></div>
+        <div class="bar"><div class="lab" style="flex:0 0 250px">2030 picture<small>small south units</small></div><div class="track"><div class="fill" style="width:62%"></div></div><div class="val" style="flex:0 0 96px">~$112/ft²</div></div>
+        <div class="bar"><div class="lab" style="flex:0 0 250px">Triple-pane picture<small>fallback — SHGC only 0.26</small></div><div class="track"><div class="fill" style="width:99%"></div></div><div class="val" style="flex:0 0 96px">~$179/ft²</div></div>
+      </div>
+      <p class="note" style="margin-top:18px">Bars: estimated dollars per ft² of visible glass, cheapest to dearest.</p>
+    </div>
+    <div class="colR" style="display:flex;align-items:center">
+      <img src="img/elevation-south.png" alt="South elevation with window tags" style="position:static;inset:auto;width:380px;height:auto">
+    </div>
+  </div>
+  <div class="foot"><span><b>Project 2026-004</b> · why these windows</span><span>06</span></div>
+</section>
+
+<!-- ============ 7 · PASSIVE SOLAR ============ -->
+<section class="slide">
+  <div class="pad" style="padding-bottom:0">
+    <div class="kicker">Passive solar · the 4:12 roof</div>
+    <h1>The eave shades summer sun and admits winter sun</h1>
+  </div>
+  <div class="fig" style="top:140px"><img src="img/sun-study.png" alt="Sun study: noon sun on the south facade"></div>
+  <div class="foot"><span><b>Project 2026-004</b> · passive solar</span><span>07</span></div>
+</section>
+
+<!-- ============ 8 · ENERGY ============ -->
+<section class="slide">
+  <div class="pad" style="padding-bottom:0">
+    <div class="kicker">Energy performance</div>
+    <h1>17.2 kBtu/ft²·yr — 0.88× the code-minimum house</h1>
+  </div>
+  <div class="fig" style="top:140px"><img src="img/energy-chart.png" alt="Annual energy: design house vs code minimum"></div>
+  <div class="foot"><span><b>Project 2026-004</b> · energy performance</span><span>08</span></div>
+</section>
+
+<!-- ============ 9 · ALL-ELECTRIC ============ -->
+<section class="slide">
+  <div class="pad" style="padding-bottom:0">
+    <div class="kicker">All-electric systems</div>
+    <h1>One heat pump sized from the simulated peak, not a guess</h1>
+  </div>
+  <div class="stats" style="top:160px;grid-template-columns:1fr 1fr 1fr">
+    <div class="stat"><div class="t">Heating peak</div><div class="v">21,400 Btu/h</div>
+      <div class="d">at the 1.6 °F design day; +20% margin → 25,700 Btu/h</div></div>
+    <div class="stat"><div class="t">Selection</div><div class="v">3-ton cold-climate</div>
+      <div class="d">36,000 Btu/h @ 47 °F; electric-resistance backup for the coldest hours</div></div>
+    <div class="stat"><div class="t">Cooling peak</div><div class="v">27,088 Btu/h</div>
+      <div class="d">2.26 tons — covered with 33% margin</div></div>
+    <div class="stat"><div class="t">Ventilation</div><div class="v">ERV, 75 CFM</div>
+      <div class="d">vs 60 CFM computed requirement (+25%); enthalpy recovery</div></div>
+    <div class="stat"><div class="t">Hot water</div><div class="v">~1,900 kWh/yr</div>
+      <div class="d">heat-pump water heater, order of magnitude</div></div>
+    <div class="stat"><div class="t">Equipment cost</div><div class="v">$8k–$15k</div>
+      <div class="d">installed, estimated — 0.4–0.8% of the budget</div></div>
+  </div>
+  <div class="caption" style="bottom:64px;top:auto">Night flushing on warm summer nights (operables open 22:00–06:00, Jun–Sep)
+  cuts summer cooling 20.1% in the simulation — kept as an operating strategy, not an energy claim.</div>
+  <div class="foot"><span><b>Project 2026-004</b> · all-electric systems</span><span>09</span></div>
+</section>
+
+<!-- ============ 10 · THE DECK ============ -->
+<section class="slide hero">
+  <img class="bg" src="img/04-interior-south.png" alt="Great room looking south through the glass to the deck">
+  <div class="scrim"></div>
+  <div class="txt">
+    <div class="kicker">The deck</div>
+    <h1>The living room opens straight onto it</h1>
+    <p class="lede">24′ × 14′ — 336 sq ft at +9′-0″, finished flush with the living floor, reached through the gliding slider.</p>
+  </div>
+  <div class="foot"><span><b>Project 2026-004</b> · the deck</span><span>10</span></div>
+</section>
+
+<!-- ============ 11 · OBSERVATION DECK ============ -->
+<section class="slide hero">
+  <img class="bg" src="img/03-rooftop-sunset.png" alt="Rooftop observation deck at sunset looking west">
+  <div class="scrim"></div>
+  <div class="txt">
+    <div class="kicker">Rooftop observation deck</div>
+    <h1>A level platform at the sunset end</h1>
+    <p class="lede">10′ × 16′ off the second-floor hall — open sky for stargazing, guards and benches at the 250–280° sunset.</p>
+  </div>
+  <div class="foot"><span><b>Project 2026-004</b> · observation deck</span><span>11</span></div>
+</section>
+
+<!-- ============ 12 · DARK SKIES ============ -->
+<section class="slide hero">
+  <img class="bg" src="img/05-rooftop-night-stars.png" alt="Rooftop deck at night under stars with shielded lighting">
+  <div class="scrim"></div>
+  <div class="txt">
+    <div class="kicker">Dark skies</div>
+    <h1>Light that points down, never up</h1>
+    <p class="lede">Shielded, down-only amber/red light (1,800–2,200 K), ≤1,000 lm, switched and timed — zero uplight.</p>
+  </div>
+  <div class="foot"><span><b>Project 2026-004</b> · dark skies</span><span>12</span></div>
+</section>
+
+<!-- ============ 13 · BUDGET ============ -->
+<section class="slide">
+  <div class="pad" style="padding-bottom:0">
+    <div class="kicker">Budget</div>
+    <h1>Inside $2,000,000 — with an honest margin</h1>
+    <p class="lede">Regional custom-home benchmark $325–$450/sq ft × 3,000 sq ft = $975k–$1.35M construction.</p>
+  </div>
+  <div class="bars" style="top:236px">
+    <div class="bar"><div class="lab">Construction only<small>$325–$450/sq ft benchmark × 3,000 sq ft</small></div><div class="track"><div class="fill" style="width:48.8%"></div><div class="fill hot" style="left:48.8%;width:19.5%"></div></div><div class="val">$975k–$1.35M</div></div>
+    <div class="bar"><div class="lab">All-in order of magnitude<small>+ site work, decks, mechanicals, lot</small></div><div class="track"><div class="fill hot" style="width:70%"></div><div class="fill" style="left:70%;width:20%"></div></div><div class="val">$1.4M–$1.8M</div></div>
+    <div class="bar"><div class="lab">Client budget<small>the number to stay inside</small></div><div class="track"><div class="fill" style="width:100%"></div></div><div class="val">$2,000,000</div></div>
+  </div>
+  <div class="twocol" style="top:430px;bottom:auto;gap:40px">
+    <div>
+      <div class="kicker" style="font-size:11px">Main cost drivers</div>
+      <ol class="ass" style="columns:1">
+        <li>Hillside site work: walk-out excavation + exposed CMU finish.</li>
+        <li>Corrugated-steel roof and siding package; 4:12 framing complexity.</li>
+        <li>Large deck + observation platform: premium carpentry and guards.</li>
+      </ol>
+    </div>
+    <div>
+      <div class="kicker" style="font-size:11px">Choices that keep us inside</div>
+      <ol class="ass" style="columns:1">
+        <li>One simple gable, one stacked stair — no hips or dormers.</li>
+        <li>Standard stock windows only: no custom-glass premium.</li>
+        <li>Cellulose + CMU + steel: local commodity materials, local trades.</li>
+      </ol>
+    </div>
+  </div>
+  <div class="caption" style="bottom:64px;top:auto">Margin roughly $200k–$600k — an estimate, not a quotation. Dealer window quotes and site-work
+  quotes replace these planning numbers before budget lock.</div>
+  <div class="foot"><span><b>Project 2026-004</b> · budget</span><span>13</span></div>
+</section>
+
+<!-- ============ 14 · NEXT STEPS ============ -->
+<section class="slide">
+  <div class="pad" style="padding-bottom:0">
+    <div class="kicker">Next steps</div>
+    <h1>What we need from you</h1>
+  </div>
+  <div class="asks">
+    <div class="ask"><div class="n">1</div><div class="t">Parcel survey</div>
+      <div class="d">Deeded boundaries and existing trees field-verified — the 2015 LiDAR cannot show canopy.</div></div>
+    <div class="ask"><div class="n">2</div><div class="t">Zoning &amp; setbacks</div>
+      <div class="d">County zoning, shoreline setback and septic/sizing rules confirmed before the footprint is fixed.</div></div>
+    <div class="ask"><div class="n">3</div><div class="t">Basement use</div>
+      <div class="d">Confirm the family / flex / utility program — our suggestion, not a client requirement.</div></div>
+  </div>
+  <div class="twocol" style="top:400px;bottom:auto;display:block">
+    <div class="kicker" style="font-size:11px">From here</div>
+    <div style="display:flex;align-items:center;gap:14px;margin-top:10px">
+      <div class="ask" style="flex:1;border-top-width:2px"><div class="t" style="margin-top:0">Parcel survey + zoning confirmation</div></div>
+      <div style="font-size:20px;color:var(--acc)">→</div>
+      <div class="ask" style="flex:1;border-top-width:2px"><div class="t" style="margin-top:0">Dealer window quotes</div></div>
+      <div style="font-size:20px;color:var(--acc)">→</div>
+      <div class="ask" style="flex:1;border-top-width:2px"><div class="t" style="margin-top:0">Budget lock</div></div>
+      <div style="font-size:20px;color:var(--acc)">→</div>
+      <div class="ask" style="flex:1;border-top-width:2px"><div class="t" style="margin-top:0">Schematic design</div></div>
+    </div>
+  </div>
+  <div class="foot"><span><b>Project 2026-004</b> · next steps</span><span>14</span></div>
+</section>
+
+<!-- ============ APPENDIX A1 · WINDOW SCHEDULE ============ -->
+<section class="slide appx">
+  <div class="pad" style="padding-top:36px">
+    <div class="kicker">Appendix · A1</div>
+    <h1>Full window &amp; door schedule</h1>
+    <table class="t">
+      <tr><th>Tag</th><th>Product (Andersen 100-Series unless noted)</th><th>Stock size</th><th>Type</th>
+          <th class="num">U</th><th class="num">SHGC</th><th class="num">VT</th><th class="num">Glass ft²</th>
+          <th class="num">Qty</th><th class="num">Approx. price ea.</th><th class="num">$/ft² glass</th></tr>
+      <tr><td>W1</td><td>picture, PassiveSun Low-E</td><td>2′-0″×3′-0″</td><td>Fixed</td><td class="num">0.28</td><td class="num">0.54</td><td class="num">0.61</td><td class="num">3.5</td><td class="num">4</td><td class="num">$400</td><td class="num">~$112</td></tr>
+      <tr><td>W2</td><td>picture, PassiveSun Low-E</td><td>3′-0″×4′-0″</td><td>Fixed</td><td class="num">0.28</td><td class="num">0.54</td><td class="num">0.61</td><td class="num">8.4</td><td class="num">3</td><td class="num">$675</td><td class="num">~$80</td></tr>
+      <tr><td>W3</td><td>picture, PassiveSun Low-E</td><td>4′-0″×4′-6″</td><td>Fixed</td><td class="num">0.28</td><td class="num">0.54</td><td class="num">0.61</td><td class="num">13.5</td><td class="num">3</td><td class="num">$900</td><td class="num">~$67</td></tr>
+      <tr><td>W4</td><td>casement, PassiveSun Low-E</td><td>3′-0″×3′-0″</td><td>Operable (egress)</td><td class="num">0.28</td><td class="num">0.46</td><td class="num">0.53</td><td class="num">5.3</td><td class="num">3</td><td class="num">$475</td><td class="num">~$90</td></tr>
+      <tr><td>W5</td><td>picture, SmartSun Low-E</td><td>2′-0″×3′-0″</td><td>Fixed</td><td class="num">0.28</td><td class="num">~0.17–0.20</td><td class="num">~0.26–0.43</td><td class="num">3.5</td><td class="num">2</td><td class="num">$400</td><td class="num">~$112</td></tr>
+      <tr><td>W6</td><td>awning, Low-E</td><td>2′-0″×1′-6″</td><td>Operable</td><td class="num">0.28</td><td class="num">0.28</td><td class="num">0.48</td><td class="num">1.35</td><td class="num">2</td><td class="num">$250</td><td class="num">~$185</td></tr>
+      <tr><td>D1</td><td>gliding patio, PassiveSun Low-E</td><td>5′-0″×6′-8″</td><td>Gliding</td><td class="num">0.31</td><td class="num">0.53</td><td class="num">0.61</td><td class="num">38.29</td><td class="num">1</td><td class="num">$2,400</td><td class="num">~$63</td></tr>
+      <tr><td>D2</td><td>hinged patio (commodity fallback)</td><td>3′-0″×6′-8″</td><td>Hinged</td><td class="num">~0.30</td><td class="num">—</td><td class="num">—</td><td class="num">door</td><td class="num">1</td><td class="num">$1,150</td><td class="num">n/a</td></tr>
+      <tr><td>D3</td><td>36″×80″ insulated prehung entry</td><td>3′-0″×6′-8″</td><td>Hinged</td><td class="num">~0.30</td><td class="num">—</td><td class="num">—</td><td class="num">door</td><td class="num">1</td><td class="num">$900</td><td class="num">n/a</td></tr>
+      <tr><td>D4</td><td>hinged patio full-glass (platform door)</td><td>3′-0″×6′-8″</td><td>Hinged</td><td class="num">~0.30</td><td class="num">—</td><td class="num">—</td><td class="num">door</td><td class="num">1</td><td class="num">$1,400</td><td class="num">n/a</td></tr>
+    </table>
+    <p class="note">Every price is <strong>estimated</strong> (manufacturer pricing is quote-only). Schedule total ≈ $14,900, supply only.
+    Rough openings = stock size + ½″; heads and sills sit on the 8″ CMU coursing module — zero cut blocks, no custom glass.
+    Full schedule with sources: <em>design/windows.md</em>; ratings from saved Andersen NFRC documents.</p>
+  </div>
+  <div class="foot"><span><b>Project 2026-004</b> · appendix — window schedule</span><span>A1</span></div>
+</section>
+
+<!-- ============ APPENDIX A2 · ENERGY RESULTS ============ -->
+<section class="slide appx">
+  <div class="pad" style="padding-top:36px">
+    <div class="kicker">Appendix · A2</div>
+    <h1>Energy results — EnergyPlus 26.2.0, Traverse City TMYx 2011–2025</h1>
+    <table class="t">
+      <tr><th>Model</th><th class="num">Heating</th><th class="num">Cooling</th><th class="num">Total</th>
+          <th class="num">EUI kBtu/ft²·yr</th><th class="num">EUI kWh/ft²·yr</th><th class="num">Total kWh/yr</th></tr>
+      <tr class="hl"><td>Design house</td><td class="num">18,403 kBtu</td><td class="num">33,290 kBtu</td><td class="num">51,693 kBtu</td><td class="num">17.2</td><td class="num">5.05</td><td class="num">15,150</td></tr>
+      <tr><td>Code-minimum, IECC 2021 CZ 6A</td><td class="num">30,804 kBtu</td><td class="num">28,104 kBtu</td><td class="num">58,908 kBtu</td><td class="num">19.6</td><td class="num">5.76</td><td class="num">17,260</td></tr>
+      <tr><td>Code-minimum, MI in-force (2015-based)</td><td class="num">46,454 kBtu</td><td class="num">24,901 kBtu</td><td class="num">71,355 kBtu</td><td class="num">23.8</td><td class="num">6.97</td><td class="num">20,910</td></tr>
+    </table>
+    <p class="note" style="margin-top:8px">Design vs IECC 2021 CZ 6A: <strong>0.88× total</strong> — heating <strong>0.60×</strong>, cooling 1.18×.
+    Design vs MI in-force 2015: <strong>0.72× total</strong> — heating <strong>0.40×</strong>, cooling 1.34×.
+    Comfort energy = ideal-loads zone loads (fans/pumps/DHW excluded). Climate itself is heating-dominated, HDD65/CDD65 = 11.4 : 1.</p>
+    <table class="t" style="margin-top:14px">
+      <tr><th>Month</th><th class="num">Heating: Design</th><th class="num">MI in-force</th><th class="num">IECC 2021</th>
+          <th class="num">Cooling: Design</th><th class="num">MI in-force</th><th class="num">IECC 2021</th></tr>
+      <tr><td>Jan</td><td class="num">4,681</td><td class="num">10,172</td><td class="num">7,192</td><td class="num">800</td><td class="num">389</td><td class="num">545</td></tr>
+      <tr><td>Feb</td><td class="num">3,433</td><td class="num">8,108</td><td class="num">5,563</td><td class="num">1,053</td><td class="num">442</td><td class="num">633</td></tr>
+      <tr><td>Mar</td><td class="num">2,601</td><td class="num">6,465</td><td class="num">4,332</td><td class="num">1,350</td><td class="num">612</td><td class="num">887</td></tr>
+      <tr><td>Apr</td><td class="num">1,497</td><td class="num">4,273</td><td class="num">2,724</td><td class="num">1,352</td><td class="num">671</td><td class="num">932</td></tr>
+      <tr><td>May</td><td class="num">428</td><td class="num">1,784</td><td class="num">991</td><td class="num">2,633</td><td class="num">1,786</td><td class="num">2,110</td></tr>
+      <tr><td>Jun</td><td class="num">9</td><td class="num">119</td><td class="num">32</td><td class="num">4,224</td><td class="num">3,317</td><td class="num">3,710</td></tr>
+      <tr><td>Jul</td><td class="num">4</td><td class="num">15</td><td class="num">7</td><td class="num">6,476</td><td class="num">6,470</td><td class="num">6,458</td></tr>
+      <tr><td>Aug</td><td class="num">2</td><td class="num">24</td><td class="num">5</td><td class="num">6,163</td><td class="num">5,852</td><td class="num">5,988</td></tr>
+      <tr><td>Sep</td><td class="num">3</td><td class="num">90</td><td class="num">10</td><td class="num">4,399</td><td class="num">3,071</td><td class="num">3,653</td></tr>
+      <tr><td>Oct</td><td class="num">231</td><td class="num">1,685</td><td class="num">784</td><td class="num">2,586</td><td class="num">1,243</td><td class="num">1,718</td></tr>
+      <tr><td>Nov</td><td class="num">1,803</td><td class="num">5,104</td><td class="num">3,241</td><td class="num">1,461</td><td class="num">647</td><td class="num">923</td></tr>
+      <tr><td>Dec</td><td class="num">3,712</td><td class="num">8,615</td><td class="num">5,923</td><td class="num">793</td><td class="num">401</td><td class="num">547</td></tr>
+      <tr class="hl"><td>Total (kBtu)</td><td class="num">18,403</td><td class="num">46,454</td><td class="num">30,804</td><td class="num">33,290</td><td class="num">24,901</td><td class="num">28,104</td></tr>
+    </table>
+    <p class="note">Peak loads: heating 21,400 Btu/h at 1.6 °F (25,700 with +20% margin); cooling 27,088 Btu/h (2.26 tons).
+    Night flushing (windows open 22:00–06:00, Jun 1–Sep 15) cuts summer cooling 20.1% — kept as an operating strategy.
+    Whole-house site energy order of magnitude ~18,400–19,400 kWh/yr (≈6.1–6.5 kWh/ft²·yr), estimated.</p>
+  </div>
+  <div class="foot"><span><b>Project 2026-004</b> · appendix — energy results</span><span>A2</span></div>
+</section>
+
+<!-- ============ APPENDIX A3 · SOURCES ============ -->
+<section class="slide appx">
+  <div class="pad" style="padding-top:36px">
+    <div class="kicker">Appendix · A3</div>
+    <h1>Sources</h1>
+    <div class="twocol" style="top:110px">
+      <div>
+        <table class="t">
+          <tr><th>Tag</th><th>File / artifact</th><th>What</th></tr>
+          <tr><td>S1</td><td>notes/climate.md</td><td>climate &amp; solar from the given EPW/.ddy/.stat</td></tr>
+          <tr><td>S2</td><td>notes/site.md</td><td>LiDAR terrain, contours, slopes, views</td></tr>
+          <tr><td>S3</td><td>research/codes-costs.md</td><td>IECC/MI code values, cost benchmarks, materials</td></tr>
+          <tr><td>S4</td><td>research/window-data.md</td><td>window product research, $/ft² comparison</td></tr>
+          <tr><td>S5</td><td>design/concept.md</td><td>numbered design decisions D1–D39</td></tr>
+          <tr><td>S6</td><td>design/windows.md</td><td>full window &amp; door schedule</td></tr>
+          <tr><td>S7</td><td>design/geometry.json</td><td>canonical geometry driving all artifacts</td></tr>
+          <tr><td>S8</td><td>energy/results-baseline.md</td><td>baseline simulation results</td></tr>
+          <tr><td>S9</td><td>energy/variants.md</td><td>variants, cooling strategy, heat-pump sizing</td></tr>
+          <tr><td>S10</td><td>energy/final-numbers.md</td><td>frozen final numbers</td></tr>
+        </table>
+      </div>
+      <div>
+        <table class="t">
+          <tr><th>Tag</th><th>File / artifact</th><th>What</th></tr>
+          <tr><td>S11</td><td>notes/code-monthly.txt</td><td>monthly design-vs-code table</td></tr>
+          <tr><td>S12</td><td>inputs/weather/…726387…epw+.ddy+.stat</td><td>given weather data, Traverse City AP</td></tr>
+          <tr><td>S13</td><td>research/src-c-01…12.txt</td><td>saved code/cost/material pages</td></tr>
+          <tr><td>S14</td><td>research/src-w-01…05.txt, src-lidar.txt</td><td>saved window &amp; LiDAR sources</td></tr>
+          <tr><td>S15</td><td>energy/run-*/</td><td>EnergyPlus run outputs (8 runs)</td></tr>
+          <tr><td>S16</td><td>notes/variants-raw*.txt</td><td>raw variant extraction tables</td></tr>
+          <tr><td>S17</td><td>energy/*.idf</td><td>design + code model definitions</td></tr>
+          <tr><td>S18</td><td>notes/design-log.md, render-log.md</td><td>project logs</td></tr>
+        </table>
+        <p class="note">Every number in this deck appears, with its source tag and verification record, in
+        <em>output/report.md</em> (stage-13 technical report); the stage-14 fact-check record is
+        <em>notes/factcheck.md</em>.</p>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span><b>Project 2026-004</b> · appendix — sources</span><span>A3</span></div>
+</section>
+
+<!-- ============ APPENDIX A4 · ASSUMPTIONS ============ -->
+<section class="slide appx">
+  <div class="pad" style="padding-top:36px">
+    <div class="kicker">Appendix · A4</div>
+    <h1>Assumptions and unknowns</h1>
+    <div class="twocol" style="top:110px">
+      <div>
+        <ol class="ass">
+          <li><strong>Parcel boundaries</strong> — assumed 300×300 ft square on the site point; deeded lines unknown.</li>
+          <li><strong>Zoning &amp; setbacks</strong> — unknown; county shoreline/septic rules to be confirmed.</li>
+          <li><strong>Existing trees</strong> — unknown; 2015 LiDAR is leaf-off bare-earth. Views to be field-verified.</li>
+          <li><strong>LiDAR age/accuracy</strong> — April 2015 (~11.6 yr old); vertical FVA 9.6 in (QL2); 2-ft contours ±1 ft.</li>
+          <li><strong>Weather station</strong> — Traverse City AP ~22–25 km away at inland airport elevation; lake moderation may differ.</li>
+          <li><strong>Footprint position</strong> — repositioned per site analysis; deck heights re-measured under the built 40×25 ft footprint.</li>
+        </ol>
+      </div>
+      <div>
+        <ol class="ass" start="7">
+          <li><strong>Anomalous water points</strong> — misclassified LiDAR class-11 returns excluded.</li>
+          <li><strong>Georeference</strong> — verified by tile corners against the brief's bounds, not an on-file CRS.</li>
+          <li><strong>Lake position</strong> — not established by this data; view verdict is terrain-based only.</li>
+          <li><strong>Estimated prices</strong> — all window/door prices (≈$14,900 total), heat pump ($8k–$15k) and 3-person DHW assumption are estimates, not quotations.</li>
+          <li><strong>Basement use</strong> — family/flex/utility program is our suggestion; client must confirm.</li>
+          <li><strong>Dark-sky standard</strong> — no county ordinance found; DarkSky Approved v3.0 applied as the design standard we choose.</li>
+        </ol>
+        <p class="note">Full list with evidence pointers: <em>output/report.md</em> §10.</p>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span><b>Project 2026-004</b> · appendix — assumptions</span><span>A4</span></div>
+</section>
+
+</body>
+</html>

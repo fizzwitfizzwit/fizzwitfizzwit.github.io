@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Follow the money around the Royal Oak City Commission, 2021–2025</title>
+<style>
+@page { size: letter; margin: 0.7in 0.75in 0.85in; }
+@page landscape { size: letter landscape; margin: 0.45in 0.5in 0.6in; }
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; }
+body { font: 10.5pt/1.42 Georgia, 'Times New Roman', serif; color: #1c1c1c; margin: 0; }
+h1 { font-size: 19pt; line-height: 1.2; margin: 0 0 0.35em; color: #14243c;
+     border-bottom: 2.5px solid #14243c; padding-bottom: 0.25em; }
+h2 { font-size: 13.5pt; margin: 1.5em 0 0.5em; color: #14243c;
+     border-bottom: 1px solid #b9c4d2; padding-bottom: 2px; break-after: avoid; }
+h3 { font-size: 11.5pt; margin: 1.2em 0 0.4em; color: #23405f; break-after: avoid; }
+.pagebreak { break-before: page; }  /* deterministic: Draft 3 starts a page */
+p { margin: 0 0 0.65em; orphans: 2; widows: 2; }
+ul, ol { margin: 0 0 0.7em; padding-left: 1.3em; }
+li { margin-bottom: 0.3em; orphans: 2; widows: 2; }
+hr { border: none; border-top: 1px solid #c8cfd8; margin: 1.4em 0; }
+code { font: 0.86em/1.3 'DejaVu Sans Mono', Consolas, monospace; background: #f2f4f7;
+       padding: 0 2px; border-radius: 2px; }
+strong { color: #10233d; }
+table { border-collapse: collapse; width: 100%; font: 8.6pt/1.32 Georgia, serif;
+        margin: 0.4em 0 0.9em; }
+th, td { border: 0.6px solid #9aa7b5; padding: 3px 5px; vertical-align: top;
+         text-align: left; overflow-wrap: break-word; }
+th { background: #e8edf3; color: #14243c; }
+tbody tr { break-inside: avoid; }
+thead { display: table-header-group; }
+.figure-page { page: landscape; break-before: page; break-after: page; }
+.figure-page figure { margin: 0; }
+.figure-page img { width: 100%; height: auto; display: block; }
+.figure-page figcaption { font: 8.8pt/1.35 Georgia, serif; color: #333; margin-top: 7px; }
+.figure-page figcaption code { font-size: 0.9em; }
+</style>
+</head>
+<body>
+<h1 id="follow-the-money-around-the-royal-oak-city-commission-20212025">Follow the money around the Royal Oak City Commission, 2021–2025</h1>
+<p><strong>Investigation report — evidence chains, not accusations.</strong> Project 2026-007 · written 2026-12-09 · status: complete draft for the owner, pending the owner’s blocked lookups (<code>notes/lookups.md</code>) and a lawyer/editor review before anything is published.</p>
+<p><strong>Language rule used throughout:</strong> this report states what records show (“the committee of X paid Y LLC $Z for ‘consulting’; business records list X’s colleague W as Y’s resident agent”). It does not use words like “laundered”, “kickback” or “bribe” about any named person, because no record in this set establishes such a thing. Every number, date and name is cited to a saved source. <strong>This is not legal advice.</strong></p>
+<hr />
+<h2 id="scope-method">1. Scope &amp; method</h2>
+<h3 id="the-body-and-the-period">1.1 The body and the period</h3>
+<ul>
+<li><strong>Body:</strong> the Royal Oak (Michigan) City Commission — mayor + six commissioners — and the candidates for those offices in the 2021, 2023 and 2025 election cycles. Structure and term facts confirmed from romi.gov and election-result sources in stage 1 (<code>notes/investigation-plan.md</code>, <code>data/officials.csv</code>).</li>
+<li><strong>Period:</strong> election years 2021, 2023, 2025, plus the officials elected in them and anyone who served mid-term; the campaign-finance window starts 2019-01-01 so pre-cycle giving is visible, and filings run through 2026-11-10 (<code>notes/stage2-notes.md</code> §1).</li>
+<li><strong>Questions</strong> (from the assignment): who funds the officials; where their committees spend; whose businesses that money reaches; what officials own or invest in alone or together; how they voted on matters affecting their donors.</li>
+</ul>
+<h3 id="sources-used-all-saved-under-research-data-notes">1.2 Sources used (all saved under <code>research/</code>, <code>data/</code>, <code>notes/</code>)</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Layer</th>
+<th>What was collected</th>
+<th>Where</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>County campaign finance</td>
+<td>32 Royal Oak committees (26 city-commissioner + 6 mayoral), 858 filings; the 26/668 commissioner baseline matches the skill reference exactly</td>
+<td><code>data/cf/committees.csv</code>, <code>data/cf/documents.csv</code> (<code>notes/stage2-notes.md</code>)</td>
+</tr>
+<tr class="even">
+<td>Filing text</td>
+<td>in-scope statements + amendments downloaded, OCR’d, parsed to 4,382 transaction rows; per-filing reconciliation</td>
+<td><code>research/cf/</code>, <code>research/cf-text/</code>, <code>data/cf/transactions.csv</code>, <code>data/cf/transactions.csv.reconcile.csv</code> (<code>notes/parse-log.md</code>)</td>
+</tr>
+<tr class="odd">
+<td>State layer (MiTN)</td>
+<td>729 rows of Royal-OAK-contributor contributions ≥$1,000 to state committees, 2019-01-08 → 2026-10-30 — a <strong>large-dollar subset</strong>, not the complete state record (the site refuses &gt;25,000-record searches and offers no export)</td>
+<td><code>data/mitn.csv</code> (<code>notes/state-records.md</code>)</td>
+</tr>
+<tr class="even">
+<td>Federal (FEC)</td>
+<td>35 identity-confirmed rows (Macey 34, Fournier 1); name-ambiguous rows excluded and documented</td>
+<td><code>data/fec.csv</code> (<code>notes/state-records.md</code> §3)</td>
+</tr>
+<tr class="odd">
+<td>City records</td>
+<td>69 minutes PDFs from romi.gov DocumentCenter (2017-02 → 2024-01 on disk; bulk of the coverage 2019-02 → 2024-01, with gaps); 126 vote rows over 18 donor-linked items, URL per row</td>
+<td><code>research/minutes/</code>, <code>data/votes.csv</code> (<code>notes/stage7-notes.md</code>)</td>
+</tr>
+<tr class="even">
+<td>Business/open-source</td>
+<td>93 searches, 34 page fetches, Wayback CDX, USASpending, one full OFAC SDN fetch (19,600 rows) resolved against 70 entity names — no sanctions hits</td>
+<td><code>notes/open-threads.md</code>, <code>research/src-51</code>…<code>src-87</code>, <code>data/stage8-*.csv</code></td>
+</tr>
+<tr class="odd">
+<td>Legal texts</td>
+<td>MCL 169.209, .221a, .245, .246, .252, .252a, .269; MCL 15.321–15.324 (Contracts of Public Servants Act, full); SOS contribution-limit schedule (Jan-2023); 2020 Census population 58,211 — fetched current 2026-12-09</td>
+<td><code>research/mcl-*.txt</code>, <code>research/src-85</code>…<code>src-87</code> (<code>notes/rules-analysis.md</code> header table)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="tools">1.3 Tools</h3>
+<ul>
+<li><code>micf.py</code> (corruption-investigation skill) — Oakland County committee/document inventory, download, OCR, parse with per-filing reconciliation.</li>
+<li><code>osint.py</code> — MiTN import, FEC fetch, Wayback, USASpending, OFAC, donor↔︎payee resolution.</li>
+<li><code>graph.py</code> — money-map build and the eight pattern checks → <code>data/graph.json</code>, <code>data/graph-findings.md/.json</code> (201 findings).</li>
+<li><code>muni_check.py</code> (royal-oak-city-manager skill) — procedure/deadline/vote checks for the rules analysis.</li>
+<li>Project scripts: <code>make-graph-input.py</code> (graph-input cleaning), <code>grep_precise.py</code> (watchlist), <code>parse_mitn.py</code>, <code>filter_fec.py</code>, <code>stage9_table.py</code>.</li>
+</ul>
+<h3 id="limits-of-this-investigation-stated-up-front">1.4 Limits of this investigation (stated up front)</h3>
+<ol type="1">
+<li><strong>Public records only.</strong> No logins, purchases, CAPTCHA workarounds, pretexting, contacting subjects, or filing anything. Draft FOIA requests and complaint text are in §7 for the owner to send.</li>
+<li><strong>Blocked sources became lookups, not guesses.</strong> The Michigan LARA business registry, BS&amp;A/Oakland County property searches, ecode360 charter text, and the Escribe Meetings pages for 2025–2026 minutes all block automated access. Nothing was bypassed. Every search the owner must run by hand, with what each settles, is in <code>notes/lookups.md</code>. Findings that depend on them are marked <strong>[blocked lookup]</strong> in §3 and §6.</li>
+<li><strong>OCR and parsing damage is real and bounded.</strong> 1,017 malformed and 20 low-confidence rows were dropped from the graph input (they remain in <code>transactions.csv</code>); 261 duplicate/amended rows were collapsed; the cleaned graph input is 3,084 rows / $896,317.53 (<code>notes/stage6-notes.md</code>). 27 native (electronic) filings report summary totals larger than the itemization the county PDF actually attaches — their item-level money is unrecoverable from disk and listed for a county-clerk request (<code>notes/parse-log.md</code> §4, <code>notes/problem-files.md</code>). 130 older filings have no legible total and contribute nothing (<code>notes/parse-log.md</code> §5).</li>
+<li><strong>The state layer is a subset.</strong> <code>data/mitn.csv</code> covers only ≥$1,000 contributions from Royal Oak contributors; smaller state-level giving was not captured (<code>notes/state-records.md</code> §6).</li>
+<li><strong>2025–2026 city minutes are not in hand</strong> (Escribe bot-wall, not bypassed); vote findings stop at 2023-12-18 (<code>notes/stage7-notes.md</code> §1).</li>
+<li><strong>kb outage.</strong> The atlas-knowledge backend was down during planning (all endpoints failed; retried ~10 minutes — <code>notes/kb-outage.md</code>). No prior Royal Oak/campaign-finance material was found by manual grep of earlier projects, so nothing was reused; method came from the two named skills.</li>
+<li><h2 id="two-patterns-could-not-run-at-all-co-owned-entities-officials-co-owning-property-and-full-money-paths-donorcommitteepayeeentityproperty-because-dataentities.csv-has-one-row-pivot-pointdubuc-from-opencorporates-and-dataproperties.csv-does-not-exist-county-sites-blocked.-the-graph-says-so-rather-than-pretending-completeness-notesstage6-notes.md-notesopen-threads.md-g."><strong>Two patterns could not run at all</strong> — co-owned entities, officials co-owning property, and full money paths donor→committee→payee→entity→property — because <code>data/entities.csv</code> has one row (Pivot Point/Dubuc, from OpenCorporates) and <code>data/properties.csv</code> does not exist (county sites blocked). The graph says so rather than pretending completeness (<code>notes/stage6-notes.md</code>, <code>notes/open-threads.md</code> §G).</h2></li>
+</ol>
+<h2 id="the-officials">2. The officials</h2>
+<p>Roster from <code>data/officials.csv</code> (each row carries its own source URL and the checks still open). Thirteen people held the mayor or commissioner office at any point touching the 2021–2025 window; eleven were serving during it.</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Official</th>
+<th>Office</th>
+<th>Term (start–end)</th>
+<th>Elected</th>
+<th>Notes / open checks</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Michael Fournier</td>
+<td>Mayor (commissioner 2011–2015)</td>
+<td>2016-12 – present</td>
+<td>2017, 2019, 2021, 2023, 2025</td>
+<td>Became mayor after Jim Ellison’s 2016-12-12 resignation (entry mechanism unverified — Dec 2016/Jan 2017 minutes would settle); term expires 2027-11-22 (<code>research/src-01</code>)</td>
+</tr>
+<tr class="even">
+<td>Sharlan Douglas</td>
+<td>Commissioner (At-Large)</td>
+<td>2013-12 – 2025-11</td>
+<td>2017, 2021 (2013 unconfirmed)</td>
+<td>Mayor Pro Tem by 2017-05-22; Nov 2025 outcome (lost or did not run) unverified</td>
+</tr>
+<tr class="odd">
+<td>Melanie Macey</td>
+<td>Commissioner (At-Large)</td>
+<td>2017-11 – 2025-11</td>
+<td>2017, 2021</td>
+<td>Top vote-getter 2017 (7,269); Mayor Pro Tem by 2022-07-25; Nov 2025 outcome unverified</td>
+</tr>
+<tr class="even">
+<td>Kyle DuBuc</td>
+<td>Commissioner (At-Large)</td>
+<td>2011-12 – 2023-11</td>
+<td>2015, 2019 (2011 entry inferred)</td>
+<td>Twelve years of service per <code>research/src-04</code>; DDA board appointment to 2025-12-31; Nov 2023 outcome unverified; <strong>central to the Pivot Point thread (§3.1)</strong></td>
+</tr>
+<tr class="odd">
+<td>Patricia Paruch</td>
+<td>Commissioner (At-Large; mayor 1989–1993)</td>
+<td>2014-11 – 2023-08-22</td>
+<td>2015 (appointed 2014)</td>
+<td>Died in office 2023-08-22 (<code>research/src-09</code> park bio confirms 1950–2023)</td>
+</tr>
+<tr class="even">
+<td>Brandon Kolo</td>
+<td>Commissioner (At-Large)</td>
+<td>2020-09-28 – present</td>
+<td>2021, 2025</td>
+<td>Appointed to Kim Gibbs’s seat 2020-09-28; elected 2021 (8,046); term expires 2029-11-26 (<code>research/src-01</code>, <code>src-06</code>)</td>
+</tr>
+<tr class="odd">
+<td>Monica Hunt</td>
+<td>Commissioner (At-Large)</td>
+<td>2020-12-22 – present</td>
+<td>2021 (partial), 2023</td>
+<td>First Black commissioner; sworn in 2021-01-11 (<code>research/src-14</code>); elected 2021 partial (8,773) and 2023 full term (8,589; <code>research/src-05</code>)</td>
+</tr>
+<tr class="even">
+<td>Amanda Herzog</td>
+<td>Commissioner (At-Large)</td>
+<td>2023-11 – present</td>
+<td>2023</td>
+<td>Elected 8,592 (<code>research/src-05</code>); Mayor Pro Tem (<code>research/src-01</code>)</td>
+</tr>
+<tr class="odd">
+<td>Rebecca Cheezum</td>
+<td>Commissioner (At-Large)</td>
+<td>2023-11 – present</td>
+<td>2023</td>
+<td>Elected 8,274 (<code>research/src-05</code>)</td>
+</tr>
+<tr class="even">
+<td>Paul Bastian</td>
+<td>Commissioner (At-Large)</td>
+<td>2025-11 – present</td>
+<td>2025</td>
+<td>Vote count not obtained (oc115 qualitative; certified county results needed)</td>
+</tr>
+<tr class="odd">
+<td>Woody Gontina</td>
+<td>Commissioner (At-Large)</td>
+<td>2025-11 – present</td>
+<td>2025</td>
+<td>Vote count not obtained (same caveat)</td>
+</tr>
+<tr class="even">
+<td>Kim Gibbs</td>
+<td>Commissioner (At-Large)</td>
+<td>2017-11 – 2020-08-20</td>
+<td>2017</td>
+<td>Died in office 2020-08-20 (flagged snippet); the 2020-04-27 censure resolution (<code>research/res-2020-04-27-censure.txt</code>) was requested by Paruch, supported by Douglas + DuBuc</td>
+</tr>
+<tr class="odd">
+<td>Randy LeVasseur</td>
+<td>Commissioner (At-Large)</td>
+<td>2017-11 – 2020-11</td>
+<td>2017 (partial), 2019 unverified</td>
+<td>Won the 2017 partial (5,626 vs Kolo 5,586); resigned 2020-11 (“relocating” unverified; <code>research/src-13</code>)</td>
+</tr>
+</tbody>
+</table>
+<p>Candidates who ran but were not elected also appear in the data (e.g., Bill Barnes 2021, Tom Roth, Pamela Lindell, Stephen Miller, Richard Karlowski, Belem Morales, Wade Sutton, Bill Urich, Scott Warheit, Carolyn Martz, Thomas Hallock, David Buzyinski, Derrick George, Kathie Grant, Patricia Oliver, Eric Smethurst, Michael Willard, David Kniffen, Peter Ferenczy — committees in <code>data/cf/committees.csv</code>); they are covered where their committees’ money appears in the findings.</p>
+<p><strong>Roster caveats.</strong> “Needs-check” items in <code>data/officials.csv</code> (unverified 2013/2019/2025 outcomes, appointment mechanisms) are listed there row by row; none of the findings below depends on an unverified roster fact except where explicitly marked.</p>
+<hr />
+<div class="figure-page">
+<figure>
+<img src="money-map.png" alt="Committee-centric money map: donor clusters fund officials' committees; seven committees paid Pivot Point Strategies; payee-person ties shown.">
+<figcaption>
+<strong>Figure 1 — Money map, 2021–2025.</strong> Committee-centric map of the pattern-findings graph: blue = donor clusters funding officials’ committees (edges badged with flagged donor-benefit yes-votes), green = officials’ committees, orange = payments to Pivot Point Strategies LLC (width ∝ amount), purple = payees and persons tied to payees, red loop = self-payment. Dashed purple ties are unverified pending the owner’s LARA/BS&amp;A lookups. Full resolution: <code>output/money-map.png</code> (3300×2100 px); source: <code>scripts/make_money_map.py</code>.
+</figcaption>
+</figure>
+</div>
+<h2 id="findings-one-per-pattern">3. Findings, one per pattern</h2>
+<p><code>graph.py build</code> produced <strong>201 findings in 8 patterns</strong> (<code>data/graph-findings.md</code>, <code>data/graph-findings.json</code>). Amounts are the graph’s flagged totals (payment totals or contribution totals), not penalties. Every finding’s evidence rows carry the filing URL and page; the full per-finding table (all 201 rows, with rule/call/loophole/closure per row) is in <code>notes/rules-analysis.md</code> §5. This section gives the evidence chain for each pattern, the largest cases in detail, and the smaller cases grouped.</p>
+<p><strong>One finding is excluded by design.</strong> G084 (“Business Address and 465 related donors gave to 19 officials”, $188,894.62) is a <strong>parser artifact</strong>: the employer field captured the form’s column header, so the “network” is junk, not a donor cluster (<code>notes/lookups.md</code> §6, <code>notes/stage6-notes.md</code>). It is not reported as a network anywhere in this report.</p>
+<h3 id="payment-to-colleague-business-38-findings-72469.46-flagged">3.1 Payment-to-colleague-business — 38 findings, $72,469.46 flagged</h3>
+<p><strong>What the records show (Case A — Pivot Point Strategies; findings G001, G003–G008, G022, G024, G026–G028, G036–G039, G041, G042, G046, G047, G072; shared-consultant view G085).</strong></p>
+<p>Committees of seven sitting or recent officials paid PIVOT POINT STRATEGIES (LLC), per their own filed statements:</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Paying committee</th>
+<th>Findings</th>
+<th>Deduped total</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Friends of Mike Fournier</td>
+<td>G001, G004, G028, G036, G038</td>
+<td>$25,133.93</td>
+</tr>
+<tr class="even">
+<td>CTE Rebecca Cheezum</td>
+<td>G003, G024, G037, G039, G041, G042, G046, G072</td>
+<td>$12,485.00</td>
+</tr>
+<tr class="odd">
+<td>CTE Monica Hunt</td>
+<td>G005, G027</td>
+<td>$6,357.42</td>
+</tr>
+<tr class="even">
+<td>Friends of Amanda Herzog</td>
+<td>G022, G026</td>
+<td>$3,895.00</td>
+</tr>
+<tr class="odd">
+<td>Friends of Brandon Kolo</td>
+<td>G006</td>
+<td>$4,253.66</td>
+</tr>
+<tr class="even">
+<td>Friends of Paul Bastian</td>
+<td>G007</td>
+<td>$3,875.00</td>
+</tr>
+<tr class="odd">
+<td>Friends of Woody Gontina</td>
+<td>G008</td>
+<td>$3,828.66</td>
+</tr>
+<tr class="even">
+<td>(unattributed committee)</td>
+<td>G047</td>
+<td>$250.00</td>
+</tr>
+<tr class="odd">
+<td><strong>Total (graph, deduped)</strong></td>
+<td>21 findings</td>
+<td><strong>$60,078.67</strong></td>
+</tr>
+</tbody>
+</table>
+<p>(Source: <code>data/graph-findings.json</code>; the raw parse holds 56 rows / $72,995.25 because amended and overlapping statements re-report the same payments — <code>data/cf/transactions.csv</code>. Purposes recorded in the filings include “CONSULTING AND DESIGN WORK” (filing 903798.PDF p.27, text <code>research/cf-text/95371_903798.txt</code>), “SERVICES FOR MAIL AND PRINT”, “DESIGN OF LITERATURE”, “GOTV PHONES”, “WIN BONUS”, “DOOR HANGER DESIGN” (<code>data/cf/transactions.csv</code> purpose fields; <code>notes/lookups.md</code> §1).)</p>
+<p><strong>The evidence chain, as far as the records go:</strong></p>
+<ol type="1">
+<li><strong>Committee → payee:</strong> the payments above, each cited to the filing page in <code>data/graph-findings.md</code> (e.g., G001: 903798.PDF p.27, 903799.PDF pp.5–9, 921726.PDF p.28, 925070.PDF p.6, 926391.PDF p.4).</li>
+<li><strong>Payee → entity:</strong> business records list PIVOT POINT STRATEGIES LLC (Michigan company #801742829, previous #E2127L, domestic LLC, status active) with registered address <strong>312 FAIRGROVE AVENUE, ROYAL OAK</strong> and <strong>agent KYLE DUBUC</strong>, agent address the same (<code>research/src-53-opencorporates-pivot-point.txt</code>; saved in <code>data/entities.csv</code>).</li>
+<li><strong>Entity → official:</strong> Kyle K. DuBuc served on the City Commission 2011-12-05 → 2023-11 (<code>data/officials.csv</code>). His own contribution rows in these filings carry the address 312 Fairgrove and employer United Way for Southeastern Michigan at 3011 W Grand Blvd (the employer field on his rows, <code>data/cf/transactions.csv</code>; one row OCRs as “E Grand”; his VP title is confirmed by <code>research/src-56-unitedwaysem-dubuc.txt</code>; <code>notes/open-threads.md</code> §B2).</li>
+<li><strong>Entity → second official (reported, unverified):</strong> Michigan News Source (2025-11-14) reports <strong>Dave Woodward</strong> — chair of the <em>Oakland County</em> Board of Commissioners (District 1 includes Royal Oak; he is <strong>not</strong> a Royal Oak city official) — <strong>co-owns Pivot Point Strategies LLC</strong> and has been paid by six county commissioners since 2020 for campaign mailers/messaging (<code>research/src-54-mns-woodward-pivot-point.txt</code>). Woodward appears in this dataset only as a <strong>donor</strong> (David Woodward $1,500; Dave Woodward $1,000; Stacie Woodward), never as a payee (<code>notes/open-threads.md</code> §B2). <strong>Ownership is UNVERIFIED against LARA</strong> (blocked — <code>notes/lookups.md</code> §7).</li>
+<li><strong>Second payee address:</strong> 1829 E Goulson Ave, Hazel Park, on 6+ payment rows, e.g. a $950 “Consulting Fee” row dated 14/22/21 (<code>notes/lookups.md</code> §1; <code>notes/open-threads.md</code> §A1). Who owns/occupies it: owner-only property search (<code>notes/lookups.md</code> §8).</li>
+<li><strong>Entity → property:</strong> not established. No property record was reachable by automation; <code>data/properties.csv</code> intentionally does not exist (<code>notes/open-threads.md</code> §G). The chain stops here <strong>[blocked lookup]</strong>.</li>
+</ol>
+<p><strong>Innocent explanations, ruled in or out:</strong></p>
+<ul>
+<li><em>A real vendor doing real campaign work at a fair price</em> — <strong>partially ruled in</strong>: src-54 shows the firm does real mailer/messaging work paid for by county officials. Whether <em>these</em> payments bought rendered services is unanswered (no work product in the record set).</li>
+<li><em>A slate sharing one popular consultant</em> — <strong>ruled in as plausible</strong>: seven committees retaining one firm is common in small-city races and is itself unrestricted under MCFA (<code>notes/rules-analysis.md</code> §1.4).</li>
+<li><em>Same name, different person</em> — <strong>ruled out</strong> for the Michigan LLC (company ID + registered address match); <strong>not ruled out</strong> for the Hazel Park rows.</li>
+<li><em>Dubuc’s agent role is administrative or historical</em> (agents are often staff/attorneys; the role may have lapsed after 2023) — <strong>cannot be ruled in or out</strong> from open sources; LARA annual statements 2017–2024 would show it <strong>[blocked lookup]</strong>.</li>
+<li><em>Name collisions</em> — checked and excluded: pivotpointstrat.com (a Wix site for a different “Pivot Point Strategies Inc.”), pivotpoint-strategies.com (Roswell, GA), pivot-point-strategies.com (Washington DC/Brussels); Wayback CDX for both domains saved (<code>notes/open-threads.md</code> §A1; <code>data/stage8-wayback-pivot*.csv</code>).</li>
+</ul>
+<p><strong>Confidence.</strong> Payments made: <strong>high</strong> (filed, reconciled statements). Dubuc as registered agent: <strong>medium-high</strong> (one open-source registry mirror; LARA unconfirmed). Woodward co-ownership: <strong>low-medium</strong> (one news report; unverified). “The money reached Dubuc or Woodward personally”: <strong>not established by any record in this set</strong> — and money is fungible; a payment path is a route, not proof that particular dollars moved to a person.</p>
+<p><strong>The record that would settle it:</strong> (a) LARA business-name search for PIVOT POINT STRATEGIES LLC #801742829 — officer/member roster + annual statements 2017–2024 — and individual-name searches for KYLE DUBUC and DAVID/Dave WOODWARD (<code>notes/lookups.md</code> §7, owner lookup); (b) property searches for 312 Fairgrove Ave, Royal Oak and 1829 E Goulson Ave, Hazel Park (<code>notes/lookups.md</code> §8, owner lookup); (c) invoices or a description of services from the payee — not a FOIA target (a private firm’s records are not public); obtainable only from the committee or via a Bureau of Elections process (§7 draft).</p>
+<p><strong>Rules and call.</strong> MCFA places no bar on a candidate committee paying any vendor, including a business tied to a colleague; payments must be reported with a purpose, and if services were never rendered or were rendered below value, the difference is an in-kind contribution subject to the sec. 52 limits (MCL 169.209(1), (4) — <code>research/mcl-169-209.txt</code>). Call: <strong>legal-but-questionable</strong> on this record set; a possible violation arises only on facts not in the records (<code>notes/rules-analysis.md</code> §1.2).</p>
+<p><strong>Case B — Roth committee → Pam Lindell, $7,542.17 (G002).</strong> The committee of Thomas A. Roth paid “Pam Lindell” (one parsed row, 41/15/2021, $100 face, OCR-garbled purpose; the finding total aggregates the payee group) with the payee address (409 Englewood Ave, Royal Oak) matching the address on Lindell’s own committee filing (97166, Friends of Pamela A. Lindell) — the same address also appears on a Friends of Bill Barnes filing paying Lindell for fundraiser postage (<code>research/cf-text/97831_886927.txt</code>); the payee is tied to Lindell, Pamela A., a sitting commissioner (<code>data/graph-findings.md</code> G002; evidence: filing 886301.PDF p.16 of committee 97827, Friends of Tom Roth, <code>research/cf-text/97827_886301.txt</code>). Context: a “Friends of Pamela A. Lindell” committee exists in the dataset (G179 shows 100% of its itemized contributions came from outside Royal Oak), and in Sept 2020 public comment mass-urged Lindell’s commission appointment after the Gibbs vacancy — the commission did <strong>not</strong> appoint her (Kolo was appointed 2020-09-28) (<code>notes/stage7-notes.md</code>). Innocent explanations: a real vendor at the commissioner’s address; reimbursement; same name. Confidence: payment <strong>high</strong>; the address tie <strong>medium</strong> (single parsed row). Settling record: the original filing page (on disk — a free page check, <code>notes/lookups.md</code> §6) + LARA individual-name search for PAM/PAMELA LINDELL <strong>[blocked lookup]</strong>.</p>
+<p><strong>Case C — slate mutual-aid rows (grouped).</strong> Small cross-payments between colleagues’ committees, all reported as “campaign contribution”, “fundraiser admission” or similar: Fournier→Friends of Melanie Macey $2,585.25 (G012; evidence filing 886199.PDF p.24); Douglas→CTE Cheezum / CTE Hunt $200 each (G048, G049) and →CTE Macey / Friends of Fournier / Friends of Kolo $100 rows (G054–G057); Gontina→CTE Macey $200 (G050); Cheezum→CTE Macey $100 ×2 (G058, G059); Herzog→CTE Macey $100 (G060); Macey→CTE Cheezum and →Friends of Herzog ($0-parsed OCR artifacts, G078, G079); Miller→Friends of Randy LeVasseur $424.02 ×2 (G043, G044); Miller→Friends of Tom Hallock $40.33 (G074); Grant→Carolyn Martz $50 (G073). Innocent explanations: slate mutual aid and joint event costs, lawful when reported as contributions under the $1,225 per-person-per-committee limit (<code>notes/rules-analysis.md</code> §1.8). Confidence: <strong>medium</strong> (OCR on several rows). Settling record: both committees’ statements for each row (URLs in <code>data/graph-findings.json</code>); no blocked lookup needed beyond page checks.</p>
+<p><strong>Case D — small-to-mid address-match rows, $0–$2,445 (grouped).</strong> G024, G037, G039, G041, G042, G046, G072 (Cheezum→Pivot Point), G047, G022, G026 (Herzog→Pivot Point), G036, G038 (Fournier→Pivot Point), G028, G051, G052, G053, G076 — mostly Pivot Point or committee-to-committee rows where the graph matched a payee address to an address on the paying official’s filing. These are the same two threads as Cases A and C at small scale; they are listed here so no finding is silently dropped.</p>
+<h3 id="self-payment-4-findings-2525.00-flagged">3.2 Self-payment — 4 findings, $2,525.00 flagged</h3>
+<p><strong>What the records show.</strong> (a) G025: the committee of Paul Bastian paid “BASTIAN, PAUL” $2,000 (payee matches the official by name; identity confidence medium — <code>data/graph-findings.md</code> G025). Bastian is tied in open sources to Paul Bastian Photography LLC and Good Company Realty (<code>notes/open-threads.md</code> §A1), and the donor↔︎payee exact match “Paul Bastian” is the one <strong>high-confidence</strong> link in <code>data/stage8-donor-payee-links.csv</code>. (b) G040: Richard Karlowski’s committee paid “Richard Karlowski” $500 with a garbled purpose string; open threads record it as a loan repayment (“repayment of loan to campaign”, <code>notes/open-threads.md</code> §A1). (c) G075: Cheezum’s committee paid Thomas Cusumano $25 described “CORRECTION OF CAMPAIGN CONTRIBUTION OVER LIMIT” (<code>research/cf-text/98171_911749.txt</code> ~line 377, disbursement 07/05/2024). (d) G077: a $0.00-parsed Fournier entry — an OCR artifact.</p>
+<p><strong>Innocent explanations, ruled in or out.</strong> G075 is <strong>ruled in</strong> as the limit system working: a committee applying the $1,225 cap and refunding the excess unprompted (<code>notes/rules-analysis.md</code> §1.1, §2). G077 is <strong>ruled in</strong> as a non-finding ($0 parsed). G025/G040 are <strong>reimbursements of real campaign costs</strong> — plausible and lawful under MCL 169.221a(1)/169.209(1) when ordinary and necessary expenses were actually incurred — but the record set contains no invoices, so this cannot be confirmed; <strong>not ruled out</strong> either way.</p>
+<p><strong>Confidence.</strong> Payments: high. “What the money was for”: low (purpose text thin or garbled).</p>
+<p><strong>Settling record.</strong> The original filing pages are on disk (<code>research/cf/</code>; free page check first, <code>notes/lookups.md</code> §6); LARA individual-name searches for BASTIAN and KARLOWSKI would show any entity behind the payee name <strong>[blocked lookup]</strong>. Call: <strong>legal-but-questionable</strong> for G025/G040; <strong>legal</strong> for G075; non-finding G077 (<code>notes/rules-analysis.md</code> §1.1).</p>
+<h3 id="reciprocal-payments-5-findings-300.00-flagged">3.3 Reciprocal-payments — 5 findings, $300.00 flagged</h3>
+<p><strong>What the records show.</strong> Cheezum→Macey $100 (G058, G059), Herzog→Macey $100 (G060), and two $0-parsed Macey→Cheezum / Macey→Herzog rows (G078, G079 — OCR artifacts of payee-name strings). These are the same slate mutual-aid rows as §3.1 Case C, seen from the other direction.</p>
+<p><strong>Innocent explanations.</strong> A slate of colleagues sharing real services or splitting joint event costs; amounts trivial; directions mutual. <strong>Ruled in as the most likely reading</strong> on this record set. Call: <strong>legal / non-finding</strong>; no possible-violation call (<code>notes/rules-analysis.md</code> §1.3). Confidence: medium (OCR). Settling record: both committees’ statements per row (URLs in <code>data/graph-findings.json</code>); page checks are free.</p>
+<h3 id="shared-consultant-5-findings-37106.25-flagged">3.4 Shared-consultant — 5 findings, $37,106.25 flagged</h3>
+<p><strong>What the records show.</strong> G085: five officials’ committees (Fournier, Cheezum, Kolo, Bastian, Gontina — entities in <code>data/graph-findings.json</code>) paid Pivot Point Strategies $35,756.25 for consulting-type services; this is the aggregate view of the same payments as §3.1 Case A (not additive to it). G147: two committees paid Friends of Woody Gontina $500 for consulting-type services. G155/G165: two committees each paid Committee to Elect Natalie Price / Elect Natalie Price for State Senate $350/$200. G159: two committees paid Friends of Paul Bastian $300.</p>
+<p><strong>Rules and call.</strong> Hiring consultants is unrestricted under MCFA; coordination rules bite only at the margin — an expenditure made in cooperation/consultation/concert with a candidate is not an independent expenditure (MCL 169.209(2)), and value conveyed below fair market price is an in-kind contribution (169.209(4)) (<code>research/mcl-169-209.txt</code>). Call: <strong>legal</strong>, questionable only in the narrow sense that the record set contains no work product (<code>notes/rules-analysis.md</code> §1.4).</p>
+<p><strong>Innocent explanations.</strong> A popular local consultant; a slate campaigning together; real services at a fair price. Partially ruled in via src-54 (the firm demonstrably does campaign work for county officials). Settling record: ownership + other clients of the payee (LARA <strong>[blocked lookup]</strong>); work product.</p>
+<div class="figure-page">
+<figure>
+<img src="donor-benefit-votes.png" alt="Matrix of the 36 flagged donor-benefit-vote findings: officials down the side, donor clusters across the top, cell amounts are tied contributions with flagged vote counts.">
+<figcaption>
+<strong>Figure 2 — Donor-benefit votes.</strong> The 36 flagged findings ($45,050.00 in tied contributions) as an official × donor-cluster matrix; cell amounts are tied contributions, badges are flagged yes-votes. Gray = no donor-benefit-vote finding for that pair. The evidence chains, innocent explanations and the recusal caveat are in §3.5 below; the vote-by-vote table is in §4. Full resolution: <code>output/donor-benefit-votes.png</code> (2250×1425 px); source: <code>scripts/make_donor_vote_chart.py</code>.
+</figcaption>
+</figure>
+</div>
+<h3 id="donor-benefit-vote-36-findings-45050.00-flagged">3.5 Donor-benefit-vote — 36 findings, $45,050.00 flagged</h3>
+<p><strong>What the records show.</strong> Officials voted yes on city items that benefited people and companies whose principals contributed to the voting official’s committee. Four recurring clusters, with the vote-by-vote detail in §4:</p>
+<ul>
+<li><strong>Jonathan Witz &amp; Associates / Arts, Beats &amp; Eats</strong> — Witz ($9,400 + Lori Witz $6,425 as donors; <code>notes/open-threads.md</code> §B2) produces ABE, Rock ‘n’ Rides, Winter Blast and Taco Fest for the city/DDA; city/DDA items benefiting him: the $17,500 DDA sponsorship 2021-06-14, the $50,000 Winter Blast PO 2022-07-25, the ice-rink agreement 2022-07-25, the ABE cannabis-area permit amendments 2022-05-09 (<strong>failed 3-4</strong>: DuBuc, Hunt, Paruch, Fournier nay) and 2023-02-13 (unanimous), Taco Fest 2023-04-10 (<strong>6-1</strong>: Paruch nay), Rock ‘n’ Rides 2019-10-28 (<code>data/votes.csv</code>, one URL per row).</li>
+<li><strong>Krieger Klatt Architects</strong> — Jason Krieger ($5,150) and Jeffrey Klatt ($2,225 + $1,925) donated; KK holds city professional-services contracts: the $44,518 amendment 2020-04-13 (<strong>passed 5-2</strong>: LeVasseur, Gibbs nay), the $216,913 contracts 2023-02-27 (unanimous), the $12,800 animal-shelter amendment 2023-12-18 (unanimous), plus Krieger’s DDA task-force confirmation 2019-10-28 (unanimous) (<code>data/votes.csv</code>; <code>notes/open-threads.md</code> §B2).</li>
+<li><strong>Anthony Yezbick (DDA board)</strong> — Yezbick-family giving ($11,025.00 network, G089; <code>notes/open-threads.md</code> §B2); DDA board re-appointments confirmed unanimously 2019-12-09 and 2023-12-18 (<code>data/votes.csv</code>).</li>
+<li><strong>A.F. Jonna Development</strong> — Jordan Jonna ($3,450); his 118 N Main St (Main Art Theatre) PUD amendment + development-agreement amendment approved unanimously 2022-05-23 after public pressure; Jonna and Dennis Cowan (Plunkett Cooney; $2.1k donor) met the city manager twice about the project per public comment (<code>notes/stage7-notes.md</code>; <code>data/votes.csv</code>).</li>
+<li>Also: the Boji Group streetlight PO 2020-06-22 (unanimous) — note the direction: Boji <strong>reimbursed the city</strong> $10,525.20, a city-favorable term (<code>data/votes.csv</code>).</li>
+</ul>
+<p><strong>Rules and call.</strong> Michigan has <strong>no statute requiring a local official to recuse because a contributor benefits</strong>. What exists: the Contracts of Public Servants Act reaches only the official’s <strong>own</strong> pecuniary interest in a contract (MCL 15.322–15.323, <code>research/mcl-15-321.txt</code>…<code>mcl-15-324.txt</code>); the OMA requires votes/recusals to be minuted (MCL 15.269(3)); Royal Oak Charter ch. 3 sec. 37 (conflicts) is <strong>UNVERIFIED</strong> (ecode360 blocks reads). Call: <strong>legal on the record as it stands</strong>; a possible violation arises only if an official had a personal interest in a benefited contract, or a quid-pro-quo agreement is proven — neither is evidenced in this record set (<code>notes/rules-analysis.md</code> §1.7).</p>
+<p><strong>Innocent explanations, ruled in or out.</strong> Votes followed staff recommendations and the master plan (the packets show professional-services and event items; <strong>ruled in as the default reading</strong>); donors support many candidates across town (true — §3.6); consent agendas bundle unrelated items (true); contributions predate the projects (true for several). <strong>Dissenting votes cut against any automatic-vote story</strong>: on the 2020 KK amendment LeVasseur and Gibbs voted no; on the 2022 cannabis-area amendment DuBuc, Hunt, Paruch and Fournier voted no — Hunt and Fournier are Witz recipients (<code>notes/stage7-notes.md</code>). What <strong>cannot</strong> be ruled in or out: whether any official recused — <code>data/votes.csv</code> has no recusal column and the stage-7 capture did not record recusals, so <strong>absence of recusal rows is not evidence of absence of recusals</strong> (<code>notes/rules-analysis.md</code> §1.7, stage-9 flags).</p>
+<p><strong>Confidence.</strong> Votes: <strong>high</strong> (minutes, URL per row in <code>data/votes.csv</code>). Contribution amounts behind the flagged dollars: <strong>medium</strong> (OCR-parsed Schedule 1A). Recusal history: <strong>unknown</strong>.</p>
+<p><strong>Settling record.</strong> The meeting minutes and packets for each flagged item (URLs per row in <code>data/votes.csv</code>; minutes on disk in <code>research/minutes/</code>, 2017-02→2024-01 with gaps; 2025–2026 minutes via the §7 FOIA draft); any conflict disclosures filed with the City Clerk (§7); the charter ch. 3 sec. 37 text (<strong>[blocked lookup]</strong> — <code>notes/lookups.md</code>).</p>
+<p><strong>Finding-ID map for this pattern</strong> (every G-number in <code>data/graph-findings.json</code>, so nothing is dropped): Fournier×Krieger Klatt G009–G011; Fournier×Witz G013–G019; Kolo×Krieger Klatt G020–G021; Fournier×Jonna G023; Hunt×Witz G029, G031–G034; Kolo×Jonna G030; Cheezum×Yezbick (2023) G035; Herzog×Yezbick (2023) G045; Macey×Yezbick (2019) G061; Douglas×Krieger Klatt G062, G068, G071; Kolo×Witz G063–G067, G069; Macey×Yezbick (2023) G070; Douglas×Yezbick (2019) G080; Douglas×Jonna G081; Douglas×Yezbick (2023) G082; Kolo×Yezbick (2023) G083. (Sources: <code>data/graph-findings.json</code> summaries; vote detail in §4.)</p>
+<h3 id="donor-network-84-findings-471719.69-flagged-the-total-includes-the-188894.62-g084-parser-artifact-excluding-it-83-findings-282825.07.-g084-is-not-reported-as-a-network-2">3.6 Donor-network — 84 findings, $471,719.69 flagged (the total <strong>includes</strong> the $188,894.62 G084 parser artifact; excluding it, 83 findings / $282,825.07. G084 is not reported as a network — §2)</h3>
+<p><strong>What the records show.</strong> Companies plus their owners/employees (matched on name or the Schedule 1A employer field) funding several officials at once. The largest genuine clusters (<code>data/graph-findings.json</code>):</p>
+<ul>
+<li><strong>Labor PACs</strong> — Michigan Regional Council of Carpenters family $28,500 → 4 officials (G086; +$11,000 G090, +$5,000 G105); UAW Michigan V-PAC $25,000 → 7 officials (G087); Michigan Laborers $606+ (G146); LIUNA $2,500; IUPAT $1,200 (G134); Sheet Metal Workers Local 80 $2,730 (G117); IBEW Local 58 Registrars $2,200; RPAC $1,625 (G128); Plunkett Cooney Employees PAC $250 (G163). All verified real unions/firm PACs with no payee overlap found (<code>notes/open-threads.md</code> §B1).</li>
+<li><strong>Event/development business + principals</strong> — JONATHAN WITZ &amp; ASSOCIATES $9,500 → 7 officials (G093), ARTS BEATS AND EATS $9,500 → 7 (G092), ABE Charity $6,425 → 6 (G097); KRIEGER KLATT ARCHITECTS $9,500 → 5 (G091) + KKA $4,250 (G107); YEZBICK AND YEZBICK $11,025 → 8 officials (G089); BOJI GROUP $8,600.08 → 6 (G094); FIFTH AVENUE $19,051.06 → 9 officials (G088) + 5TH AVENUE/FIFTH AVE. variants $5,275 each → 7 (G102, G103); AF JONNA DEVELOPMENT $3,450 → 3 (G109); CHAMPION DEVELOPMENT $3,000 (G111); TROWBRIDGE COMPANIES / ARC MANAGEMENT $5,425 (G100, G101).</li>
+<li><strong>Professional-firm clusters</strong> — RASOR LAW FIRM $7,400.23 → 7 (G095, G096); GOODMAN FROST $6,000 → 3 (G098); DENNIS COWAN PLLC / PLUNKETT COONEY $2,650 → 7 (G118, G119); THE ALLEN LAW GROUP $4,285 → 7 (G106 — Monica Hunt’s own firm; she is both a donor and a sitting official, <code>notes/open-threads.md</code> §B2).</li>
+<li><strong>Employer-field clusters</strong> — UNITED WAY for SE MICHIGAN and its address variants $2,819.85 → 9 officials (G112–G116: the same $2,819.85 under five employer-name variants; 3011 W Grand Blvd is United Way’s address on DuBuc’s contribution rows, <code>data/cf/transactions.csv</code>; he is VP Communications &amp; Advocacy there, <code>research/src-56</code>); OAKLAND UNIVERSITY/SCHOOLS, U of M Dearborn, Corewell Health, Schneider+Smith, Arcadis, EW Grobbel, Plante Moran, Robertson Homes — ordinary employer giving.</li>
+<li><strong>Small local business clusters</strong> — Bianchi Salon $5,050.60 (G104), Amber Apartments/Amber Properties $1,350/$1,150 (G130, G135), Kashat Construction $1,250 (G132), Akouri Real Estate $1,250 (G133), House of Dank $2,450 (G121), Miners Den $2,000 (G125/G126), Thompson Design Group $817 (G138), Good Company Realty $3,105.20 (G110 — tied to Bastian per <code>notes/open-threads.md</code> §A1), Randazzo $5,425 → 4 officials (G099; name-variant issue below), Rock on Third (G160), Promote the Vote (G143), and others in the G117–G172 range.</li>
+</ul>
+<p><strong>Limit-verification flags (not violation calls).</strong> 81 donor→committee→cycle pairs parse above the $1,225 individual limit (<code>notes/rules-analysis.md</code> §2). Triaged: (1) OCR artifacts — dismiss (“Name. &amp; Address. ;” → $41,955 header text; garbled rows); (2) PAC-family totals — <strong>legal on parsed numbers</strong>, all under the $12,250 aggregated cap (MCL 169.252(10); <code>research/src-85</code>, <code>src-86</code>) provided each family is counted once per committee per cycle, which the original filings must confirm; (3) a real verification list of individual rows — e.g. Kolo → his own committee $5,437.66 (2021 self-funding), Bruner → Hunt 2021 $2,750, Boji → Fournier 2023 $2,500, and many $2,450 rows that equal exactly 2 × $1,225 (consistent with two cycle-max gifts, or with the parse re-reporting the same gift across stacked statements). The 2021-cycle limit is not in the saved Jan-2023 SOS schedule, so those rows cannot be placed either way without the earlier announcement. <strong>None of this is a violation call</strong>: statements re-report contributions across stacked filings, OCR confidence is low on many rows, and one affirmative data point (the $25 Cusumano over-limit refund, §3.2) shows a committee applying the limit in practice.</p>
+<p><strong>Innocent explanations, ruled in or out.</strong> Employees giving on their own — ruled in for the employer clusters (lawful; limits run per person). Union/local PACs funding every candidate within the family cap — ruled in on the parsed numbers (verify aggregation). Regular giving cycles and election calendars — plausible. Name variants (ANTHONY/ANTHONTY RANDAZZO; DANIEL YEZBECK/YEZBICK) defeating per-donor matching — <strong>ruled in as a data problem in both directions</strong> (over-limit givers can hide; innocent donors can false-flag). OCR/form-text phantom donors (“Name. &amp; Address. ;” rows; empty-name rows G084/G122/G137/G148; form-header rows “✔ Services Donated” G108, “Goods Donated or Loaned” G158/G164, “Self —__—” G172) — ruled in as artifacts, excluded from the network conclusions. Ticket/goods netting on fundraiser payments is not reconstructable from the parsed data — unresolved by design.</p>
+<p><strong>Confidence.</strong> Contributions: medium-high (filed rows; some low-confidence OCR). Network membership (same name/employer): medium. Over-limit readings: <strong>low — verification flags only</strong>.</p>
+<p><strong>Settling record.</strong> The original filing pages for each flagged donor-cycle (URL per row in <code>data/graph-findings.json</code> evidence; filings on disk in <code>research/cf/</code> — free page checks); fundraiser ticket menus/values (committee records, §7 inquiry); the SOS limit-adjustment announcements for the 2021 cycle (<code>research/src-85</code> covers the Jan-2023 schedule; earlier announcements via the §7 SOS inquiry); LARA entity searches for FIFTH AVENUE, YEZBICK AND YEZBICK and the other named clusters <strong>[blocked lookup]</strong> — <code>notes/lookups.md</code> §7. The Fifth Avenue lead is the one a human lookup settles fastest: broker-site co-ownership claims were <strong>not</strong> used (<code>notes/open-threads.md</code> §C).</p>
+<p><strong>Call.</strong> <strong>Legal-but-questionable</strong> with the §2 verification flags; the loophole is structural: limits run per committee, so one donor family can lawfully fund every race with no aggregate view anywhere (<code>notes/rules-analysis.md</code> §1.6, §4 row 6).</p>
+<h3 id="outside-money-17-findings-311338.32-flagged">3.7 Outside-money — 17 findings, $311,338.32 flagged</h3>
+<p><strong>What the records show.</strong> Majorities of itemized contributions came from outside Royal Oak: Hunt 91% ($83,576.68, G173), Fournier 73% ($79,390.57, G174), Cheezum 72% (G176), Herzog 65% (G178), Bastian 64% (G175), Gontina 55% (G177), Lindell 100% (G179), Roth 86% (G180), Macey 52% (G181), Barnes 60% (G182), Miller 79% (G183), Douglas 50% (G184), Karlowski 99% (G185), Morales 100% (G186), Sutton 87% (G188), LeVasseur 100% (G189), Paruch 100% (G190). Donor addresses are from Schedule 1A (<code>data/cf/transactions.csv</code>).</p>
+<p><strong>Rules and call.</strong> <strong>No rule is implicated</strong> — nothing prohibits out-of-city money; limits are per person per cycle regardless of address; Schedule 1A discloses name/address/employer (<code>notes/rules-analysis.md</code> §1.5). This is an influence-transparency observation, not a compliance signal.</p>
+<p><strong>Innocent explanations, ruled in or out.</strong> Regional business owners and former residents giving on their own; union PACs and professional associations whose membership-base crosses city lines; consultants/vendors who live elsewhere; address-parsing counting a misspelled or abbreviated Royal Oak address as “outside” — all plausible; none changes the legal picture. Confidence: medium-high. Settling record: none needed — settled from the parsed donor addresses; no blocked lookup.</p>
+<h3 id="committee-to-committee-12-findings-1745.75-flagged">3.8 Committee-to-committee — 12 findings, $1,745.75 flagged</h3>
+<p><strong>What the records show.</strong> One candidate committee paid another: Gontina→Kolo $645.75 (G187) and eleven $100 rows between colleagues’ committees (G191–G201, incl. Fournier→Hunt CTE G191, Douglas→Herzog/Bastian/Gontina G194–G196, Cheezum→Kolo G197, Herzog→Gontina/Bastian G198–G199, Bastian→Fournier/Macey G200–G201); all ≤ $650 parsed.</p>
+<p><strong>Rules and call.</strong> MCL 169.245(1) permits “transfers” only between committees simultaneously held by the same person; payments between committees of different people are contributions to the recipient (sec. 52 limits — $1,225) or expenditures for services, and must be reported as such on both sides (<code>research/mcl-169-245.txt</code>). Call: <strong>legal-but-questionable at most</strong> — amounts are small, mutual aid between colleagues’ committees is common and lawful when reported correctly, and nothing in the parsed record shows misclassification (<code>notes/rules-analysis.md</code> §1.8). Innocent explanations: slate mutual aid; joint event cost-splitting; reimbursements; OCR artifacts in payee names. Confidence: medium. Settling record: both committees’ statements per row (URLs in <code>data/graph-findings.json</code>); SOS statement-review sampling would be the systematic check (§5 closure).</p>
+<h3 id="patterns-that-could-not-run">3.9 Patterns that could not run</h3>
+<p><strong>Co-owned-entity, officials-co-own-property, and full money-path (donor → committee → payee → entity → property) findings do not exist in this report</strong> because the entity/property layer is blocked: <code>data/entities.csv</code> holds exactly one row (Pivot Point Strategies LLC / Kyle Dubuc / agent, from OpenCorporates — <code>data/entities.csv</code>), and no property record was reachable (<code>notes/open-threads.md</code> §G; <code>notes/lookups.md</code> §5, §8). The owner’s LARA and property lookups are what would let <code>graph.py build</code> run these patterns; until then the report says so rather than guessing. The only chain that reaches an entity is §3.1 Case A, and it stops at the entity because the property end is unknown <strong>[blocked lookup]</strong>.</p>
+<hr />
+<h2 id="donor-benefit-votes-every-recorded-item-and-how-each-official-voted">4. Donor-benefit votes — every recorded item and how each official voted</h2>
+<p>Source: <code>data/votes.csv</code> (126 rows, 18 items, 2019-10-28 → 2023-12-18; one URL per row pointing to the romi.gov DocumentCenter minutes). <strong>Caveat:</strong> the capture has no recusal column — a missing row is not evidence that an official was absent or recused; the minutes settle it (§3.5). “No vote recorded” appears once (Macey, 2019-10-28 ABE amendment) exactly as the minutes show it.</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Date</th>
+<th>Item</th>
+<th>Beneficiary</th>
+<th>Votes (one per official)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2019-10-28</td>
+<td>Consent agenda - confirm Jason Krieger as DDA representative to downtown park task force</td>
+<td>Jason Krieger (Krieger Klatt Architects)</td>
+<td>Michael Fournier: yes; Sharlan Douglas: yes; Patricia Paruch: yes; Kyle DuBuc: yes; Melanie Macey: yes; Randy LeVasseur: yes; Kim Gibbs: yes</td>
+</tr>
+<tr class="even">
+<td>2019-10-28</td>
+<td>ABE Fourth Restated Festival Agreement amendment through 2024 - tabling amendment (fails)</td>
+<td>Arts Beats and Eats Inc / Jonathan Witz &amp; Associates</td>
+<td>Michael Fournier: no; Sharlan Douglas: no; Patricia Paruch: no; Kyle DuBuc: no; Melanie Macey: no; Randy LeVasseur: yes; Kim Gibbs: yes</td>
+</tr>
+<tr class="odd">
+<td>2019-10-28</td>
+<td>ABE Fourth Restated Festival Agreement amendment through 2024 (adopted)</td>
+<td>Arts Beats and Eats Inc / Jonathan Witz &amp; Associates</td>
+<td>Michael Fournier: yes; Sharlan Douglas: yes; Patricia Paruch: yes; Kyle DuBuc: yes; Melanie Macey: no vote recorded; Randy LeVasseur: no; Kim Gibbs: no</td>
+</tr>
+<tr class="even">
+<td>2019-10-28</td>
+<td>Rock ‘n’ Rides 2020/2021 - amendment for resident feedback</td>
+<td>Jonathan Witz &amp; Associates</td>
+<td>Michael Fournier: yes; Sharlan Douglas: no; Patricia Paruch: no; Kyle DuBuc: yes; Melanie Macey: yes; Randy LeVasseur: yes; Kim Gibbs: yes</td>
+</tr>
+<tr class="odd">
+<td>2019-10-28</td>
+<td>Rock ‘n’ Rides 2020/2021 - original motion with amendment (adopted unanimously)</td>
+<td>Jonathan Witz &amp; Associates</td>
+<td>Michael Fournier: yes; Sharlan Douglas: yes; Patricia Paruch: yes; Kyle DuBuc: yes; Melanie Macey: yes; Randy LeVasseur: yes; Kim Gibbs: yes</td>
+</tr>
+<tr class="even">
+<td>2019-12-09</td>
+<td>Consent agenda item i - confirm re-appointment of Anthony Yezbick to DDA Board of Directors (term to 2023-12-31)</td>
+<td>Anthony Yezbick</td>
+<td>Michael Fournier: yes; Sharlan Douglas: yes; Patricia Paruch: yes; Kyle DuBuc: yes; Melanie Macey: yes; Randy LeVasseur: yes; Kim Gibbs: yes</td>
+</tr>
+<tr class="odd">
+<td>2020-04-13</td>
+<td>Approval of amendment to Krieger Klatt professional services contract ($44,518)</td>
+<td>Krieger Klatt Architects</td>
+<td>Michael Fournier: yes; Sharlan Douglas: yes; Patricia Paruch: yes; Kyle DuBuc: yes; Melanie Macey: yes; Randy LeVasseur: no; Kim Gibbs: no</td>
+</tr>
+<tr class="even">
+<td>2020-06-22</td>
+<td>Consent agenda - PO ornamental streetlights; ROCC project lights reimbursed by Boji ($10,525.20)</td>
+<td>Boji Group (ROCC project)</td>
+<td>Michael Fournier: yes; Sharlan Douglas: yes; Patricia Paruch: yes; Kyle DuBuc: yes; Melanie Macey: yes; Randy LeVasseur: yes; Kim Gibbs: yes</td>
+</tr>
+<tr class="odd">
+<td>2021-06-14</td>
+<td>Consent agenda - Requisition R006249 $17,500 Jonathan Witz &amp; Associates, DDA sponsorship Rock N Ride 2021</td>
+<td>Jonathan Witz &amp; Associates</td>
+<td>Michael Fournier: yes; Sharlan Douglas: yes; Patricia Paruch: yes; Kyle DuBuc: yes; Melanie Macey: yes; Brandon Kolo: yes; Monica Hunt: yes</td>
+</tr>
+<tr class="even">
+<td>2022-05-09</td>
+<td>ABE special event permit amendment - cannabis sales and consumption area (fails)</td>
+<td>Jonathan Witz &amp; Associates</td>
+<td>Michael Fournier: no; Sharlan Douglas: yes; Patricia Paruch: no; Kyle DuBuc: no; Melanie Macey: yes; Brandon Kolo: yes; Monica Hunt: no</td>
+</tr>
+<tr class="odd">
+<td>2022-05-23</td>
+<td>PUD site plan amendment 118 N Main Street (Main Art Theatre) + fourth amendment to development agreement</td>
+<td>A.F. Jonna Development</td>
+<td>Michael Fournier: yes; Sharlan Douglas: yes; Patricia Paruch: yes; Kyle DuBuc: yes; Melanie Macey: yes; Brandon Kolo: yes; Monica Hunt: yes</td>
+</tr>
+<tr class="even">
+<td>2022-07-25</td>
+<td>Consent agenda item k - PO $50,000 to Witz &amp; Associates for Oakland County sponsorship of 2022 Winter Blast</td>
+<td>Jonathan Witz &amp; Associates</td>
+<td>Michael Fournier: yes; Sharlan Douglas: yes; Patricia Paruch: yes; Kyle DuBuc: yes; Melanie Macey: yes; Brandon Kolo: yes; Monica Hunt: yes</td>
+</tr>
+<tr class="odd">
+<td>2022-07-25</td>
+<td>Downtown outdoor ice rink agreement with Jonathan Witz &amp; Associates (incl. $25,000 deposit amendment; adopted unanimously)</td>
+<td>Jonathan Witz &amp; Associates</td>
+<td>Michael Fournier: yes; Sharlan Douglas: yes; Patricia Paruch: yes; Kyle DuBuc: yes; Melanie Macey: yes; Brandon Kolo: yes; Monica Hunt: yes</td>
+</tr>
+<tr class="even">
+<td>2023-02-13</td>
+<td>ABE special event permit amendment - cannabis sales/consumption area, one-year trial (adopted unanimously)</td>
+<td>Jonathan Witz &amp; Associates</td>
+<td>Michael Fournier: yes; Sharlan Douglas: yes; Patricia Paruch: yes; Kyle DuBuc: yes; Melanie Macey: yes; Brandon Kolo: yes; Monica Hunt: yes</td>
+</tr>
+<tr class="odd">
+<td>2023-02-27</td>
+<td>Approval of Krieger Klatt Architects professional services contracts ($216,913)</td>
+<td>Krieger Klatt Architects</td>
+<td>Michael Fournier: yes; Sharlan Douglas: yes; Patricia Paruch: yes; Kyle DuBuc: yes; Melanie Macey: yes; Brandon Kolo: yes; Monica Hunt: yes</td>
+</tr>
+<tr class="even">
+<td>2023-04-10</td>
+<td>Approval of special event permit - Royal Oak Taco Fest</td>
+<td>Jonathan Witz &amp; Associates</td>
+<td>Michael Fournier: yes; Sharlan Douglas: yes; Patricia Paruch: no; Kyle DuBuc: yes; Melanie Macey: yes; Brandon Kolo: yes; Monica Hunt: yes</td>
+</tr>
+<tr class="odd">
+<td>2023-12-18</td>
+<td>Consent agenda item j - confirm reappointment of Anthony Yezbick to DDA (term to 2027-12-31)</td>
+<td>Anthony Yezbick</td>
+<td>Michael Fournier: yes; Sharlan Douglas: yes; Rebecca Cheezum: yes; Melanie Macey: yes; Brandon Kolo: yes; Monica Hunt: yes; Amanda Herzog: yes</td>
+</tr>
+<tr class="even">
+<td>2023-12-18</td>
+<td>Consent agenda item l - Krieger Klatt animal shelter design contract amendment ($12,800)</td>
+<td>Krieger Klatt Architects</td>
+<td>Michael Fournier: yes; Sharlan Douglas: yes; Rebecca Cheezum: yes; Melanie Macey: yes; Brandon Kolo: yes; Monica Hunt: yes; Amanda Herzog: yes</td>
+</tr>
+</tbody>
+</table>
+<p>Reading notes:</p>
+<ul>
+<li><strong>Dissent exists and cuts both ways.</strong> On items where a donor benefited, some officials voted no: LeVasseur + Gibbs on the 2020 KK amendment (5-2); DuBuc + Hunt + Paruch + Fournier on the 2022 cannabis-area amendment (failed 3-4 — Hunt and Fournier are Witz recipients); Paruch on Taco Fest 2023 (6-1); LeVasseur + Gibbs on the 2019 ABE amendment (4-2). The record therefore does not show automatic donor-votes; it shows divided commissions on event and contract items.</li>
+<li><strong>Consent-agenda items</strong> (Yezbick re-appointments, Witz sponsorships, KK shelter amendment, Boji streetlight PO) passed unanimously on roll call; no recusal was captured either way.</li>
+<li><strong>The Boji item ran city-favorable</strong>: Boji reimbursed the city $10,525.20 for streetlights (<code>data/votes.csv</code> 2020-06-22 row) — the donor paid the city, not the reverse.</li>
+<li><strong>2024–2026 items are missing</strong> from this table because the 2025–2026 minutes live on Escribe, which bot-blocks access (not bypassed — <code>notes/stage7-notes.md</code> §1); the §7 FOIA draft covers them.</li>
+</ul>
+<hr />
+<h2 id="rules-loopholes">5. Rules &amp; loopholes</h2>
+<p>Summarized from <code>notes/rules-analysis.md</code> (full analysis with citations there). The regulatory frame in one paragraph: a candidate committee may spend on campaign activity and, for an elected official, on “incidental expense” (MCL 169.209(1)(a)–(p), <code>research/mcl-169-209.txt</code>; MCL 169.221a(1), <code>research/mcl-169-221a.txt</code>); legal-defense costs are restricted (169.221a(2)–(5)); inter-committee “transfers” are same-person-only (MCL 169.245(1), <code>research/mcl-169-245.txt</code>); contribution limits for Royal Oak offices (population 58,211, <code>research/src-87</code>) are <strong>$1,225 per person per committee per cycle</strong> and <strong>$12,250 per PAC family</strong> under the SOS Jan-2023 schedule (<code>research/src-85</code>, <code>src-86</code>; MCL 169.252(1)(c), (10); CPI adjustment MCL 169.246(2)). On the municipal side, the Contracts of Public Servants Act (MCL 15.321–15.324, saved in full) reaches only an official’s <strong>own</strong> pecuniary interest in a city contract; the OMA requires votes and recusals to be minuted (MCL 15.269(3)); Royal Oak Charter conflict/purchasing sections are <strong>UNVERIFIED</strong> (ecode360 blocks reads) and no violation in this report rests on them. Note: MCL 169.209 was amended by Initiated Law 1 of 2026, effective 2026-12-03 — any quoted sec. 9 text must come from the saved file, not memory (<code>notes/rules-analysis.md</code> §0.4).</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>Pattern (findings, $)</th>
+<th>Rule that allows the pattern</th>
+<th>Call</th>
+<th>Loophole</th>
+<th>Closure (who decides)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>self-payment (4, $2,525)</td>
+<td>MCL 169.221a(1); 169.209(1) permit spending on the campaign/office with reported purpose</td>
+<td>legal-but-questionable (G075 legal correction; G077 artifact)</td>
+<td>Schedule 1B purpose fields are free text; nothing requires invoices, arm’s-length proof or payee-tie disclosure; enforcement is complaint-driven</td>
+<td>SOS payee-relationship + invoice-retention rule (Legislature/SOS); city has no lever over campaign money</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>payment-to-colleague-business (38, $72,469)</td>
+<td>MCFA permits any vendor; 169.209(1), (4); 15.322–15.323 only if city money follows</td>
+<td>legal-but-questionable</td>
+<td><strong>No related-party disclosure anywhere in campaign-finance reporting</strong> — the payee↔︎commissioner tie is discoverable only through business-registry work; small amounts escape casual scrutiny</td>
+<td>Sch. 1B payee-tie disclosure (state); dais disclosure of contributors by agenda principals (Commission); if a tied firm bids on city work, Charter ch. 3 sec. 33–34, 37 apply (<strong>UNVERIFIED</strong> — read the charter first)</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>reciprocal-payments (5, $300)</td>
+<td>same as #2; 169.245(1)</td>
+<td>legal / non-finding (trivial, mutual)</td>
+<td>invisible without graph analysis</td>
+<td>none warranted; page checks available</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>shared-consultant (5, $37,106)</td>
+<td>MCFA unrestricted hiring; 169.209(2)–(4) coordination/in-kind margins</td>
+<td>legal (questionable only re work product)</td>
+<td>purpose fields lack scope/deliverables; no consultant must disclose which campaigns they serve</td>
+<td>consultant purpose detail above a threshold (state); vendor-campaign-tie disclosure on city bid forms (Commission)</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>outside-money (17, $311,338)</td>
+<td>no geographic limit; 169.252(1) per-person; Sch. 1A discloses</td>
+<td>legal — no rule implicated</td>
+<td>donor interests never surfaced at the dais before voting on a donor’s item</td>
+<td>dais-disclosure policy recorded in the minutes (Commission; OMA-compatible)</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>donor-network (84, $471,720)</td>
+<td>169.252(1)(c)+169.246(2)+SOS schedule: $1,225/committee/cycle; 169.252(10): $12,250 PAC family</td>
+<td>legal-but-questionable; §3.6 verification flags (not calls)</td>
+<td>per-committee limits let one family fund every race with no aggregate view; name variants defeat matching; ticket netting opaque</td>
+<td>SOS per-donor aggregate view + name normalization (SOS); jurisdiction-wide aggregate cap option (Legislature — first-amendment objections are the state’s call, not this report’s)</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>donor-benefit-vote (36, $45,050)</td>
+<td><strong>no Michigan statute requires recusal because a contributor benefits</strong>; 15.322–15.323 reach own-interest contracts only; Charter ch. 3 sec. 37 UNVERIFIED; OMA 15.269 minutes; zoning 125.3103/125.3203 have no contribution-based recusal</td>
+<td>legal on current record; possible violation only with personal interest or proven quid pro quo</td>
+<td>contributions create no disclosure duty, no recusal duty, no cooling-off period; no agenda item ever lists the principals’ contributors</td>
+<td>(1) Commission policy: dais disclosure/recusal at a contribution threshold, minuted (Commission decides; benchmarks: ICMA Code of Ethics, MML guidance); (2) charter amendment (voters; MCL 117.21 60-day election timing); (3) statewide local-official ethics act (Legislature)</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>committee-to-committee (12, $1,746)</td>
+<td>169.245(1) same-person transfers only; cross payments = contributions under 169.252</td>
+<td>legal-but-questionable at most (all ≤$650)</td>
+<td>small cross-payments invisible without a graph; classification not systematically audited</td>
+<td>SOS statement-review sampling of inter-committee payments (SOS)</td>
+</tr>
+</tbody>
+</table>
+<p>Two scope items stated honestly (<code>notes/rules-analysis.md</code> §0.3): MCL 169.245(1) cross-references sec. 52 <strong>or</strong> 69, and the exact scope of sec. 69’s flat limit and $50,000 candidate+family cap vis-à-vis sec. 52 is unresolved from the saved text — it does not change the Royal Oak analysis, but the SOS Bureau of Elections should confirm it if a family-aggregate question matters (§7 draft). And the 81 over-limit parsed pairs (§3.6) are verification flags only — stacked-statement re-reporting and OCR mean nobody should be told a violation occurred before the original filings are checked.</p>
+<hr />
+<h2 id="open-questions-lookups">6. Open questions &amp; lookups</h2>
+<p><strong>Every blocked search is specified, with what it settles, in <code>notes/lookups.md</code></strong> (LARA business/individual searches §1, §4, §7; property owner searches §2, §5, §8; votes §3). Findings that depend on a blocked lookup, marked:</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Finding(s)</th>
+<th>Depends on</th>
+<th>Where</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>G001, G003–G008, G085 (Pivot Point payments; Dubuc agent tie)</td>
+<td>LARA entity search PIVOT POINT STRATEGIES LLC #801742829 (roster + annual statements 2017–2024) and individual searches KYLE DUBUC, DAVID/Dave WOODWARD</td>
+<td><code>notes/lookups.md</code> §7</td>
+</tr>
+<tr class="even">
+<td>Woodward co-ownership of Pivot Point (reported, unverified)</td>
+<td>same LARA searches</td>
+<td>§7</td>
+</tr>
+<tr class="odd">
+<td>Property end of the Pivot Point chain (312 Fairgrove Ave; 1829 E Goulson Ave; 1902 Crooks Rd)</td>
+<td>owner property searches</td>
+<td>§8</td>
+</tr>
+<tr class="even">
+<td>G002 (Roth→Lindell)</td>
+<td>LARA individual PAM/PAMELA LINDELL; free page check of filing 886301 p.16 first</td>
+<td>§6, §7</td>
+</tr>
+<tr class="odd">
+<td>G012 (Fournier→Macey committee), G025/G039-area Bastian self-payment, G040 Karlowski</td>
+<td>LARA individual searches BASTIAN, KARLOWSKI; page checks</td>
+<td>§6, §7</td>
+</tr>
+<tr class="even">
+<td>G088/G102/G103 (Fifth Avenue network)</td>
+<td>LARA entity FIFTH AVENUE (owners; whether donors are owners/employees)</td>
+<td>§7</td>
+</tr>
+<tr class="odd">
+<td>Co-owned-entity / officials-co-own-property / money-path patterns</td>
+<td>entire entity+property layer</td>
+<td>§5, §8; graph rebuild with <code>--entities</code>/<code>--properties</code></td>
+</tr>
+<tr class="even">
+<td>Charter ch. 3 sec. 33–34 (purchasing), sec. 37 (conflicts), ch. 5, ch. 8, quorum</td>
+<td>ecode360 charter text (blocked)</td>
+<td><code>notes/rules-analysis.md</code> header; no violation rests on these</td>
+</tr>
+<tr class="odd">
+<td>2025–2026 minutes/packets (Escribe wall)</td>
+<td>City Clerk FOIA (§7 draft 1)</td>
+<td><code>notes/stage7-notes.md</code> §1</td>
+</tr>
+<tr class="even">
+<td>27 native filings with summary-only totals (core 2025 window)</td>
+<td>Oakland County Clerk request (§7 draft 2)</td>
+<td><code>notes/parse-log.md</code> §4; <code>notes/problem-files.md</code></td>
+</tr>
+<tr class="odd">
+<td>2021-cycle contribution limit; sec. 52 vs 69 scope; PAC-family aggregation</td>
+<td>SOS Bureau of Elections inquiry (§7 draft 3)</td>
+<td><code>notes/rules-analysis.md</code> §0.3, §2</td>
+</tr>
+<tr class="even">
+<td>Recusal history on the 18 vote items</td>
+<td>minutes/packets + City Clerk conflict disclosures (§7 draft 1)</td>
+<td><code>notes/rules-analysis.md</code> §1.7</td>
+</tr>
+</tbody>
+</table>
+<p>Questions that need <strong>no</strong> blocked lookup and are settled from records on disk: outside-money (all 17), the G084 artifact exclusion, the limit-refund data point, the vote table (§4), the slate mutual-aid rows (§3.1 Case C, §3.3), and the self-payment corrections (§3.2).</p>
+<hr />
+<h2 id="draft-foia-requests-complaint-text-for-the-owner-to-send-nothing-was-filed">7. Draft FOIA requests / complaint text (for the owner to send — nothing was filed)</h2>
+<p>Michigan FOIA: MCL 15.231–15.246 (fees 15.234, response 15.235, appeal/suit 15.240; city FOIA page and policy: <code>https://romi.gov/522/Freedom-of-Information-Act-FOIA</code>, policy <code>https://www.romi.gov/DocumentCenter/View/1050</code> — royal-oak-city-manager skill <code>references/sources.md</code>). Fill in your name/contact, then send each to the named custodian. These drafts request <strong>records only</strong> and assert no violation.</p>
+<h3 id="draft-1-royal-oak-city-clerk-city-minutes-packets-disclosures-charter-text">Draft 1 — Royal Oak City Clerk (city minutes, packets, disclosures, charter text)</h3>
+<blockquote>
+<p><strong>To:</strong> City Clerk, City of Royal Oak (via romi.gov FOIA page / city hall) <strong>Subject:</strong> FOIA request — City Commission records 2024–present; conflict disclosures; charter sections</p>
+<p>Under the Michigan Freedom of Information Act (MCL 15.231 et seq.), please provide copies of: 1. The complete minutes and all meeting packets, agenda materials, staff reports and fiscal impact notes for every regular and special meeting of the Royal Oak City Commission from January 1, 2024 to the present (including any materials posted on the City’s Escribe Meetings site). 2. All disclosures of substantial interest, conflict-of-interest statements, or recusal records filed by or on behalf of any City Commissioner or the Mayor with the City Clerk or City Manager since January 1, 2019. 3. A copy of, or a link to the official text of, Royal Oak City Charter chapter 3 sections 33–34 and section 37, and the City’s purchasing ordinance/procurement policy in effect at each of these times: 2019–present, 2023–present, 2025–present. 4. All contract files, bid/quote documentation and amendment records for: (a) Krieger Klatt Architects professional-services contracts and amendments approved February 27, 2023 ($216,913), April 13, 2020 ($44,518) and December 18, 2023 ($12,800); (b) Jonathan Witz &amp; Associates / Arts, Beats &amp; Eats items: requisition R006249 ($17,500, June 14, 2021), purchase order for the 2022 Winter Blast sponsorship ($50,000, July 25, 2022), the downtown outdoor ice-rink agreement and $25,000 deposit amendment (July 25, 2022), the ABE cannabis-area permit amendments (May 9, 2022; February 13, 2023) and the Royal Oak Taco Fest special-event permit (April 10, 2023).</p>
+<p>Please notify me of any fees before processing (MCL 15.234). If any record is exempt or not held, please cite the exemption or say so in the denial (MCL 15.235). I may appeal a denial to the Commission within 180 days (MCL 15.240).</p>
+</blockquote>
+<h3 id="draft-2-oakland-county-clerk-missing-itemization-in-campaign-finance-filings">Draft 2 — Oakland County Clerk (missing itemization in campaign-finance filings)</h3>
+<blockquote>
+<p><strong>To:</strong> Oakland County Clerk — Campaign Finance / Elections (oakland.mi.campaignfinance.us site administration) <strong>Subject:</strong> Request for complete schedule pages for 27 Royal Oak statements</p>
+<p>The county’s online campaign-finance repository lists 27 Royal Oak city-office statements (received 12/2023–10/2026; 23 of the 27 in 2025–2026) whose posted PDFs show summary grand totals but attach incomplete or missing Schedule 1A/1B itemization (examples: document 96808_927094 attaches Schedule 1B as “Page 6 of 6” — 4 entries, $1,326.00 — against a filed 1B grand total of $12,122.78; document 98684_925278 attaches no Schedule 1A/1B against summary figures of $7,455.00 / $1,800.00 / $9,594.86). The 27 native (electronic) filing IDs are listed below and in <code>notes/problem-files.md</code> §1 (also reproducible from <code>data/cf/transactions.csv.reconcile.csv</code>). That file separately lists 143 scanned filings with non-matching schedules — OCR-limited, a different category, not requested here. Please provide complete copies — as filed, including every schedule page — for the following document IDs: 95371_925070, 95371_926186, 95892_906308, 96808_927094, 96808_927096, 97747_912451, 98171_903510, 98171_908024, 98264_925118, 98264_927431, 98684_924656, 98684_924927, 98684_925278, 98684_925344, 98684_926171, 98760_925052, 98760_927347, 98761_924408, 98761_925078, 98761_926154, 98761_926155, 98768_926176, 98768_926191, 98768_926220, 98773_926357, 98773_930277, 98773_930944. If the complete itemization was never filed, please confirm that in writing.</p>
+</blockquote>
+<h3 class="pagebreak" id="draft-3-michigan-secretary-of-state-bureau-of-elections-limitscope-inquiry-optional-complaint-template">Draft 3 — Michigan Secretary of State, Bureau of Elections (limit/scope inquiry; optional complaint template)</h3>
+<blockquote>
+<p><strong>To:</strong> Michigan Department of State, Bureau of Elections <strong>Subject:</strong> Questions on contribution limits for Royal Oak city offices, 2021–2025</p>
+<p>I am researching public campaign-finance records for City of Royal Oak offices (2020 Census population 58,211). Could the Bureau please confirm: 1. The individual contribution limit per committee per election cycle applicable to Royal Oak city commissioner and mayoral candidates for each cycle: 2021, 2023 and 2025 (including the CPI adjustment in effect before the January 2023 schedule). 2. How MCL 169.252(10) PAC-family aggregation is applied when a union or corporate PAC files under variant committee names (e.g., “…POLITICAL ACTION”, “…PAC”, “…POLITICAL ACTION COMMITTEE”) — is the $12,250 tier counted once per candidate committee per cycle across name variants? 3. The scope of MCL 169.269 (sec. 69) relative to MCL 169.252 (sec. 52) for local offices: does the sec. 69 flat limit and candidate+immediate-family cap apply on top of the sec. 52 district-population tiers? 4. Whether fundraiser ticket/goods payments to a candidate committee are netted against fair-market-value received, and where that valuation must be reported.</p>
+<p>[Optional, only if the owner chooses to pursue a specific flagged row after checking the original filings — do not send as-is:] <em>Complaint template:</em> “The Bureau of Elections accepts complaints under the Michigan Campaign Finance Act. I would like to file a complaint concerning [committee, filing document ID, schedule, row, date, amount], because [specific factual allegation tied to the record]. Supporting documents: [filings].” A complaint is a legal act with consequences for the complainant; review it with a lawyer before filing. <strong>Nothing in this project’s records establishes a violation, so no complaint is recommended on the current record.</strong></p>
+</blockquote>
+<h3 id="draft-4-oakland-county-property-records-for-the-three-addresses">Draft 4 — Oakland County (property records for the three addresses)</h3>
+<blockquote>
+<p><strong>To:</strong> Oakland County Register of Deeds and/or City/County assessor offices (FOIA under MCL 15.231 et seq.; the Register of Deeds online search returned 404 to automation — <code>notes/open-threads.md</code> §D) <strong>Subject:</strong> Property record requests — three addresses</p>
+<p>Please provide the ownership history, latest transfer deed (grantee/grantee, date, price) and current assessment record for: 1. 312 Fairgrove Avenue, Royal Oak, MI 48067 (registered address of PIVOT POINT STRATEGIES LLC, MI company #801742829, and of former Commissioner Kyle Dubuc’s committee filings); 2. 1829 E Goulson Avenue, Hazel Park, MI (second payee address appearing on Pivot Point Strategies payment rows); 3. 1902 Crooks Road, Royal Oak, MI (address appearing on an Image Printing payment row referencing Barnes lawn signs).</p>
+</blockquote>
+<h3 id="draft-5-optional-downtown-royal-oak-development-authority-dda">Draft 5 (optional) — Downtown Royal Oak Development Authority (DDA)</h3>
+<blockquote>
+<p><strong>To:</strong> Downtown Royal Oak Development Authority (copy: City Clerk) <strong>Subject:</strong> DDA board minutes and agreements, 2019–present</p>
+<p>Please provide DDA board minutes and all sponsorship, event and professional-services agreements involving Jonathan Witz &amp; Associates, Arts, Beats &amp; Eats, and Krieger Klatt Architects from January 1, 2019 to present, and the DDA’s current conflict-of-interest policy. (Whether the DDA is a “public body” under FOIA depends on its structure; if it denies, the denial must cite the exemption — MCL 15.235 — and can be appealed under MCL 15.240.)</p>
+</blockquote>
+<hr />
+<h2 id="limits-disclaimer">8. Limits &amp; disclaimer</h2>
+<ul>
+<li><strong>Money is fungible.</strong> A path in this report (donor → committee → payee → entity → property) shows a <em>route</em> through public records. It does not show that particular dollars moved to a person, and it is not evidence that any payment was for anything other than its recorded purpose.</li>
+<li><strong>Absence of a record is not evidence.</strong> “Nothing found” in <code>notes/open-threads.md</code> means the open checks returned nothing usable; it does not mean a tie does not exist. The 130 filings with no legible total, the 27 summary-only filings, the ≥$1,000-only MiTN subset, and the missing 2025–2026 minutes are gaps in <em>this record set</em>, not conclusions about the world.</li>
+<li><strong>OCR and name matching make mistakes.</strong> Every flagged amount inherits the confidence of the parsed row; low-confidence rows were dropped from the graph, amended statements were collapsed, and unconfirmed name matches are marked unconfirmed. The 81 over-limit parsed pairs (§3.6) are verification flags, never violation calls.</li>
+<li><strong>UNVERIFIED charter text.</strong> No finding in this report rests on the Royal Oak Charter’s purchasing or conflicts sections, which could not be read (ecode360 blocks automated access) and are marked UNVERIFIED wherever cited.</li>
+<li><strong>No accusation is made or implied about any person.</strong> The strongest person-level thread in the data (the Pivot Point/Dubuc/Woodward chain, §3.1) is stated as: committees of officials paid a firm; business records list a former commissioner as the firm’s registered agent; a news report says a county official co-owns the firm; ownership and the property end are unverified pending the owner’s lookups. Each step cites its source; nothing more is claimed.</li>
+<li><strong>This is not legal advice.</strong> Legal status depends on facts the records may not show, and on interpretations only the City Attorney, the SOS Bureau of Elections, the Oakland County Clerk, courts and the Commission can make. Before anything here is published or sent beyond the FOIA drafts above, the owner needs a lawyer or an editor — the corruption-investigation skill requires that review, and this report is drafted for it.</li>
+<li><strong>Public records only.</strong> No logins, purchases, CAPTCHA workarounds, pretexting, contacting subjects, or filing anything was done. Broker/people-search sites appeared in searches but were not used as evidence anywhere (<code>notes/open-threads.md</code> §E). No sanctions hits were found: the full OFAC SDN list (19,600 rows) resolved against the 70 entity names left one low-confidence name-token overlap that is not an ID match (<code>data/stage8-ofac-matches.csv</code>; project rule — a name match is not a hit until IDs agree, <code>notes/open-threads.md</code>).</li>
+</ul>
+
+</body>
+</html>

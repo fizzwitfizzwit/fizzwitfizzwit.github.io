@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>US Unemployment Since 2000 — and Against the EU-27</title>
+<style>
+  @page { size: letter; margin: 0.55in 0.7in; }
+  * { box-sizing: border-box; }
+  body { font: 10.5pt/1.35 Georgia, "Times New Roman", serif; color: #1F2933;
+         max-width: 8.6in; margin: 0 auto; padding: 0.25in; background: #fff; }
+  header { border-bottom: 3px solid #2166AC; padding-bottom: 10px; margin-bottom: 14px; }
+  h1 { font-size: 19pt; line-height: 1.2; margin: 0 0 4px; color: #1F2933; }
+  .kicker { font: bold 8.5pt/1.2 "Helvetica Neue", Arial, sans-serif; letter-spacing: .08em;
+            text-transform: uppercase; color: #E07B39; margin-bottom: 6px; }
+  .sub { font-size: 10pt; color: #52606D; margin: 0; }
+  h2 { font-size: 13pt; margin: 18px 0 6px; color: #1F2933; break-after: avoid; }
+  h3 { font-size: 11pt; margin: 12px 0 4px; }
+  p { margin: 6px 0; }
+  ul { margin: 6px 0 6px 18px; padding: 0; }
+  li { margin: 4px 0; }
+  .big { font-size: 10.5pt; }
+  figure { margin: 12px 0 14px; break-inside: avoid; }
+  figure img { width: 100%; height: auto; border: 1px solid #D3D8DE; }
+  .note { font: 8.5pt/1.35 "Helvetica Neue", Arial, sans-serif; color: #52606D;
+          margin: 4px 0 0; break-inside: avoid; }
+  table { border-collapse: collapse; width: 100%; font-size: 8.5pt; margin: 8px 0;
+          font-family: "Helvetica Neue", Arial, sans-serif; }
+  th, td { border: 1px solid #D3D8DE; padding: 3px 6px; text-align: left; vertical-align: top; }
+  th { background: #F9FAFB; }
+  tr { break-inside: avoid; }
+  .page-break { break-before: page; }
+  .callout { border-left: 4px solid #E07B39; background: #FDF6F0; padding: 8px 12px;
+             margin: 10px 0; break-inside: avoid; }
+  footer { margin-top: 10px; border-top: 1px solid #D3D8DE; padding-top: 6px;
+           font: 8.5pt/1.4 "Helvetica Neue", Arial, sans-serif; color: #52606D; }
+  @media (max-width: 700px) { body { padding: 12px; font-size: 10pt; } h1 { font-size: 16pt; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="kicker">USA Facts skill &middot; demo report &middot; fetched 2026-12-12</div>
+  <h1>US unemployment since 2000: deeper peaks, faster rebounds — and a durable edge over the EU-27</h1>
+  <p class="sub">Built end-to-end with the <em>usa-facts</em> skill: official sources (BLS, FRED/NBER, Eurostat),
+     saved CSVs, one analysis script, cited charts. Every number below is computed in
+     <code>analysis.py</code> from the files in <code>data/</code> and listed in <code>findings.md</code>.</p>
+</header>
+
+<h2>Headline findings</h2>
+<ul class="big">
+  <li><strong>The US unemployment rate stands at 4.0% (Nov 2026)</strong>, against a 2000&ndash;2026 average of
+      <strong>5.6%</strong>. The 26-year range runs from <strong>3.4% (Apr 2023)</strong> to
+      <strong>14.8% (Apr 2020)</strong>.</li>
+  <li><strong>Each post-2000 recession ended with a higher unemployment peak:</strong>
+      6.3% (2001) &rarr; 10.0% (2007&ndash;09) &rarr; 14.8% (2020).</li>
+  <li><strong>The 2020 shock was the shortest and the deepest.</strong> Two recession months (NBER),
+      a peak of 14.8%, and a return to the pre-recession level (3.6%) by <strong>Jul 2022 — 27 months after
+      the peak</strong>, versus 75 months after the 2007&ndash;09 peak and 172 months after the 2001 peak.</li>
+  <li><strong>The US ran below the EU-27 unemployment rate in 307 of 321 overlapping months</strong>
+      (mean gap &minus;3.0 pp). The latest same-month gap (Oct 2026) is &minus;2.1 pp: US 4.1% vs EU-27 6.2%;
+      the latest US reading is 4.0% (Nov 2026).</li>
+  <li><strong>The pandemic hit the US labor market far harder than the EU-27:</strong> US unemployment jumped
+      from 3.5% (Feb 2020) to 14.8% (Apr 2020); the EU-27 peak was only 7.8% (Aug 2020). The EU-27 was back
+      to its pre-2020 level (6.7%) by Oct 2021; the US took until Jul 2022 (pre-2020 level 3.6%).</li>
+</ul>
+
+<h2>1. Twenty-six years of the US unemployment rate</h2>
+<figure>
+  <img src="charts/chart1_us_unemployment_2000_2026.png"
+       alt="Line chart of US unemployment rate 2000-2026 with gray recession bands">
+</figure>
+<div class="callout"><strong>Data-quality note.</strong> The BLS series used here (LNS14000000) and the FRED
+  mirror (UNRATE) agree exactly — max difference 0.0 pp across 322 overlapping months — so the chart and the
+  text can cite either without disagreement.</div>
+<p>Outside recessions, unemployment traded in a narrow band: 174 of the 240 months from 2000 to 2019
+  (72.5%) sat between 3.5% and 6.4%, with the Great Recession tail (2009&ndash;2013) the long exception. The pre-2020
+  high was 10.0% in Oct 2009 — the only double-digit month before 2020. The 2020 episode is the only time the
+  rate exceeded 10% in the entire series: a vertical jump to 14.8% in April 2020 and an almost equally
+  vertical collapse. The gray bands mark NBER recession months
+  (Apr&ndash;Nov 2001; Jan 2008&ndash;Jun 2009; Mar&ndash;Apr 2020).</p>
+
+<h2>2. The recessions, side by side</h2>
+<figure>
+  <img src="charts/chart2_recession_peaks.png"
+       alt="Bar chart of peak unemployment rate for the three post-2000 recessions">
+</figure>
+<p>Peak height climbed every cycle: 6.3% in 2001, 10.0% in 2007&ndash;09, 14.8% in 2020 — but the
+  <em>recovery</em> ran the other way. After 2001 and 2007&ndash;09 the rate stayed above its pre-recession
+  level for years (back to 4.2% only by Oct 2017; to 4.8% only by Jan 2016). The 2020 shock, though the
+  deepest, was the one the labor market absorbed fastest: back to 3.6% by Jul 2022. Horizontal ticks mark
+  the pre-recession level (mean of the three months before the NBER start).</p>
+
+
+<h2>3. US versus the EU-27</h2>
+<figure>
+  <img src="charts/chart3_us_vs_eu27.png"
+       alt="Line chart comparing US and EU-27 unemployment rates 2000-2026">
+</figure>
+<p>The two lines move together through business cycles but sit at different levels: the EU-27 average over
+  the overlapping window is 8.6% versus 5.6% for the US (mean gap &minus;3.0 pp). The US rate exceeded the
+  EU-27 rate in only 11 of 321 months — five during the Great Recession (2009) and six during the 2020
+  shock. The EU-27's own high point, 11.7% in Jan 2013, came from the sovereign-debt era, not from a
+  global shock.</p>
+
+<h2>4. The 2020 shock up close</h2>
+<figure>
+  <img src="charts/chart4_pandemic_shock_zoom.png"
+       alt="Zoomed line chart 2019-2023 of US and EU-27 unemployment rates around the 2020 shock">
+</figure>
+<p>Zoomed in, the asymmetry is stark: the US rate rose 11.3 points in two months (3.5% &rarr; 14.8%), while
+  the EU-27 rate rose 1.2 points over six months (6.6% &rarr; 7.8%) and never approached double digits
+  (its 2019&ndash;2023 maximum is 7.8%). The commonly offered explanation — US emergency income support
+  keeping workers attached to employers, and EU-27 short-time work schemes holding measured unemployment
+  down — is context, not something these data measure. Both economies then reversed course quickly — the
+  EU-27 back to its pre-2020 level by Oct 2021, the US by Jul 2022.</p>
+
+<h2>Method and sources</h2>
+<p>This report was produced by following the <em>usa-facts</em> skill workflow: question &rarr; source routing
+  &rarr; fetch with the skill's keyless helpers &rarr; clean &rarr; analyze once &rarr; chart with the shared
+  house style &rarr; HTML&rarr;PDF. No number was taken from a live page: charts and text read the CSVs saved
+  on 2026-12-12.</p>
+<table>
+  <tr><th>Question</th><th>Source (endpoint)</th><th>File</th></tr>
+  <tr><td>US unemployment rate, monthly</td>
+      <td>BLS LNS14000000, public API v2 (keyless), 2000&ndash;2026 — via skill <code>fetch_bls.py</code></td>
+      <td><code>data/unrate_bls.csv</code> (322 months; 2025-10 unavailable at source)</td></tr>
+  <tr><td>Cross-check of the same series</td>
+      <td>FRED UNRATE, keyless CSV path — via skill <code>fetch_fred.py</code></td>
+      <td><code>data/unrate_fred.csv</code> (322 overlapping months, max diff 0.0 pp)</td></tr>
+  <tr><td>Recession months (NBER)</td>
+      <td>FRED USREC, keyless CSV path</td>
+      <td><code>data/usrec_fred.csv</code></td></tr>
+  <tr><td>EU-27 unemployment rate, monthly</td>
+      <td>Eurostat <code>une_rt_m</code>, dissemination API (keyless), EU27_2020, seasonally adjusted,
+          total, % of labor force; dataset updated 2026-12-02</td>
+      <td><code>data/eurostat_unrate_eu27.csv</code> (322 months, 2000-01&ndash;2026-10)</td></tr>
+</table>
+<p>Analysis: <code>analysis.py</code> (pandas) computes every figure stated above once and writes them to
+  <code>findings.md</code>; charts: <code>charts.py</code> through the skill's <code>chart_style.py</code>
+  (200 dpi, colorblind-safe palette, source line on every chart). Report: this HTML rendered to PDF with
+  the <code>html-to-pdf-memo</code> pipeline.</p>
+
+<h2>Limitations</h2>
+<ul>
+  <li><strong>Definitions differ slightly between sources.</strong> The Eurostat series is documented as
+      the unemployment rate as a percentage of the labour force (unit <code>PC_ACT</code>, seasonally
+      adjusted); the saved sources do not document the age coverage or seasonal adjustment of the US series —
+      what is established is that BLS LNS14000000 and FRED UNRATE are the same series (identical in all 322
+      overlapping months). Level comparisons are indicative, not exact.</li>
+  <li><strong>"Back to pre-recession level"</strong> is our operational rule: the first month at or below the
+      mean of the three months before the NBER recession start. It is not the NBER recovery definition.</li>
+  <li><strong>USREC marks recession months</strong>, not NBER peak/trough dates; the 2020 episode's two shaded
+      months are the NBER-dated recession months, while US unemployment stayed above 7% from Apr through
+      Sep 2020 (above 10% Apr&ndash;Jul).</li>
+  <li><strong>Vintages differ:</strong> BLS data run through Nov 2026 with one hole — 2025-10 is unavailable
+      at source (BLS footnote 9: &ldquo;Data unavailable due to the 2025 lapse in appropriations&rdquo;; FRED shows
+      the month blank), so the series holds 322 of the 323 months in the window. Jan 2026 values were revised
+      for updated population controls, per BLS footnote. Eurostat EU-27 data through Oct 2026, dataset vintage
+      2026-12-02. Eurostat aggregates are computed from national data and can be revised.</li>
+  <li><strong>One observation per month:</strong> monthly rates are noisy; no trend smoothing is applied, so
+      single-month movements (e.g. the 2020 jump) should be read as published, not as signals.</li>
+</ul>
+
+<footer>
+  USA Facts skill demo &mdash; project 2026-022, stage 5. Generated 2026-12-12.
+  Data: BLS (LNS14000000), FRED (UNRATE, USREC), Eurostat (une_rt_m). All files cited above are saved
+  alongside this report in <code>output/demo-report/</code>.
+</footer>
+
+</body>
+</html>

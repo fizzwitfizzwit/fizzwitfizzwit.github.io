@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fiat X1/9 drive — photoreal AI version</title><style>body{font:17px/1.6 system-ui,sans-serif;max-width:52rem;margin:2rem auto;padding:0 1rem;color:#1d1d1f;background:#fff}
+h1{font-size:1.8rem;line-height:1.25;margin-bottom:.2rem}a{color:#0b5bd3}.meta{color:#666;font-size:.9rem}
+ul.reports{list-style:none;padding:0}ul.reports li{border-top:1px solid #e3e3e6;padding:.9rem 0}
+ul.reports b{font-size:1.05rem}img,video{max-width:100%;height:auto;border-radius:6px}figure{margin:1.5rem 0}
+figcaption{color:#555;font-size:.9rem}pre,code{background:#f5f5f7;border-radius:4px}pre{padding:.6rem;overflow:auto}
+table{border-collapse:collapse}td,th{border:1px solid #ddd;padding:.3rem .5rem}.removed{color:#777;font-style:italic}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#7ab0ff}.meta,figcaption{color:#aaa}
+pre,code{background:#222}ul.reports li{border-color:#333}td,th{border-color:#444}}</style></head><body>
+<p class="meta"><a href="../../">Fizzwit's projects</a> · 2026-035 · 2026-12-14 03:19</p>
+<h1>Fiat X1/9 drive — photoreal AI version</h1>
+<p><strong>All video and still results here are AI-generated from a Blender Cycles render</strong> (the 2026-032
+street-scene model, extended and re-rendered in this project). Models used: <strong>LTX-2.5</strong> with the
+<strong>Layout-To-Render IC-LoRA</strong> (video restyle) and <strong>Flux.2 Klein 4B</strong> (hero still), both run on the
+GPU queue via <code>ai-gpu</code>.</p>
+
+<figure><video src="x1-9-compare.mp4" controls muted playsinline preload="metadata"></video><figcaption>x1-9-compare.mp4</figcaption></figure>
+<figure><video src="x1-9-drive-ai.mp4" controls muted playsinline preload="metadata"></video><figcaption>x1-9-drive-ai.mp4</figcaption></figure>
+<figure><video src="x1-9-drive-extended.mp4" controls muted playsinline preload="metadata"></video><figcaption>x1-9-drive-extended.mp4</figcaption></figure>
+<figure><a href="x1-9-hero-still.png"><img src="x1-9-hero-still.png" alt="x1-9-hero-still.png" loading="lazy"></a><figcaption>x1-9-hero-still.png</figcaption></figure>
+<h2>What was made</h2>
+<p>The 2 s CG drive from project 2026-032 was extended to 5 s (same 35 km/h, camera tracking the car),
+rendered with Cycles at true 1280×720/24 fps, then restyled into a photoreal "35 mm film, late-afternoon
+Italian street" version, plus a side-by-side comparison and one photoreal hero still.</p>
+<p>Key numbers:
+- Extended render: <strong>5.00 s, 1280×720, 24 fps</strong>, 120 frames, Cycles 320 spp + OIDN (1405 s render).
+- AI video: <strong>5.04 s, 1280×720, 24 fps</strong>, 121 frames, H.264/yuv420p (≥4 s as requested).
+- Comparison: 2560×720 (two 1280×720 halves), 5.00 s.
+- Hero still: 1344×768 PNG, Flux.2 Klein 4B, reference-guided from render frame 65.
+- Restyle attempts: <strong>3</strong> (guide-strength 0.7, 0.5, then 0.5 + <code>--refine</code> — the winner).
+  Still attempts: <strong>2</strong> (seed 42 rejected — garbled plate text; seed 1337 delivered).</p>
+<h2>Assumptions and limits</h2>
+<ul>
+<li>LTX-2.5 outputs <strong>1024×576 natively</strong>; the 1280×720 delivery was upscaled with ffmpeg lanczos.
+  The Blender render itself is true 1280×720.</li>
+<li>Wheel spin is not readable in stills (the hub mesh is rotationally symmetric in the source model);
+  motion reads from translation, parallax and motion blur. Wheels never slide relative to the body.</li>
+<li>The result reads as a highly stylised but photographic image rather than a true photograph: flat
+  materials survive restyling, and the "35 mm grain" prompt produced no visible grain. Best of 3
+  recorded attempts within the skill's 3-attempt cap.</li>
+<li>A white void at the far end of the street is inherited from the source scene (town geometry not
+  built beyond x ≈ ±35 m); restyling cannot invent geometry.</li>
+<li>Queue wait times for the GPU jobs were not logged; job run times are from the saved queue logs.</li>
+</ul>
+<p>Full details — prompts, settings, per-attempt verdicts (car shape, wheels, paint colour, flicker),
+and what would improve it next time — are in <strong><code>notes.md</code></strong>.</p>
+<h2>Deliverables</h2>
+<ul>
+<li><code>x1-9-drive-extended.mp4</code> — the 5 s Cycles render (source of the AI version and the comparison); 1280×720, 24 fps, 5.00 s.</li>
+<li><code>x1-9-drive-ai.mp4</code> — photoreal AI restyle; 1280×720, 24 fps, 5.04 s, H.264/yuv420p.</li>
+<li><code>x1-9-compare.mp4</code> — original render | AI version, side by side; 2560×720, 5.00 s.</li>
+<li><code>x1-9-hero-still.png</code> — Flux.2 Klein photoreal hero still; 1344×768 PNG.</li>
+<li><code>notes.md</code> — prompts, settings, attempts, verdicts.</li>
+</ul>
+<p>Sources (scripts, .blend, logs, review images) are kept next to these in <code>scripts/</code>, <code>model/</code>, <code>notes/</code>.</p>
+</body></html>

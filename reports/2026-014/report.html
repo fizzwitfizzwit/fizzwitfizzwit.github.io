@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gretchen Whitmer as Governor of Michigan — Decision Inventory and Benefit Analysis</title>
+<style>
+@page { size: letter; margin: 0.55in 0.7in; }
+* { box-sizing: border-box; }
+body { font: 10.5pt/1.35 Georgia, "Times New Roman", serif; color: #1a1a1a; margin: 0; }
+h1 { font-size: 21pt; line-height: 1.15; margin: 0 0 2pt; }
+h2 { font-size: 14.5pt; margin: 16pt 0 5pt; border-bottom: 1.5pt solid #333; padding-bottom: 2pt; break-after: avoid; }
+h3 { font-size: 11.5pt; margin: 10pt 0 3pt; break-after: avoid; }
+p { margin: 0 0 6pt; }
+.subtitle { font-size: 11pt; color: #444; margin-bottom: 10pt; }
+.kicker { font-size: 9pt; letter-spacing: 0.08em; text-transform: uppercase; color: #666; margin-bottom: 4pt; }
+.answer { background: #f2f5f9; border-left: 4pt solid #4477aa; padding: 8pt 10pt; margin: 8pt 0 10pt; }
+.answer p { margin-bottom: 5pt; }
+.note, tr, .callout { break-inside: avoid; }
+h2, h3 { break-after: avoid; }
+.page-break { break-before: page; }
+table.reg { border-collapse: collapse; width: 100%; font: 8pt/1.25 "Helvetica Neue", Arial, sans-serif; margin: 4pt 0 8pt; }
+table.reg th { text-align: left; border-bottom: 1.2pt solid #333; padding: 2.5pt 3pt; font-size: 8pt; }
+table.reg td { border-bottom: 0.4pt solid #ccc; padding: 2pt 3pt; vertical-align: top; }
+table.reg tr:nth-child(even) td { background: #f7f8fa; }
+.mono { font-family: "DejaVu Sans Mono", monospace; font-size: 7.5pt; white-space: nowrap; }
+.nowrap { white-space: nowrap; }
+.v-maj { color: #1a7a3c; font-weight: bold; }
+.v-min { color: #c25e00; font-weight: bold; }
+.v-mix { color: #4477aa; }
+.v-ind { color: #777; }
+.callout { border: 0.8pt solid #bbb; background: #fbfbf9; padding: 6pt 8pt; margin: 6pt 0; font-size: 9.5pt; }
+figure { margin: 8pt 0; break-inside: avoid; }
+figure img { width: 100%; height: auto; }
+figcaption { font-size: 8.5pt; color: #555; margin-top: 2pt; }
+ul, ol { margin: 0 0 6pt; padding-left: 16pt; }
+li { margin-bottom: 2.5pt; }
+.src { font-size: 8.5pt; color: #555; }
+code, .f { font-family: "DejaVu Sans Mono", monospace; font-size: 8.5pt; }
+.toc { font-size: 9.5pt; columns: 2; column-gap: 20pt; }
+.toc li { margin-bottom: 1.5pt; break-inside: avoid; }
+</style>
+</head>
+<body>
+
+<div class="kicker">Project 2026-014 · Client report · December 10, 2026</div>
+<h1>Gretchen Whitmer as Governor of Michigan:<br>Decision Inventory and Benefit Analysis</h1>
+<div class="subtitle">Did her term benefit a majority of Michigan <em>citizens</em>? — answered decision by decision, 2019-01-01 → 2026-12-10</div>
+
+<div class="answer">
+<p><strong>The bottom line.</strong> On the documented evidence, Gretchen Whitmer's term as governor does
+<strong>not</strong> qualify as a "majority-benefit" term. Of <strong>479 recorded decisions</strong> (182 vetoes,
+223 executive orders, 57 emergency declarations, 12 executive actions/directives, 3 clemency events,
+2 appointment notes), only <strong>4 (0.8%)</strong> clear the strict test "net-benefited more than 50% of
+Michigan citizens," and all four carry low confidence. Where a directional verdict exists at all
+(49 decisions), <strong>45 of them (92%) concentrate the benefit on identifiable groups</strong> — residents of
+declared disaster areas, clemency recipients, and reproductive-health-care patients and providers — rather
+than on a majority of citizens. The plurality of the register (340 rows, 71%) is genuinely two-sided or
+contested ("mixed"), and 90 rows (18.8%) have no measurable citizen-level effect in the saved record.
+Forced to the owner's binary — majority or minority — the honest answer is <strong>minority</strong>: the
+identifiable, documented beneficiaries are specific groups, while a majority of citizens' net benefit is
+unproven on this evidence. This is a judgment of "mixed, not majority," at medium confidence; a stronger
+claim in either direction is not supported. (Details: §6 Verdict; method §3; limits §7.)</p>
+</div>
+
+<h2>1. What was counted: scope and taxonomy</h2>
+<p>The owner asked for "a list of decisions she made (including her veto's)" and a benefit judgment on
+"all official decisions." Literally enumerating every administrative act (every appointment, rule, contract)
+is impossible and would bury the answer, so the register — fixed in the project plan (§2) before research
+began — covers every decision that is <strong>formally recorded and politically substantive</strong>:</p>
+<ul>
+<li><strong>Vetoes (182):</strong> every bill vetoed 2019-01-01 → 2026-12-10 — 127 full vetoes, 28 line-item
+vetoes, 27 pocket vetoes; resolutions checked separately (0 vetoed). Enumerated from official per-bill
+histories on legislature.mi.gov and reconciled against three independent cross-checks; <strong>no Whitmer veto
+was overridden</strong> — eight bills drew failed override attempts (roll calls recorded per row).
+(<span class="f">notes/veto-count.txt</span>; <span class="f">research/sources.md</span> §F.)</li>
+<li><strong>Executive orders (223) and emergency declarations (57):</strong> every numbered EO and
+declaration of emergency (including energy emergencies) in the Michigan Legislature's EO archives,
+2019-1 through 2026-15, cross-checked against ClickOnDetroit's 2020 pandemic-EO enumeration; 181 of the 223 executive orders are
+from the 2020 pandemic year. (<span class="f">research/sources.md</span> §G;
+<span class="f">research/decisions.csv</span>.)</li>
+<li><strong>Executive actions and directives (12), clemency events (3), appointment notes (2):</strong>
+substantive non-EO actions (e.g., the I-375 pause, the EGLE Line&nbsp;5 permit freeze, National Guard
+deployments, reproductive-health directives), the term's three clemency events, and two cabinet-appointment
+notes (appendix category, not benefit-analyzed per plan §2).</li>
+</ul>
+<p><strong>Excluded, deliberately:</strong> (a) <em>laws she signed</em> — the Reproductive Health Act, the
+ERPO "red flag" law, the 2025 Transportation Funding Package, permitless carry, universal school meals —
+these are legislative acts of the Legislature plus the governor, not executive decisions; they appear as
+context in §4 where they bear on a theme. (b) <em>Corporate-incentive contracts</em> (Autodesk/Quicken class):
+contracts, not vetoes/EOs; relevant conservative-side outcome analysis is disclosed in §5 as out-of-register
+context. (c) <em>Procedural directives and reorganization orders</em> with no policy subject (e.g., 2019
+directives 01–07, 11), and the MI Healthy Climate Plan (summits and bill signings, not an executive action).
+Every inclusion/exclusion decision is recorded in <span class="f">research/sources.md</span> and
+<span class="f">plan/plan.md</span> §2.</p>
+<p>The full register — 479 rows, each with date, category, subject, status/fate, verdict, benefited group
+where applicable, confidence, and source citations — is delivered as
+<span class="f">output/decision-register.csv</span> and reproduced in compact tables in §4.</p>
+<p>Charts: <span class="f">output/charts/verdicts.png</span> (verdict breakdown),
+<span class="f">output/charts/verdicts-by-category.png</span> (verdict by category),
+<span class="f">output/charts/vetoes-by-year.png</span> (veto volume, §4.1).</p>
+
+<h2>2. How the register was built</h2>
+<p>Primary records first: the veto list from official bill histories on legislature.mi.gov (182 per-bill
+pages saved), the EO/declaration list from the legislature's EO archives with per-EO PDFs saved and OCR'd
+where the archive lacked signing dates, and actions/clemency from official press releases and MIRS.
+News outlets (Bridge Michigan, Michigan Advance, MIRS, ClickOnDetroit, MLive, Detroit News) were used
+<strong>only as completeness cross-checks</strong>, never as sole evidence; where a news page could not be
+saved, the block (status code, body) is preserved as an <span class="f">UNREACHABLE-*</span> proof file.
+147 saved source files live in <span class="f">research/src/</span>; the full source list with URLs is
+<span class="f">research/sources.md</span>. Scripts that parsed, merged and cross-checked everything are in
+<span class="f">scripts/</span>.</p>
+
+<h2>3. Method and assumptions</h2>
+<p><strong>The rubric</strong> (frozen in <span class="f">research/rubric.md</span> before scoring) asks, per
+decision: who gains, who loses, magnitude and duration, direct vs. diffuse effects, and evidence quality —
+then assigns one of four verdicts:</p>
+<ul>
+<li><strong>Majority-benefit</strong> — documented evidence that the decision net-benefited &gt;50% of
+Michigan citizens;</li>
+<li><strong>Minority-benefit</strong> — the net benefit is concentrated; the benefited group is named
+<em>only</em> from documented evidence (industry, region, income band, constituency, the governor's own
+stated rationale, or independent analyses);</li>
+<li><strong>Mixed</strong> — genuine two-sided or contested effects, or a diffuse trade-off (e.g., broad
+small gains vs. concentrated losses);</li>
+<li><strong>Indeterminate</strong> — the saved record genuinely cannot support a verdict (procedural rows,
+low-stakes regulatory vetoes, no outcome data). "Indeterminate" is an honest answer, not a failure: it is
+used for 90 rows and disclosed as such.</li>
+</ul>
+<p><strong>Confidence</strong> (high/medium/low) rates the evidence behind each verdict. On this register
+6 rows are medium-confidence and 473 low: the saved-source evidence base has row-level outcome data for
+almost no individual decision, and the report says so rather than papering over it.</p>
+<p><strong>"Citizens, not residents, not illegal immigrants."</strong> The owner's framing asks that benefit
+be measured on Michigan citizens. Official statistics (BLS, BEA, state agencies) do not split citizens from
+non-citizen residents, and <strong>no citizen-only numbers were invented anywhere</strong>. Michigan's
+non-citizen share is small, and federal law
+(PRWORA 1996) already bars undocumented immigrants from most means-tested benefits, so for most decisions
+the distinction does not change who benefits. No register decision turns materially on immigration status
+(the closest rows, V160–V163, concern driver's licenses/IDs for <em>parolees</em> — a reentry measure).
+Where status is arguably relevant (A134/A160, food-supply and migrant farm-worker protections), the register
+records that the measures apply regardless of status. Voting-related decisions benefit citizens/voters by
+construction. Conclusion: the citizens-vs-residents distinction changes <strong>no verdict</strong> in this
+register; it is stated as a reporting limitation, not faked. (<span class="f">notes/analysis-notes.md</span> §6.)</p>
+<p><strong>Aggregation to the term verdict</strong> (§5) counts verdicts across all 479 rows, separates the
+49 directional verdicts from the 430 non-directional ones, and stress-tests the aggregate against
+significance-weighting. The verdict was not preset: majority-benefit was assigned only where documented
+evidence supports a broad net benefit, and the aggregate follows the counts.</p>
+
+<h2 class="page-break">4. The decision inventory</h2>
+<p>Four tables reproduce the full register in compact form — every row with its verdict and, where the
+benefit is concentrated, the group named. Verdict key: <span class="v-maj">Majority</span> = net-benefited
+&gt;50% of Michigan citizens on documented evidence; <span class="v-min">Minority</span> = concentrated on
+the named group; <span class="v-mix">Mixed</span> = two-sided/contested; <span class="v-ind">Indet.</span> =
+not determinable from the saved record. The machine-readable full register with per-row source citations is
+<span class="f">output/decision-register.csv</span>; per-row rationales are in
+<span class="f">research/analysis.csv</span>.</p>
+
+<h3>4.1 Vetoes (182 rows: 127 full, 28 line-item, 27 pocket — none overridden)</h3>
+<figure>
+<img src="charts/vetoes-by-year.png" alt="Vetoes by year, stacked by veto type">
+<figcaption>Veto volume peaked in the 2021–2022 sessions (64 and 38 events) and collapsed in 2023–2024
+(4 and 1); the January 2025 batch (13 bills on 2025-01-17 plus one pocket veto on January 22) and the
+July 2026 batch (9 bills) returned the totals to 14 and 9. Chart: <span class="f">output/charts/vetoes-by-year.png</span>.</figcaption>
+</figure>
+
+<table class='reg'><thead><tr><th>ID</th><th>Date</th><th>Bill</th><th>Subject</th><th>Veto type</th><th>Verdict</th><th>Conf.</th></tr></thead>
+<tbody>
+<tr><td class='mono'>V001</td><td class='nowrap'>2019-05-09</td><td>HB 4286 (2019)</td><td>Civil procedure: remedies</td><td>Line-item</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V002</td><td class='nowrap'>2019-06-24</td><td>SB 150 (2019)</td><td>Appropriations: zero budget</td><td>Line-item</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V003</td><td class='nowrap'>2019-09-29</td><td>HB 4229 (2019)</td><td>Appropriations: zero budget</td><td>Line-item</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V004</td><td class='nowrap'>2019-09-29</td><td>HB 4231 (2019)</td><td>Appropriations: corrections</td><td>Line-item</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V005</td><td class='nowrap'>2019-09-29</td><td>HB 4232 (2019)</td><td>Appropriations: education</td><td>Line-item</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V006</td><td class='nowrap'>2019-09-29</td><td>HB 4236 (2019)</td><td>Appropriations: higher education</td><td>Line-item</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V007</td><td class='nowrap'>2019-09-29</td><td>HB 4238 (2019)</td><td>Appropriations: zero budget</td><td>Line-item</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V008</td><td class='nowrap'>2019-09-29</td><td>HB 4241 (2019)</td><td>Appropriations: zero budget</td><td>Line-item</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V009</td><td class='nowrap'>2019-09-29</td><td>SB 137 (2019)</td><td>Appropriations: zero budget</td><td>Line-item</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V010</td><td class='nowrap'>2019-09-29</td><td>SB 138 (2019)</td><td>Appropriations: zero budget</td><td>Line-item</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V011</td><td class='nowrap'>2019-09-29</td><td>SB 141 (2019)</td><td>Appropriations: insurance and financial services</td><td>Line-item</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V012</td><td class='nowrap'>2019-09-29</td><td>SB 144 (2019)</td><td>Appropriations: zero budget</td><td>Line-item</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V013</td><td class='nowrap'>2019-09-29</td><td>SB 147 (2019)</td><td>Appropriations: zero budget</td><td>Line-item</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V014</td><td class='nowrap'>2019-09-29</td><td>SB 149 (2019)</td><td>Appropriations: zero budget</td><td>Line-item</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V015</td><td class='nowrap'>2019-09-30</td><td>HB 4242 (2019)</td><td>Appropriations: school aid</td><td>Line-item</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V016</td><td class='nowrap'>2019-09-30</td><td>SB 139 (2019)</td><td>Appropriations: health and human services</td><td>Line-item</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V017</td><td class='nowrap'>2019-12-18</td><td>HB 4120 (2019)</td><td>Counties: other</td><td>Full</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V018</td><td class='nowrap'>2019-12-18</td><td>HB 4687 (2019)</td><td>Natural resources: hunting</td><td>Full</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V019</td><td class='nowrap'>2020-02-04</td><td>SB 294 (2019)</td><td>Construction: other</td><td>Full</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V020</td><td class='nowrap'>2020-03-30</td><td>SB 151 (2019)</td><td>Appropriations: zero budget</td><td>Line-item</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V021</td><td class='nowrap'>2020-05-04</td><td>SB 858 (2020)</td><td>State financing and management: other</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V022</td><td class='nowrap'>2020-07-08</td><td>SB 686 (2019)</td><td>Public employees and officers: other</td><td>Full · override failed</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V023</td><td class='nowrap'>2020-07-08</td><td>HB 5761 (2020)</td><td>Property tax: payment and collection</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V024</td><td class='nowrap'>2020-07-08</td><td>HB 5810 (2020)</td><td>Property tax: payment and collection</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V025</td><td class='nowrap'>2020-07-08</td><td>SB 935 (2020)</td><td>Use tax: collections</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V026</td><td class='nowrap'>2020-07-08</td><td>SB 936 (2020)</td><td>Sales tax: collections</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V027</td><td class='nowrap'>2020-07-08</td><td>SB 937 (2020)</td><td>Individual income tax: withholding requirements</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V028</td><td class='nowrap'>2020-07-31</td><td>SB 956 (2020)</td><td>Health facilities: patient safety</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V029</td><td class='nowrap'>2020-08-10</td><td>SB 899 (2020)</td><td>Health occupations: health professionals</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V030</td><td class='nowrap'>2020-09-30</td><td>SB 927 (2020)</td><td>Appropriations: school aid</td><td>Line-item</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V031</td><td class='nowrap'>2020-10-08</td><td>HB 5443 (2020)</td><td>Children: services</td><td>Full</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V032</td><td class='nowrap'>2020-10-15</td><td>HB 4332 (2019)</td><td>Natural resources: hunting</td><td>Full</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V033</td><td class='nowrap'>2020-10-15</td><td>HB 5339 (2020)</td><td>State financing and management: escheats</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V034</td><td class='nowrap'>2020-10-16</td><td>SB 659 (2019)</td><td>Occupations: vehicles, dealers and repair facilities</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V035</td><td class='nowrap'>2020-10-16</td><td>HB 5881 (2020)</td><td>Criminal procedure: sentencing guidelines</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V036</td><td class='nowrap'>2020-10-16</td><td>SB 977 (2020)</td><td>Elections: offenses</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V037</td><td class='nowrap'>2020-10-28</td><td>HB 4476 (2019)</td><td>Transportation: funds</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V038</td><td class='nowrap'>2020-11-05</td><td>HB 5340 (2020)</td><td>State financing and management: escheats</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V039</td><td class='nowrap'>2020-12-29</td><td>SB 748 (2020)</td><td>Appropriations: zero budget</td><td>Line-item</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V040</td><td class='nowrap'>2020-12-30</td><td>HB 4042 (2019)</td><td>Health occupations: nurses</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V041</td><td class='nowrap'>2020-12-30</td><td>HB 4792 (2019)</td><td>Energy: gas and oil</td><td>Full</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V042</td><td class='nowrap'>2020-12-30</td><td>HB 4866 (2019)</td><td>Vehicles: historic</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V043</td><td class='nowrap'>2020-12-30</td><td>HB 4910 (2019)</td><td>Animals: other</td><td>Full</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V044</td><td class='nowrap'>2020-12-30</td><td>HB 4911 (2019)</td><td>Housing: landlord and tenants</td><td>Full</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V045</td><td class='nowrap'>2020-12-30</td><td>SB 758 (2020)</td><td>Health occupations: psychologists</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V046</td><td class='nowrap'>2020-12-30</td><td>SB 761 (2020)</td><td>Criminal procedure: forfeiture</td><td>Full</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V047</td><td class='nowrap'>2020-12-30</td><td>SB 857 (2020)</td><td>State financing and management: other</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V048</td><td class='nowrap'>2020-12-30</td><td>SB 983 (2020)</td><td>Children: protection</td><td>Full</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V049</td><td class='nowrap'>2020-12-30</td><td>SB 1105 (2020)</td><td>Property tax: payment in lieu of taxes</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V050</td><td class='nowrap'>2020-12-30</td><td>SB 1106 (2020)</td><td>Property tax: payment in lieu of taxes</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V051</td><td class='nowrap'>2020-12-30</td><td>SB 1185 (2020)</td><td>Torts: liability</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V052</td><td class='nowrap'>2020-12-30</td><td>SB 1253 (2020)</td><td>Health: diseases</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V053</td><td class='nowrap'>2021-01-04</td><td>SB 369 (2019)</td><td>Occupations: pawnbrokers</td><td>Pocket</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V054</td><td class='nowrap'>2021-01-04</td><td>SB 420 (2019)</td><td>Civil procedure: execution</td><td>Pocket</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V055</td><td class='nowrap'>2021-01-04</td><td>SB 692 (2019)</td><td>Housing: inspection</td><td>Pocket</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V056</td><td class='nowrap'>2021-01-04</td><td>SB 855 (2020)</td><td>Human services: medical services</td><td>Pocket</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V057</td><td class='nowrap'>2021-01-04</td><td>SB 943 (2020)</td><td>Property tax: payment and collection</td><td>Pocket</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V058</td><td class='nowrap'>2021-01-04</td><td>SB 1149 (2020)</td><td>Sales tax: collections</td><td>Pocket</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V059</td><td class='nowrap'>2021-01-04</td><td>SB 1150 (2020)</td><td>Use tax: collections</td><td>Pocket</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V060</td><td class='nowrap'>2021-01-04</td><td>SB 1153 (2020)</td><td>Property tax: exemptions</td><td>Pocket</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V061</td><td class='nowrap'>2021-01-04</td><td>SB 1254 (2020)</td><td>Criminal procedure: expunction</td><td>Pocket</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V062</td><td class='nowrap'>2021-01-05</td><td>HB 4098 (2019)</td><td>Health facilities: other</td><td>Pocket</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V063</td><td class='nowrap'>2021-01-05</td><td>HB 4186 (2019)</td><td>Trade: data security</td><td>Pocket</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V064</td><td class='nowrap'>2021-01-05</td><td>HB 4187 (2019)</td><td>Trade: data security</td><td>Pocket</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V065</td><td class='nowrap'>2021-01-05</td><td>SB 77 (2019)</td><td>Health facilities: nursing homes</td><td>Pocket</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V066</td><td class='nowrap'>2021-01-05</td><td>SB 669 (2019)</td><td>Health facilities: certificate of need</td><td>Pocket</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V067</td><td class='nowrap'>2021-01-05</td><td>SB 671 (2019)</td><td>Health facilities: certificate of need</td><td>Pocket</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V068</td><td class='nowrap'>2021-01-05</td><td>SB 672 (2019)</td><td>Health facilities: certificate of need</td><td>Pocket</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V069</td><td class='nowrap'>2021-01-05</td><td>SB 673 (2019)</td><td>Mental health: other</td><td>Pocket</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V070</td><td class='nowrap'>2021-01-05</td><td>HB 6190 (2020)</td><td>Health: other</td><td>Pocket</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V071</td><td class='nowrap'>2021-01-05</td><td>SB 934 (2020)</td><td>Liquor: retail sales</td><td>Pocket</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V072</td><td class='nowrap'>2021-01-05</td><td>SB 1097 (2020)</td><td>Michigan business tax: credits</td><td>Pocket</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V073</td><td class='nowrap'>2021-01-05</td><td>SB 1138 (2020)</td><td>Liquor: spirits</td><td>Pocket</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V074</td><td class='nowrap'>2021-01-05</td><td>SB 1139 (2020)</td><td>Liquor: spirits</td><td>Pocket</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V075</td><td class='nowrap'>2021-01-05</td><td>SB 1140 (2020)</td><td>Liquor: spirits</td><td>Pocket</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V076</td><td class='nowrap'>2021-03-09</td><td>HB 4047 (2021)</td><td>Appropriations: supplemental</td><td>Line-item · override failed</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V077</td><td class='nowrap'>2021-03-09</td><td>HB 4048 (2021)</td><td>School aid: supplemental</td><td>Line-item · override failed</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V078</td><td class='nowrap'>2021-03-09</td><td>HB 4049 (2021)</td><td>Health: diseases</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V079</td><td class='nowrap'>2021-03-24</td><td>SB 1 (2021)</td><td>Health: diseases</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V080</td><td class='nowrap'>2021-03-26</td><td>SB 29 (2021)</td><td>Appropriations: supplemental</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V081</td><td class='nowrap'>2021-03-26</td><td>SB 114 (2021)</td><td>Appropriations: zero budget</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V082</td><td class='nowrap'>2021-04-14</td><td>HB 4210 (2021)</td><td>Property tax: utility property</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V083</td><td class='nowrap'>2021-05-13</td><td>SB 46 (2021)</td><td>Property tax: exemptions</td><td>Full · override failed</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V084</td><td class='nowrap'>2021-05-19</td><td>SB 17 (2021)</td><td>Public employees and officers: other</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V085</td><td class='nowrap'>2021-06-03</td><td>HB 4448 (2021)</td><td>State financing and management: other</td><td>Full</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V086</td><td class='nowrap'>2021-06-03</td><td>HB 4728 (2021)</td><td>Health: diseases</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V087</td><td class='nowrap'>2021-06-25</td><td>HB 4224 (2021)</td><td>Sales tax: exemptions</td><td>Full · override failed</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V088</td><td class='nowrap'>2021-06-25</td><td>HB 4225 (2021)</td><td>Use tax: exemptions</td><td>Full · override failed</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V089</td><td class='nowrap'>2021-07-01</td><td>HB 4945 (2021)</td><td>Education: alternative</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V090</td><td class='nowrap'>2021-07-13</td><td>HB 4288 (2021)</td><td>Corporate income tax: flow-through entities</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V091</td><td class='nowrap'>2021-07-13</td><td>HB 4411 (2021)</td><td>Appropriations: school aid</td><td>Line-item · override failed</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V092</td><td class='nowrap'>2021-07-20</td><td>HB 4434 (2021)</td><td>Employment security: administration</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V093</td><td class='nowrap'>2021-09-10</td><td>HB 4061 (2021)</td><td>Law enforcement: communications</td><td>Full</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V094</td><td class='nowrap'>2021-09-10</td><td>HB 4272 (2021)</td><td>Environmental protection: other</td><td>Full</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V095</td><td class='nowrap'>2021-09-16</td><td>HB 4063 (2021)</td><td>Labor: youth employment</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V096</td><td class='nowrap'>2021-09-29</td><td>HB 4400 (2021)</td><td>Appropriations: omnibus</td><td>Line-item</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V097</td><td class='nowrap'>2021-09-29</td><td>SB 82 (2021)</td><td>Appropriations: omnibus</td><td>Line-item</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V098</td><td class='nowrap'>2021-10-03</td><td>HB 4492 (2021)</td><td>Elections: polling places</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V099</td><td class='nowrap'>2021-10-03</td><td>HB 4528 (2021)</td><td>Elections: challengers</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V100</td><td class='nowrap'>2021-10-03</td><td>HB 4837 (2021)</td><td>Elections: qualified voter file</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V101</td><td class='nowrap'>2021-10-03</td><td>HB 4838 (2021)</td><td>Elections: voting equipment</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V102</td><td class='nowrap'>2021-10-07</td><td>HB 4088 (2021)</td><td>Natural resources: other</td><td>Full</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V103</td><td class='nowrap'>2021-10-15</td><td>SB 277 (2021)</td><td>Elections: election officials</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V104</td><td class='nowrap'>2021-10-15</td><td>SB 280 (2021)</td><td>Elections: initiative and referendum</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V105</td><td class='nowrap'>2021-10-29</td><td>HB 5007 (2021)</td><td>State: identification cards</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V106</td><td class='nowrap'>2021-10-29</td><td>SB 303 (2021)</td><td>Elections: voting procedures</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V107</td><td class='nowrap'>2021-10-29</td><td>SB 304 (2021)</td><td>Elections: election officials</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V108</td><td class='nowrap'>2021-11-05</td><td>HB 4066 (2021)</td><td>Weapons: concealed</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V109</td><td class='nowrap'>2021-11-05</td><td>HB 5404 (2021)</td><td>Education: other</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V110</td><td class='nowrap'>2021-11-05</td><td>HB 5405 (2021)</td><td>Individual income tax: credit</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V111</td><td class='nowrap'>2021-11-05</td><td>SB 687 (2021)</td><td>Education: other</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V112</td><td class='nowrap'>2021-11-05</td><td>SB 688 (2021)</td><td>Individual income tax: credit</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V113</td><td class='nowrap'>2021-11-11</td><td>HB 4501 (2021)</td><td>Labor: health and safety</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V114</td><td class='nowrap'>2021-11-30</td><td>HB 4305 (2021)</td><td>Campaign finance: campaign practices</td><td>Full</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V115</td><td class='nowrap'>2021-11-30</td><td>HB 5259 (2021)</td><td>Courts: judges</td><td>Full</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V116</td><td class='nowrap'>2021-12-23</td><td>HB 4257 (2021)</td><td>State agencies (existing): executive office</td><td>Full</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V117</td><td class='nowrap'>2022-02-04</td><td>HB 4031 (2021)</td><td>Labor: health and safety</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V118</td><td class='nowrap'>2022-03-18</td><td>SB 11 (2021)</td><td>Weapons: concealed</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V119</td><td class='nowrap'>2022-03-18</td><td>SB 768 (2021)</td><td>Individual income tax: rate</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V120</td><td class='nowrap'>2022-04-01</td><td>HB 4127 (2021)</td><td>Elections: election officials</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V121</td><td class='nowrap'>2022-04-01</td><td>HB 4128 (2021)</td><td>Elections: election officials</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V122</td><td class='nowrap'>2022-04-01</td><td>HB 5570 (2021)</td><td>Transportation: motor fuel tax</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V123</td><td class='nowrap'>2022-04-29</td><td>SB 302 (2021)</td><td>Elections: registration</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V124</td><td class='nowrap'>2022-06-10</td><td>HB 4568 (2021)</td><td>Individual income tax: other</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V125</td><td class='nowrap'>2022-07-01</td><td>HB 4494 (2021)</td><td>Occupations: code</td><td>Full</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V126</td><td class='nowrap'>2022-07-01</td><td>HB 4495 (2021)</td><td>Occupations: individual licensing and registration</td><td>Full</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V127</td><td class='nowrap'>2022-07-01</td><td>HB 4887 (2021)</td><td>Juveniles: crimes</td><td>Full</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V128</td><td class='nowrap'>2022-07-01</td><td>HB 4996 (2021)</td><td>Elections: special elections</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V129</td><td class='nowrap'>2022-07-01</td><td>HB 5686 (2022)</td><td>Education: other</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V130</td><td class='nowrap'>2022-07-14</td><td>SB 845 (2022)</td><td>Appropriations: omnibus</td><td>Line-item</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V131</td><td class='nowrap'>2022-07-20</td><td>HB 5783 (2022)</td><td>Appropriations: omnibus</td><td>Line-item · override failed</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V132</td><td class='nowrap'>2022-07-21</td><td>HB 5558 (2021)</td><td>Health: abortion</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V133</td><td class='nowrap'>2022-07-21</td><td>HB 5559 (2021)</td><td>Criminal procedure: sentencing guidelines</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V134</td><td class='nowrap'>2022-10-07</td><td>HB 5801 (2022)</td><td>Children: protection</td><td>Full</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V135</td><td class='nowrap'>2022-10-14</td><td>HB 6184 (2022)</td><td>Health: diseases</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V136</td><td class='nowrap'>2022-10-14</td><td>HB 6185 (2022)</td><td>Insurance: other</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V137</td><td class='nowrap'>2022-10-14</td><td>HB 6189 (2022)</td><td>Environmental protection: solid waste</td><td>Full</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V138</td><td class='nowrap'>2022-10-14</td><td>HB 6193 (2022)</td><td>Housing: inspection</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V139</td><td class='nowrap'>2022-10-14</td><td>HB 6194 (2022)</td><td>Health: diseases</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V140</td><td class='nowrap'>2022-10-14</td><td>HB 6195 (2022)</td><td>Health: other</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V141</td><td class='nowrap'>2022-10-14</td><td>HB 6202 (2022)</td><td>Energy: other</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V142</td><td class='nowrap'>2022-10-14</td><td>HB 6204 (2022)</td><td>Natural resources: nonnative species</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V143</td><td class='nowrap'>2022-10-14</td><td>HB 6354 (2022)</td><td>Natural resources: hunting</td><td>Full</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V144</td><td class='nowrap'>2022-12-22</td><td>HB 4188 (2021)</td><td>Retirement: public school employees</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V145</td><td class='nowrap'>2022-12-22</td><td>HB 4263 (2021)</td><td>Retirement: public school employees</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V146</td><td class='nowrap'>2022-12-22</td><td>HB 4264 (2021)</td><td>Retirement: state employees</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V147</td><td class='nowrap'>2022-12-22</td><td>HB 4265 (2021)</td><td>Retirement: judges</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V148</td><td class='nowrap'>2022-12-22</td><td>HB 4266 (2021)</td><td>Retirement: state police</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V149</td><td class='nowrap'>2022-12-22</td><td>HB 4733 (2021)</td><td>Retirement: state employees</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V150</td><td class='nowrap'>2022-12-22</td><td>SB 195 (2021)</td><td>Corporate income tax: unitary filing</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V151</td><td class='nowrap'>2022-12-22</td><td>HB 5839 (2022)</td><td>Marihuana: administration</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V152</td><td class='nowrap'>2022-12-22</td><td>HB 5871 (2022)</td><td>Medical marihuana: facilities</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V153</td><td class='nowrap'>2022-12-22</td><td>HB 5965 (2022)</td><td>Medical marihuana: other</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V154</td><td class='nowrap'>2022-12-22</td><td>HB 6261 (2022)</td><td>Insurance: life</td><td>Full</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V155</td><td class='nowrap'>2023-01-11</td><td>SB 39 (2021)</td><td>Highways: construction and repair</td><td>Pocket</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V156</td><td class='nowrap'>2023-01-11</td><td>SB 43 (2021)</td><td>Torts: governmental immunity</td><td>Pocket</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V157</td><td class='nowrap'>2023-01-11</td><td>SB 642 (2021)</td><td>State financing and management: purchasing</td><td>Pocket</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V158</td><td class='nowrap'>2023-07-31</td><td>HB 4437 (2023)</td><td>Appropriations: omnibus</td><td>Line-item</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V159</td><td class='nowrap'>2024-07-24</td><td>SB 747 (2024)</td><td>Appropriations: omnibus</td><td>Line-item</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V160</td><td class='nowrap'>2025-01-17</td><td>HB 4191 (2023)</td><td>Traffic control: driver license</td><td>Full</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V161</td><td class='nowrap'>2025-01-17</td><td>HB 4192 (2023)</td><td>Corrections: other</td><td>Full</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V162</td><td class='nowrap'>2025-01-17</td><td>HB 4193 (2023)</td><td>State: identification cards</td><td>Full</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V163</td><td class='nowrap'>2025-01-17</td><td>HB 4194 (2023)</td><td>State: identification cards</td><td>Full</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V164</td><td class='nowrap'>2025-01-17</td><td>HB 5164 (2023)</td><td>Labor: other</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V165</td><td class='nowrap'>2025-01-17</td><td>HB 5165 (2023)</td><td>State management: other</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V166</td><td class='nowrap'>2025-01-17</td><td>HB 5571 (2024)</td><td>Elections: petitions</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V167</td><td class='nowrap'>2025-01-17</td><td>HB 5572 (2024)</td><td>Elections: petitions</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V168</td><td class='nowrap'>2025-01-17</td><td>HB 5573 (2024)</td><td>Elections: petitions</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V169</td><td class='nowrap'>2025-01-17</td><td>HB 5575 (2024)</td><td>Elections: petitions</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V170</td><td class='nowrap'>2025-01-17</td><td>HB 5576 (2024)</td><td>Elections: petitions</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V171</td><td class='nowrap'>2025-01-17</td><td>HB 5827 (2024)</td><td>Employment security: benefits</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V172</td><td class='nowrap'>2025-01-17</td><td>SB 976 (2024)</td><td>Employment security: other</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V173</td><td class='nowrap'>2025-01-22</td><td>HB 5190 (2023)</td><td>Drains: other</td><td>Pocket</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V174</td><td class='nowrap'>2026-07-10</td><td>HB 4177 (2023)</td><td>History and arts: other</td><td>Full</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V175</td><td class='nowrap'>2026-07-10</td><td>HB 4665 (2023)</td><td>Retirement: state police</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V176</td><td class='nowrap'>2026-07-10</td><td>HB 4666 (2023)</td><td>Retirement: state employees</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V177</td><td class='nowrap'>2026-07-10</td><td>HB 4667 (2023)</td><td>Retirement: state employees</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V178</td><td class='nowrap'>2026-07-10</td><td>HB 4900 (2023)</td><td>Civil procedure: execution</td><td>Full</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V179</td><td class='nowrap'>2026-07-10</td><td>HB 4901 (2023)</td><td>Civil procedure: bankruptcy</td><td>Full</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>V180</td><td class='nowrap'>2026-07-10</td><td>HB 5817 (2024)</td><td>Economic development: tax increment financing</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V181</td><td class='nowrap'>2026-07-10</td><td>HB 5818 (2024)</td><td>Economic development: brownfield redevelopment authority</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>V182</td><td class='nowrap'>2026-07-10</td><td>HB 6058 (2024)</td><td>Public employees and officers: compensation and benefits</td><td>Full</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+</tbody></table>
+
+<h3>4.2 Executive orders (223 rows)</h3>
+<table class='reg'><thead><tr><th>ID</th><th>Date</th><th>EO</th><th>Title / subject</th><th>Status</th><th>Verdict</th><th>Conf.</th></tr></thead>
+<tbody>
+<tr><td class='mono'>A002</td><td class='nowrap'>2019-02-04</td><td>2019-2</td><td>Executive reorganization: EGLE, DEQ, LARA, DNR, DTMB</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A003</td><td class='nowrap'>2019-02-04</td><td>2019-3</td><td>Department of Environmental Quality Michigan PFAS Action Response Team</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A007</td><td class='nowrap'>2019-02-20</td><td>2019-6</td><td>Executive reorganization: EGLE, DEQ, LARA, DNR, DTMB [Exec. Reorg. Order 1, MCL 324.99923]</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A008</td><td class='nowrap'>2019-03-01</td><td>2019-7</td><td>Executive order dissolving the Medical Marihuana Licensing Board; consolidating medical-marijuana licensing under MDARD and LARA</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A012</td><td class='nowrap'>2019-04-11</td><td>2019-9</td><td>THE GOVERNOR&#x27;S EDUCATOR ADVISORY COUNCIL DEPARTMENT OF EDUCATION</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A013</td><td class='nowrap'>2019-04-17</td><td>2019-10</td><td>MICHIGAN JOINT TASK FORCE ON JAIL AND PRETRIAL INCARCERATION</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A017</td><td class='nowrap'>2019-06-06</td><td>2019-13</td><td>Executive reorganization: LARA, DHHS, LEO, MDE [Exec. Reorg. Order 3, MCL 125.1998]</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A018</td><td class='nowrap'>2019-06-07</td><td>2019-14</td><td>UP Energy Task Force Department of Environment, Great Lakes, and Energy</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A019</td><td class='nowrap'>2019-06-11</td><td>2019-15</td><td>2020 United States Census Complete Count Committee</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A020</td><td class='nowrap'>2019-06-17</td><td>2019-16</td><td>Task Force on Women in Sports Department of State</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A022</td><td class='nowrap'>2019-08-21</td><td>2019-18</td><td>Department of Health and Human Services Michigan Opioids Task Force</td><td>in effect</td><td class='v-maj'>Majority</td><td>low</td></tr>
+<tr><td class='mono'>A023</td><td class='nowrap'>2019-12-18</td><td>2019-19</td><td>Department of Labor and Economic Opportunity Michigan Poverty Task Force</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A024</td><td class='nowrap'>2020-02-21</td><td>2020-1</td><td>Prescription Drug Task Force Department of Health and Human Services</td><td>in effect</td><td class='v-maj'>Majority</td><td>low</td></tr>
+<tr><td class='mono'>A025</td><td class='nowrap'>2020-02-25</td><td>2020-2</td><td>Executive reorganization: LEO, MDOT [Exec. Reorg. Order 1, MCL 257.929]</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A026</td><td class='nowrap'>2020-02-28</td><td>2020-3</td><td>Amendment of Executive Order 2019-14 UP Energy Task Force Department of Environment, Great Lakes, and Energy</td><td>in effect (Amends 2019-14)</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A028</td><td class='nowrap'>2020-03-13</td><td>2020-5</td><td>Temporary prohibition on large assemblages and events, temporary school closures</td><td>Rescinded by EO 2020-11</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A029</td><td class='nowrap'>2020-03-14</td><td>2020-6</td><td>Temporary restrictions on entry into health care facilities, residential care facilities, congregate care facilities and juvenile justice facilities</td><td>Rescinded by 2020-7</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A030</td><td class='nowrap'>2020-03-14</td><td>2020-7</td><td>Temporary restrictions on entry into health care facilities, residential care facilities, congregate care facilities and juvenile justice facilities</td><td>Rescinded by 2020-37</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A031</td><td class='nowrap'>2020-03-16</td><td>2020-8</td><td>Enhanced restrictions on price gouging</td><td>Rescinded by 2020-18</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A032</td><td class='nowrap'>2020-03-16</td><td>2020-9</td><td>Temporary restrictions on the use of places of public accommodation</td><td>Rescinded by 2020-20</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A033</td><td class='nowrap'>2020-03-16</td><td>2020-10</td><td>Temporary expansions in unemployment eligibility and cost sharing</td><td>Rescinded by 2020-24</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A034</td><td class='nowrap'>2020-03-16</td><td>2020-11</td><td>Temporary prohibition on large assemblages and events, temporary school closures</td><td>expired (Ended April 5 (2020))</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A035</td><td class='nowrap'>2020-03-16</td><td>2020-12</td><td>Enhanced support for deliveries</td><td>Rescinded by 2020-44</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A036</td><td class='nowrap'>2020-03-17</td><td>2020-13</td><td>Temporary enhancements to operational capacity and efficiency of health care facilities</td><td>Rescinded by 2020-49</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A037</td><td class='nowrap'>2020-03-18</td><td>2020-14</td><td>Temporary extension of deadline to redeem property for nonpayment of delinquent property taxes</td><td>Rescinded by 2020-106</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A038</td><td class='nowrap'>2020-03-18</td><td>2020-15</td><td>Temporary authorization of remote participation in public meetings and hearings and temporary relief from monthly meeting requirements for school boards</td><td>Rescinded by 2020-48</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A039</td><td class='nowrap'>2020-03-18</td><td>2020-16</td><td>Expanding child care access during the COVID-19 emergency</td><td>Rescinded by 2020-51</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A040</td><td class='nowrap'>2020-03-20</td><td>2020-17</td><td>Temporary restrictions on nonessential medical and dental procedures</td><td>Rescinded by EO 2020-96</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A041</td><td class='nowrap'>2020-03-20</td><td>2020-18</td><td>Enhanced restrictions on price gouging</td><td>Rescinded by 2020-53</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A042</td><td class='nowrap'>2020-03-20</td><td>2020-19</td><td>Temporary prohibition against entry to premises for the purpose of removing or excluding a tenant or mobile home owner from their home</td><td>Rescinded by 2020-54</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A043</td><td class='nowrap'>2020-03-20</td><td>2020-20</td><td>Temporary restrictions on the use of places of public accommodation</td><td>Rescinded by EO 2020-43</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A044</td><td class='nowrap'>2020-03-24</td><td>2020-21</td><td>Temporary requirement to suspend activities that are not necessary to sustain or protect life</td><td>Rescinded by 2020-42</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A045</td><td class='nowrap'>2020-03-24</td><td>2020-22</td><td>Extension of county canvass deadlines for the March 10, 2020, Presidential Primary Election</td><td>expired (Ended April 30 (2020))</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A046</td><td class='nowrap'>2020-03-25</td><td>2020-23</td><td>Enhanced authorization of remote means for carrying out state administrative procedures</td><td>Rescinded by 2020-45</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A047</td><td class='nowrap'>2020-03-25</td><td>2020-24</td><td>Temporary expansions in unemployment eligibility and cost sharing</td><td>Rescinded by EO 2020-57</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A048</td><td class='nowrap'>2020-03-25</td><td>2020-25</td><td>Temporary enhancements to operational capacity, flexibility, and efficiency of pharmacies</td><td>Rescinded by 2020-56</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A049</td><td class='nowrap'>2020-03-27</td><td>2020-26</td><td>Extension of April 2020 Michigan income tax filing deadlines</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A050</td><td class='nowrap'>2020-03-27</td><td>2020-27</td><td>Conducting elections on May 5, 2020, using absent voter ballots</td><td>expired (Ended May 5 (2020))</td><td class='v-maj'>Majority</td><td>low</td></tr>
+<tr><td class='mono'>A051</td><td class='nowrap'>2020-03-28</td><td>2020-28</td><td>Restoring water service to occupied residences during the COVID-19 pandemic</td><td>Rescinded by 2020-144</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A052</td><td class='nowrap'>2020-03-29</td><td>2020-29</td><td>Temporary COVID-19 protocols for entry into Michigan Department of Corrections facilities and transfers to and from Department custody; temporary recommended COVID-19 protocols and enhanced early-rele</td><td>Rescinded by 2020-62</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A053</td><td class='nowrap'>2020-03-29</td><td>2020-30</td><td>Temporary relief from certain restrictions and requirements governing the provision of medical services</td><td>Rescinded by 2020-61</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A054</td><td class='nowrap'>2020-03-30</td><td>2020-31</td><td>Temporary relief from standard vapor pressure restrictions on gasoline sales</td><td>Rescinded by 2020-102</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A055</td><td class='nowrap'>2020-03-31</td><td>2020-32</td><td>Temporary restrictions on nonessential veterinary services</td><td>Rescinded by 2020-34</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A056</td><td class='nowrap'>2020-04-01</td><td>2020-33</td><td>Expanded emergency and disaster declaration</td><td>Rescinded by EO 2020-66 and EO 2020-67</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A057</td><td class='nowrap'>2020-04-02</td><td>2020-34</td><td>Temporary restrictions on veterinary services</td><td>Rescinded by EO 2020-96</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A058</td><td class='nowrap'>2020-04-02</td><td>2020-35</td><td>Provision of K-12 education during the remainder of the 2019-2020 school year</td><td>Rescinded by 2020-65</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A059</td><td class='nowrap'>2020-04-03</td><td>2020-36</td><td>Protecting workers who stay home, stay safe when they or their close contacts are sick</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A060</td><td class='nowrap'>2020-04-05</td><td>2020-37</td><td>Temporary restrictions on entry into health care facilities, residential care facilities, congregate care facilities and juvenile justice facilities</td><td>Rescinded by EO 2020-72</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A061</td><td class='nowrap'>2020-04-05</td><td>2020-38</td><td>Temporary extensions of certain FOIA deadlines to facilitate COVID-19 emergency response efforts</td><td>Rescinded by EO 2020-112</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A062</td><td class='nowrap'>2020-04-07</td><td>2020-39</td><td>Temporary relief from certain restrictions and requirements governing the provision of emergency medical services</td><td>Rescinded by EO 2020-112</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A063</td><td class='nowrap'>2020-04-08</td><td>2020-40</td><td>Temporary relief from certain credentialing requirements for motor carriers transporting essential supplies, equipment and persons</td><td>Rescinded by 2020-73</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A064</td><td class='nowrap'>2020-04-08</td><td>2020-41</td><td>Encouraging the use of electronic signatures and remote notarization, witnessing and visitation during the COVID-19 pandemic</td><td>Rescinded by EO 2020-74</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A065</td><td class='nowrap'>2020-04-09</td><td>2020-42</td><td>Temporary requirement to suspend activities that are not necessary to sustain or protect life</td><td>Rescinded by 2020-59</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A066</td><td class='nowrap'>2020-04-13</td><td>2020-43</td><td>Temporary restrictions on the use of places of public accommodation</td><td>Rescinded by 2020-69</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A067</td><td class='nowrap'>2020-04-13</td><td>2020-44</td><td>Enhanced support for deliveries</td><td>Rescinded by 2020-81</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A068</td><td class='nowrap'>2020-04-13</td><td>2020-45</td><td>Enhanced authorization of remote means for carrying out state administrative procedures</td><td>Rescinded by EO 2020-80</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A069</td><td class='nowrap'>2020-04-13</td><td>2020-46</td><td>Mitigating the economic harms of the COVID-19 pandemic through the creation of a spirits buyback program for restaurants and bars throughout the state</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A070</td><td class='nowrap'>2020-04-13</td><td>2020-47</td><td>Temporary extension of validity of driver’s licenses, state identification cards and registration</td><td>Rescinded by EO 2020-78</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A071</td><td class='nowrap'>2020-04-14</td><td>2020-48</td><td>Temporary authorization of remote participation in public meetings and hearings and temporary relief from monthly meeting requirements for school boards</td><td>Rescinded by EO 2020-75</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A072</td><td class='nowrap'>2020-04-14</td><td>2020-49</td><td>Temporary enhancements to operational capacity and efficiency of health care facilities</td><td>Rescinded by EO 2020-82</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A073</td><td class='nowrap'>2020-04-15</td><td>2020-50</td><td>Enhanced protections for residents and staff of long-term care facilities during the COVID-19 pandemic</td><td>Rescinded by 2020-84</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A074</td><td class='nowrap'>2020-04-15</td><td>2020-51</td><td>Expanding child care access during the COVID-19 pandemic</td><td>Rescinded by 2020-83</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A075</td><td class='nowrap'>2020-04-17</td><td>2020-52</td><td>Temporary extension of certain pesticide applicator certificates</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A076</td><td class='nowrap'>2020-04-17</td><td>2020-53</td><td>Enhance restrictions on price gouging</td><td>Rescinded by 2020-89</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A077</td><td class='nowrap'>2020-04-17</td><td>2020-54</td><td>Temporary prohibition against entry to premises for the purpose of removing or excluding a tenant or mobile home owner from their home</td><td>Rescinded by 2020-85</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A078</td><td class='nowrap'>2020-04-20</td><td>2020-55</td><td>Michigan Coronavirus Task Force on Racial Disparities</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A079</td><td class='nowrap'>2020-04-21</td><td>2020-56</td><td>Temporary enhancements to operational capacity, flexibility, and efficiency of pharmacies</td><td>Rescinded by 2020-93</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A080</td><td class='nowrap'>2020-04-22</td><td>2020-57</td><td>Temporary expansions in unemployment eligibility and cost sharing</td><td>Rescinded by 2020-76</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A081</td><td class='nowrap'>2020-04-22</td><td>2020-58</td><td>Temporary suspension of certain timing requirements relating to the commencement of civil and probate actions and proceedings</td><td>Rescinded by 2020-122</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A082</td><td class='nowrap'>2020-04-24</td><td>2020-59</td><td>Temporary requirement to suspend activities that are not necessary to sustain or protect life</td><td>Rescinded by 2020-70</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A083</td><td class='nowrap'>2020-04-24</td><td>2020-60</td><td>Temporary safety measures for food-selling establishments and pharmacies and temporary relief from requirements applicable to the renewal of licenses for the food-service industry</td><td>Rescinded by EO 2020-71</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A084</td><td class='nowrap'>2020-04-26</td><td>2020-61</td><td>Temporary relief from certain restrictions and requirements governing the provision of medical services</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A085</td><td class='nowrap'>2020-04-26</td><td>2020-62</td><td>Temporary COVID-19 protocols for entry into Michigan Department of Corrections facilities and transfers to and from Department custody; temporary recommended COVID-19 protocols and enhanced early-rele</td><td>Rescinded by 2020-119</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A086</td><td class='nowrap'>2020-04-27</td><td>2020-63</td><td>Temporary suspending the expiration of personal protection orders</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A087</td><td class='nowrap'>2020-04-29</td><td>2020-64</td><td>Affirming anti-discrimination policies and requiring certain health care providers to develop equitable access to care protocols</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A088</td><td class='nowrap'>2020-04-30</td><td>2020-65</td><td>Provision of K-12 education during the remainder of the 2019-2020 school year</td><td>Rescinded by EO 2020-142 (in part)</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A089</td><td class='nowrap'>2020-04-30</td><td>2020-66</td><td>Termination of the state of emergency and disaster declared under the Emergency Management Act in Executive Order 2020-33</td><td>expired (Ended April 30 (2020))</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A091</td><td class='nowrap'>2020-04-30</td><td>2020-68</td><td>Declaration of states of emergency and disaster under the Emergency Management Act, 1976 PA 390</td><td>Rescinded by EO 2020-99</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A092</td><td class='nowrap'>2020-04-30</td><td>2020-69</td><td>Temporary restrictions on the use of places of public accommodation</td><td>Rescinded by 2020-110</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A093</td><td class='nowrap'>2020-05-01</td><td>2020-70</td><td>Temporary requirement to suspend activities that are not necessary to sustain or protect life</td><td>Rescinded by 2020-77</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A094</td><td class='nowrap'>2020-05-01</td><td>2020-71</td><td>Temporary safety measures for food-selling establishments and pharmacies and temporary relief from requirements applicable to the renewal of licenses for the food-service industry</td><td>Rescinded by 2020-109</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A095</td><td class='nowrap'>2020-05-03</td><td>2020-72</td><td>Temporary restrictions on entry into health care facilities, residential care facilities, congregate care facilities and juvenile justice facilities</td><td>Rescinded by 2020-108</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A096</td><td class='nowrap'>2020-05-05</td><td>2020-73</td><td>Temporary relief from certain credentialing requirements for motor carriers transporting essential supplies, equipment, and persons</td><td>expired (Ended June 2 (2020))</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A097</td><td class='nowrap'>2020-05-05</td><td>2020-74</td><td>Encouraging the use of electronic signatures and remote notarization, witnessing, and visitation during the COVID-19 pandemic</td><td>Rescinded by 2020-131</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A098</td><td class='nowrap'>2020-05-06</td><td>2020-75</td><td>Temporary authorization of remote participation in public meetings and hearings and temporary relief from monthly meeting requirements for school boards</td><td>Rescinded by 2020-129</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A099</td><td class='nowrap'>2020-05-06</td><td>2020-76</td><td>Temporary expansions in unemployment eligibility and cost sharing</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A100</td><td class='nowrap'>2020-05-07</td><td>2020-77</td><td>Temporary requirement to suspend certain activities that are not necessary to sustain or protect life</td><td>Rescinded by EO 2020-92</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A101</td><td class='nowrap'>2020-05-08</td><td>2020-78</td><td>Temporary extension of the validity of driver licenses, state identification cards, and certain vehicle registrations</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A102</td><td class='nowrap'>2020-05-11</td><td>2020-79</td><td>Temporary suspension of youth work permit application requirements</td><td>Rescinded by EO 2020-116</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A103</td><td class='nowrap'>2020-05-11</td><td>2020-80</td><td>Enhanced authorization of remote means for carrying out state administrative procedures</td><td>Rescinded by EO 2020-113</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A104</td><td class='nowrap'>2020-05-11</td><td>2020-81</td><td>Enhanced support for deliveries</td><td>expired (Ended May 25 (2020))</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A105</td><td class='nowrap'>2020-05-12</td><td>2020-82</td><td>Temporary enhancements to operational capacity and efficiency of health care facilities</td><td>Rescinded by EO 2020-112</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A106</td><td class='nowrap'>2020-05-13</td><td>2020-83</td><td>Expanding child care access during the COVID-19 pandemic</td><td>Rescinded by EO 2020-117</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A107</td><td class='nowrap'>2020-05-13</td><td>2020-84</td><td>Enhanced protections for residents and staff of long-term care facilities during the COVID-19 pandemic</td><td>Rescinded by 2020-117</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A108</td><td class='nowrap'>2020-05-14</td><td>2020-85</td><td>Temporary prohibition against entry to premises for the purpose of removing or excluding a tenant or mobile home owner from their home</td><td>Rescinded by 2020-118</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A109</td><td class='nowrap'>2020-05-14</td><td>2020-86</td><td>Encouraging the use of tele-health services during the COVID-19 emergency</td><td>Rescinded by 2020-138</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A110</td><td class='nowrap'>2020-05-14</td><td>2020-87</td><td>Temporary Extension of Deadlines for Boards of Review, County Equalization and Tax Tribunal Jurisdiction</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A111</td><td class='nowrap'>2020-05-15</td><td>2020-88</td><td>COVID-19 Return to School Advisory Council Executive Office of the Governor</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A112</td><td class='nowrap'>2020-05-15</td><td>2020-89</td><td>Enhanced restrictions on price gouging</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A113</td><td class='nowrap'>2020-05-15</td><td>2020-90</td><td>Resumption of laboratory research activities</td><td>Rescinded by EO 2020-92</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A114</td><td class='nowrap'>2020-05-18</td><td>2020-91</td><td>Safeguards to protect Michigan’s workers from COVID-19</td><td>Rescinded by 2020-97</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A115</td><td class='nowrap'>2020-05-18</td><td>2020-92</td><td>Temporary requirement to suspend certain activities that are not necessary to sustain or protect life</td><td>Rescinded by EO 2020-96</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A116</td><td class='nowrap'>2020-05-19</td><td>2020-93</td><td>Temporary enhancements to operational capacity, flexibility, and efficiency of pharmacies</td><td>Rescinded by 2020-124</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A118</td><td class='nowrap'>2020-05-20</td><td>2020-95</td><td>Enhanced protections for residents and staff of long-term care facilities during the COVID-19 pandemic</td><td>Rescinded by 2020-123</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A119</td><td class='nowrap'>2020-05-21</td><td>2020-96</td><td>Temporary requirement to suspend certain activities that are not necessary to sustain or protect life</td><td>Rescinded by EO 2020-110</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A120</td><td class='nowrap'>2020-05-21</td><td>2020-97</td><td>Safeguards to protect Michigan’s workers from COVID-19</td><td>Rescinded by 2020-114</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A123</td><td class='nowrap'>2020-05-22</td><td>2020-100</td><td>Amending certain previously issued executive orders to clarify their duration</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A124</td><td class='nowrap'>2020-05-22</td><td>2020-101</td><td>Extending the expiration date for watercraft registration</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A125</td><td class='nowrap'>2020-05-22</td><td>2020-102</td><td>Temporary relief from standard vapor pressure restrictions on gasoline sales</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A126</td><td class='nowrap'>2020-05-22</td><td>2020-103</td><td>Providing alternative notice of public hearing under Michigan’s tax abatement statutes</td><td>Rescinded by 2020-141</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A127</td><td class='nowrap'>2020-05-26</td><td>2020-104</td><td>Increasing COVID-19 testing by expanding the scope of practice for certain professionals and encouraging the establishment of community testing locations</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A129</td><td class='nowrap'>2020-05-28</td><td>2020-106</td><td>Establishing deadline to redeem property for nonpayment of delinquent property taxes</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A130</td><td class='nowrap'>2020-05-29</td><td>2020-107</td><td>Department of Labor and Economic Opportunity Michigan Workforce Development Board</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A131</td><td class='nowrap'>2020-05-29</td><td>2020-108</td><td>Temporary restrictions on entry into health care facilities, residential care facilities, congregate care facilities and juvenile justice facilities</td><td>Rescinded by 2020-136</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A132</td><td class='nowrap'>2020-05-29</td><td>2020-109</td><td>Temporary safety measures for food-selling establishments and pharmacies and temporary relief from requirements applicable to the renewal of licenses for the food-service industry</td><td>Rescinded by 2020-126</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A133</td><td class='nowrap'>2020-06-01</td><td>2020-110</td><td>Temporary restrictions on certain events, gatherings, and businesses</td><td>Rescinded by EO 2020-115 (June 15)</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A134</td><td class='nowrap'>2020-06-01</td><td>2020-111</td><td>Protecting the food supply and migrant and seasonal agricultural workers from the effects of COVID-19</td><td>Rescinded by EO 2020-137</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A135</td><td class='nowrap'>2020-06-03</td><td>2020-112</td><td>Rescission of certain executive orders</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A136</td><td class='nowrap'>2020-06-04</td><td>2020-113</td><td>Enhanced authorization of remote means for carrying out state administrative procedures</td><td>Rescinded by 2020-132</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A137</td><td class='nowrap'>2020-06-05</td><td>2020-114</td><td>Safeguards to protect Michigan’s workers from COVID-19</td><td>Rescinded by 2020-145</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A138</td><td class='nowrap'>2020-06-05</td><td>2020-115</td><td>Temporary restrictions on certain events, gatherings, and businesses</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A139</td><td class='nowrap'>2020-06-05</td><td>2020-116</td><td>Temporary suspension of youth work permit application requirements</td><td>Rescinded by 2020-140</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A140</td><td class='nowrap'>2020-06-09</td><td>2020-117</td><td>Expanding child care access during the COVID-19 pandemic</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A141</td><td class='nowrap'>2020-06-11</td><td>2020-118</td><td>Temporary prohibition against entry to premises for the purpose of removing or excluding a tenant or mobile home owner from their home</td><td>Rescinded by 2020-134</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A142</td><td class='nowrap'>2020-06-11</td><td>2020-119</td><td>Temporary COVID-19 protocols for entry into Michigan Department of Corrections facilities and transfers to and from Department custody; temporary recommended COVID-19 protocols and enhanced early-rele</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A143</td><td class='nowrap'>2020-06-12</td><td>2020-120</td><td>Returning overnight camps to operation</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A144</td><td class='nowrap'>2020-06-12</td><td>2020-121</td><td>Department of State Police Michigan Commission on Law Enforcement Standards</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A145</td><td class='nowrap'>2020-06-12</td><td>2020-122</td><td>Ending the extension of case-initiation deadlines</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A146</td><td class='nowrap'>2020-06-15</td><td>2020-123</td><td>Enhanced protections for residents and staff of long-term care facilities during the COVID-19 pandemic</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A147</td><td class='nowrap'>2020-06-16</td><td>2020-124</td><td>Temporary enhancements to operational capacity, flexibility, and efficiency of pharmacies</td><td>Rescinded by 2020-169</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A148</td><td class='nowrap'>2020-06-17</td><td>2020-125</td><td>Clarifying WDCA Eligibility for Workplace Exposure to COVID-19</td><td>Rescinded by 2020-128</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A149</td><td class='nowrap'>2020-06-17</td><td>2020-126</td><td>Temporary safety measures for food-selling establishments and pharmacies and temporary relief from requirements applicable to the renewal of licenses for the food-service industry</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A151</td><td class='nowrap'>2020-06-18</td><td>2020-128</td><td>Clarifying WDCA Eligibility for Workplace Exposure to COVID-19</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A152</td><td class='nowrap'>2020-06-18</td><td>2020-129</td><td>Temporary authorization of remote participation in public meeting and hearings and temporary relief from monthly meeting requirements for school boards</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A153</td><td class='nowrap'>2020-06-19</td><td>2020-130</td><td>Michigan Statewide Independent Living Council</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A154</td><td class='nowrap'>2020-06-24</td><td>2020-131</td><td>Encouraging the use of electronic signatures and remote notarization, witnessing, and visitation during the COVID-19 pandemic</td><td>Rescinded by 2020-158</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A155</td><td class='nowrap'>2020-06-25</td><td>2020-132</td><td>Enhanced authorization of remote means for carrying out state administrative procedures</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A156</td><td class='nowrap'>2020-06-25</td><td>2020-133</td><td>Restarting professional sports</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A157</td><td class='nowrap'>2020-06-26</td><td>2020-134</td><td>Eviction diversion program for COVID-19-related debtors</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A158</td><td class='nowrap'>2020-06-26</td><td>2020-135</td><td>Creation of Michigan Nursing Homes COVID-19 Preparedness Task Force Department of Health and Human Services</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A159</td><td class='nowrap'>2020-06-26</td><td>2020-136</td><td>Temporary restrictions on entry into health care facilities, residential care facilities, congregate care facilities, and juvenile justice facilities</td><td>Rescinded by 2020-156</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A160</td><td class='nowrap'>2020-06-29</td><td>2020-137</td><td>Protecting the Food Supply and Migrant and Seasonal Agricultural Workers from the effects of COVID-19</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A161</td><td class='nowrap'>2020-06-29</td><td>2020-138</td><td>Encouraging the use of telehealth services during the COVID-19 emergency</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A162</td><td class='nowrap'>2020-06-30</td><td>2020-139</td><td>Naming the “Elliott-Larsen Building”</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A163</td><td class='nowrap'>2020-06-30</td><td>2020-140</td><td>Temporary suspension of youth work permit application requirements</td><td>Rescinded by 2020-157</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A164</td><td class='nowrap'>2020-06-30</td><td>2020-141</td><td>Providing alternative notice of public hearings under Michigan’s tax abatement statutes</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A165</td><td class='nowrap'>2020-06-30</td><td>2020-142</td><td>Provision of preK–12 education for the 2020–2021 school year</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A166</td><td class='nowrap'>2020-07-01</td><td>2020-143</td><td>Closing indoor service at bars</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A167</td><td class='nowrap'>2020-07-08</td><td>2020-144</td><td>(COVID-19) Restoring water service to occupied residences during the COVID 19 pandemic Rescission of Executive Order 2020-28</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A168</td><td class='nowrap'>2020-07-09</td><td>2020-145</td><td>(COVID-19) Safeguards to protect Michigan&#x27;s workers from COVID-19 Rescission of Executive Order 2020-114</td><td>Rescinded by 2020-161</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A169</td><td class='nowrap'>2020-07-09</td><td>2020-146</td><td>(COVID-19) Temporary COVID-19 protocols for entry into Michigan Department of Corrections facilities and transfers to and from Department custody; temporary recommended COVID-19 protocols and enhanced</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A170</td><td class='nowrap'>2020-07-10</td><td>2020-147</td><td>(COVID-19) Masks</td><td>Rescinded by 2020-153</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A171</td><td class='nowrap'>2020-07-13</td><td>2020-148</td><td>(COVID-19) Enhanced protections for residents and staff of long-term care facilities during the COVID-19 pandemic</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A172</td><td class='nowrap'>2020-07-13</td><td>2020-149</td><td>(COVID-19) Temporary safety measures for food-selling establishments and pharmacies and temporary relief from requirements applicable to the renewal of licenses for the food-service industry</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A173</td><td class='nowrap'>2020-07-13</td><td>2020-150</td><td>(COVID-19) Temporary and limited relief from certain licensing and certification requirements applicable to COVID-19 response</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A175</td><td class='nowrap'>2020-07-14</td><td>2020-152</td><td>(COVID-19) Training of pharmacists</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A176</td><td class='nowrap'>2020-07-17</td><td>2020-153</td><td>(COVID-19) Rescission of Executive Order 2020-147</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A177</td><td class='nowrap'>2020-07-17</td><td>2020-154</td><td>(COVID-19) Alternative means to conduct government business during the COVID-19 pandemic Rescission of Executive Orders 2020-129, 2020-132, and 2020-141</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A178</td><td class='nowrap'>2020-07-22</td><td>2020-155</td><td>Implementation of expenditure reductions under Section 20 of Article 5 of the Constitution of 1863</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A179</td><td class='nowrap'>2020-07-23</td><td>2020-156</td><td>(COVID-19) Temporary restrictions on entry into health care facilities, residential care facilities, congregate care facilities, and juvenile justice facilities Rescission of Executive Order 2020-136</td><td>Rescinded by 2020-174</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A180</td><td class='nowrap'>2020-07-27</td><td>2020-157</td><td>(COVID-19) Temporary suspension of youth work permit application requirements Rescission of Executive Order 2020-140</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A181</td><td class='nowrap'>2020-07-27</td><td>2020-158</td><td>(COVID-19) Encouraging the use of electronic signatures and remote notarization, witnessing, and visitation during the COVID-19 pandemic Rescission of Executive Order 2020-131</td><td>Rescinded by 2020-173</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A182</td><td class='nowrap'>2020-07-29</td><td>2020-159</td><td>(COVID-19) Amending the fire code to accommodate new instruction spaces</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A183</td><td class='nowrap'>2020-07-29</td><td>2020-160</td><td>Amended Safe Start Order Rescission of Executive Orders 2020-110, 2020-115, 2020-120, 2020-133, and 2020-143</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A184</td><td class='nowrap'>2020-07-29</td><td>2020-161</td><td>(COVID-19) Safeguards to protect Michigan’s workers from COVID-19 Rescission of Executive Order 2020-145</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A185</td><td class='nowrap'>2020-07-31</td><td>2020-162</td><td>(COVID-19) Amendment to Executive Order 2020-160</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A186</td><td class='nowrap'>2020-08-05</td><td>2020-163</td><td>Black Leadership Advisory Council</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A187</td><td class='nowrap'>2020-08-06</td><td>2020-164</td><td>(COVID-19) Requiring masks at child-care centers and camps</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A189</td><td class='nowrap'>2020-08-07</td><td>2020-166</td><td>(COVID-19) Protecting workers who stay home, stay safe when they or their close contacts are sick</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A190</td><td class='nowrap'>2020-08-07</td><td>2020-167</td><td>(COVID-19) Food Security Council Department of Health and Human Services</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A191</td><td class='nowrap'>2020-08-10</td><td>2020-168</td><td>(COVID-19) Temporary safety measures for food-selling establishments and pharmacies and temporary relief from requirements applicable to the renewal of licenses for the food-service industry</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A192</td><td class='nowrap'>2020-08-10</td><td>2020-169</td><td>(COVID-19) Enhanced protections for residents and staff of long-term care facilities during the COVID-19 pandemic - Rescission of Executive Order 2020-124</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A193</td><td class='nowrap'>2020-08-15</td><td>2020-170</td><td>(COVID-19) Temporary COVID-19 protocols for entry into Michigan Department of Corrections facilities and transfers to and from Department custody; temporary recommended COVID-19 protocols and enhanced</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A194</td><td class='nowrap'>2020-08-26</td><td>2020-171</td><td>Executive reorganization: Michigan Women&#x27;s Commission [Exec. Reorg. Order 3, MCL 37.113]</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A195</td><td class='nowrap'>2020-08-27</td><td>2020-172</td><td>(COVID-19) Protecting workers who stay home, stay safe when they or their close contacts are sick - Rescission of Executive Order 166</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A196</td><td class='nowrap'>2020-08-28</td><td>2020-173</td><td>(COVID-19) Encouraging the use of electronic signatures and remote notarization, witnessing and visitation during the COVID-19 pandemic - Rescission of Executive Order 2020-158 2020-EO-173</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A197</td><td class='nowrap'>2020-08-28</td><td>2020-174</td><td>(COVID-19) Temporary restrictions on entry into health care facilities residential care facilities, congregate care facilities and juvenile justice facilities - Rescission of Executive Order 2020-156</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A198</td><td class='nowrap'>2020-09-03</td><td>2020-175</td><td>(COVID-19) Safeguards to protect Michigan&#x27;s workers from COVID-19</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A199</td><td class='nowrap'>2020-09-03</td><td>2020-176</td><td>SENATE JOURNAL SEP 3 2020 rx3:03 EXECUTIVE ORDER No. 2020-176</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A201</td><td class='nowrap'>2020-09-05</td><td>2020-178</td><td>(COVID-19) Temporary safety measures for food-selling establishments and pharmacies and temporary relief from requirements applicable to the renewal of licenses for the food-service industry</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A202</td><td class='nowrap'>2020-09-05</td><td>2020-179</td><td>(COVID-19) Enhanced protections for residents and staff of long-term care facilities during the COVID-19 pandemic</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A203</td><td class='nowrap'>2020-09-09</td><td>2020-180</td><td>(COVID-19) Amendment to the Safe Start order</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A204</td><td class='nowrap'>2020-09-11</td><td>2020-181</td><td>(COVID-19) Amendment to the Safe Start Order</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A205</td><td class='nowrap'>2020-09-23</td><td>2020-182</td><td>Council on Climate Solutions</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A206</td><td class='nowrap'>2020-09-25</td><td>2020-183</td><td>Safe Start</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A207</td><td class='nowrap'>2020-09-25</td><td>2020-184</td><td>Safeguards to protect Michigan&#x27;s workers from COVID-19</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A208</td><td class='nowrap'>2020-09-25</td><td>2020-185</td><td>Amendment to the Provision of PreK-12 education for the 2020-2021 school year order</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A210</td><td class='nowrap'>2020-09-29</td><td>2020-187</td><td>Encouraging the use of electronic signatures and remote notarization, witnessing, and visitation during the COVID-19 pandemic</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A211</td><td class='nowrap'>2020-09-29</td><td>2020-188</td><td>Temporary restrictions on entry into health care facilities, residential care facilities, congregate care facilities, and juvenile justice facilities</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A212</td><td class='nowrap'>2020-09-29</td><td>2020-189</td><td>Temporary COVID-19 protocols for entry into Michigan Department of Corrections facilities and transfers to and from Department custody; temporary recommended COVID-19 protocols and enhanced early-rele</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A213</td><td class='nowrap'>2020-09-29</td><td>2020-190</td><td>Temporary safety measures for food-selling establishments and pharmacies and temporary relief from requirements applicable to the renewal of licenses for the food-service industry</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A214</td><td class='nowrap'>2020-10-02</td><td>2020-192</td><td>Moving Region 8 to Phase 4 of the MI Safe Start Plan</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A215</td><td class='nowrap'>2020-12-10</td><td>2020-193</td><td>Protect Michigan Commission Department of Health and Human Services</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A217</td><td class='nowrap'>2021-01-14</td><td>2021-1</td><td>Executive reorganization: LEO (Michigan Council for Rehabilitation Services) [Exec. Reorg. Order 1, MCL 16.733]</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A218</td><td class='nowrap'>2021-02-04</td><td>2021-2</td><td>COVID-19 Student Recovery Advisory Council Executive Office of the Governor</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A220</td><td class='nowrap'>2021-04-02</td><td>2021-4</td><td>Task Force on Forensic Science</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A221</td><td class='nowrap'>2021-04-21</td><td>2021-5</td><td>Michigan Jail Reform Advisory Council Department of Technology, Management and Budget</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A222</td><td class='nowrap'>2021-06-09</td><td>2021-6</td><td>Task Force on Juvenile Justice Reform Executive Office of the Governor</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A231</td><td class='nowrap'>2021-10-14</td><td>2021-14</td><td>Executive reorganization: DHHS [Exec. Reorg. Order 2, MCL 400.562]</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A232</td><td class='nowrap'>2021-12-14</td><td>2021-15</td><td>Nursing Home Workforce Stabilization Council</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A233</td><td class='nowrap'>2021-12-29</td><td>2021-16</td><td>Unemployment Insurance Fraud Response Team</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A234</td><td class='nowrap'>2022-02-11</td><td>2022-1</td><td>Executive reorganization: LARA, LEO, MDARD [Exec. Reorg. Order 1, MCL 333.27002]</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A238</td><td class='nowrap'>2022-07-13</td><td>2022-4</td><td>Unavailability of Interstate Extradition</td><td>in effect</td><td class='v-min'>Minority</td><td>medium</td></tr>
+<tr><td class='mono'>A239</td><td class='nowrap'>2022-07-15</td><td>2022-5</td><td>Michigan Parents’ Council Michigan Department of Education</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A241</td><td class='nowrap'>2022-08-02</td><td>2022-7</td><td>Michigan Committee on Juvenile Justice Department of Health and Human Services</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A244</td><td class='nowrap'>2022-09-07</td><td>2022-10</td><td>Statewide Housing Partnership Michigan State Housing Development Authority</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A245</td><td class='nowrap'>2022-09-21</td><td>2022-11</td><td>Department of Technology, Management, and Budget Michigan Center for Data and Analytics</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A246</td><td class='nowrap'>2022-09-29</td><td>2022-12</td><td>Michigan Opioids Task Force Department of Health and Human Services</td><td>in effect</td><td class='v-maj'>Majority</td><td>low</td></tr>
+<tr><td class='mono'>A251</td><td class='nowrap'>2023-02-06</td><td>2023-1</td><td>Executive reorganization: DHHS, LEO (Michigan State Housing Development Authority) [Exec. Reorg. Order 1, MCL 125.1999]</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A254</td><td class='nowrap'>2023-06-01</td><td>2023-4</td><td>Growing Michigan Together Council Department of Labor and Economic Opportunity</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A255</td><td class='nowrap'>2023-06-11</td><td>2023-5</td><td>LGBTQ+ Commission Department of Labor and Economic Opportunity</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A256</td><td class='nowrap'>2023-07-11</td><td>2023-6</td><td>Executive reorganization: LARA, DNR, DTMB, LEO, MDARD, MDE (Michigan Department of Lifelong Education, Advancement, and Potential) [Exec. Reorg. Order 2, MCL 388.1283]</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A261</td><td class='nowrap'>2023-11-03</td><td>2023-11</td><td>Amending Executive Order 2023-4 (Growing Michigan Together Council) Department of Labor and Economic Opportunity</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A262</td><td class='nowrap'>2024-01-05</td><td>2024-1</td><td>Michigan Developmental Disabilities Council Department of Health &amp; Human Services</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A263</td><td class='nowrap'>2024-01-17</td><td>2024-2</td><td>Executive reorganization: LARA, LEO, MDCR [Exec. Reorg. Order 1, MCL 16.734]</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A265</td><td class='nowrap'>2024-06-20</td><td>2024-4</td><td>Gun Violence Prevention Task Force Department of Health and Human Services</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A266</td><td class='nowrap'>2024-07-18</td><td>2024-5</td><td>Executive reorganization: EGLE, LARA, DTMB, DHHS, LEO, MDARD [Exec. Reorg. Order 2, MCL 16.735]</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A268</td><td class='nowrap'>2025-01-22</td><td>2025-1</td><td>Executive reorganization: MSP, DOS [Exec. Reorg. Order 1, MCL 28.800]</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A271</td><td class='nowrap'>2025-04-01</td><td>2025-4</td><td>Suspension of Rules for Motor Drivers and Carriers during the State of Emergency</td><td>in effect</td><td class='v-mix'>Mixed</td><td>low</td></tr>
+<tr><td class='mono'>A273</td><td class='nowrap'>2025-05-07</td><td>2025-6</td><td>Naming the &quot;Deborah A. Stabenow Building&quot;</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A279</td><td class='nowrap'>2025-12-18</td><td>2025-9</td><td>Executive reorganization: DHHS, MDARD, MDE [Exec. Reorg. Order 2, MCL 16.736]</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A291</td><td class='nowrap'>2026-05-28</td><td>2026-12</td><td>Every Child Reads Champions Council Department of Education Department of Lifelong Education, Advancement, and Potential</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+<tr><td class='mono'>A293</td><td class='nowrap'>2026-06-04</td><td>2026-13</td><td>Gun Violence Prevention Task Force Department of Health and Human Services</td><td>in effect</td><td class='v-ind'>Indet.</td><td>low</td></tr>
+</tbody></table>
+<p class='src'>Named benefited group in this table: A238 — people seeking, receiving, providing, or assisting with reproductive health care (incl. out-of-state patients/providers).</p>
+
+<h3>4.3 Emergency declarations (57 rows)</h3>
+<table class='reg'><thead><tr><th>ID</th><th>Date</th><th>Ref.</th><th>Subject</th><th>Status</th><th>Verdict</th><th>Group benefited</th><th>Conf.</th></tr></thead>
+<tbody>
+<tr><td class='mono'>A001</td><td class='nowrap'>2019-01-28</td><td>2019-1</td><td>Extreme cold / arctic air mass; record low temperatures and wind chills below -50F</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A005</td><td class='nowrap'>2019-02-09</td><td>2019-4</td><td>Severe winter weather; widespread power outages, hazardous driving, localized flooding</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A006</td><td class='nowrap'>2019-02-13</td><td>2019-5</td><td>Severe winter weather (continuation)</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A009</td><td class='nowrap'>2019-03-19</td><td>2019-8</td><td>Newaygo County flooding from heavy rainfall and significant snowmelt</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A015</td><td class='nowrap'>2019-05-03</td><td>2019-11</td><td>Southeast Michigan (Wayne County) heavy, damaging rainfall and flooding</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A016</td><td class='nowrap'>2019-06-03</td><td>2019-12</td><td>Tuscola County heavy, damaging rainfall</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A021</td><td class='nowrap'>2019-07-29</td><td>2019-17</td><td>Lake County flooding from heavy rainfall; washed-out roadways and bridges</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A027</td><td class='nowrap'>2020-03-10</td><td>2020-4</td><td>Coronavirus (COVID-19) pandemic</td><td>Rescinded by EO 2020-33</td><td class='v-mix'>Mixed</td><td></td><td>low</td></tr>
+<tr><td class='mono'>A090</td><td class='nowrap'>2020-04-30</td><td>2020-67</td><td>Coronavirus pandemic; state of emergency continued under the Emergency Powers of Governor Act</td><td>Rescinded by EO 2020-99</td><td class='v-mix'>Mixed</td><td></td><td>low</td></tr>
+<tr><td class='mono'>A117</td><td class='nowrap'>2020-05-19</td><td>2020-94</td><td>Coronavirus pandemic (continuation)</td><td>in effect</td><td class='v-mix'>Mixed</td><td></td><td>low</td></tr>
+<tr><td class='mono'>A121</td><td class='nowrap'>2020-05-22</td><td>2020-98</td><td>Coronavirus pandemic (continuation)</td><td>in effect</td><td class='v-mix'>Mixed</td><td></td><td>low</td></tr>
+<tr><td class='mono'>A122</td><td class='nowrap'>2020-05-22</td><td>2020-99</td><td>Coronavirus pandemic (continuation)</td><td>Rescinded by 2020-127</td><td class='v-mix'>Mixed</td><td></td><td>low</td></tr>
+<tr><td class='mono'>A128</td><td class='nowrap'>2020-05-26</td><td>2020-105</td><td>Coronavirus pandemic (continuation)</td><td>in effect</td><td class='v-mix'>Mixed</td><td></td><td>low</td></tr>
+<tr><td class='mono'>A150</td><td class='nowrap'>2020-06-18</td><td>2020-127</td><td>Coronavirus pandemic; state of emergency and state of disaster</td><td>in effect</td><td class='v-mix'>Mixed</td><td></td><td>low</td></tr>
+<tr><td class='mono'>A174</td><td class='nowrap'>2020-07-14</td><td>2020-151</td><td>Coronavirus pandemic; state of emergency and state of disaster (continuation)</td><td>in effect</td><td class='v-mix'>Mixed</td><td></td><td>low</td></tr>
+<tr><td class='mono'>A188</td><td class='nowrap'>2020-08-07</td><td>2020-165</td><td>Coronavirus pandemic; state of emergency and state of disaster (continuation)</td><td>in effect</td><td class='v-mix'>Mixed</td><td></td><td>low</td></tr>
+<tr><td class='mono'>A200</td><td class='nowrap'>2020-09-03</td><td>2020-177</td><td>Coronavirus pandemic; state of emergency and state of disaster (continuation)</td><td>in effect</td><td class='v-mix'>Mixed</td><td></td><td>low</td></tr>
+<tr><td class='mono'>A209</td><td class='nowrap'>2020-09-29</td><td>2020-186</td><td>Coronavirus pandemic; state of emergency and state of disaster (continuation)</td><td>in effect</td><td class='v-mix'>Mixed</td><td></td><td>low</td></tr>
+<tr><td class='mono'>A219</td><td class='nowrap'>2021-02-20</td><td>2021-3</td><td>State of Energy Emergency; extreme cold from an arctic air mass</td><td>in effect</td><td class='v-mix'>Mixed</td><td></td><td>low</td></tr>
+<tr><td class='mono'>A223</td><td class='nowrap'>2021-06-26</td><td>2021-7</td><td>Southeast Michigan (Wayne County) flooding from heavy rainfall</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A224</td><td class='nowrap'>2021-07-08</td><td>2021-8</td><td>Wayne County flooding (continuation of EO 2021-7)</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A225</td><td class='nowrap'>2021-08-02</td><td>2021-9</td><td>Southwest Michigan intense thunderstorms and high winds</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A226</td><td class='nowrap'>2021-08-05</td><td>2021-10</td><td>Statewide severe thunderstorms producing high winds</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A227</td><td class='nowrap'>2021-08-05</td><td>2021-11</td><td>Industrial fire at Superior Cedar Products, Inc.</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A228</td><td class='nowrap'>2021-08-23</td><td>2021-12</td><td>Lower Peninsula severe storms; heavy rain and damaging winds over 60 mph</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A229</td><td class='nowrap'>2021-09-02</td><td>2021-13</td><td>Flat Rock (Wayne County) flooding</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A235</td><td class='nowrap'>2022-05-20</td><td>2022-2</td><td>Tornado struck Gaylord, Michigan</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A237</td><td class='nowrap'>2022-06-28</td><td>2022-3</td><td>Northern Michigan significant weather system</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A240</td><td class='nowrap'>2022-07-18</td><td>2022-6</td><td>Northern Michigan thunderstorms and heavy rains; one-day rainfall record</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A242</td><td class='nowrap'>2022-08-14</td><td>2022-8</td><td>Great Lakes Water Authority (Detroit water system) water-quality emergency</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A243</td><td class='nowrap'>2022-08-27</td><td>2022-9</td><td>State of Energy Emergency; BP Whiting refinery outage and fuel supply</td><td>in effect</td><td class='v-mix'>Mixed</td><td></td><td>low</td></tr>
+<tr><td class='mono'>A247</td><td class='nowrap'>2022-10-13</td><td>2022-13</td><td>Large-scale industrial fire at a paper plant and neighboring facility</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A252</td><td class='nowrap'>2023-04-14</td><td>2023-2</td><td>Upper Peninsula rapid snowmelt flooding (Gogebic and Houghton counties)</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A253</td><td class='nowrap'>2023-04-21</td><td>2023-3</td><td>Gogebic and Houghton County flooding (continuation of EO 2023-2)</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A257</td><td class='nowrap'>2023-08-25</td><td>2023-7</td><td>Lower Michigan stormfronts; heavy rain and tornadoes</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A258</td><td class='nowrap'>2023-08-28</td><td>2023-8</td><td>Lower Michigan storms/tornadoes (continuation of EO 2023-7)</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A259</td><td class='nowrap'>2023-08-30</td><td>2023-9</td><td>Lower Michigan storms/tornadoes (continuation of EO 2023-7)</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A260</td><td class='nowrap'>2023-09-13</td><td>2023-10</td><td>Lower Michigan storms/tornadoes (continuation of EO 2023-7)</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A264</td><td class='nowrap'>2024-05-07</td><td>2024-3</td><td>Severe weather with straight-line winds</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A269</td><td class='nowrap'>2025-03-31</td><td>2025-2</td><td>Severe weather and flooding</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A270</td><td class='nowrap'>2025-04-01</td><td>2025-3</td><td>Amended declaration of the severe-weather/flooding state of emergency (EO 2025-2)</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A272</td><td class='nowrap'>2025-04-03</td><td>2025-5</td><td>Amended Suspension of Rules for Motor Drivers and Carriers during the State of Energy Emergency</td><td>in effect</td><td class='v-mix'>Mixed</td><td></td><td>low</td></tr>
+<tr><td class='mono'>A274</td><td class='nowrap'>2025-06-03</td><td>2025-7</td><td>Strong severe-storm system; tornadoes and straight-line winds</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A276</td><td class='nowrap'>2025-08-26</td><td>2025-8</td><td>Strong severe-storm system; heavy rainfall up to four inches</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A280</td><td class='nowrap'>2026-03-08</td><td>2026-1</td><td>Severe weather and tornadoes in Branch, Cass, and St. Joseph counties</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A281</td><td class='nowrap'>2026-03-17</td><td>2026-2</td><td>Upper Peninsula severe winter storm; state of emergency and energy emergency</td><td>in effect</td><td class='v-mix'>Mixed</td><td></td><td>low</td></tr>
+<tr><td class='mono'>A282</td><td class='nowrap'>2026-03-24</td><td>2026-3</td><td>Amended declaration of the winter-storm state of emergency (EO 2026-2)</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A283</td><td class='nowrap'>2026-04-02</td><td>2026-4</td><td>State of Energy Emergency; Iran war disrupts global oil markets</td><td>in effect</td><td class='v-mix'>Mixed</td><td></td><td>low</td></tr>
+<tr><td class='mono'>A284</td><td class='nowrap'>2026-04-10</td><td>2026-5</td><td>Cheboygan River Basin heavy snowfall/rainfall; Cheboygan Lock and Dam overtopping threat</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A285</td><td class='nowrap'>2026-04-14</td><td>2026-6</td><td>State of Energy Emergency; Northern Michigan heavy precipitation</td><td>in effect</td><td class='v-mix'>Mixed</td><td></td><td>low</td></tr>
+<tr><td class='mono'>A286</td><td class='nowrap'>2026-04-15</td><td>2026-7</td><td>Widespread April 2026 flooding across many counties</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A287</td><td class='nowrap'>2026-04-17</td><td>2026-8</td><td>April 2026 flooding (continuation)</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A288</td><td class='nowrap'>2026-04-20</td><td>2026-9</td><td>Cheboygan County / Cheboygan Lock and Dam flooding (continuation)</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A289</td><td class='nowrap'>2026-04-28</td><td>2026-10</td><td>Cheboygan County / Cheboygan Lock and Dam flooding (continuation)</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A290</td><td class='nowrap'>2026-05-10</td><td>2026-11</td><td>Great Lakes Water Authority water leak</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A294</td><td class='nowrap'>2026-07-09</td><td>2026-14</td><td>Significant rain event in Antrim, Cheboygan, and nearby counties</td><td>in effect</td><td class='v-min'>Minority</td><td>residents of the declared disaster area (emergency response and aid)</td><td>low</td></tr>
+<tr><td class='mono'>A296</td><td class='nowrap'>2026-10-12</td><td>2026-15</td><td>State of Energy Emergency; Iran war disrupts global oil markets</td><td>in effect</td><td class='v-mix'>Mixed</td><td></td><td>low</td></tr>
+</tbody></table>
+
+<h3>4.4 Executive actions, directives, clemency, appointment notes (17 rows)</h3>
+<table class='reg'><thead><tr><th>ID</th><th>Date</th><th>Ref.</th><th>Title / subject</th><th>Status</th><th>Verdict</th><th>Group benefited</th><th>Conf.</th></tr></thead>
+<tbody>
+<tr><td class='mono'>A004</td><td class='nowrap'>2019-01-04</td><td>ED 2019-08</td><td>Executive directive 2019-08: rural and underutilized-area business growth</td><td>in effect</td><td class='v-mix'>Mixed</td><td></td><td>low</td></tr>
+<tr><td class='mono'>A010</td><td class='nowrap'>2019-01-07</td><td>ED 2019-09</td><td>Executive directive 2019-09: bars LGBT discrimination by state contractors</td><td>in effect</td><td class='v-ind'>Indet.</td><td></td><td>low</td></tr>
+<tr><td class='mono'>A011</td><td class='nowrap'>2019-01-08</td><td>ED 2019-10</td><td>Executive directive 2019-10: equal pay / salary-history ban for state hiring</td><td>in effect</td><td class='v-ind'>Indet.</td><td></td><td>low</td></tr>
+<tr><td class='mono'>A014</td><td class='nowrap'>2019</td><td>ED 2019-12</td><td>Executive directive 2019-12: joins U.S. Climate Alliance</td><td>in effect</td><td class='v-mix'>Mixed</td><td></td><td>low</td></tr>
+<tr><td class='mono'>A216</td><td class='nowrap'>2020-12-22</td><td>Clemency 2020-12-22</td><td>Commutations for four individuals</td><td>granted</td><td class='v-min'>Minority</td><td>the individuals granted clemency (mostly non-violent / drug offenses) and their families</td><td>medium</td></tr>
+<tr><td class='mono'>A230</td><td class='nowrap'>2021-09-30</td><td>Cabinet appts 2021-09</td><td>Key cabinet/state-agency appointments (appendix)</td><td>appointed (appendix material)</td><td class='v-ind'>Indet.</td><td></td><td>low</td></tr>
+<tr><td class='mono'>A236</td><td class='nowrap'>2022-05-25</td><td>ED 2022 (reproductive healthcare)</td><td>Executive directive protecting reproductive health care</td><td>in effect</td><td class='v-min'>Minority</td><td>people seeking, receiving, or providing reproductive health care, and those assisting them</td><td>medium</td></tr>
+<tr><td class='mono'>A248</td><td class='nowrap'>2022-12-02</td><td>Cabinet appts 2022-12</td><td>Cabinet and agency leadership for second term (appendix)</td><td>appointed (appendix material)</td><td class='v-ind'>Indet.</td><td></td><td>low</td></tr>
+<tr><td class='mono'>A249</td><td class='nowrap'>2022-12-14</td><td>ED 2022 (reproductive freedoms)</td><td>Executive directive affirming reproductive freedoms</td><td>in effect</td><td class='v-min'>Minority</td><td>people seeking, receiving, or providing reproductive health care</td><td>medium</td></tr>
+<tr><td class='mono'>A250</td><td class='nowrap'>2022-12-23</td><td>Clemency 2022-12-23</td><td>First pardons plus 18 commutations</td><td>granted</td><td class='v-min'>Minority</td><td>the individuals granted clemency (mostly non-violent / drug offenses) and their families</td><td>medium</td></tr>
+<tr><td class='mono'>A267</td><td class='nowrap'>2024-12-30</td><td>Clemency 2024-12-30</td><td>Commutations and pardons for eight Michiganders</td><td>granted</td><td class='v-min'>Minority</td><td>the individuals granted clemency (mostly non-violent / drug offenses) and their families</td><td>medium</td></tr>
+<tr><td class='mono'>A275</td><td class='nowrap'>2025-08-12</td><td>I-375 pause</td><td>Pause on I-375 Reconnecting Communities project</td><td>paused (Restarted in phases with changes in late 2025)</td><td class='v-mix'>Mixed</td><td></td><td>low</td></tr>
+<tr><td class='mono'>A277</td><td class='nowrap'>2025-10-17</td><td>Guard deployment 2025-10</td><td>Michigan National Guard deploys to southwest border (sixth deployment)</td><td>deployed</td><td class='v-ind'>Indet.</td><td></td><td>low</td></tr>
+<tr><td class='mono'>A278</td><td class='nowrap'>2025-11-13</td><td>I-375 restart</td><td>I-375 project restarted with phased approach</td><td>in progress</td><td class='v-mix'>Mixed</td><td></td><td>low</td></tr>
+<tr><td class='mono'>A292</td><td class='nowrap'>2026-06-29</td><td>DC Guard decision</td><td>Refuses &#x27;Safe and Beautiful Mission&#x27; troops; limits Michigan Guard to America 250 Mission</td><td>in effect</td><td class='v-ind'>Indet.</td><td></td><td>low</td></tr>
+<tr><td class='mono'>A295</td><td class='nowrap'>2026-08-28</td><td>Line 5 legal action</td><td>Line 5 legal action: brief filed in Line 5 lawsuit</td><td>in progress</td><td class='v-mix'>Mixed</td><td></td><td>low</td></tr>
+<tr><td class='mono'>A297</td><td class='nowrap'>2026-11-24</td><td>Line 5 permit freeze</td><td>EGLE freezes Line 5 tunnel permit</td><td>in effect</td><td class='v-mix'>Mixed</td><td></td><td>low</td></tr>
+</tbody></table>
+
+<h2 class="page-break">5. Findings by theme</h2>
+<p>Each theme below states the decisive documented evidence, with the saved source. Theme verdicts are the
+aggregate of the register rows the analysis assigned to them (<span class="f">notes/analysis-notes.md</span> §4;
+evidence packets in <span class="f">notes/evidence.md</span>).</p>
+
+<h3>Pandemic emergency management — mixed, contested</h3>
+<p>The largest cluster (~130 rows: pandemic EOs, declarations, related vetoes). Documented losses are large:
+Michigan nonfarm payrolls fell 23.5% from Feb 2019 to Apr 2020 (4,439k → 3,395k) and unemployment hit 22.7% in
+Apr 2020 (<span class="f">research/src/fred-mina-mi-nonfarm-2019-2026.csv</span>;
+<span class="f">research/src/fred-miur-2019-2026.csv</span>). Documented costs on the health side: 33,671
+deaths where coronavirus was underlying or related cause, 2020 through the week ending Oct 24 2026
+(<span class="f">research/src/mi-vitalstats-covid-weekly.txt</span>; note the widely cited "≈20,000" figure
+matches the pneumonia+coronavirus column, 20,022 — both are recorded). The emergency-powers authority itself
+was limited by the Michigan Supreme Court on Oct 2 2020 (120+ orders thrown into question;
+<span class="f">research/src/bridge-supreme-court-emergency-powers.txt</span>) and repealed by initiative
+(PA 77 of 2021). Payrolls exceeded pre-pandemic levels by Dec 2023 (4,479k), and 2024 was a 20-year high per MCDA (Dec 2024 monthly: 4,485k, <span class="f">research/src/mcda-industry-job-trends-2025.txt</span> + FRED MINA CSV), but no saved source
+ties that recovery to specific orders, and the public-health gains are claimed and contested. Neither side
+dominates the saved evidence: <strong>mixed</strong>.</p>
+
+<h3>Economy and jobs — mixed</h3>
+<p>Jobs: roughly +56k (≈+1.3%) Feb 2019 → Oct 2026, above pre-pandemic but modest
+(<span class="f">research/src/fred-mina-mi-nonfarm-2019-2026.csv</span>); unemployment 5.0% in Oct 2026, 48th of 50 states
+(<span class="f">research/src/fred-miur-2019-2026.csv</span>; <span class="f">research/src/bls-laumstrk-states.txt</span>). Per-capita personal income
+rose 38.4% nominally, $48,582 → $67,245 (2019→2025), but 2021–2023 inflation erodes much of the real gain
+(<span class="f">research/src/fred-mipcpi-mi-percapita-income.csv</span>). On incentives, the saved
+conservative analysis (Mackinac Center, 2026) finds the eight major subsidy deals since 2019
+delivered 602 jobs — ~3% of the 20,595 promised — with $1.8B of taxpayer funds transferred of
+$6.9B authorized (<span class="f">research/src/mackinac-subsidy-report-2026.txt</span>). These deals are contracts, not
+register rows — disclosed as out-of-scope context that bears on where incentive benefits land: recipient
+firms.</p>
+
+<h3>Roads and infrastructure — mixed</h3>
+<p>The 2025 Transportation Funding Package (fuel tax 31¢ → 52.4¢/gal from Jan 2026; ~$1B new road funding
+FY2026) (<span class="f">research/src/mdot-transportation-funding-bills.txt</span>) is signed legislation, not a register row, but its implementation is the clearest documented
+trade-off: the nonpartisan Senate Fiscal Agency-style check by CRC Michigan finds FY2026 state distributions
+to road agencies likely <strong>~$63M below FY2025</strong> despite the budgeted increase, because fuel-tax
+money lands late in the fiscal year while the repealed $600M income-tax earmark cuts $50M/month all year
+(<span class="f">research/src/crc-tfp-road-funding-cut-2026.txt</span>). The I-375 corridor decision — pause
+after community opposition (Aug 2025,
+<span class="f">research/src/michiganpublic-i375-pause-2025.txt</span>), phased restart with changes (Nov 2025,
+<span class="f">research/src/bridgedetroit-i375-resume-phased-2025.txt</span>) — is a cost-vs-delay
+trade-off scored mixed.</p>
+
+<h3>Energy and utilities — mixed / indeterminate</h3>
+<p>Rate outcomes are documented: DTE's Dec 2023 increase of +$6.51/month average and Consumers Energy's
+Mar 2025 +2.8% (below larger requests) (<span class="f">notes/evidence.md</span>, Energy section;
+<span class="f">research/src/cub-dte-rate-case-2025.txt</span>). On Line&nbsp;5 the register rows are
+contested in both directions: the MPSC approved the tunnel replacement (Dec 2023,
+<span class="f">research/src/mpsc-line5-tunnel-approval.txt</span> — a regulator decision, not hers), the
+7th Circuit vacated the shutdown injunction (July 2026), and her own actions — the Aug 2026 legal action and
+the Nov 24 2026 EGLE tunnel-permit freeze (row A297) — protect the Lakes at the cost of a contested
+propane-supply and construction question. Most energy EOs are task forces with no attributable outcome:
+<strong>mixed/indeterminate</strong>.</p>
+
+<h3>Taxes and fees — mixed</h3>
+<p>The one-year income-tax cut (4.25% → 4.05% for TY2023, ~$50 average saving; reverted to 4.25% for 2024
+per the AG's opinion, upheld on appeal Mar 2024) is diffuse taxpayer savings vs. a contested fiscal path
+(<span class="f">research/src/treasury-income-tax-cut-2023.txt</span>;
+<span class="f">research/src/advance-income-tax-appeals-2024.txt</span>). The administration's claims of a
+$9.2B surplus and $14B debt paydown are administration-side and unverified; the Senate Fiscal Agency projects
+GF/GP shortfalls of $433M (FY2025-26) and $1.1B (FY2026-27) (<span class="f">notes/evidence.md</span>, Taxes section).
+The ~70 fiscal/line-item veto rows are scored mixed: diffuse savings vs. identifiable program losses.</p>
+
+<h3>Cannabis — mixed</h3>
+<p>Her administration built the adult-use system (register includes EO 2019-7 dissolving the Medical
+Marihuana Licensing Board). Market outcome: $3.17B retail revenue in 2025 — a record in pounds but the
+<strong>first annual revenue decline</strong> since launch (−$113M), as prices fell
+(<span class="f">research/src/micia-cannabis-2025-sales.txt</span>). Industry job/tax claims (~47,000 jobs)
+are industry-side; licensing consolidation's citizen-level effects are unquantified.</p>
+
+<h3>Reproductive health — minority-benefit (patients/providers), contested</h3>
+<p>Three register rows clear the minority test: the May 2022 post-Dobbs-leak directive (A236), EO 2022-4 on
+extradition (A238), and the Dec 2022 directive affirming reproductive freedoms after Prop 3 (A249). The
+protective effect concentrates on patients, providers and those assisting them; Right to Life of Michigan
+opposed the related RHA (signed legislation, out of register); the Prop 3 challenge was dismissed by the
+Sixth Circuit in May 2026 (<span class="f">research/src/ag-rtl-lawsuit-dismissed-2026.txt</span>;
+<span class="f">notes/evidence.md</span>, Reproductive section).</p>
+
+<h3>Environment and Great Lakes — mixed</h3>
+<p>Documented public-health gains: EO 2019-3 created the PFAS Action Response Team (A003,
+<span class="f">research/src/egle-mpart-pfas.txt</span>); Aug 2020 drinking-water MCLs for seven PFAS cover
+~2,700 public water supplies (<span class="f">research/src/egle-pfas-mcl-2020.txt</span>); Part 201 cleanup
+criteria tightened Dec 2020. But effects concentrate where contamination exists while regulated emitters bear
+costs; Great Lakes water-level and emissions outcome data were not saved (disclosed gap).</p>
+
+<h3>Criminal justice and clemency — indeterminate at decision level; clemency is minority-benefit by nature</h3>
+<p>Prison population fell to 32,778 at end-2024, a 30-year low, down more than 18,700 from the 2007 peak
+(<span class="f">research/src/metrotimes-prison-pop-2024.txt</span>; SFA chart series
+<span class="f">research/src/sfa-corrections-population.txt</span>, which shows 32,387 for ~end-2024 — the
+discrepancy is flagged, not hidden), and FBI data show the largest year-to-year violent-crime decline since
+1936 nationally (<span class="f">research/src/midmichigannow-fbi-violent-crime-2025.txt</span>;
+<span class="f">research/src/mirs-mi-crime-falling-2025.txt</span>); Michigan's 2025 violent
+crime rate (430.9 per 100k) remains 10th-highest of 51 jurisdictions
+(<span class="f">research/src/factbook-mi-violent-crime-2025.txt</span>). No saved source attributes these
+trends to specific register decisions, so the theme is <strong>indeterminate</strong>; the three clemency
+events (A216, A250, A267) are minority-benefit by construction — direct individualized benefit to the
+recipients and their families (4 commutations Dec 2020; 4 pardons + 18 commutations Dec 2022, &gt;44% of the
+2022 grants tied to non-violent drug offenses, <span class="f">research/src/mirs-whitmer-pardons-2022.txt</span>;
+8 people Dec 2024, <span class="f">research/src/mirs-whitmer-clemency-8-2024.txt</span>).</p>
+
+<h3>Voting and elections — one documented broad win; the rest contested</h3>
+<p>EO 2020-27 (A050), conducting the May 5, 2020 election with absent voter ballots, is the register's
+best-evidenced majority-benefit decision: record turnout (&gt;5.5M votes, 68% of registered voters), ~3.3M
+mail ballots (~60% of votes), a record-low absentee rejection rate, and — on the other side of the ledger —
+no fraud problem: the Republican-led state Senate investigation and CISA (then led by a Trump appointee)
+found no evidence of significant fraud or system compromise
+(<span class="f">research/src/mit-healthyelections-mi-2020.txt</span>;
+<span class="f">research/src/cisa-joint-statement-2020.txt</span>;
+<span class="f">research/src/bridge-mi-gop-investigation-2021.txt</span>). Attribution to the order alone is
+inferential, hence low confidence. The ~16–19 vetoed election bills (2020–2025, e.g. V035, V036, the Jan
+2025 petition-bill vetoes) are scored mixed: independent evidence says the bills addressed no documented
+problem, but without veto messages the distributional direction of each blocked bill is not recoverable.</p>
+
+<h3>Firearms — mixed</h3>
+<p>Register rows: the veto of CPL-processing-during-emergency (SB 11 '21, V118) and the knife-preemption
+veto (HB 4066, V108); Gun Violence Prevention Task Force EOs (2024-4, 2026-13). Signed legislation (ERPO,
+permitless carry — out of register) cuts both ways and no saved outcome data ties either side to register
+rows: <strong>mixed</strong>.</p>
+
+<h3>Education — mixed / indeterminate</h3>
+<p>Record four-year graduation rate, just over 84% in 2024-25 (<span class="f">research/src/mde-grad-rate-2024-25.txt</span>),
+coexists with documented pandemic learning loss — 7th-grade ELA proficiency 43% → 37% (2019→2023,
+<span class="f">research/src/mackinac-mi-learning-loss-2023.txt</span>) — and slower recovery than most
+states (<span class="f">research/src/bridge-mi-learning-recovery.txt</span>). No register decision ties to
+these outcomes with confidence.</p>
+
+<h3>Opioid response — documented broad public-health decline, partial attribution</h3>
+<p>Overdose deaths fell 47% from 2021 to 2025 (30.8 → 16.4 per 100k; 3,096 deaths → fewer than 1,800
+projected), with MDHHS crediting sustained data-driven settlement-fund investment and explicitly noting the
+2019 Michigan Opioids Task Force (rows A022/A024/A246)
+(<span class="f">research/src/mdhhs-overdose-2025-decline.txt</span>; corroboration
+<span class="f">research/src/bridge-overdose-narcan-2025.txt</span>). National fentanyl trends confound
+attribution, so these are low-confidence majority rows — the only broad-positive documented outcomes in the
+register besides the 2020 election.</p>
+
+<h3>LGBTQ+ / civil rights — no outcome data</h3>
+<p>Contractor non-discrimination and equal-pay directives (ED 2019-09, ED 2019-10), the LGBTQ+ Commission
+EO (2023-5) and related rows: <strong>no reliable outcome data found</strong> on either side; recorded as a
+gap, scored indeterminate/mixed per row.</p>
+
+<h3>Disaster and emergency management (non-pandemic) — minority-benefit</h3>
+<p>39 of the 57 declarations are scored minority-benefit: emergency response and aid concentrate on
+residents of the declared area (extreme cold, storms, floods, fire, water-quality events), not on &gt;50% of
+citizens. Routine, standard emergency-management function; no theme-specific outcome data was collected for
+non-pandemic declarations (disclosed gap).</p>
+
+<h2 class="page-break">6. The verdict: majority or minority of Michigan citizens?</h2>
+<figure>
+<img src="charts/verdicts.png" alt="All 479 register decisions by benefit verdict">
+<figcaption>Verdict breakdown of all 479 decisions. Chart:
+<span class="f">output/charts/verdicts.png</span>.</figcaption>
+</figure>
+<p><strong>Aggregation logic.</strong> The term verdict is not a new judgment about Whitmer; it is the
+aggregate of the 479 per-decision verdicts, counted honestly:</p>
+<ul>
+<li><strong>4 of 479 (0.8%)</strong> clear the strict majority test on documented evidence — the 2020
+absent-voter-ballot election (A050) and the three opioid-task-force EOs (A022/A024/A246) — all low
+confidence.</li>
+<li><strong>45 of the 49 directional verdicts (92%)</strong> name a concentrated beneficiary group:
+disaster-area residents (39), clemency recipients and families (3), reproductive-health-care
+patients/providers and those assisting them (3).</li>
+<li><strong>340 rows (71%)</strong> are mixed — genuinely two-sided or contested — and
+<strong>90 rows (18.8%)</strong> are indeterminate (procedural/administrative, no measurable citizen-level
+effect).</li>
+<li><strong>Significance-weighting does not change the shape:</strong> the most consequential clusters
+(pandemic emergency powers, emergency-powers vetoes, fiscal path, energy, roads) are mixed/contested; the
+clearest broad-positive outcomes are few and low-confidence; the clearest concentrated benefits are
+disaster aid, clemency, and reproductive-health protections.</li>
+</ul>
+<p><strong>The answer, stated plainly.</strong> The register does not document a term that net-benefited a
+majority of Michigan citizens, and it does not document a term that systematically enriched a narrow elite
+either. The dominant pattern is contested, two-sided decision-making plus a measurable set of
+concentrated-benefit decisions. <strong>If forced to the owner's binary, the evidence supports "minority":</strong>
+the identifiable, documented beneficiaries are specific groups, while the majority's net benefit is unproven
+on this evidence. Confidence: <strong>medium</strong> in the characterization "mixed, not majority";
+<strong>low</strong> in any stronger claim in either direction. A reader who weights the opioid-decline and
+election-administration evidence heavily, or who discounts the mixed rows as "nothing happened," could argue
+for majority; that reading is not supported by the saved record but is not frivolous either — which is
+exactly why the verdict is stated as a judgment with disclosed confidence, not as arithmetic.</p>
+<figure>
+<img src="charts/verdicts-by-category.png" alt="Benefit verdict by decision category">
+<figcaption>Verdict by category: in every large category the plurality is mixed/contested; concentrated
+benefits sit in emergency declarations and clemency. Chart:
+<span class="f">output/charts/verdicts-by-category.png</span>.</figcaption>
+</figure>
+
+<h2>7. Limitations</h2>
+<ul>
+<li><strong>No veto messages saved.</strong> ~150 policy vetoes are scored on bill subjects and official
+histories only; the direction and distributional effect of each blocked bill is not recoverable
+(<span class="f">notes/analysis-notes.md</span> §5).</li>
+<li><strong>No row-level outcome data</strong> for most individual decisions; outcome evidence exists at
+theme level (§5), which is why 473 of 479 confidence ratings are low.</li>
+<li><strong>Citizens vs. residents:</strong> official statistics do not split citizens from non-citizen
+residents; no citizen-only numbers were invented (§3). This is a reporting limitation, not a verdict-changer
+on this register.</li>
+<li><strong>Scope:</strong> the register covers vetoes/EOs/declarations/executive actions, not signed
+legislation (RHA, ERPO, TFP, permitless carry, universal meals are evidenced in
+<span class="f">notes/evidence.md</span> but are not register rows) and not corporate-incentive contracts.</li>
+<li><strong>Missing outcome data (disclosed gaps):</strong> traffic volumes, NAEP, state emissions, Great
+Lakes water levels, non-pandemic declaration outcomes, progressive pro-incentive analysis; the ≈20,000-death
+figure ambiguity (official underlying-or-related count is 33,671; pneumonia+coronavirus column 20,022).</li>
+<li><strong>Political salience ≠ measured benefit:</strong> several high-profile items (border Guard
+deployments, Line 5 legal actions) are scored on thin outcome evidence by design; the report flags rather
+than fills these gaps.</li>
+</ul>
+
+<h2>8. Sources</h2>
+<p>The complete source list — 147 saved files with URLs on line 1, status table, unreachable proofs — is
+<span class="f">research/sources.md</span> (sections A–H). Saved pages live in
+<span class="f">research/src/</span>. Principal sources cited in this report:</p>
+<ul class="src">
+<li><strong>Decision records (primary):</strong> Michigan Legislature EO archives 2019–2026
+(legislature.mi.gov/Laws/ExecutiveOrders); per-bill official histories for all 182 vetoed bills
+(legislature.mi.gov/Bills/Bill?ObjectName=&lt;bill&gt;); Const. 1963 Art. IV §33 (veto/override); Governor's office
+press releases and directives (michigan.gov/whitmer); MIRS/Michigan News Source clemency and veto tallies;
+DMVA National Guard release (Oct 2025).</li>
+<li><strong>Completeness cross-checks:</strong> ClickOnDetroit 2020 EO list; Michigan Advance and Detroit
+News veto-batch reports (2025, 2026); Bridge Michigan blocked-bills/Supreme Court coverage; Waterloo MI
+Elections partial veto list; MIRS cumulative tally (Dec 2022).</li>
+<li><strong>Outcome data:</strong> BLS LAUS/CES and BEA via FRED (MIUR, MINA, MIPCPI); MCDA; MDHHS overdose
+release (June 2026); Michigan VT-provisional weekly mortality table; MDOC/SFA corrections populations; FBI
+UCR/CDE via MIRS and state factbook; MIT Election Lab 2020 study; CISA joint statement (2020); Bridge
+Michigan 2021 investigation coverage; CRC Michigan TFP analysis (Feb 2026); MDOT TFP bill texts; MPSC
+Line 5 decision (Dec 2023); EGLE PFAS MCL and MPART pages; MDE graduation release (Feb 2026); Mackinac
+Center subsidy (2026) and learning-loss (2023) analyses; CRA/Michigan cannabis 2025 sales; Treasury
+income-tax release (Mar 2023); Michigan Advance appeals coverage (Mar 2024); SFA outlook (Jan 2026).</li>
+<li><strong>Method and analysis files:</strong> <span class="f">plan/plan.md</span> (interpretation, scope,
+rubric source); <span class="f">research/rubric.md</span> (frozen rubric);
+<span class="f">research/decisions.csv</span> (register); <span class="f">research/analysis.csv</span>
+(per-row verdicts); <span class="f">notes/veto-count.txt</span> (veto reconciliation);
+<span class="f">notes/evidence.md</span> (themed evidence packets);
+<span class="f">notes/analysis-notes.md</span> (aggregates, term answer, gaps).</li>
+</ul>
+<p class="src">Report prepared 2026-12-10 for Project 2026-014. Every number and date above traces to a
+saved source in <span class="f">research/</span> or a note in <span class="f">notes/</span>; per-row
+citations are in <span class="f">output/decision-register.csv</span> and
+<span class="f">research/analysis.csv</span>. Fact-check (stage 7) and visual review
+(stage 8) were applied to this document before release.</p>
+
+</body>
+</html>

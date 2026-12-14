@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Richard Neutra skill — delivery summary</title><style>body{font:17px/1.6 system-ui,sans-serif;max-width:52rem;margin:2rem auto;padding:0 1rem;color:#1d1d1f;background:#fff}
+h1{font-size:1.8rem;line-height:1.25;margin-bottom:.2rem}a{color:#0b5bd3}.meta{color:#666;font-size:.9rem}
+ul.reports{list-style:none;padding:0}ul.reports li{border-top:1px solid #e3e3e6;padding:.9rem 0}
+ul.reports b{font-size:1.05rem}img,video{max-width:100%;height:auto;border-radius:6px}figure{margin:1.5rem 0}
+figcaption{color:#555;font-size:.9rem}pre,code{background:#f5f5f7;border-radius:4px}pre{padding:.6rem;overflow:auto}
+table{border-collapse:collapse}td,th{border:1px solid #ddd;padding:.3rem .5rem}.removed{color:#777;font-style:italic}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#7ab0ff}.meta,figcaption{color:#aaa}
+pre,code{background:#222}ul.reports li{border-color:#333}td,th{border-color:#444}}</style></head><body>
+<p class="meta"><a href="../../">Fizzwit's projects</a> · 2026-015 · 2026-12-09 20:36</p>
+<h1>Richard Neutra skill — delivery summary</h1>
+<p><strong>What you got:</strong> a skill that lets the assistant design original buildings in the manner of
+Richard Neutra — his <em>style</em> (materials, palette, forms) and his <em>logic</em> (site-first, climate as
+design material, expressed structure, indoor–outdoor rooms) — plus a demo house designed by
+following that skill end-to-end, as proof it works.</p>
+
+<figure><a href="demo/drawings/a101-plan.svg"><img src="demo/drawings/a101-plan.svg" alt="a101-plan.svg" loading="lazy"></a><figcaption>a101-plan.svg</figcaption></figure>
+<figure><a href="demo/drawings/a201-section.svg"><img src="demo/drawings/a201-section.svg" alt="a201-section.svg" loading="lazy"></a><figcaption>a201-section.svg</figcaption></figure>
+<figure><a href="demo/drawings/a301-elev_south.svg"><img src="demo/drawings/a301-elev_south.svg" alt="a301-elev_south.svg" loading="lazy"></a><figcaption>a301-elev_south.svg</figcaption></figure>
+<figure><a href="demo/drawings/a302-elev_east.svg"><img src="demo/drawings/a302-elev_east.svg" alt="a302-elev_east.svg" loading="lazy"></a><figcaption>a302-elev_east.svg</figcaption></figure>
+<figure><a href="demo/renders/01-approach.png"><img src="demo/renders/01-approach.png" alt="01-approach.png" loading="lazy"></a><figcaption>01-approach.png</figcaption></figure>
+<figure><a href="demo/renders/02-interior-out.png"><img src="demo/renders/02-interior-out.png" alt="02-interior-out.png" loading="lazy"></a><figcaption>02-interior-out.png</figcaption></figure>
+<figure><a href="demo/renders/03-outdoor-room.png"><img src="demo/renders/03-outdoor-room.png" alt="03-outdoor-room.png" loading="lazy"></a><figcaption>03-outdoor-room.png</figcaption></figure>
+<h2>The skill</h2>
+<p><code>output/richard-neutra-architect/</code> — same shape as your existing Mies and Frank Lloyd Wright
+architect skills: design moves in order, a 7-colour material palette wired to the arch-render
+presets, a 13-point scored review checklist, cited sources, and an offline test. One command
+generates the palette card and review sheet:</p>
+<pre><code>design-python scripts/style_card.py --out notes
+</code></pre>
+<p>Every factual claim in it was fact-checked against saved sources: <strong>40 claims checked, 35 passed,
+4 corrected, 1 unsourced word removed, 0 open</strong> (log: <code>notes/factcheck-log.md</code>).</p>
+<h2>The demo — Orchard Slope House</h2>
+<p>An original 50 × 30 ft house on an invented south-facing hillside in Leelanau County, Michigan,
+designed strictly through the skill: entry from the road on the closed north face, glass and a
+30 × 12 ft covered outdoor room to the view, 13.5-ft south overhang sized from real sun geometry
+(winter noon sun 21.6° reaches 4'-2" up the glass and 10'-6" inside; summer 68.4° is fully shaded).</p>
+<p><strong>Key numbers</strong></p>
+<ul>
+<li>Self-review score: <strong>24 / 26 = 92%</strong> (aim was ≥80%). The two 1s are honest scope gaps, not
+  design misses: no real-client observation week (client invented for the exercise) and no energy
+  or code model executed.</li>
+<li><strong>3 renders</strong>, 1920 × 1080, Cycles on GPU, true sun for the site (approach, interior looking
+  through the glass wall, covered outdoor room).</li>
+<li>Memo PDF: <strong>9 pages</strong> — 2-page memo with the scored checklist, 4 drawing sheets (A3), 3 render
+  pages.</li>
+<li><strong>4 drawings</strong> — plan (1:76), section and two elevations (1:50) — as SVG and PDF, dimensioned.</li>
+</ul>
+<h2>Assumptions</h2>
+<ul>
+<li>"Skill" = an AgentSkill folder in the established <code>*-architect</code> pattern, so it installs and is
+  discovered like your Mies/FLW skills. We propose it (<code>skills-proposed/</code>); we did not install it.</li>
+<li>The skill enables <strong>original designs in the manner of</strong> Neutra — never replicas of his buildings,
+  never presented as his work (see LIMITS.md).</li>
+<li>The Leelanau demo site and its client are <strong>invented</strong> for the exercise; that is why the client
+  questionnaire has no observation week behind it.</li>
+<li>Michigan climate/code notes in the skill are <strong>advisory pointers</strong> (to the sun-path and
+  michigan-building-department skills), not a code-compliance study.</li>
+<li>No stage of the plan was revised mid-flight; all seven stages ran as planned.</li>
+</ul>
+<h2>Limits — what the skill does NOT do</h2>
+<ul>
+<li>No energy model or code-compliance study (it names the permit path and leaves the engineering to
+  the follow-up skills / your engineer).</li>
+<li>No replicas of Neutra's actual buildings, and nothing presented as his work.</li>
+<li>The style is a starting point: codes, structure and climate decide over aesthetics, and the skill
+  says where they did.</li>
+</ul>
+<h2>Files</h2>
+<table>
+<thead>
+<tr>
+<th>path</th>
+<th>what it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>output/richard-neutra-architect/SKILL.md</code></td>
+<td>the skill: design moves, workflow, example</td>
+</tr>
+<tr>
+<td><code>output/richard-neutra-architect/style.json</code></td>
+<td>palette, materials, 13-point checklist</td>
+</tr>
+<tr>
+<td><code>output/richard-neutra-architect/scripts/style_card.py</code></td>
+<td>writes palette PNG + review sheet, prints render material calls</td>
+</tr>
+<tr>
+<td><code>output/richard-neutra-architect/references/sources.md</code></td>
+<td>every cited source, with URLs</td>
+</tr>
+<tr>
+<td><code>output/richard-neutra-architect/LIMITS.md</code></td>
+<td>original-designs-only rules</td>
+</tr>
+<tr>
+<td><code>output/richard-neutra-architect/tests/test.sh</code></td>
+<td>offline test (run from the skill folder) — PASS</td>
+</tr>
+<tr>
+<td><code>output/demo/design-memo.pdf</code></td>
+<td>client memo, 9 pp: memo + drawings + renders</td>
+</tr>
+<tr>
+<td><code>output/demo/drawings/a101-plan.svg</code> / <code>.pdf</code></td>
+<td>floor plan, 1:76 @ A3</td>
+</tr>
+<tr>
+<td><code>output/demo/drawings/a201-section.svg</code> / <code>.pdf</code></td>
+<td>section with computed sun rays, 1:50</td>
+</tr>
+<tr>
+<td><code>output/demo/drawings/a301-elev_south.svg</code> / <code>.pdf</code></td>
+<td>south elevation, 1:50</td>
+</tr>
+<tr>
+<td><code>output/demo/drawings/a302-elev_east.svg</code> / <code>.pdf</code></td>
+<td>east elevation with terrace/stair cut, 1:50</td>
+</tr>
+<tr>
+<td><code>output/demo/renders/01-approach.png</code></td>
+<td>approach up the slope, summer evening, 1920×1080</td>
+</tr>
+<tr>
+<td><code>output/demo/renders/02-interior-out.png</code></td>
+<td>interior looking through the glass wall, winter noon sun, 1920×1080</td>
+</tr>
+<tr>
+<td><code>output/demo/renders/03-outdoor-room.png</code></td>
+<td>covered outdoor room, 1920×1080</td>
+</tr>
+<tr>
+<td><code>output/demo/design/model.py</code></td>
+<td>Blender scene source (regenerates the model)</td>
+</tr>
+<tr>
+<td><code>output/demo/design/scene.blend</code></td>
+<td>final scene, winter sun, final cameras</td>
+</tr>
+<tr>
+<td><code>output/demo/design/scene-summer.blend</code></td>
+<td>final scene, summer-evening sun</td>
+</tr>
+</tbody>
+</table>
+<p>The skill is also packaged for adoption at <code>skills-proposed/richard-neutra-architect/</code> (same files
+plus <code>PROPOSAL.md</code> with the test and fact-check evidence). Working logs: <code>notes/render-log.md</code>,
+<code>notes/visual-review.md</code>, <code>notes/demo-review.md</code>, <code>notes/demo-design-log.md</code>.</p>
+</body></html>

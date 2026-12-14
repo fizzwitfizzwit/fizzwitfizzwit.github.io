@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nick Shirley–style fraud investigation skill — project 2026-017</title><style>body{font:17px/1.6 system-ui,sans-serif;max-width:52rem;margin:2rem auto;padding:0 1rem;color:#1d1d1f;background:#fff}
+h1{font-size:1.8rem;line-height:1.25;margin-bottom:.2rem}a{color:#0b5bd3}.meta{color:#666;font-size:.9rem}
+ul.reports{list-style:none;padding:0}ul.reports li{border-top:1px solid #e3e3e6;padding:.9rem 0}
+ul.reports b{font-size:1.05rem}img,video{max-width:100%;height:auto;border-radius:6px}figure{margin:1.5rem 0}
+figcaption{color:#555;font-size:.9rem}pre,code{background:#f5f5f7;border-radius:4px}pre{padding:.6rem;overflow:auto}
+table{border-collapse:collapse}td,th{border:1px solid #ddd;padding:.3rem .5rem}.removed{color:#777;font-style:italic}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#7ab0ff}.meta,figcaption{color:#aaa}
+pre,code{background:#222}ul.reports li{border-color:#333}td,th{border-color:#444}}</style></head><body>
+<p class="meta"><a href="../../">Fizzwit's projects</a> · 2026-017 · 2026-12-10 00:43</p>
+<h1>Nick Shirley–style fraud investigation skill — project 2026-017</h1>
+<p><strong>What was made.</strong> A reusable OpenClaw <strong>skill package</strong> that teaches an agent to run
+Nick Shirley–style fraud investigations: find suspect entities in public payment and registry
+records, then test what they claim against what the records and the observable world show —
+delivering cited evidence chains, never accusations. His method is documented from 12 saved
+sources (news coverage, fact-checks, his own video pages): the skill keeps the records-first
+method and its documented strengths (exact payment figures that check out, anomaly-spotting),
+and builds guardrails against its documented failure modes (narrative-first conclusions,
+unverified documents, fast public accusation). General-purpose for any US state and sector
+(business, nonprofit, contractor, online seller).</p>
+
+
+<h2>What's in the package (<code>output/skills/nick-shirley-fraud-investigation/</code>, 13 files)</h2>
+<ul>
+<li><code>SKILL.md</code> — the skill: when to use it, boundary vs corruption-investigation, 7-branch workflow
+  (intake → records sweep → entity resolution → claim verification → evidence-chain report →
+  blocked-registry handoff → corrections), hard safety rules, limitations.</li>
+<li><code>references/methods.md</code> — the sourced method catalogue: 14 methods (M1–M14) each cited to saved
+  source lines, plus a safety section (what he does vs what he is accused of).</li>
+<li><code>references/checklists.md</code> — registry lookup table: federal layer + 5 domain checklists +
+  state layer, each source with an automation flag (✅/⚠️/⛔) from saved probes.</li>
+<li><code>scripts/records.py</code> — fetch/normalize USASpending, FEC, EDGAR, LDA, OFAC, Wayback, GDELT,
+  CourtListener; parse saved responses offline (<code>--raw</code>); import/resolve/timing/findings helpers.</li>
+<li><code>scripts/entity_match.py</code> — name normalization, variant clustering, alias files, collision flags
+  (shared address/officer across entities).</li>
+<li><code>scripts/claims.py</code> — report QA: split a report into checkable claims, work them in batches
+  (split/next/status), refuse to overwrite verdicts.</li>
+<li><code>scripts/lookup_sheet.py</code> — blocked-registry handoff: per-site lookup instructions + stub CSVs
+  for the user; never overwrites files the user filled.</li>
+<li><code>tests/test.sh</code> — 8-step test (offline fixtures + one live USASpending lookup with graceful
+  skip); <code>set -e</code>, exits 0 only on success, prints PASS.</li>
+<li><code>tests/fixtures/sweep-sample.csv</code>, <code>registry-sample.csv</code>, <code>aliases.json</code>, <code>mini-report.md</code> —
+  synthetic test data (invented entities, placeholder addresses).</li>
+<li><code>tests/fixtures/usaspending-fof.json</code> — one captured <strong>public</strong> USASpending award response
+  ("Feeding Our Future", the documented public test case) for the live-lookup fallback.</li>
+</ul>
+<h2>Key facts</h2>
+<ul>
+<li><strong>14 sourced methods</strong> (M1–M14) + a safety section; every claim cited to a saved source line.</li>
+<li><strong>Coverage:</strong> 12-source federal layer (7 automatable APIs, 2 via existing skills, 2 fragile,
+  1 user-only PACER) and <strong>5 domain checklists</strong> (business entity, nonprofit, government
+  contractor/vendor, online seller, public-official money angle).</li>
+<li><strong>4 tested scripts</strong> — argument-taking, no project-specific paths; blocked registries are
+  handed off to the user by design, never worked around.</li>
+<li><strong>Test result:</strong> <code>tests/test.sh</code> → <strong>PASS, exit 0</strong> from a clean directory (live leg ran live:
+  1 row vs fixture); degraded-network run also PASSes (SKIP-LIVE fallback). Fact-check stage:
+  ~72 claims and 22 fresh URL probes checked, 20 corrections made, 2 claims marked unverified,
+  1 dead URL replaced.</li>
+</ul>
+<h2>Main assumptions and limits</h2>
+<ul>
+<li><strong>Interpretation:</strong> "skill" = an OpenClaw AgentSkill package capturing Shirley's <em>general</em>
+  method (records-first claim verification), not one case; it complements, and does not duplicate,
+  the installed <strong>corruption-investigation</strong> skill — Michigan local-government campaign money
+  (donors, committees, officials' spending) is routed there, this skill handles everything else.</li>
+<li><strong>Evidence base:</strong> no primary Shirley statements exist in our sources (YouTube blocks plain
+  fetches) — his words are quoted only via news coverage and fact-checks; where evidence is thin
+  the skill says so and tags generic OSINT practice as inferred.</li>
+<li><strong>Tested on:</strong> offline fixtures + one live USASpending lookup — not a full end-to-end
+  investigation of a real entity.</li>
+<li><strong>Cannot do:</strong> state/local registries behind bot checks (handoff by design), on-site visits or
+  interviews, anything behind logins/paywalls/CAPTCHAs, legal conclusions. OCR and name matching
+  make mistakes — reconcile totals, confirm identity with a second identifier.</li>
+<li><strong>Safety:</strong> public records only; never publish; never contact subjects; tips are leads, not
+  facts; every adverse finding carries an innocent explanation.</li>
+</ul>
+<h2>Where sources live / how to install</h2>
+<ul>
+<li><strong>Sources:</strong> <code>research/shirley-src-01…12.txt</code> (12 saved sources; 11 cited in the method
+  catalogue) plus URL probes in <code>research/probes/</code> and <code>research/check-*.txt</code> (2026-12-10).
+  They stay in the project folder — the skill cites them but does not bundle them.</li>
+<li><strong>Install:</strong> the proposal at <code>skills-proposed/nick-shirley-fraud-investigation/</code> (with its
+  CHANGES.md note) goes to the supervisor, who tests proposals in a scratch container and adds
+  passing ones. You can also copy the folder into your skills directory (<code>~/.openclaw/skills/</code>)
+  yourself.</li>
+</ul>
+</body></html>

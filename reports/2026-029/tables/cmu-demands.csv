@@ -1,0 +1,5 @@
+case,p_base_service_psf,p_base_factored_psf,Mu_service_inlb_ft,Mu_factored_inlb_ft,Vu_service_lb_ft,Vu_factored_lb_ft,prop_reaction_service_lb_ft
+drained_atrest_qs,540.0,864.0,32128.0,51405.0,1908.0,3053.0,652.0
+drained_atrest_noqs,440.0,704.0,22528.0,36045.0,1408.0,2253.0,352.0
+drained_active_qs,360.0,576.0,21419.0,34270.0,1272.0,2035.0,435.0
+undrained_atrest_hydro_qs,1039.2,1662.7,57687.0,92299.0,3505.0,5609.0,1051.0

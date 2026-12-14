@@ -1,0 +1,4 @@
+wall,conc_ft3_per_run_ft,conc_yd3_per_run_ft,rebar_lb_per_run_ft,formwork_SF_per_run_ft,weight_lb_per_run_ft,plan_envelope_ft,basis
+wavy 8in CIP (THIS DESIGN),8.98,0.333,60.9,23.9,1408.0,2.67,wall+cap+ftg concrete; rebar incl 10% laps; formwork = developed area both faces
+straight 8in CIP (same cap/ftg),7.28,0.27,49.0,19.3,1141.0,0.0,"identical rebar layout, cap and footing sections for fair comparison"
+8in grouted CMU (stage-3 benchmark),2.82,0.105,8.2,0.0,731.0,0.0,"stage-3 benchmark row: 9 blocks/ft, #7@24 verticals only (rebar basis differs — no horizontals/mat counted); conc column = grout only, blocks are masonry units"

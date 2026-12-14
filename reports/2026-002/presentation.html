@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Leelanau Hillside House — Concept Design</title>
+<style>
+@page { size: 1152px 648px; margin: 0; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Helvetica Neue", Helvetica, Arial, "DejaVu Sans", sans-serif; color: #23262a; background: #ffffff; }
+.slide { width: 1152px; height: 648px; overflow: hidden; position: relative; background: #f7f5f1;
+         page-break-after: always; break-after: page; display: flex; flex-direction: column; }
+.slide:last-child { page-break-after: auto; break-after: auto; }
+/* title block — every slide */
+.tbar { height: 54px; flex: 0 0 54px; display: flex; align-items: center; padding: 0 36px;
+        border-bottom: 3px solid #9c4a2f; background: #f7f5f1; }
+.tbar .proj { font-size: 19px; font-weight: 700; letter-spacing: .4px; }
+.tbar .meta { margin-left: auto; font-size: 13px; color: #6b6f76; letter-spacing: .3px; }
+.tbar .pn { margin-left: 28px; font-size: 13px; font-weight: 700; color: #9c4a2f; white-space: nowrap; }
+/* image frame */
+.frame { position: relative; height: 432px; flex: 0 0 432px; overflow: hidden; background: #e8e4dd; }
+.frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.frame.contain { background: #fdfcfa; }
+.frame.contain img { object-fit: contain; }
+.frame.split { display: flex; gap: 4px; }
+.frame.split .cell { position: relative; flex: 1; overflow: hidden; background: #e8e4dd; }
+.frame.split img { width: 100%; height: 100%; object-fit: cover; }
+.chip { position: absolute; left: 12px; bottom: 10px; background: rgba(247,245,241,.93); color: #23262a;
+        font-size: 13px; font-weight: 600; padding: 4px 10px; border-left: 3px solid #9c4a2f; }
+/* text band */
+.band { flex: 1; padding: 14px 40px 10px; display: flex; flex-direction: column; min-height: 0; }
+.band h2 { font-size: 33px; line-height: 1.08; color: #23262a; margin-bottom: 7px; }
+.band h2 em { color: #9c4a2f; font-style: normal; }
+.band p { font-size: 19px; line-height: 1.38; color: #3a3e44; }
+.fn { margin-top: auto; padding-top: 6px; font-size: 12px; color: #8a8e95; }
+/* cover */
+.cover h1 { font-size: 54px; line-height: 1.05; color: #23262a; margin-bottom: 6px; }
+.cover h1 span { color: #9c4a2f; }
+.cover .sub { font-size: 22px; color: #3a3e44; margin-bottom: 8px; }
+/* slide 2 checklist */
+.s2 { flex: 1; display: flex; padding: 16px 36px 10px; gap: 26px; min-height: 0; }
+.s2 .left { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+.s2 h2 { font-size: 33px; line-height: 1.08; margin-bottom: 7px; }
+.s2 h2 em { color: #9c4a2f; font-style: normal; }
+.s2 .lead { font-size: 18px; line-height: 1.35; color: #3a3e44; margin-bottom: 10px; }
+.check { display: grid; grid-template-columns: 1fr 1fr; gap: 5px 20px; }
+.check div { font-size: 13.5px; line-height: 1.3; color: #3a3e44; }
+.check b { color: #9c4a2f; font-weight: 700; }
+.s2 .thumbs { flex: 0 0 330px; display: flex; flex-direction: column; gap: 8px; }
+.s2 .thumbs img { width: 330px; height: 152px; object-fit: cover; display: block; border-left: 3px solid #9c4a2f; }
+/* text slides 18-20 */
+.tworow { flex: 1; display: flex; min-height: 0; }
+.tworow .txt { flex: 1; padding: 20px 36px 12px; display: flex; flex-direction: column; min-width: 0; }
+.tworow .txt h2 { font-size: 33px; line-height: 1.08; margin-bottom: 8px; }
+.tworow .txt h2 em { color: #9c4a2f; font-style: normal; }
+.tworow .txt p { font-size: 19px; line-height: 1.4; color: #3a3e44; margin-bottom: 10px; }
+.tworow .txt ul { list-style: none; }
+.tworow .txt li { font-size: 16px; line-height: 1.4; color: #3a3e44; padding-left: 18px; position: relative; margin-bottom: 7px; }
+.tworow .txt li:before { content: ""; position: absolute; left: 0; top: 8px; width: 9px; height: 9px; background: #9c4a2f; }
+.tworow .pic { flex: 0 0 430px; position: relative; overflow: hidden; background: #fdfcfa; border-left: 3px solid #9c4a2f; }
+.tworow .pic img { width: 100%; height: 100%; object-fit: contain; display: block; }
+</style>
+</head>
+<body>
+
+<!-- ============ SLIDE 1 — COVER ============ -->
+<section class="slide">
+  <div class="tbar"><span class="proj">Leelanau Hillside House</span><span class="meta">Concept Design &middot; 2026-12-05</span><span class="pn">01 / 20</span></div>
+  <div class="frame"><img src="../renders/01-southwest-sunset.png" alt="Southwest sunset render"></div>
+  <div class="band cover">
+    <h1>Leelanau <span>Hillside House</span></h1>
+    <div class="sub">An energy-efficient contemporary house on a south-facing slope — presented for the client design meeting.</div>
+    <p>A contemporary all-electric house cut into a south-facing hillside in Leelanau County: passive solar, a very tight envelope, sixty square metres of deck, and a rooftop observatory facing the Lake Michigan sunset.</p>
+    <div class="fn">source: output/report.md §1&ndash;§3; render: renders/01-southwest-sunset.png (21 Dec, 14.8&deg; sun)</div>
+  </div>
+</section>
+
+<!-- ============ SLIDE 2 — WHAT YOU ASKED FOR ============ -->
+<section class="slide">
+  <div class="tbar"><span class="proj">Leelanau Hillside House</span><span class="meta">Concept Design &middot; 2026-12-05</span><span class="pn">02 / 20</span></div>
+  <div class="s2">
+    <div class="left">
+      <h2>What you asked for <em>&rarr;</em> what we designed</h2>
+      <div class="lead">Every line of your brief is answered by a drawing, a checked number, or a simulation — nothing promised that we cannot show.</div>
+      <div class="check">
+        <div><b>A1</b> Contemporary, raw materials &#10003;</div>
+        <div><b>B1</b> Efficient to heat &amp; cool in 6A &#10003;</div>
+        <div><b>A2</b> Walk-out exposed-CMU basement, south &#10003;</div>
+        <div><b>B2</b> Passive solar on the south slope &#10003;</div>
+        <div><b>A3</b> Corrugated steel siding &#10003;</div>
+        <div><b>B3</b> Very insulated, airtight envelope &#10003;</div>
+        <div><b>A4</b> Corrugated steel roof &#10003;</div>
+        <div><b>B4</b> Efficient all-electric systems &#10003;</div>
+        <div><b>A5</b> A large deck (60 m&sup2;) &#10003;</div>
+        <div><b>C1</b> ~2,000 ft&sup2; main + walk-out lower &#10003;</div>
+        <div><b>A6</b> Rooftop deck: sunset, stargazing, guards, dark-sky light &#10003;</div>
+        <div><b>C2</b> 3 bedrooms (4 sleeping rooms) &#10003;</div>
+        <div><b>C3</b> Builds with the 12.5 % slope &#10003;</div>
+        <div><b>C4</b> Buildable, affordable-ish &#10003;</div>
+        <div><b>C5</b> Every assumption stated &#10003;</div>
+      </div>
+      <div class="fn">source: checklist plan/plan.md §2; answers output/report.md §1 (checklist table), §3&ndash;§11</div>
+    </div>
+    <div class="thumbs">
+      <img src="../renders/02-south-elevation.png" alt="South elevation">
+      <img src="../renders/04-roof-deck-dusk.png" alt="Roof deck at dusk">
+      <img src="../renders/05-night-stars.png" alt="Night render">
+    </div>
+  </div>
+</section>
+
+<!-- ============ SLIDE 3 — THE SITE ============ -->
+<section class="slide">
+  <div class="tbar"><span class="proj">Leelanau Hillside House</span><span class="meta">Concept Design &middot; 2026-12-05</span><span class="pn">03 / 20</span></div>
+  <div class="frame contain"><img src="../renders/site-axon.png" alt="Site axonometric"></div>
+  <div class="band">
+    <h2>The site: slope, sun, view</h2>
+    <p>The lot falls one metre every eight metres to the south, with open sky south and west and a distant view toward Lake Michigan. We build with the slope, not against it.</p>
+    <div class="fn">source: output/report.md §1; design/geometry.json §site; [W1] Traverse City TMYx station</div>
+  </div>
+</section>
+
+<!-- ============ SLIDE 4 — CLIMATE ============ -->
+<section class="slide">
+  <div class="tbar"><span class="proj">Leelanau Hillside House</span><span class="meta">Concept Design &middot; 2026-12-05</span><span class="pn">04 / 20</span></div>
+  <div class="frame contain"><img src="../renders/chart-monthly.png" alt="Monthly climate chart"></div>
+  <div class="band">
+    <h2>Climate in numbers</h2>
+    <p>Traverse City weather makes this a heating-dominated house: 3,905 heating degree-days against 301 cooling (base 18.3&nbsp;&deg;C), and December sun a sixth of June's. Design cold: minus 16.9&nbsp;&deg;C.</p>
+    <div class="fn">source: [W3] .stat via output/report.md §2; chart: energy/chart-monthly.png (run-design monthly table)</div>
+  </div>
+</section>
+
+<!-- ============ SLIDE 5 — THE DESIGN IDEA ============ -->
+<section class="slide">
+  <div class="tbar"><span class="proj">Leelanau Hillside House</span><span class="meta">Concept Design &middot; 2026-12-05</span><span class="pn">05 / 20</span></div>
+  <div class="frame contain"><img src="../renders/massing.png" alt="Massing diagram — three moves"></div>
+  <div class="band">
+    <h2>The design idea: three moves</h2>
+    <p>Each move comes from a computed site or climate fact: cut into the hill and berm the north; two blocks stepping down west behind a glazed link; the roof becomes a destination.</p>
+    <div class="fn">source: output/report.md §3; drawing: renders/massing.png (drawn from design/geometry.json)</div>
+  </div>
+</section>
+
+<!-- ============ SLIDE 6 — SECTION ============ -->
+<section class="slide">
+  <div class="tbar"><span class="proj">Leelanau Hillside House</span><span class="meta">Concept Design &middot; 2026-12-05</span><span class="pn">06 / 20</span></div>
+  <div class="frame contain"><img src="../renders/section.png" alt="North-south section through the hillside"></div>
+  <div class="band">
+    <h2>Section through the hillside</h2>
+    <p>The section does the work: a walk-out lower level in exposed concrete block, full-height south glass under a 0.95&nbsp;m overhang, and the observation deck at +5.70&nbsp;m above.</p>
+    <div class="fn">source: output/report.md §4; design/geometry-summary.txt; drawing: renders/section.png</div>
+  </div>
+</section>
+
+<!-- ============ SLIDE 7 — MAIN LEVEL PLAN ============ -->
+<section class="slide">
+  <div class="tbar"><span class="proj">Leelanau Hillside House</span><span class="meta">Concept Design &middot; 2026-12-05</span><span class="pn">07 / 20</span></div>
+  <div class="frame contain"><img src="../renders/plan-main.png" alt="Main level plan"></div>
+  <div class="band">
+    <h2>Main level + areas</h2>
+    <p>Main level 117.00&nbsp;m&sup2; plus upper 96.00&nbsp;m&sup2; gives 213.00&nbsp;m&sup2; (2,293&nbsp;ft&sup2;) of principal living; with the 92.04&nbsp;m&sup2; walk-out lower level, 305.04&nbsp;m&sup2; conditioned in total — four sleeping rooms.</p>
+    <div class="fn">source: design/geometry-summary.txt; output/report.md §4; plan: renders/plan-main.png</div>
+  </div>
+</section>
+
+<!-- ============ SLIDE 8 — LOWER LEVEL ============ -->
+<section class="slide">
+  <div class="tbar"><span class="proj">Leelanau Hillside House</span><span class="meta">Concept Design &middot; 2026-12-05</span><span class="pn">08 / 20</span></div>
+  <div class="frame contain"><img src="../renders/plan-lower.png" alt="Lower level plan with walk-out"></div>
+  <div class="band">
+    <h2>Lower level: the walk-out</h2>
+    <p>The 92.04&nbsp;m&sup2; lower level walks out at grade to its own 12&nbsp;m&sup2; terrace, all in exposed concrete block, with two bedrooms held at the hill's stable temperature.</p>
+    <div class="fn">source: design/geometry-summary.txt; output/report.md §4; plan: renders/plan-lower.png</div>
+  </div>
+</section>
+
+<!-- ============ SLIDE 9 — MATERIALS ============ -->
+<section class="slide">
+  <div class="tbar"><span class="proj">Leelanau Hillside House</span><span class="meta">Concept Design &middot; 2026-12-05</span><span class="pn">09 / 20</span></div>
+  <div class="frame contain"><img src="../renders/materials-board.png" alt="Materials board"></div>
+  <div class="band">
+    <h2>Materials board</h2>
+    <p>Four raw materials, each chosen for behaviour: block that retains and stores heat, steel that sheds weather, glass only where it earns its place, timber underfoot.</p>
+    <div class="fn">source: output/report.md §10; board: renders/materials-board.png (swatches rendered from model/house.blend)</div>
+  </div>
+</section>
+
+<!-- ============ SLIDE 10 — SOUTH FACADE + SHADING ============ -->
+<section class="slide">
+  <div class="tbar"><span class="proj">Leelanau Hillside House</span><span class="meta">Concept Design &middot; 2026-12-05</span><span class="pn">10 / 20</span></div>
+  <div class="frame split">
+    <div class="cell"><img src="../renders/02-south-elevation.png" alt="South elevation"><span class="chip">South elevation — render</span></div>
+    <div class="cell"><img src="../renders/sun-shading.png" alt="Sun shading diagram, three noon states" style="object-fit:contain;background:#fdfcfa"><span class="chip">Overhang shading — Mar / Jun / Dec noon</span></div>
+  </div>
+  <div class="band">
+    <h2>South facade: glazing + overhang</h2>
+    <p>South glass is 30.24&nbsp;m&sup2; — 9.9&nbsp;% of floor, under the ~12&nbsp;% direct-gain cap — with a 0.95&nbsp;m overhang sized from this site's own computed sun angles.</p>
+    <div class="fn">source: design/geometry-summary.txt; output/report.md §4/§6; cap [S10]; diagram: renders/sun-shading.png</div>
+  </div>
+</section>
+
+<!-- ============ SLIDE 11 — SUN STUDY ============ -->
+<section class="slide">
+  <div class="tbar"><span class="proj">Leelanau Hillside House</span><span class="meta">Concept Design &middot; 2026-12-05</span><span class="pn">11 / 20</span></div>
+  <div class="frame split">
+    <div class="cell"><img src="../renders/06-sun-winter-noon.png" alt="Winter noon render — sun reaches the glass"><span class="chip">21 Dec noon — sun 21.9&deg;: 84 % of glass in sun</span></div>
+    <div class="cell"><img src="../renders/07-sun-summer-noon.png" alt="Summer noon render — overhang shades the glass"><span class="chip">21 Jun noon — sun 68.7&deg;: 100 % shaded</span></div>
+  </div>
+  <div class="band">
+    <h2>Sun study: winter in, summer out</h2>
+    <p>Same camera, same overhang, two solstices: in December the low sun reaches 84&nbsp;% of the south glass; in June the 0.95&nbsp;m blade shades 100&nbsp;% of it. Passive solar, tuned.</p>
+    <div class="fn">source: design/geometry-summary.txt; output/report.md §6; altitudes [SG] (pvlib, 44.74&deg; N)</div>
+  </div>
+</section>
+
+<!-- ============ SLIDE 12 — THE LARGE DECK ============ -->
+<section class="slide">
+  <div class="tbar"><span class="proj">Leelanau Hillside House</span><span class="meta">Concept Design &middot; 2026-12-05</span><span class="pn">12 / 20</span></div>
+  <div class="frame"><img src="../renders/03-aerial.png" alt="Aerial render showing the decks"></div>
+  <div class="band">
+    <h2>The large deck</h2>
+    <p>Sixty square metres outdoors: a 48&nbsp;m&sup2; great-deck along the south face and a stepped 12&nbsp;m&sup2; terrace below it, both guarded at 1.10&nbsp;m, opening the living rooms south.</p>
+    <div class="fn">source: design/geometry-summary.txt (decks 48.0 + 12.0 m², guard 1.10 m); output/report.md §4</div>
+  </div>
+</section>
+
+<!-- ============ SLIDE 13 — ROOFTOP OBSERVATION DECK ============ -->
+<section class="slide">
+  <div class="tbar"><span class="proj">Leelanau Hillside House</span><span class="meta">Concept Design &middot; 2026-12-05</span><span class="pn">13 / 20</span></div>
+  <div class="frame"><img src="../renders/04-roof-deck-dusk.png" alt="Roof observation deck at dusk, looking west"></div>
+  <div class="band">
+    <h2>Rooftop observation deck</h2>
+    <p>A 32&nbsp;m&sup2; deck at +5.70&nbsp;m faces the 250&deg;&ndash;280&deg; sunset band over Lake Michigan, reached by the interior stair — no ladder, no hatch — with seating and 1.10&nbsp;m guards.</p>
+    <div class="fn">source: output/report.md §3&ndash;§4; sunset band design/concept.md §9; render looks west at dusk (sun −6&deg;, az 265&deg;)</div>
+  </div>
+</section>
+
+<!-- ============ SLIDE 14 — DARK-SKY LIGHTING ============ -->
+<section class="slide">
+  <div class="tbar"><span class="proj">Leelanau Hillside House</span><span class="meta">Concept Design &middot; 2026-12-05</span><span class="pn">14 / 20</span></div>
+  <div class="frame"><img src="../renders/05-night-stars.png" alt="Night render — shielded warm lights, star sky"></div>
+  <div class="band">
+    <h2>Dark-sky lighting plan</h2>
+    <p>Thirteen fixtures, every one 2700&nbsp;K, fully shielded with zero uplight: the decks stay safe for stargazing while the sky above the house stays dark. Switchable, on their own circuit.</p>
+    <div class="fn">source: output/report.md §9; notes/dark-sky.md; guidance [S35][S40]; fixture schedule model/render.py</div>
+  </div>
+</section>
+
+<!-- ============ SLIDE 15 — ENVELOPE ============ -->
+<section class="slide">
+  <div class="tbar"><span class="proj">Leelanau Hillside House</span><span class="meta">Concept Design &middot; 2026-12-05</span><span class="pn">15 / 20</span></div>
+  <div class="frame contain"><img src="../renders/envelope-diagram.png" alt="Envelope assembly build-ups"></div>
+  <div class="band">
+    <h2>The envelope: insulated and airtight</h2>
+    <p>Walls RSI&nbsp;6.0 (R-34, U-0.17), roof RSI&nbsp;8.5 (R-48), bermed block RSI&nbsp;3.9, airtightness &le;&nbsp;0.6&nbsp;ACH50 — with one honest open item: the roof's code-compliance route.</p>
+    <div class="fn">source: output/report.md §5 (incl. roof compliance note); design/geometry.json §thermal; code [S13], limit [S14]</div>
+  </div>
+</section>
+
+<!-- ============ SLIDE 16 — ENERGY PERFORMANCE ============ -->
+<section class="slide">
+  <div class="tbar"><span class="proj">Leelanau Hillside House</span><span class="meta">Concept Design &middot; 2026-12-05</span><span class="pn">16 / 20</span></div>
+  <div class="frame contain"><img src="../renders/chart-variants.png" alt="Energy variant comparison chart"></div>
+  <div class="band">
+    <h2>Energy performance, simulated</h2>
+    <p>Heating 3,948&nbsp;kWh/yr (12.94&nbsp;kWh/m&sup2;&middot;yr) — 52.6&nbsp;% less than code-minimum, under the Passivhaus 15 limit. Cooling 7,120&nbsp;kWh/yr (23.34&nbsp;kWh/m&sup2;&middot;yr), up 20.1&nbsp;%: the right trade at 13:1.</p>
+    <div class="fn">source: energy/results-table.csv (code variant 8,331 kWh/yr heating); EnergyPlus 26.2, TMYx 2011&ndash;2025; output/report.md §7</div>
+  </div>
+</section>
+
+<!-- ============ SLIDE 17 — SYSTEMS ============ -->
+<section class="slide">
+  <div class="tbar"><span class="proj">Leelanau Hillside House</span><span class="meta">Concept Design &middot; 2026-12-05</span><span class="pn">17 / 20</span></div>
+  <div class="frame contain"><img src="../renders/systems-diagram.png" alt="Systems diagram — air and energy paths"></div>
+  <div class="band">
+    <h2>All-electric systems</h2>
+    <p>One cold-climate heat pump — simulated peak 3.58&nbsp;kW, design-day 4.3&nbsp;kW, selected &asymp;5&ndash;5.5&nbsp;kW at &minus;16.9&nbsp;&deg;C — plus an ERV recovering 75&nbsp;% of ventilation heat, heat-pump water heater, deferred 34&nbsp;m&sup2; PV.</p>
+    <div class="fn">source: output/report.md §8 (PV &asymp;7&ndash;8 kW estimate, generation not simulated); energy/results-table.csv; diagram: renders/systems-diagram.png</div>
+  </div>
+</section>
+
+<!-- ============ SLIDE 18 — COST & BUILDABILITY ============ -->
+<section class="slide">
+  <div class="tbar"><span class="proj">Leelanau Hillside House</span><span class="meta">Concept Design &middot; 2026-12-05</span><span class="pn">18 / 20</span></div>
+  <div class="tworow">
+    <div class="txt">
+      <h2>Cost drivers &amp; buildability</h2>
+      <p>Order-of-magnitude build cost <strong>$0.90&ndash;1.31&nbsp;M</strong> at the regional benchmark of $275&ndash;$400+/ft&sup2; — not a quotation.</p>
+      <ul>
+        <li>Levers, in order: floor area, dig depth, glass.</li>
+        <li>The bermed box avoids ~$19&ndash;30&nbsp;k; PV can be deferred.</li>
+        <li>6&nbsp;m spans, standard trades — buildable.</li>
+      </ul>
+      <div class="fn">source: output/report.md §10; benchmark [S49] (2025); spans design/concept.md §10.2</div>
+    </div>
+    <div class="pic"><img src="../renders/massing.png" alt="Massing diagram"></div>
+  </div>
+</section>
+
+<!-- ============ SLIDE 19 — RISKS & ASSUMPTIONS ============ -->
+<section class="slide">
+  <div class="tbar"><span class="proj">Leelanau Hillside House</span><span class="meta">Concept Design &middot; 2026-12-05</span><span class="pn">19 / 20</span></div>
+  <div class="tworow">
+    <div class="txt">
+      <h2>Risks, open questions, assumptions</h2>
+      <p>Risks we state plainly:</p>
+      <ul>
+        <li>Zoning/shoreline setbacks could move the building — pre-application first.</li>
+        <li>Ground conditions are assumed; borings will settle them.</li>
+        <li>Daylight in the deep plan needs checking (fallback: 10.5&nbsp;m).</li>
+        <li>Roof-deck framing and guard loads: a licensed engineer's domain.</li>
+      </ul>
+      <div class="fn">source: output/report.md §11; full register design/concept.md §12 (A1&ndash;A26)</div>
+    </div>
+    <div class="pic"><img src="../renders/section.png" alt="Section through the hillside"></div>
+  </div>
+</section>
+
+<!-- ============ SLIDE 20 — NEXT STEPS ============ -->
+<section class="slide">
+  <div class="tbar"><span class="proj">Leelanau Hillside House</span><span class="meta">Concept Design &middot; 2026-12-05</span><span class="pn">20 / 20</span></div>
+  <div class="tworow">
+    <div class="txt">
+      <h2>Next steps</h2>
+      <p>What we draw next, and what we need from you:</p>
+      <ul>
+        <li>You: confirm program, floor finish, budget band.</li>
+        <li>Us: zoning pre-application, borings, mechanical engineer's heat-pump sizing (4.3&nbsp;kW).</li>
+        <li>Then: design development — roof-deck framing, PV, envelope details.</li>
+      </ul>
+      <div class="fn">source: output/report.md §11 (open questions); design/concept.md §13</div>
+    </div>
+    <div class="pic"><img src="../renders/site-axon.png" alt="Site axonometric"></div>
+  </div>
+</section>
+
+</body>
+</html>

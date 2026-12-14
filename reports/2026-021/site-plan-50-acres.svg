@@ -1,0 +1,254 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2120" height="1800" viewBox="0 0 2120 1800">
+<rect width="2120" height="1800" fill="#FBFAF7"/>
+<defs><g id="house"><path d="M2,17 L22,2 L42,17 Z" fill="#8A6A48"/><rect x="6" y="17" width="32" height="27" fill="#C89B6C"/></g><g id="tree"><circle cx="0" cy="-9" r="12" fill="#6F8F5F" opacity="0.85"/><rect x="-2.5" y="0" width="5" height="11" fill="#7A6A55"/></g><pattern id="hatch" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0,16 L16,0" stroke="#6F8F5F" stroke-width="2" opacity="0.12"/></pattern></defs>
+<text x="70" y="92" font-family="Helvetica,Arial,sans-serif" font-size="46" font-weight="bold" fill="#2F2A25">Concept site plan — 50 acres</text>
+<text x="70" y="136" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="#6B655C">Schematic illustration, not a survey</text>
+<rect x="70" y="210" width="900" height="750" fill="#EDE2CE"/>
+<rect x="70" y="960" width="900" height="250" fill="#DFE3E8"/>
+<rect x="70" y="1210" width="450" height="500" fill="#D7E5F0"/>
+<rect x="520" y="1210" width="450" height="500" fill="#E9E5F1"/>
+<rect x="970" y="210" width="600" height="1500" fill="#E3EBD9"/>
+<rect x="970" y="210" width="600" height="1500" fill="url(#hatch)"/>
+<rect x="98" y="294" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="111" y="319"/>
+<rect x="184" y="294" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="197" y="319"/>
+<rect x="270" y="294" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="283" y="319"/>
+<rect x="356" y="294" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="369" y="319"/>
+<rect x="442" y="294" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="455" y="319"/>
+<rect x="528" y="294" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="541" y="319"/>
+<rect x="614" y="294" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="627" y="319"/>
+<rect x="700" y="294" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="713" y="319"/>
+<rect x="786" y="294" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="799" y="319"/>
+<rect x="872" y="294" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="885" y="319"/>
+<rect x="80" y="384" width="880" height="10" fill="#E8EAED"/>
+<rect x="98" y="407" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="111" y="432"/>
+<rect x="184" y="407" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="197" y="432"/>
+<rect x="270" y="407" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="283" y="432"/>
+<rect x="356" y="407" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="369" y="432"/>
+<rect x="442" y="407" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="455" y="432"/>
+<rect x="528" y="407" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="541" y="432"/>
+<rect x="614" y="407" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="627" y="432"/>
+<rect x="700" y="407" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="713" y="432"/>
+<rect x="786" y="407" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="799" y="432"/>
+<rect x="872" y="407" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="885" y="432"/>
+<rect x="80" y="497" width="880" height="10" fill="#E8EAED"/>
+<rect x="98" y="520" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="111" y="545"/>
+<rect x="184" y="520" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="197" y="545"/>
+<rect x="270" y="520" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="283" y="545"/>
+<rect x="356" y="520" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="369" y="545"/>
+<rect x="442" y="520" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="455" y="545"/>
+<rect x="528" y="520" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="541" y="545"/>
+<rect x="614" y="520" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="627" y="545"/>
+<rect x="700" y="520" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="713" y="545"/>
+<rect x="786" y="520" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="799" y="545"/>
+<rect x="872" y="520" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="885" y="545"/>
+<rect x="80" y="610" width="880" height="10" fill="#E8EAED"/>
+<rect x="98" y="633" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="111" y="658"/>
+<rect x="184" y="633" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="197" y="658"/>
+<rect x="270" y="633" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="283" y="658"/>
+<rect x="356" y="633" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="369" y="658"/>
+<rect x="442" y="633" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="455" y="658"/>
+<rect x="528" y="633" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="541" y="658"/>
+<rect x="614" y="633" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="627" y="658"/>
+<rect x="700" y="633" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="713" y="658"/>
+<rect x="786" y="633" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="799" y="658"/>
+<rect x="872" y="633" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="885" y="658"/>
+<rect x="80" y="723" width="880" height="10" fill="#E8EAED"/>
+<rect x="98" y="746" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="111" y="771"/>
+<rect x="184" y="746" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="197" y="771"/>
+<rect x="270" y="746" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="283" y="771"/>
+<rect x="356" y="746" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="369" y="771"/>
+<rect x="442" y="746" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="455" y="771"/>
+<rect x="528" y="746" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="541" y="771"/>
+<rect x="614" y="746" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="627" y="771"/>
+<rect x="700" y="746" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="713" y="771"/>
+<rect x="786" y="746" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="799" y="771"/>
+<rect x="872" y="746" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="885" y="771"/>
+<rect x="80" y="836" width="880" height="10" fill="#E8EAED"/>
+<rect x="98" y="859" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="111" y="884"/>
+<rect x="184" y="859" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="197" y="884"/>
+<rect x="270" y="859" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="283" y="884"/>
+<rect x="356" y="859" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="369" y="884"/>
+<rect x="442" y="859" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="455" y="884"/>
+<rect x="528" y="859" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="541" y="884"/>
+<rect x="614" y="859" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="627" y="884"/>
+<rect x="700" y="859" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="713" y="884"/>
+<rect x="786" y="859" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="799" y="884"/>
+<rect x="872" y="859" width="70" height="95" rx="4" fill="#F7F0E1" stroke="#CDBB97" stroke-width="1"/>
+<use href="#house" x="885" y="884"/>
+<text x="520" y="248" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="24" font-weight="bold" fill="#5B5145">RESIDENTIAL — 15 AC</text>
+<text x="520" y="278" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#6B655C">60 homes on ¼-acre lots (idealized grid)</text>
+<line x1="100" y1="1140" x2="940" y2="1140" stroke="#FFFFFF" stroke-width="5" stroke-dasharray="26 18"/>
+<text x="520" y="1048" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="23" font-weight="bold" fill="#454E5C">ROADS &amp; UTILITIES — 5 AC</text>
+<text x="520" y="1078" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#5D6673">streets, water &amp; utility infrastructure corridor</text>
+<text x="295" y="1262" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="bold" fill="#3E5A75">WATER · SEPTIC ·</text>
+<text x="295" y="1290" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="bold" fill="#3E5A75">COMMON UTILITIES — 5 AC</text>
+<circle cx="190" cy="1390" r="26" fill="#EAF2F8" stroke="#6C9AC0" stroke-width="4"/>
+<text x="190" y="1397" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#6C9AC0">S1</text>
+<circle cx="295" cy="1390" r="26" fill="#EAF2F8" stroke="#6C9AC0" stroke-width="4"/>
+<text x="295" y="1397" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#6C9AC0">S2</text>
+<circle cx="400" cy="1390" r="26" fill="#EAF2F8" stroke="#6C9AC0" stroke-width="4"/>
+<text x="400" y="1397" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#6C9AC0">S3</text>
+<path d="M295,1470 C320,1510 328,1528 328,1546 a33,33 0 1 1 -66,0 C262,1528 270,1510 295,1470 Z" fill="#6C9AC0" opacity="0.85"/>
+<text x="295" y="1640" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#3E5A75">septic fields · water management · common systems</text>
+<text x="745" y="1250" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="20" font-weight="bold" fill="#54466B">TRAILS · GARDENS ·</text>
+<text x="745" y="1276" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="20" font-weight="bold" fill="#54466B">PLAYGROUND — 5 AC</text>
+<rect x="572" y="1320" width="46" height="22" rx="4" fill="#6F8F5F" opacity="0.8"/>
+<rect x="630" y="1320" width="46" height="22" rx="4" fill="#6F8F5F" opacity="0.8"/>
+<rect x="688" y="1320" width="46" height="22" rx="4" fill="#6F8F5F" opacity="0.8"/>
+<rect x="572" y="1354" width="46" height="22" rx="4" fill="#6F8F5F" opacity="0.8"/>
+<rect x="630" y="1354" width="46" height="22" rx="4" fill="#6F8F5F" opacity="0.8"/>
+<rect x="688" y="1354" width="46" height="22" rx="4" fill="#6F8F5F" opacity="0.8"/>
+<text x="660" y="1410" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#4C5F41">community garden</text>
+<path d="M560,1665 C670,1640 700,1540 800,1510 C900,1480 890,1390 930,1330" fill="none" stroke="#8E7CA6" stroke-width="5" stroke-dasharray="16 10" stroke-linecap="round"/>
+<path d="M820,1640 L860,1570 L900,1640 M812,1575 L908,1575 M860,1575 L860,1610" fill="none" stroke="#8E7CA6" stroke-width="5" stroke-linecap="round"/>
+<circle cx="860" cy="1616" r="6" fill="#8E7CA6"/>
+<rect x="980" y="220" width="580" height="1480" fill="none" stroke="#6F8F5F" stroke-width="3" stroke-dasharray="4 10" opacity="0.7"/>
+<use href="#tree" transform="translate(1099,1249) scale(1.24)"/>
+<use href="#tree" transform="translate(1259,652) scale(1.35)"/>
+<use href="#tree" transform="translate(1427,1026) scale(1.15)"/>
+<use href="#tree" transform="translate(1204,1118) scale(0.85)"/>
+<use href="#tree" transform="translate(1420,673) scale(0.96)"/>
+<use href="#tree" transform="translate(1037,1637) scale(1.32)"/>
+<use href="#tree" transform="translate(1461,1156) scale(0.82)"/>
+<use href="#tree" transform="translate(1183,1007) scale(0.88)"/>
+<use href="#tree" transform="translate(1501,844) scale(0.91)"/>
+<use href="#tree" transform="translate(1432,537) scale(1.45)"/>
+<use href="#tree" transform="translate(1246,1076) scale(1.04)"/>
+<use href="#tree" transform="translate(1262,616) scale(0.83)"/>
+<use href="#tree" transform="translate(1457,676) scale(1.35)"/>
+<use href="#tree" transform="translate(1121,1601) scale(1.43)"/>
+<use href="#tree" transform="translate(1400,1341) scale(1.21)"/>
+<use href="#tree" transform="translate(1387,534) scale(1.13)"/>
+<use href="#tree" transform="translate(1437,633) scale(1.45)"/>
+<use href="#tree" transform="translate(1468,896) scale(1.06)"/>
+<use href="#tree" transform="translate(1245,866) scale(1.50)"/>
+<use href="#tree" transform="translate(1212,414) scale(0.87)"/>
+<use href="#tree" transform="translate(1381,1631) scale(1.15)"/>
+<use href="#tree" transform="translate(1266,1074) scale(1.32)"/>
+<use href="#tree" transform="translate(1128,1147) scale(1.19)"/>
+<use href="#tree" transform="translate(1333,608) scale(0.92)"/>
+<use href="#tree" transform="translate(1193,1548) scale(1.04)"/>
+<use href="#tree" transform="translate(1320,766) scale(0.87)"/>
+<use href="#tree" transform="translate(1048,1405) scale(1.34)"/>
+<use href="#tree" transform="translate(1206,1241) scale(1.27)"/>
+<use href="#tree" transform="translate(1473,1587) scale(1.08)"/>
+<use href="#tree" transform="translate(1519,1591) scale(1.21)"/>
+<use href="#tree" transform="translate(1465,999) scale(1.06)"/>
+<use href="#tree" transform="translate(1141,1484) scale(0.91)"/>
+<use href="#tree" transform="translate(1050,1395) scale(1.34)"/>
+<use href="#tree" transform="translate(1261,1435) scale(0.84)"/>
+<use href="#tree" transform="translate(1147,745) scale(1.09)"/>
+<use href="#tree" transform="translate(1102,468) scale(1.04)"/>
+<use href="#tree" transform="translate(1474,1619) scale(1.32)"/>
+<use href="#tree" transform="translate(1259,698) scale(1.47)"/>
+<use href="#tree" transform="translate(1283,1298) scale(0.82)"/>
+<use href="#tree" transform="translate(1123,1436) scale(1.36)"/>
+<use href="#tree" transform="translate(1465,1138) scale(1.10)"/>
+<use href="#tree" transform="translate(1311,1450) scale(1.02)"/>
+<use href="#tree" transform="translate(1288,728) scale(1.34)"/>
+<use href="#tree" transform="translate(1020,1243) scale(1.47)"/>
+<use href="#tree" transform="translate(1027,1128) scale(1.25)"/>
+<use href="#tree" transform="translate(1449,1116) scale(0.98)"/>
+<use href="#tree" transform="translate(1222,1588) scale(1.43)"/>
+<use href="#tree" transform="translate(1083,499) scale(0.87)"/>
+<use href="#tree" transform="translate(1028,943) scale(0.90)"/>
+<use href="#tree" transform="translate(1457,1206) scale(0.89)"/>
+<use href="#tree" transform="translate(1290,789) scale(1.15)"/>
+<use href="#tree" transform="translate(1127,589) scale(0.93)"/>
+<text x="1270" y="320" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="24" font-weight="bold" fill="#42563A">PERMANENTLY PRESERVED</text>
+<text x="1270" y="352" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="24" font-weight="bold" fill="#42563A">NATURAL SPACE — 20 AC</text>
+<rect x="70" y="210" width="1500" height="1500" fill="none" stroke="#5B5B5B" stroke-width="3"/>
+<line x1="70" y1="1748" x2="324" y2="1748" stroke="#2F2A25" stroke-width="3"/>
+<line x1="70" y1="1740" x2="70" y2="1756" stroke="#2F2A25" stroke-width="3"/>
+<line x1="324" y1="1740" x2="324" y2="1756" stroke="#2F2A25" stroke-width="3"/>
+<text x="197" y="1780" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#6B655C">≈ 250 ft</text>
+<text x="1570" y="1780" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#6B655C">50-acre square ≈ 1,476 ft per side · 1 acre = 43,560 sq ft</text>
+<text x="1650" y="254" font-family="Helvetica,Arial,sans-serif" font-size="28" font-weight="bold" fill="#2F2A25">LEGEND</text>
+<rect x="1650" y="300" width="40" height="40" rx="7" fill="#EDE2CE" stroke="#C89B6C" stroke-width="3"/>
+<text x="1708" y="318" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="bold" fill="#2F2A25">Homes</text>
+<text x="1708" y="342" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#6B655C">60 single-family homes · ¼-acre lots</text>
+<text x="2050" y="330" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="bold" fill="#2F2A25">15 acres</text>
+<rect x="1650" y="392" width="40" height="40" rx="7" fill="#DFE3E8" stroke="#8D99AE" stroke-width="3"/>
+<text x="1708" y="410" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="bold" fill="#2F2A25">Roads / utilities</text>
+<text x="1708" y="434" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#6B655C">streets &amp; infrastructure corridor</text>
+<text x="2050" y="422" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="bold" fill="#2F2A25">5 acres</text>
+<rect x="1650" y="484" width="40" height="40" rx="7" fill="#D7E5F0" stroke="#6C9AC0" stroke-width="3"/>
+<text x="1708" y="502" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="bold" fill="#2F2A25">Water &amp; common</text>
+<text x="1708" y="526" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#6B655C">septic, water mgmt, common systems</text>
+<text x="2050" y="514" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="bold" fill="#2F2A25">5 acres</text>
+<rect x="1650" y="576" width="40" height="40" rx="7" fill="#E3EBD9" stroke="#6F8F5F" stroke-width="3"/>
+<text x="1708" y="594" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="bold" fill="#2F2A25">Preserved nature</text>
+<text x="1708" y="618" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#6B655C">permanently protected open space</text>
+<text x="2050" y="606" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="bold" fill="#2F2A25">20 acres</text>
+<rect x="1650" y="668" width="40" height="40" rx="7" fill="#E9E5F1" stroke="#8E7CA6" stroke-width="3"/>
+<text x="1708" y="686" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="bold" fill="#2F2A25">Trails &amp; recreation</text>
+<text x="1708" y="710" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#6B655C">gardens, playground, walking trails</text>
+<text x="2050" y="698" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="bold" fill="#2F2A25">5 acres</text>
+<line x1="1650" y1="766" x2="2050" y2="766" stroke="#C9C2B6" stroke-width="2"/>
+<text x="1650" y="802" font-family="Helvetica,Arial,sans-serif" font-size="23" font-weight="bold" fill="#2F2A25">TOTAL — 50 acres</text>
+<text x="1650" y="832" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#6B655C">= 0.0225% of Leelanau County’s</text>
+<text x="1650" y="854" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#6B655C">222,208 acres of land area</text>
+<text x="1650" y="910" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#6B655C">Idealized concept: the 60 lot areas</text>
+<text x="1650" y="932" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#6B655C">alone fill the 15-acre residential</text>
+<text x="1650" y="954" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#6B655C">block; circulation is budgeted in</text>
+<text x="1650" y="976" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#6B655C">the separate 5-acre road line.</text>
+</svg>

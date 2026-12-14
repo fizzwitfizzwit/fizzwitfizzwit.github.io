@@ -1,0 +1,5 @@
+wall,design,rebar,blocks_per_ft,block_weight_lb_ft,grout_ft3_per_ft,grout_yd3_per_ft,rebar_lb_per_ft,wall_weight_lb_per_ft,wall_weight_psf
+8in,prescriptive min,#5 @ 48,9.0,342.0,2.82,0.105,2.09,725.0,90.6
+8in,benchmark,#7 @ 24,9.0,342.0,2.82,0.105,8.18,731.0,91.4
+12in,prescriptive min,#5 @ 72,9.0,414.0,3.88,0.144,1.39,939.0,117.3
+12in,benchmark,#6 @ 24,9.0,414.0,3.88,0.144,6.01,943.0,117.9

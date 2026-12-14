@@ -1,0 +1,605 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Fake Accounts and Political Propaganda: What We Know, 2007-2026</title><style>
+
+@page { size: letter; margin: 0.7in 0.75in 0.8in 0.75in; }
+body { font-family: Georgia, 'Times New Roman', serif; font-size: 10.2pt;
+       line-height: 1.42; color: #1a1a1a; margin: 0; }
+h1 { font-size: 19pt; line-height: 1.2; margin: 0 0 0.35em 0; }
+h2 { font-size: 13.5pt; margin: 1.1em 0 0.45em 0; border-bottom: 1px solid #b8b8b8;
+     padding-bottom: 2px; break-after: avoid; }
+h3 { font-size: 11pt; margin: 0.9em 0 0.35em 0; break-after: avoid; }
+p { margin: 0 0 0.62em 0; }
+ul, ol { margin: 0 0 0.65em 0; padding-left: 1.35em; }
+li { margin-bottom: 0.3em; break-inside: avoid; }
+hr { border: none; border-top: 1px solid #c9c9c9; margin: 1.1em 0; }
+img { max-width: 100%; height: auto; }
+</style></head><body>
+<h1
+id="fake-accounts-and-political-propaganda-what-we-know-20072026">Fake
+Accounts and Political Propaganda: What We Know, 2007–2026</h1>
+<p><em>Audience: the average reader. Every bracketed number points to a
+saved source listed at the end of this report. Because this is a
+fast-moving field, figures carry their dates (“as of late 2026”), and
+where the evidence is thin, the report says so rather than
+guessing.</em></p>
+<p>This report covers <strong>inauthentic social media accounts used for
+political purposes</strong>: troll factories, bot networks, click farms,
+bought and rented accounts, and — in the newest era — AI-generated
+personas and deepfakes. It traces behavior year by year from the
+earliest documented operations to late 2026, the detection strategies
+that worked (and the years they didn’t), who pays for these operations,
+where they have been based, and the technical tricks they developed to
+stay invisible.</p>
+<hr />
+<h2 id="what-counts-as-a-fake-account">1. What counts as a “fake
+account”?</h2>
+<p>“Fake account” is an umbrella term for anything that misrepresents
+who or what is speaking. The documented categories:</p>
+<ul>
+<li><strong>Bots</strong> — automated accounts that post, like and
+amplify without a human behind them. Scientific bot-detection research
+dates to about 2010, when Filippo Menczer’s team at Indiana University
+began detecting astroturfing from behavioral patterns [76].</li>
+<li><strong>Troll personas</strong> — accounts run by paid humans
+pretending to be ordinary citizens. The canonical example is the
+Internet Research Agency (“IRA”), a St. Petersburg troll factory that
+built hundreds of accounts impersonating Americans — Black activists,
+conservative groups, religious organizations — and ran them around the
+clock [9][67].</li>
+<li><strong>Click farms and fake-engagement markets</strong> —
+commercial operations in which low-paid workers in China, Nepal, Sri
+Lanka, Egypt, Indonesia, the Philippines and Bangladesh generate likes,
+followers and clicks for roughly <strong>$1 per 1,000 likes</strong> at
+wholesale, resold at a markup. The traffic was hard to distinguish from
+real users [1]. Facebook acknowledged in 2012 that an underground market
+in fake “Likes” existed and that it was removing fraudulently generated
+ones [2].</li>
+<li><strong>Bought and rented accounts</strong> — a grey market in
+<em>entire</em> aged accounts (with history and followers) has run for
+years; marketplaces let buyers sort accounts by country and follower
+count [53], and rentals now include “connected” professional accounts
+such as LinkedIn profiles [47].</li>
+<li><strong>AI-generated personas and deepfakes</strong> — since about
+2022–2023, profile pictures, articles, voices and video can be
+synthesized, so the <em>author itself</em> can be fake [33][68].</li>
+</ul>
+<p>Scale check: Facebook later admitted that roughly <strong>126 million
+Americans</strong> saw posts from Russia-based influence operations
+during the 2016 election [8].</p>
+<hr />
+<h2 id="how-they-behaved-year-by-year">2. How they behaved, year by
+year</h2>
+<h3 id="the-commercial-fake-engagement-economy">2007–2013 — the
+commercial fake-engagement economy</h3>
+<p>Before states industrialized political deception, a market in fake
+engagement already existed. Click farms sold wholesale engagement at
+roughly $1 per 1,000 likes; Facebook’s 2012 cleanup of fraudulently
+generated “likes” confirmed the underground market [1][2]. This
+commercial infrastructure — bought followers, bought Likes, engagement
+markets — became the raw material that later political operators bought
+into. The often-cited 2009 Iranian election as an early political
+flashpoint is only weakly supported by the saved sources: they document
+protest <em>use</em> of platforms (and U.S. help expanding access), not
+fake-account creation [21].</p>
+<h3 id="the-ira-era-industrialized-political-deception">2014–2016 — the
+IRA era: industrialized political deception</h3>
+<p>The Internet Research Agency ran the first well-documented industrial
+influence operation on U.S. social media. Documented behaviors:</p>
+<ul>
+<li><strong>Account fabrication at scale</strong> — hundreds of accounts
+posing as Americans, built with fraudulent identities, U.S. server space
+and VPNs to hide Russian origin [5].</li>
+<li><strong>Persona fabrication</strong> — accounts impersonating Black
+activists (<span class="citation"
+data-cites="blackstagram">@blackstagram</span>), conservative
+organizations (<span class="citation"
+data-cites="TEN_GOP">@TEN_GOP</span>), and ordinary Americans; two
+personas (<span class="citation"
+data-cites="Pamela_Moore13">@Pamela_Moore13</span>, <span
+class="citation" data-cites="jenn_abrams">@jenn_abrams</span>) each drew
+around 70,000 followers [8][9].</li>
+<li><strong>Ad fraud</strong> — Facebook found 470 inauthentic accounts
+tied to ~3,000 ads (~$100,000 spent, mid-2015 to mid-2017); most ads
+aimed at social division rather than a single candidate [6].</li>
+<li><strong>Scale of exposure</strong> — Twitter counted 2,752
+IRA-linked accounts plus 36,746 bot accounts in election-related
+retweets (Nov 2017) [9]; Facebook later estimated ~126 million Americans
+saw Russia-linked posts in 2016 [8].</li>
+</ul>
+<p>At the same time a <strong>commercial fake-news economy</strong>
+appeared: in Veles, Macedonia, at least 140 farms posing as American
+conservative news sites aggregated and plagiarized U.S. content for ad
+revenue (U.S. ads pay several times more); one cluster’s top fabricated
+stories drew 140,000+ shares [7].</p>
+<h3 id="exposure-and-proof-it-was-only-the-opening-move">2017–2019 —
+exposure, and proof it was only the opening move</h3>
+<ul>
+<li><strong>February 2018:</strong> a grand jury indicted 13 Russians
+and 3 companies (including the IRA) for “information warfare,” detailing
+the fabricated identities, U.S. server purchases and VPN use [5].</li>
+<li><strong>October 2019:</strong> the Senate Intelligence Committee
+judged the 2016 effort was the <em>opening</em> of a longer campaign;
+the IRA targeted race relations more than any other group; and harm
+extended beyond U.S. elections — including documented use of Facebook to
+fuel anti-Rohingya hatred in Myanmar, where enforcement lagged years
+behind [10][11][23].</li>
+</ul>
+<h3 id="the-playbook-goes-multinational">2019–2020 — the playbook goes
+multinational</h3>
+<ul>
+<li><strong>China:</strong> Twitter removed ~170,000 accounts tied to a
+China-linked influence campaign (June 2020) [14]. Graphika documented
+“Spamouflage Dragon,” posting English-language attack videos about the
+U.S. from mid-2020 — including <strong>AI-generated profile
+pictures</strong>, an early signal of what was coming [22].</li>
+<li><strong>Theory caught up:</strong> Oxford’s Cyber Troops report
+(2020) formalized the “cyber troop” model — state-directed, non-state,
+profit-driven influence networks [29].</li>
+</ul>
+<h3 id="regulation-arrives-then-generative-ai">2021–2022 — regulation
+arrives, then generative AI</h3>
+<ul>
+<li>The EU adopted the <strong>Digital Services Act</strong> (compliance
+from January 2024): ad transparency and risk-assessment duties for very
+large platforms (&gt;45M users), explicitly covering malicious influence
+[15][73].</li>
+<li><strong>November 2022:</strong> ChatGPT launches. Within a year,
+photo-real fake profile pictures, synthetic articles and cloned voices
+were cheap and everywhere [33].</li>
+</ul>
+<h3 id="ai-enters-politics-early-prosecutions">2023–2024 — AI enters
+politics; early prosecutions</h3>
+<ul>
+<li><strong>2023:</strong> In the Israel–Hamas war, Meta removed
+795,000+ pieces of prohibited content in the war’s first days [24]. AI
+candidate impersonation surfaced in the U.S. primary cycle (an AI-cloned
+candidate voice; deepfake clips) [33].</li>
+<li><strong>May 2024:</strong> New Hampshire charged consultant Steve
+Kramer with 13 felonies over AI-cloned “Biden voice” robocalls urging
+voters to “save their vote for November” [31]. The FCC added a
+<strong>$6 million fine</strong> in September 2024 [30].</li>
+<li><strong>December 2024:</strong> Meta reported removing ~20 covert
+influence operations in 2024 — about one every three weeks — with Russia
+the most persistent source (39 networks disrupted since 2017) [20].</li>
+</ul>
+<h3 id="synthetic-authorship-becomes-routine">2025–2026 — synthetic
+authorship becomes routine</h3>
+<ul>
+<li><strong>2025:</strong> OpenAI disclosed banning operations that used
+its models to generate English comments and Spanish-language articles
+posing as local voices, tied to China-linked actors [17][18], and an
+Iran-linked operation that used AI to invent a <strong>fake
+journalist</strong> writing news articles targeting Australia [42].
+Meta’s May 2025 takedown hit three networks: China-linked fake profiles
+(some AI-generated) targeting Myanmar, Japan and Taiwan; an Iran-linked
+operation tied to a network known for using generative AI; and
+Romania-linked consistent personas across Meta, YouTube, X and TikTok
+[25].</li>
+<li><strong>2026:</strong> deepfakes are routine. Brazil’s 2026 election
+monitoring (Project VigIA, Agência Lupa + Unicamp) confirmed 920 of 972
+AI-suspect political items were AI-generated — <strong>554 of them
+deepfakes</strong> — and only ~40% of those confirmed AI posts carried
+disclosure labels despite the rules [34]. China-linked “Spamouflage”
+accounts posed as American voters on X ahead of the 2026 U.S. midterms
+[52]. The December 2026 “A7 leaks” implicated a fintech tied to a
+sanctioned Moldovan oligarch that moved ~$8B in stablecoins tied to
+sanctions evasion and interference in Moldova’s elections [55].</li>
+</ul>
+<figure>
+<img src="timeline.png" alt="Documented milestones, 2014-2026" />
+<figcaption aria-hidden="true">Documented milestones,
+2014-2026</figcaption>
+</figure>
+<p><em>Chart: documented milestones of fake-account political
+propaganda, 2014-2026 (sources in the Sources list; exact dates where
+documented, otherwise first of the documented month).</em></p>
+<hr />
+<h2 id="detection-what-worked-and-when">3. Detection: what worked, and
+when</h2>
+<p>An honest caveat first: for most of the IRA era, detection
+<strong>lagged</strong> the operations — platforms surfaced fake
+networks only after influence had already been exerted [6][9][10][11].
+The record below is what demonstrably worked, with the lag noted where
+it applies.</p>
+<p><strong>2014–2016 — reactive detection.</strong> Facebook’s mid-2017
+disclosure (470 accounts, ~3,000 ads, ~$100K) and Twitter’s November
+2017 report (2,752 IRA accounts + 36,746 bots) came only after influence
+had been exerted [6][9]. Academic analysis later showed the IRA stayed
+active for a long time and reached many users — but their <em>viral</em>
+influence on news was minor except for RT content [57]. A useful nuance:
+reach is not the same as virality.</p>
+<p><strong>2016–2018 — research, takedowns, and intelligence
+sharing.</strong></p>
+<ul>
+<li>Bot-scoring research matured from Menczer’s 2010-era work [76]; an
+EPFL study found ~20% of 2019 Twitter trends were fake, manufactured by
+coordinated accounts [76].</li>
+<li><strong>August 2018:</strong> Facebook and Twitter dismantled
+disinformation networks tied to Iranian and Russian operations before
+the midterms [60]; Microsoft’s Digital Crimes Unit won a court order
+taking down six GRU phishing domains, half of them fake U.S. Senate
+sites [58].</li>
+<li>About a dozen tech companies met at Twitter HQ to compare
+election-security work, and briefed DHS, the FBI and state-election
+bodies — a documented industry–government sharing on this problem (the
+source calls it the second such discussion) [58].</li>
+<li>The EU stood up durable infrastructure: the East StratCom Task Force
+runs <strong>EUvsDisinfo</strong>, the EU’s disinformation monitoring
+and debunking unit, since 2015 [62]; the European Commission’s 2018
+“European approach to disinformation” set the response framework
+[73].</li>
+<li>Rules existed on paper: the FTC could fine astroturfing operations
+up to <strong>$16,000 per violation per day</strong> [76].</li>
+</ul>
+<p><strong>2019–2021 — CIB policy, crowdsourced flagging, bigger
+removals.</strong></p>
+<ul>
+<li>Facebook’s <strong>coordinated inauthentic behaviour (CIB)</strong>
+policy drove documented removals — e.g., a Venezuela/Bolivia/Mexico
+network with 55 accounts, 42 pages and ~$3.6M in ad spend [76].</li>
+<li>The <strong>Election Integrity Partnership</strong> (Stanford
+Internet Observatory and the Univ. of Washington’s Center for an
+Informed Public) did real-time flagging of viral falsehoods about
+election procedures to platforms in 2020 — the clearest
+“detect-and-escalate” success of that cycle [71].</li>
+<li>Twitter’s 170,000-account removal showed mass takedown at scale
+[14].</li>
+<li>Open-source forensics firms (Graphika [64], Atlantic Council’s
+DFRLab [65]) became a standing detection industry.</li>
+<li>Detection still lagged: even “human-looking” bots posted political
+content automatically for 14 days and 1,586 posts before suspension
+[76].</li>
+</ul>
+<p><strong>2022–2024 — enforcement, regulation, and AI-era
+prosecutions.</strong></p>
+<ul>
+<li>Meta’s takedown cadence: ~20 covert operations in 2024, one every ~3
+weeks [20].</li>
+<li>The FTC’s final rule (August 2024) banned fake reviews and
+testimonials — explicitly covering AI-generated ones [28].</li>
+<li>The Kramer case proved synthetic media could be prosecuted: 13 state
+felonies (May 2024) [31] plus a $6M FCC fine (September 2024) [30].</li>
+<li>The EU’s DSA became enforceable (compliance from January 2024), with
+fines up to 10% of global turnover for very large platforms
+[73][15].</li>
+<li>Watermarking research advanced: text watermarking proposals
+(2022–2023), Google’s SynthID for images, and an active
+deepfake-detection field [63][68].</li>
+</ul>
+<p><strong>2025–2026 — AI companies as detectors, and the labeling
+gap.</strong></p>
+<ul>
+<li>OpenAI banned operations that used its own models to run fake
+accounts and fake journalists — including the Iran-linked
+fake-journalist operation targeting Australia [17][18][42].</li>
+<li>The EU <strong>AI Act</strong> requires watermarking of AI-generated
+content from August 2026; Google expanded SynthID (May 2026) and
+Anthropic announced in August 2026 that Claude would watermark all
+outputs [63].</li>
+<li>Disclosure rules still underperform: in Brazil’s 2026 election
+monitoring, only ~40% of AI-suspect political content carried labels
+[34].</li>
+</ul>
+<hr />
+<h2 id="who-pays-for-it">4. Who pays for it</h2>
+<p><strong>State money, laundered through contracts.</strong> The
+clearest documented chain runs through the IRA: by September 2016 the
+operation had a budget of more than <strong>$1.25 million per
+month</strong>, with Yevgeny Prigozhin the primary funder through his
+Concord entities — both later indicted by Mueller [35]. Inside the
+St. Petersburg troll house, workers were paid roughly <strong>$790 a
+month</strong> (about 45,000 roubles) to run the accounts around the
+clock [39]. Russia’s federal budget separately allocated roughly
+<strong>$1.9 billion to state-funded media</strong> in 2022, over half
+of it to three main state outlets including RT and Rossiya Segodnya
+(Sputnik’s parent); RT strengthened its presence in Serbia and planned
+an office in Africa [38].</p>
+<p><strong>The modern pattern: proxies, not payroll.</strong> Carnegie’s
+2026 analysis (“Bots Without Borders”) shows Russia’s propaganda machine
+is now an international web: state money flows through contractors
+(including Ilya Gambashidze’s Social Design Agency), hosting spans
+Moscow and a Frankfurt provider, and foreign operators pose as local
+voices [36]. In September 2024 US prosecutors charged two RT employees
+with covertly funding a US firm that made videos for American audiences
+while concealing the funding source — laundering baked into the ad buy
+itself [36].</p>
+<p><strong>Crypto.</strong> The December 2026 “A7 leaks” implicate a
+fintech tied to a sanctioned Moldovan oligarch (a Putin ally) whose
+businesses moved roughly <strong>$8 billion in stablecoins</strong> tied
+to sanctions evasion and interference in Moldova’s parliamentary
+elections [55] — one documented case, but a striking one.</p>
+<p><strong>The gig economy of influence.</strong> On the commercial
+side: click farms sell wholesale engagement at ~$1 per 1,000 likes [1];
+China’s paid-poster “water armies” earn <strong>less than 1 yuan per
+post</strong> — the industry is nicknamed the “50-cent party” [37][76];
+and a NewsGuard sting found <strong>35% of sampled TikTok
+influencers</strong> agreed to push a paid political message with no
+disclosure [50]. Macedonian farms in Veles monetized US ad rates by
+posing as conservative news [7]. Dark-money social advertising remains
+thinly documented, but the 2018 watchdog test — buying divisive ads
+while posing as Russian trolls, paying in roubles, past Google’s review
+— shows how easy false-identity ad buying was [46].</p>
+<h2 id="where-theyve-been-based">5. Where they’ve been based</h2>
+<ul>
+<li><strong>St. Petersburg, Russia</strong> — the IRA troll factory and
+the Guardian’s 2015 access to the “troll house” [9][39][67].</li>
+<li><strong>Veles, Macedonia</strong> — 140+ fake American
+conservative-news farms [7].</li>
+<li><strong>China</strong> — paid-poster water armies (entertainment
+origins, later political use); a crackdown beginning in 2017 closed
+paid-poster operations and arrested hundreds [37]; China-linked
+“Spamouflage” accounts later posed as American voters on X [52].</li>
+<li><strong>Iran</strong> — an Iran-based operation used AI to invent a
+fake journalist writing news articles, targeting Australia; disclosed by
+OpenAI [42]. Meta’s earlier Iran-linked networks targeted Azerbaijani
+audiences with generative-AI personas [25].</li>
+<li><strong>India</strong> — political consultants accused of being paid
+to amplify candidates in US elections; Antibot found 28 accounts sharing
+one candidate’s videos, <strong>15+ posting from India</strong>, with
+over 7 million views [49][51].</li>
+<li><strong>Israel</strong> — a Tel Aviv firm founded by ex-NSO
+employees ran thousands of AI-generated fake accounts in Israeli
+political discourse, calling it “research” [45].</li>
+<li><strong>Brazil</strong> — WhatsApp-native political armies: “Lula’s
+Army,” a 10.8-million-follower operation led by Congressman André
+Janones, is one documented example of WhatsApp as an influence vector
+[43].</li>
+<li><strong>United States (data, not trolls)</strong> — the Cambridge
+Analytica scandal: ~87 million Facebook profiles harvested; a New Mexico
+jury found Facebook liable for deceiving users [44].</li>
+</ul>
+<p><strong>The trend:</strong> single-country troll factories
+(St. Petersburg, Veles) have given way to <strong>transnational
+contractor webs</strong> — Russian software and money spanning Moscow
+and Frankfurt, Indian amplification in US elections, Iranian AI personas
+aimed at Australia, Chinese accounts posing as Americans
+[36][49][42].</p>
+<hr />
+<h2 id="the-technical-evasion-toolkit-then-and-now">6. The technical
+evasion toolkit, then and now</h2>
+<p><strong>Hiding origin.</strong> The IRA bought U.S. server space and
+used VPNs to make accounts look American [5]. Modern infrastructure is
+deliberately multinational: Russian propaganda hosting spans Moscow and
+a Frankfurt provider, with contractors in between [36].</p>
+<p><strong>Getting past phone verification.</strong> SIM-farm proxy
+networks — racks of real SIM cards receiving codes for mass signups —
+now operate across <strong>94 locations in 17 countries</strong>, all
+run through one platform (ProxySmart) [56]. Account marketplaces sell
+aged accounts whole [53], and rentals (“connected” LinkedIn profiles
+with real usage history) add legitimacy [47].</p>
+<p><strong>Buying under false identities.</strong> In 2018 a watchdog
+group posed as Russian trolls, paid in roubles from a Russian IP, and
+successfully bought divisive political ads on Google — whose review
+process did not stop it [46].</p>
+<p><strong>Evading the algorithms themselves.</strong> Users developed
+“algospeak” — coded words that slip past automated moderation [48] — and
+operations manufactured the look of organic consensus: paid posters in
+China shaped trending hashtags [37], and engagement pods exchanged likes
+to fake consensus (LinkedIn’s rules prohibit coordinated engagement
+pods) [54]. An EPFL study found ~20% of Twitter’s 2019 trends were fake,
+manufactured by coordinated accounts [76].</p>
+<p><strong>Synthetic authorship.</strong> The deepest shift: the
+<em>author</em> is now fake. AI-generated profile pictures appeared as
+early as 2020 (“Spamouflage Dragon” [22]); by 2025–2026, AI companies
+were banning operations that used their models to run fake accounts and
+invent fake journalists [17][18][42], and deepfakes were routine in live
+elections [34][68].</p>
+<h2 id="facts-the-average-person-probably-doesnt-know">7. Facts the
+average person probably doesn’t know</h2>
+<ol type="1">
+<li><strong>About 126 million Americans</strong> saw posts from
+Russia-based influence operations during the 2016 election [8].</li>
+<li><strong>Troll-farm workers were paid about $790 a month</strong> to
+run the impersonation accounts around the clock [39].</li>
+<li>China’s paid-poster industry pays <strong>less than 1 yuan per
+post</strong> — it’s nicknamed the “50-cent party” [37][76].</li>
+<li><strong>20% of Twitter’s 2019 trends</strong> were fake,
+manufactured by coordinated accounts [76].</li>
+<li>A New Orleans consultant was charged with <strong>13 state
+felonies</strong> over AI-cloned “Biden voice” robocalls and hit with a
+<strong>$6 million FCC fine</strong> — an early test of prosecuting
+synthetic-voice election disinformation [30][31].</li>
+<li><strong>OpenAI claimed to have built a watermark for ChatGPT in
+2024, but chose not to deploy it</strong> — citing concerns about false
+positives against non-native English speakers [63].</li>
+<li>An <strong>Iran-linked operation used AI to invent a fake
+journalist</strong> writing news articles aimed at Australia — caught
+only because OpenAI disclosed the ban [42][17].</li>
+<li>A <strong>Tel Aviv firm ran thousands of AI-generated fake
+accounts</strong> in its own country’s political discourse, calling it
+research [45].</li>
+<li>In Brazil’s 2026 election, monitors confirmed <strong>554
+deepfakes</strong> in political content — and only about
+<strong>40%</strong> of confirmed AI posts carried disclosure labels,
+despite the rules [34].</li>
+<li>Even well-hidden bots get caught eventually: “human-looking” bots
+posted political content for <strong>14 days and 1,586 posts</strong>
+before Twitter suspended them [76].</li>
+<li>The FTC can fine astroturfing operations up to <strong>$16,000 per
+violation, per day</strong> [76].</li>
+<li>A fintech tied to a sanctioned Moldovan oligarch moved roughly
+<strong>$8 billion in stablecoins</strong> tied to sanctions evasion and
+interference in Moldova’s elections [55].</li>
+</ol>
+<h2 id="limits-of-this-report">8. Limits of this report</h2>
+<ul>
+<li><strong>Early years are thin.</strong> The 2007–2013 commercial era
+rests mainly on Wikipedia and a 2012 Wired report [1][2]; the 2009 Iran
+anchor is explicitly weak [21].</li>
+<li><strong>Some famous numbers couldn’t be verified</strong> in the
+saved sources — e.g., the “3,600 IRA accounts / 150M impressions” figure
+and Facebook’s December 2017 “181 accounts + 655 pages” removal — so
+this report uses the documented figures instead (470 accounts / ~3,000
+ads [6]; 2,752 + 36,746 [9]).</li>
+<li><strong>Single-source case studies:</strong> the A7 crypto leak
+[55], Brazil’s 2026 deepfake monitoring [34], and the Veles farms [7]
+each rest on one primary account; treat them as documented cases, not
+totals.</li>
+<li><strong>The IRA budget figure is a monthly operating budget
+(&gt;$1.25M/month [35]), not lifetime ad spend</strong>; Facebook’s
+disclosed IRA ad spend was ~$100K [6].</li>
+<li><strong>Dark-money social-media advertising</strong> has no single
+strong source here; [46] and [44] only partially cover it.</li>
+<li><strong>Background/context sources</strong> (Wikipedia articles on
+trolls, deepfakes, content moderation [67][68][78]) are used for
+orientation, not for headline numbers.</li>
+<li>Every figure carries its date; the field moves fast, and a 2027
+reader should re-check the 2025–2026 section first.</li>
+</ul>
+<hr />
+<h2 id="sources">Sources</h2>
+<p>Every bracketed number in this report maps to a saved source file in
+<code>research/src-NN.txt</code> (URL on line 1 of each file) and to the
+research log in <code>research/notes.md</code>. Wikipedia entries are
+background orientation, accessed 2026.</p>
+<ol type="1">
+<li>Click farm — Wikipedia, accessed 2026.
+https://en.wikipedia.org/wiki/Click_farm</li>
+<li>Facebook Reveals the Sleazy Business of Fake Likes — Wired, Aug
+2012.
+https://www.wired.com/2012/08/facebook-reveals-the-sleazy-business-of-fake-likes/</li>
+<li>Grand Jury Indicts Thirteen Russian Individuals and Three Russian
+Companies — US Dept. of Justice press release, Feb 16, 2018.
+https://www.justice.gov/archives/opa/pr/grand-jury-indicts-thirteen-russian-individuals-and-three-russian-companies-scheme-interfere</li>
+<li>Russian propaganda group purchased Facebook ads in the 2016 election
+— PBS NewsHour, Aug 2017.
+https://www.pbs.org/newshour/nation/russian-propaganda-group-purchased-ads-facebook-2016-election-heres-means</li>
+<li>How a small Macedonian town became a global hub for pro-Trump
+misinformation — BuzzFeed News (Craig Silverman), Nov 2017.
+https://www.buzzfeednews.com/article/craigsilverman/how-macedonia-became-a-global-hub-for-pro-trump-misinfo</li>
+<li>Russian interference in the 2016 United States elections —
+Wikipedia, accessed 2026.
+https://en.wikipedia.org/wiki/Russian_interference_in_the_2016_United_States_elections</li>
+<li>Internet Research Agency — Wikipedia, accessed 2026.
+https://en.wikipedia.org/wiki/Internet_Research_Agency</li>
+<li>Senate report: Russians used social media mostly to target race in
+2016 — NPR, Oct 8, 2019.
+https://www.npr.org/2019/10/08/768319934/senate-report-russians-used-used-social-media-mostly-to-target-race-in-2016</li>
+<li>Press release: Senate Intel Committee Russia social-media report —
+US Senate Select Committee on Intelligence, Oct 8, 2019.
+https://www.intelligence.senate.gov/2019/10/08/press-senate-intel-committee-releases-bipartisan-report-russia-e2-80-99s-use-social-media/</li>
+<li>Twitter says it removed 170,000 accounts linked to China influence
+campaign — The Guardian, Jun 12, 2020.
+https://www.theguardian.com/technology/2020/jun/12/twitter-deletes-170000-accounts-linked-to-china-influence-campaign</li>
+<li>Digital Services Act — European Commission, accessed 2026.
+https://digital-strategy.ec.europa.eu/en/policies/digital-services-act</li>
+<li>Disrupting malicious uses of AI: sponsored discontent — OpenAI, Feb
+2025.
+https://openai.com/index/disrupting-malicious-uses-of-ai-sponsored-discontent/</li>
+<li>Disrupting malicious uses of AI: cyber operations — OpenAI, 2025.
+https://openai.com/index/disrupting-malicious-uses-of-ai-cyber-special-operations/</li>
+<li>Meta says it removed about 20 covert influence operations in 2024 —
+The Guardian, Dec 3, 2024.
+https://www.theguardian.com/technology/2024/dec/03/meta-says-it-has-taken-down-about-20-covert-influence-operations-in-2024</li>
+<li>2009 Iranian presidential election — Wikipedia, accessed 2026.
+https://en.wikipedia.org/wiki/2009_Iranian_presidential_election</li>
+<li>Spamouflage Dragon report — Graphika, accessed 2026.
+https://www.graphika.com/reports/spamouflage-dragon-goes-to-america</li>
+<li>Facebook and anti-Rohingya hatred in Myanmar — The Guardian, Aug 15,
+2018.
+https://www.theguardian.com/technology/2018/aug/15/facebook-myanmar-rohingya-hate-speech-investigation</li>
+<li>Meta’s actions regarding the Israel-Hamas war — Meta newsroom,
+Oct-Dec 2023.
+https://about.fb.com/news/2023/10/metas-efforts-regarding-israel-hamas-war/</li>
+<li>Meta takes down three influence operations — The Record, May 2025.
+https://therecord.media/meta-influence-operations-takedown-china-iran-romania</li>
+<li>Final rule banning fake reviews and testimonials — Federal Trade
+Commission, Aug 14, 2024.
+https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials</li>
+<li>Cyber Troops report — Oxford Internet Institute, 2020-2021 (draft).
+https://demtech.oii.ox.ac.uk/wp-content/uploads/sites/8/2021/02/CyberTroop-Report20-Draft9.pdf</li>
+<li>Enforcement action against Steve Kramer — Federal Communications
+Commission, Sep 26, 2024.
+https://docs.fcc.gov/public/attachments/DOC-405811A1.pdf</li>
+<li>Kramer indictment: AI-cloned Biden-voice robocalls — New Hampshire
+Attorney General, May 23, 2024.
+https://www.doj.nh.gov/news-and-media/steven-kramer-charged-voter-suppression-over-ai-generated-president-biden-robocalls</li>
+<li>How AI puts elections at risk — Brennan Center for Justice, accessed
+2026.
+https://www.brennancenter.org/our-work/analysis-opinion/how-ai-puts-elections-risk-and-needed-safeguards</li>
+<li>AI and deepfakes in elections (Brazil 2026 monitoring) — Diplo /
+Institute for Diplomacy, Nov 2026.
+https://www.diplomacy.edu/blog/ai-in-elections-deepfakes/</li>
+<li>Russian troll farm spent millions on election interference —
+Business Insider, Feb 2018.
+https://www.businessinsider.com/russian-troll-farm-spent-millions-on-election-interference-2018-2</li>
+<li>Bots Without Borders: Russia’s propaganda machine — Carnegie
+Endowment for International Peace, Dec 2026.
+https://carnegieendowment.org/russia-eurasia/politika/2026/11/russia-bot-farms-structure</li>
+<li>Guns for hire: China’s social media militia — Sixth Tone, accessed
+2026.
+https://www.sixthtone.com/news/1001904/guns-for-hire-chinas-social-media-militia-engage-on-command</li>
+<li>Kremlin spent $1.9 billion on state media — Debunk.org, 2023.
+https://www.debunk.org/kremlin-spent-1-9-billion-usd-on-propaganda-last-year-the-budget-exceeded-by-a-quarter</li>
+<li>Inside the Russian troll house — The Guardian, Apr 2, 2015.
+https://www.theguardian.com/world/2015/apr/02/putin-kremlin-inside-russian-troll-house</li>
+<li>Iran-linked operation using AI to create a fake journalist — ABC
+(Australia), Nov 24, 2026.
+https://www.abc.net.au/news/2026-11-24/penny-wong-iran-linked-ai-foreign-influence/107419864</li>
+<li>Brazil’s WhatsApp political armies — BBC, Oct 2026.
+https://www.bbc.com/news/articles/cwz0vg4v3ndeo</li>
+<li>Cambridge Analytica: Facebook found liable for deceiving users — CBS
+News, 2026.
+https://www.cbsnews.com/news/facebook-liable-deceiving-users-cambridge-analytica/</li>
+<li>Tel Aviv firm ran AI-generated fake accounts in political discourse
+— Ynetnews, 2026.
+https://www.ynetnews.com/tech-and-digital/article/sy9x2aqfml</li>
+<li>Watchdog group posed as Russian trolls and bought divisive ads —
+Business Insider, Sep 2018.
+https://www.businessinsider.com/google-failed-to-stop-watchdog-posing-as-russians-from-buying-divisive-ads-2018-9</li>
+<li>The LinkedIn account rental market — Security Boulevard, Dec 2026.
+https://securityboulevard.com/2026/12/trust-cant-stop-at-signup-lessons-from-the-linkedin-account-rental-market/</li>
+<li>The words you can’t say on the internet (algospeak) — BBC Future,
+Nov 2025.
+https://www.bbc.com/future/article/20251118-the-words-you-cant-say-on-the-internet</li>
+<li>Mercenaries for elections: Indian consultants in US polls — Business
+Today, Nov 3, 2026.
+https://businesstoday.in/world/us/story/mercenaries-for-elections-how-indian-political-consultants-are-impacting-us-midterm-polls-565357-2026-11-03</li>
+<li>Sting: 35% of sampled TikTok influencers boost paid political
+messages undisclosed — NewsGuard, 2026.
+https://www.newsguardtech.com/special-reports/35-percent-of-tiktok-influencers-agree-to-boost-midterm-candidates-with-no-disclosure-of-payments-in-newsguard-sting</li>
+<li>Indian firms and fake accounts in US elections — Bhaskar (English),
+2026.
+https://www.bhaskarenglish.in/international/news/indian-firms-fake-social-media-accounts-us-election-interference-139572053.html</li>
+<li>Fake US voters? China-linked accounts flood X with divisive posts
+ahead of midterms — The Times of India (citing Graphika), 2026.
+https://timesofindia.indiatimes.com/world/us/us-mid-term-elections/news/fake-us-voters-china-linked-accounts-flood-x-with-divisive-posts-ahead-of-midterms/articleshow/135385747.cms</li>
+<li>Buying and selling social media accounts — Times of India, 2026.
+https://timesofindia.indiatimes.com/india/you-can-buy-a-social-media-account-or-sell-yours/articleshow/134241242.cms</li>
+<li>LinkedIn engagement pods — LinkedHelper, 2026.
+https://www.linkedhelper.com/blog/linkedin-engagement-pods</li>
+<li>The A7 leaks: crypto, sanctions evasion, election interference —
+Elliptic, Dec 2026.
+https://elliptic.co/insights/the-a7-leaks-the-role-of-crypto-in-russian-sanctions-evasion-and-election-interference/</li>
+<li>SIM-farm proxy networks — Help Net Security, Apr 21, 2026.
+https://www.helpnetsecurity.com/2026-04-21/sim-farm-proxy-network-cybercrime/</li>
+<li>Disinformation warfare: state-sponsored trolls on Twitter — arXiv
+(Ahmed et al.), Jan 2018, rev. 2019.
+https://arxiv.org/abs/1801.09288</li>
+<li>Tech companies’ election-security collaboration and takedowns —
+TechCrunch, Aug 24, 2018.
+https://techcrunch.com/2018/08/24/facebook-microsoft-dhs-nass-nased-election-officials/</li>
+<li>Facebook and Twitter dismantle disinformation campaigns — CNBC, Aug
+22, 2018.
+https://www.cnbc.com/2018/08/22/facebook-and-twitter-dismantle-disinformation-campaigns-tied-to-iran-and-russia.html</li>
+<li>EUvsDisinfo / East StratCom Task Force — Wikipedia, accessed 2026.
+https://en.wikipedia.org/wiki/EUvsDisinfo</li>
+<li>AI watermarking / SynthID — Wikipedia, accessed 2026.
+https://en.wikipedia.org/wiki/SynthID</li>
+<li>Graphika — Wikipedia, accessed 2026.
+https://en.wikipedia.org/wiki/Graphika</li>
+<li>Digital Forensic Research Lab — Wikipedia, accessed 2026.
+https://en.wikipedia.org/wiki/Digital_Forensic_Research_Lab</li>
+<li>Troll factory — Wikipedia, accessed 2026.
+https://en.wikipedia.org/wiki/Troll_factory</li>
+<li>Deepfake — Wikipedia, accessed 2026.
+https://en.wikipedia.org/wiki/Deepfake</li>
+<li>Election Integrity Partnership — Wikipedia, accessed 2026.
+https://en.wikipedia.org/wiki/Election_Integrity_Partnership</li>
+<li>Disinformation and responses — Wikipedia, accessed 2026.
+https://en.wikipedia.org/wiki/Disinformation_campaign</li>
+<li>Coordinated inauthentic behavior — Wikipedia, accessed 2026.
+https://en.wikipedia.org/wiki/Coordinated_inauthentic_behavior</li>
+<li>Content moderation — Wikipedia, accessed 2026.
+https://en.wikipedia.org/wiki/Content_moderation</li>
+</ol>
+</body></html>

@@ -1,0 +1,6 @@
+case,Mu_fact_inlb_ft,phiMn_ext_inlb_ft,CD_M_ext,M_neg_max_inlb_ft,phiMn_int_inlb_ft,CD_M_int,Vu_fact_lb_ft,phiVc_lb_ft,CD_V
+drained_atrest_qs,51405.0,109118.0,2.12,24549.0,146783.0,5.98,3053.0,5336.0,1.75
+drained_atrest_noqs,36045.0,109118.0,3.03,16120.0,146783.0,9.11,2253.0,5336.0,2.37
+drained_active_qs,34270.0,109118.0,3.18,16366.0,146783.0,8.97,2035.0,5336.0,2.62
+undrained_atrest_hydro_qs,92299.0,109118.0,1.18,42790.0,146783.0,3.43,5609.0,5336.0,0.95
+drained_atrest_qs [f'c=3000 sensitivity],51405.0,106256.0,2.07,,,,3053.0,4621.0,1.51

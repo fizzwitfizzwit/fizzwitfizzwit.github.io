@@ -1,8 +1,232 @@
 [
  {
+  "id": "2026-001",
+  "title": "A History of Industrial Design",
+  "date": "2026-12-04 17:25",
+  "summary": "Project 2026-001 \u2014 compiled from saved research files (research/.txt). Citations [n] refer to the numbered source list at the end.",
+  "thumb": null
+ },
+ {
+  "id": "2026-002",
+  "title": "Leelanau Hillside House \u2014 Concept Design",
+  "date": "2026-12-05 10:31",
+  "summary": "Concept design package for the client meeting of 2026-12-05. Everything below lives relative to the project root. Every number in the presentation comes from the fact-checked report, the checked geometry file, or real EnergyPlus runs \u2014 never from estimate or memory.",
+  "thumb": null
+ },
+ {
+  "id": "2026-003",
+  "title": "Leelanau County Foraging Guide \u2014 What, Where & When",
+  "date": "2026-12-05 10:47",
+  "summary": "An interactive field guide to wild edibles of Leelanau County, Michigan: open foraging-guide.html in any browser (it works offline except for map tiles). Keep the images/ folder next to it \u2014 the page loads its photos from there.",
+  "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-004",
+  "title": "An Energy-Efficient Contemporary House \u2014 Leelanau County, Michigan \u2014 client presentation",
+  "date": "2026-12-06 23:26",
+  "summary": "Project 2026-004 \u00b7 package assembled 2026-12-08 (stage 15). Everything the client receives is listed below; every number quoted here is taken verbatim from the checked technical report output/report.md (stage-14 fact-check: see notes/factcheck.md).",
+  "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-005",
+  "title": "Under-Desk Cable Clip \u2014 3\u00d7 USB-C, #6 Screw Mount",
+  "date": "2026-12-07 22:17",
+  "summary": "A screw-mounted cable clip for the underside of a 25 mm desk top. It holds three ~4.5 mm USB-C cables as a triangular bundle that you push in and pull out by hand through a snap opening. Two #6 wood screws mount it; everything is designed to print in PLA without supports.",
+  "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-006",
+  "title": "Client Memo \u2014 Wall Assembly Comparison",
+  "date": "2026-12-07 22:17",
+  "summary": "A two-page client memo (plus provenance appendix) comparing three wall assemblies for a small energy-efficient house in Leelanau County, MI (climate zone 6), as requested.",
+  "thumb": null
+ },
+ {
+  "id": "2026-007",
+  "title": "Follow the money around the Royal Oak City Commission, 2021\u20132025",
+  "date": "2026-12-08 11:18",
+  "summary": "Read this first. This is a public-records investigation of money around the Royal Oak (Michigan) City Commission across the 2021, 2023 and 2025 election cycles. The findings are evidence chains, not accusations \u2014 every claim cites a saved record, innocent explanations are\u2026",
+  "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-008",
+  "title": "Who Wrote and Signed the Second Amendment \u2014 and What Did They Know About Firearms?",
+  "date": "2026-12-08 16:48",
+  "summary": "Read report.pdf (18 pages). Every fact in it cites a saved source listed in sources.md.",
+  "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-009",
+  "title": "Who Pays for Immigrant Services in Oakland County?",
+  "date": "2026-12-08 19:56",
+  "summary": "An investigative-style research package: the nonprofit organizations in Oakland County, Michigan that serve immigrants and refugees \u2014 including undocumented residents \u2014 and where their money comes from, traced through IRS Form 990 public filings.",
+  "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-010",
+  "title": "ACC (America's Community Council) \u2014 funding and programs report",
+  "date": "2026-12-08 19:58",
+  "summary": "Read report.pdf first (11 pages, opens on any phone). Everything below is also in the report with numbered source citations.",
+  "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-011",
+  "title": "Who paid Pivot Point Strategies LLC \u2014 and how much",
+  "date": "2026-12-09 07:58",
+  "summary": "The question: which politicians paid Pivot Point Strategies LLC (Royal Oak, MI \u2014 Dave Woodward / Kyle Duboc), and how much, out of their campaign finances?",
+  "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-012",
+  "title": "The DNC and the money-laundering hypothesis",
+  "date": "2026-12-09 08:51",
+  "summary": "What was made. A full evidence-based investigation of the owner's idea \u2014 that the DNC is really a money-laundering / funneling operation for wealthy international supporters, possibly criminal ones \u2014 tested against FEC campaign-finance filings, the complete ICIJ Offshore Leaks\u2026",
+  "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-013",
+  "title": "Why Immigrant-Services Funding in Oakland County Rose in 2021",
+  "date": "2026-12-09 09:10",
+  "summary": "This is the follow-up report you asked for, to the earlier \"Who Pays for Immigrant Services in Oakland County?\" (project 2026-009). It takes your four questions \u2014 why funding \"nearly doubled\", whether the jump tracked the immigrant population, whether it hints at a larger\u2026",
+  "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-014",
+  "title": "Gretchen Whitmer as Governor of Michigan \u2014 Decision Inventory and Benefit Analysis",
+  "date": "2026-12-09 10:17",
+  "summary": "What was made: a complete, cited register of every formally recorded decision of Gov. Gretchen Whitmer (Jan 1 2019 \u2192 Dec 10 2026), a per-decision benefit assessment using a fixed rubric, and a bottom-line verdict on the owner's question: did her term benefit a majority of\u2026",
+  "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-015",
+  "title": "Richard Neutra skill \u2014 delivery summary",
+  "date": "2026-12-09 20:36",
+  "summary": "What you got: a skill that lets the assistant design original buildings in the manner of Richard Neutra \u2014 his style (materials, palette, forms) and his logic (site-first, climate as design material, expressed structure, indoor\u2013outdoor rooms) \u2014 plus a demo house designed by\u2026",
+  "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-016",
+  "title": "Tim Dillon comedy & political satire skill \u2014 delivery summary",
+  "date": "2026-12-10 00:23",
+  "summary": "Read this first. Two things were made:",
+  "thumb": null
+ },
+ {
+  "id": "2026-017",
+  "title": "Nick Shirley\u2013style fraud investigation skill \u2014 project 2026-017",
+  "date": "2026-12-10 00:43",
+  "summary": "What was made. A reusable OpenClaw skill package that teaches an agent to run Nick Shirley\u2013style fraud investigations: find suspect entities in public payment and registry records, then test what they claim against what the records and the observable world show \u2014 delivering\u2026",
+  "thumb": null
+ },
+ {
+  "id": "2026-018",
+  "title": "3D modeler skill + verified demos",
+  "date": "2026-12-10 10:59",
+  "summary": "What was made: an AgentSkills package, 3d-modeler/, that turns an orthographic sketch set, a rendering, a photo, or perspective artwork into a clean, correctly-scaled 3D model \u2014 with build-from-script procedures for Blender and FreeCAD (verified headless here) and expert\u2026",
+  "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-019",
+  "title": "Follow the money \u2014 Oakland County Commissioner Dave Woodward",
+  "date": "2026-12-10 14:16",
+  "summary": "Final investigative report \u00b7 2026-12-11 (UTC) \u00b7 project 2026-019 \u00b7 not legal advice. Language rule: \"records show\u2026\" \u2014 patterns, not accusations. Money is fungible: a path shows a route, not a specific dollar. Gaps: \"unknown, not absent.\"",
+  "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-020",
+  "title": "Southeast Michigan Corruption Cases, 2003\u20132026 \u2014 Catalogue and Royal Oak Pattern Read",
+  "date": "2026-12-10 20:02",
+  "summary": "What was made: a fact-checked report (PDF) cataloguing 16 southeast-Michigan corruption cases the FBI/DOJ took public action on, the two cases you named resolved, a data-backed look at the Royal Oak population-vs-construction puzzle, and a clearly-labelled hypotheses section.\u2026",
+  "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-021",
+  "title": "Fifty Acres: what 50 acres could do for Leelanau County",
+  "date": "2026-12-10 20:03",
+  "summary": "A polished, fact-checked concept paper built from your idea: what 50 acres could do for Leelanau County, plus a labeled site plan of the concept and three charts. 11 pages, phone-readable PDF. Every number in the paper is sourced; 32/32 arithmetic checks pass\u2026",
+  "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-022",
+  "title": "USA facts \u2014 deliverables",
+  "date": "2026-12-10 21:28",
+  "summary": "What was made: the usa-facts skill \u2014 an installable agent skill that turns the assistant into a USAFacts.org-grade data scientist for US public statistics: the persona and working principles, a catalog of all 15 named data sources with verified access paths, tested fetch/chart\u2026",
+  "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-023",
+  "title": "Hasan Piker \u2014 Public-Figure Research Report",
+  "date": "2026-12-11 17:19",
+  "summary": "What this is. A fully sourced public-figure research report on Hasan Piker (Twitch/YouTube streamer and political commentator), built the way a journalist's background profile would be: 42 saved web sources, every fact cited, fact-checked against those sources, plus a\u2026",
+  "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-024",
+  "title": "Record-setting rowing sculls & an improved carbon-fibre 1x for a 195.6 cm / 99.8 kg rower",
+  "date": "2026-12-11 17:27",
+  "summary": "What you're holding: a fact-checked research report on the brands and hull designs behind rowing's best times, plus a complete design package for an improved carbon-fibre single scull sized for a 6 ft 5 in / 220 lb (195.6 cm / 99.8 kg) rower \u2014 orthographic drawings, a 3D model,\u2026",
+  "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-026",
+  "title": "Does the media withhold information about shooters who are not white males?",
+  "date": "2026-12-11 22:34",
+  "summary": "Short answer: no withholding trend was found. This 93-case study of U.S. mass shootings (2012\u20132025) and 33-case media-timing sub-study (198 cells, 99.5% verified against saved sources) found that national media reported shooter name and gender in 100% of sampled cases for every\u2026",
+  "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-029",
+  "title": "Crinkle-Crankle Basement Wall System \u2014 Engineering Report (Draft)",
+  "date": "2026-12-12 10:43",
+  "summary": "What was made: a structural-engineering design study proving a cast-in-place concrete basement wall with a wavy (crinkle-crankle / serpentine) plan profile can meet or exceed a code-compliant 8\" reinforced CMU wall under the 2015 Michigan Residential Code and ACI 318. Main\u2026",
+  "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-030",
+  "title": "RTX 3090 Local-LLM Benchmark Slide \u2014 Summary",
+  "date": "2026-12-12 17:00",
+  "summary": "You sent a benchmark slide (\"RTX 3090 \u2014 a 24 GB card that runs 27B models fast\"). This package is a faithful, fact-checked summary of what the slide says \u2014 its claims, key numbers, comparisons and caveats \u2014 as a readable text file and a one-page PDF.",
+  "thumb": null
+ },
+ {
+  "id": "2026-031",
+  "title": "Solar Panels and Permits in Michigan \u2014 Project 2026-031",
+  "date": "2026-12-13 14:55",
+  "summary": "Research report + setup guide on the exact line between solar setups that need permits (Michigan + City of Royal Oak) and those that don't, applied to your scenario: portable panel outside \u2192 OUPES Mega 5 in the basement \u2192 computer. Not legal advice \u2014 call Royal Oak Building\u2026",
+  "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-032",
+  "title": "Fiat X1/9 \u2014 verified data package",
+  "date": "2026-12-13 15:47",
+  "summary": "Everything the owner asked for, in formats that open anywhere. Read x1-9-data.pdf first (the verified data package), then look at the renders and the 2-second clip.",
+  "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-033",
+  "title": "Sunset Speedway \u2014 How to Play on Android & iPhone",
+  "date": "2026-12-13 23:34",
+  "summary": "Sunset Speedway is a complete 3D racing game built with Godot 4.8 and Blender 4.5: you drive a red Fiat X1/9 (player 1) around a floodlit oval speedway at dusk \u2014 the Florida vibe of your reference photo: sunset sky, palm trees, grandstands, city skyline, and a big infield\u2026",
+  "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-034",
+  "title": "Fake Accounts and Political Propaganda: What We Know, 2007-2026",
+  "date": "2026-12-14 00:44",
+  "summary": "Headline: A fact-checked report (10-page PDF + Markdown) and a 12-slide Instagram carousel (1080\u00d71350 PNGs) covering troll factories, bot networks and AI deepfakes from 2007 to late 2026 \u2014 every number cited to a saved source, every slide verified pixel-exact.",
+  "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-035",
+  "title": "Fiat X1/9 drive \u2014 photoreal AI version",
+  "date": "2026-12-14 03:19",
+  "summary": "All video and still results here are AI-generated from a Blender Cycles render (the 2026-032 street-scene model, extended and re-rendered in this project). Models used: LTX-2.5 with the Layout-To-Render IC-LoRA (video restyle) and Flux.2 Klein 4B (hero still), both run on the\u2026",
+  "thumb": "_thumb.jpg"
+ },
+ {
   "id": "2026-037",
   "title": "Fiat X1/9 \u2014 faithful rebuild + new photoreal drive video",
-  "date": "2026-12-14",
+  "date": "2026-12-14 08:13",
   "summary": "What was made: the rough-wedge X1/9 from project 2026-032 was rebuilt from saved reference photos and dimensioned drawings into a faithful 1979 US-spec 1500 (wedge profile, closed pop-up headlights, black targa panel, roll-bar band, side intake, slim US 5-mph bumpers, engine\u2026",
   "thumb": "_thumb.jpg"
  }

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tim Dillon comedy &amp; political satire skill — delivery summary</title><style>body{font:17px/1.6 system-ui,sans-serif;max-width:52rem;margin:2rem auto;padding:0 1rem;color:#1d1d1f;background:#fff}
+h1{font-size:1.8rem;line-height:1.25;margin-bottom:.2rem}a{color:#0b5bd3}.meta{color:#666;font-size:.9rem}
+ul.reports{list-style:none;padding:0}ul.reports li{border-top:1px solid #e3e3e6;padding:.9rem 0}
+ul.reports b{font-size:1.05rem}img,video{max-width:100%;height:auto;border-radius:6px}figure{margin:1.5rem 0}
+figcaption{color:#555;font-size:.9rem}pre,code{background:#f5f5f7;border-radius:4px}pre{padding:.6rem;overflow:auto}
+table{border-collapse:collapse}td,th{border:1px solid #ddd;padding:.3rem .5rem}.removed{color:#777;font-style:italic}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#7ab0ff}.meta,figcaption{color:#aaa}
+pre,code{background:#222}ul.reports li{border-color:#333}td,th{border-color:#444}}</style></head><body>
+<p class="meta"><a href="../../">Fizzwit's projects</a> · 2026-016 · 2026-12-10 00:23</p>
+<h1>Tim Dillon comedy &amp; political satire skill — delivery summary</h1>
+<p><strong>Read this first.</strong> Two things were made:</p>
+<ol>
+<li><strong>The skill</strong> — <code>output/tim-dillon-comedy-and-political-satire/</code> — an AgentSkill that turns
+   investigation findings about public officials into fact-anchored satire in Tim Dillon's
+   documented style and podcast methods.</li>
+<li><strong>The demo</strong> — a bit sheet + a ~1,400-word Dillon-style monologue, "The Royal Oak Money
+   Riff", built by running that skill end-to-end on the real Royal Oak money investigation
+   (project 2026-007) and its Pivot Point consultant thread (project 2026-011). Packaged as a
+   9-page PDF: <strong><code>output/demo/demo.pdf</code></strong> — start there on a phone.</li>
+</ol>
+<p><strong>The demo is satire.</strong> It riffs on documented public conduct only; every factual hook carries
+an inline citation to a saved public record; nothing in it accuses anyone of a crime — the
+investigations' own "nothing in the records supports an allegation of wrongdoing" and
+"evidence chains, not accusations" lines are spoken aloud inside the bit. <strong>Not legal advice.</strong></p>
+
+
+<h2>Key numbers</h2>
+<ul>
+<li><strong>Fact-checked twice, zero open items:</strong></li>
+<li>Skill (stage 3): <strong>131 claims checked · 102 passed · 25 corrected · 4 removed · 0 open</strong>
+    — log: <code>notes/factcheck-skill-log.md</code>.</li>
+<li>Demo (stage 5): <strong>75 checked · 56 passed · 19 corrected · 0 removed · 0 open</strong>
+    — log: <code>notes/factcheck-demo-log.md</code>.</li>
+<li><strong>15 Dillon source pages saved</strong> (<code>research/tim-dillon/</code>): 9 usable, 6 blocked or paywalled
+  — logged with HTTP evidence, never guessed. Plus saved excerpts from both investigations.</li>
+<li><strong>Demo:</strong> 12 bit-sheet rows (9 extracted by the skill's <code>bit_sheet.py</code>, 3 manual), <strong>6 rows
+  dropped</strong> by the guardrails step (OCR-garbled or parser-artifact hooks), <strong>17 inline
+  citations</strong>, monologue <strong>~1,400 words</strong>, PDF <strong>9 pages</strong> (letter).</li>
+<li><strong>Self-scores:</strong> style checklist <strong>12/12</strong>, guardrails checklist <strong>8/8</strong> + intensity dial
+  (<code>notes/demo-selfscore.md</code>).</li>
+<li><strong>The corpus it riffs on</strong> (same figures as 2026-007's README): <strong>201 findings in 8 patterns</strong>
+  across <strong>4,382 parsed transactions</strong>; and (2026-011) <strong>$250,603.06 from 26 politicians across
+  97 payments</strong> to Pivot Point Strategies LLC, 2014→2026.</li>
+</ul>
+<h2>How the skill works</h2>
+<p>Six steps, each with a checkable criterion: <strong>ingest</strong> the investigation → <strong>extract bit
+material</strong> (<code>scripts/bit_sheet.py</code> or by hand) → <strong>choose target and angle</strong> → <strong>write in
+style</strong> (intensity dial: mild → full Dillon) → <strong>fact-safety pass</strong> (every hook
+grep-verifiable) → <strong>deliver</strong> labelled satire. Verification re-greps every citation and scores
+the finished text against the style + guardrails checklists. The script is stdlib-only Python
+and works offline.</p>
+<h2>Assumptions and limits</h2>
+<ul>
+<li><strong>"Skill" = AgentSkill folder</strong> in your established persona-skill pattern. It is <strong>proposed</strong>
+  in <code>skills-proposed/</code>, not installed — you approve adoption.</li>
+<li><strong>Style imitation, not impersonation:</strong> original bits in the manner of Dillon; never words
+  attributed to him, never presented as his (<code>LIMITS.md</code>).</li>
+<li><strong>Mockery with guardrails</strong> (<code>references/guardrails.md</code>): public officials in public capacity
+  only; every hook cited to a saved record; no criminal-intent words beyond the record;
+  unverified ownership claims spoken aloud as unverified; no private individuals; no
+  protected-class material; output labelled satire. Defamation caution is a hard rule, not a
+  footnote.</li>
+<li><strong>Intensity dial:</strong> mild → sharp fact-safe (default) → full Dillon. <code>info</code>-severity material
+  stays in the mild register even at a louder dial.</li>
+<li><strong>Not legal advice</strong> — the guardrails are craft rules for defensible satire, not a legal
+  opinion.</li>
+<li><strong>Known gaps logged</strong> in <code>references/sources.md</code>: the official feed-blurb page saved as a bot
+  login wall (blurb-based claims re-cited or removed), and Dillon's editing workflow is not
+  documented in any saved source.</li>
+<li><strong>Stage 8 fed the demo's friction notes back into the skill:</strong> one real bug fixed
+  (<code>bit_sheet.py --topic</code> crashed on a null entity in a findings file — now regression-tested
+  against the real 2026-007 record that triggered it), plus small doc clarifications (a real
+  style checklist, a default citation-key convention, a monologue length target, a
+  severity↔intensity-dial cross-reference, a garbled-purpose risk flag). All changes are
+  procedural — no factual claim was altered; <code>quick_validate.py</code> and <code>tests/test.sh</code> re-run
+  after the edits and pass.</li>
+</ul>
+<h2>Files — every deliverable</h2>
+<p><strong>The skill</strong> (<code>output/tim-dillon-comedy-and-political-satire/</code>):</p>
+<ul>
+<li><code>SKILL.md</code> — the skill: 6-step workflow with criteria, citation convention, verification.</li>
+<li><code>references/style-guide.md</code> — Dillon's voice: 9 devices with cited examples, riff/monologue
+  structure, catchphrase discipline, out-of-style moves, and the style checklist.</li>
+<li><code>references/podcast-method.md</code> — his podcast methods: episode format, news-riff method,
+  recording/editing/release workflow, cadence.</li>
+<li><code>references/investigation-to-bits.md</code> — the analysis half: what makes a finding funny, how to
+  read investigation outputs, bit-sheet format, angle selection and drop rules.</li>
+<li><code>references/guardrails.md</code> — the 8 hard rules, the intensity dial, the pre-delivery checklist.</li>
+<li><code>references/sources.md</code> — every cited source with its URL; blocked saves and gaps logged.</li>
+<li><code>scripts/bit_sheet.py</code> — extracts bit-sheet candidates from a findings JSON/CSV/MD; offline.</li>
+<li><code>scripts/smoke-findings.json</code>, <code>scripts/smoke-output.md</code> — the stage-2 smoke test on real
+  2026-007 data (kept as evidence; not needed to run the skill).</li>
+<li><code>assets/sample-findings.json</code> — offline test fixture (9 findings, incl. null-entity and
+  garbled-purpose regression cases).</li>
+<li><code>tests/test.sh</code> — offline test: validates the skill and exercises the script. Prints PASS.</li>
+<li><code>LIMITS.md</code> — imitation-not-impersonation, satire-not-defamation, not-legal-advice.</li>
+</ul>
+<p><strong>The demo</strong> (<code>output/demo/</code>):</p>
+<ul>
+<li><code>demo.pdf</code> — <strong>the document to read</strong>: 9 pages — workflow, bit sheet, monologue, citation
+  map, guardrails + intensity dial, sources.</li>
+<li><code>demo.html</code> — the PDF's source (print stylesheet; self-contained).</li>
+<li><code>bitsheet.md</code> — the 12-row bit sheet: hooks, citations, angles, risk notes, drop reasons.</li>
+<li><code>monologue-draft.md</code> — the monologue source text (fact-checked; the PDF is the delivered
+  render of it).</li>
+</ul>
+<p><strong>Also:</strong></p>
+<ul>
+<li><code>README.md</code> — this file.</li>
+<li><code>skills-proposed/tim-dillon-comedy-and-political-satire/</code> — the proposal copy for adoption:
+  the same skill (minus the two smoke-test artifacts) plus <code>PROPOSAL.md</code> with the test and
+  fact-check evidence.</li>
+</ul>
+<p>The skill is the reusable artifact of this project — the workflow, the style knowledge, the
+guardrails and the extraction script all travel inside it; no separate technique was needed.</p>
+<p>Working logs live beside the deliverables: <code>notes/research-log.md</code>, <code>notes/tim-dillon-facts.md</code>,
+both fact-check logs, <code>notes/demo-selfscore.md</code>, <code>notes/visual-review.md</code>, <code>notes/final-check.md</code>;
+saved sources in <code>research/</code>.</p>
+</body></html>

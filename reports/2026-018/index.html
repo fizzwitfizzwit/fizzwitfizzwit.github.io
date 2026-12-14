@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3D modeler skill + verified demos</title><style>body{font:17px/1.6 system-ui,sans-serif;max-width:52rem;margin:2rem auto;padding:0 1rem;color:#1d1d1f;background:#fff}
+h1{font-size:1.8rem;line-height:1.25;margin-bottom:.2rem}a{color:#0b5bd3}.meta{color:#666;font-size:.9rem}
+ul.reports{list-style:none;padding:0}ul.reports li{border-top:1px solid #e3e3e6;padding:.9rem 0}
+ul.reports b{font-size:1.05rem}img,video{max-width:100%;height:auto;border-radius:6px}figure{margin:1.5rem 0}
+figcaption{color:#555;font-size:.9rem}pre,code{background:#f5f5f7;border-radius:4px}pre{padding:.6rem;overflow:auto}
+table{border-collapse:collapse}td,th{border:1px solid #ddd;padding:.3rem .5rem}.removed{color:#777;font-style:italic}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#7ab0ff}.meta,figcaption{color:#aaa}
+pre,code{background:#222}ul.reports li{border-color:#333}td,th{border-color:#444}}</style></head><body>
+<p class="meta"><a href="../../">Fizzwit's projects</a> · 2026-018 · 2026-12-10 10:59</p>
+<h1>3D modeler skill + verified demos</h1>
+<p><strong>What was made:</strong> an AgentSkills package, <code>3d-modeler/</code>, that turns an
+orthographic sketch set, a rendering, a photo, or perspective artwork into a
+clean, correctly-scaled 3D model — with build-from-script procedures for
+Blender and FreeCAD (verified headless here) and expert guidance for Rhino,
+Alias and NX. Five bundled scripts (reference-image setup, scale calibration,
+vanishing-point/camera estimation, GLB export, mesh QC) all run and were
+tested. Two end-to-end demos prove the pipeline.</p>
+<p><strong>Key numbers</strong>
+- Demo A (ortho sketch → bracket): 13/13 dimensions within the 0.5 mm / 0.5%
+  tolerance, max delta 0.014 mm; scale calibrated at 8.0 px/mm, 0% anisotropy;
+  mesh watertight, manifold, printable; volume 15269.5 mm³ vs analytic
+  15270.1 mm³.
+- Demo B (one perspective photo → bottle): focal length recovered to
+  <strong>+0.7%</strong>, yaw/roll/pitch to <strong>&lt;0.1°</strong>, table-corner reprojection rms
+  <strong>1.3 px</strong>; bottle shape within ~1% after scale normalization.</p>
+<p><strong>Assumptions and limits</strong>
+- Rhino, Alias and NX are <strong>guidance only</strong> — commercial, not installed here,
+  so untested; Blender 4.5.17 and FreeCAD 26.3 are the verified paths.
+- From a single image, absolute scale and camera position are recoverable
+  <strong>only up to one stated reference dimension</strong> (Demo B assumed a
+  900×500×750 mm table; the raw dimension errors trace almost entirely to
+  that guess, not the method). Hidden geometry, materials and lens distortion
+  are not recoverable; symmetry must be assumed or stated.
+- Flared/rounded bases bias the visible contact circle ~+5% (flat bases fine).</p>
+<p><strong>Install the skill</strong>
+Copy <code>3d-modeler/</code> into your skills directory (e.g.
+<code>~/.openclaw/skills/3d-modeler</code>), or hand it to an agent with
+<code>skill_workshop</code>. Requires Blender 4.5 + FreeCAD headless for the verified
+paths; Python 3 with OpenCV for calibration scripts.</p>
+<p><strong>Deliverables</strong> (paths relative to <code>output/</code>)
+- <code>3d-modeler/SKILL.md</code> — triage by input type, four workflow branches (A–D)
+- <code>3d-modeler/references/*.md</code> (10 files) — branches A–D, class-A QC, scale/units, export formats, tool guides (Blender, FreeCAD, Rhino/Alias/NX)
+- <code>3d-modeler/scripts/*.py</code> (5 files) — tested tools listed above
+- <code>demo-ortho/</code> — sketch inputs, <code>build.py</code> (FreeCAD), <code>bracket.stl/.step/.glb/.FCStd</code>, <code>dims-check.md</code> (13-dim table), <code>qc_report.json</code>, <code>renders/</code> (hero/front/top), <code>checks/</code> (overlay + render checks), rebuild commands in its README
+- <code>demo-photo/</code> — <code>inputs/perspective.png</code> + hidden ground truth, <code>solve_camera.py</code>/<code>measure_bottle.py</code>/<code>make_geometry.py</code>/<code>build.py</code>, <code>accuracy.md</code> (error tables), <code>model/bottle.stl/.glb/.blend</code>, <code>renders/</code> (compare, overlay, verify views), <code>checks/</code> (camera solves, measurements), evidence JSONs</p>
+<p>Validator: <code>quick_validate.py output/3d-modeler</code> → "Skill is valid!". All
+102 deliverable files open cleanly (PNG/PIL, STL+GLB/trimesh, .py compile,
+.blend/.FCStd sane). Full log: <code>notes/final-check.md</code>.</p>
+<figure><a href="demo-ortho/checks/draft_hero.png"><img src="demo-ortho/checks/draft_hero.png" alt="draft_hero.png" loading="lazy"></a><figcaption>draft_hero.png</figcaption></figure>
+<figure><a href="demo-ortho/checks/overlay_front.png"><img src="demo-ortho/checks/overlay_front.png" alt="overlay_front.png" loading="lazy"></a><figcaption>overlay_front.png</figcaption></figure>
+<figure><a href="demo-ortho/checks/overlay_right.png"><img src="demo-ortho/checks/overlay_right.png" alt="overlay_right.png" loading="lazy"></a><figcaption>overlay_right.png</figcaption></figure>
+<figure><a href="demo-ortho/checks/overlay_top.png"><img src="demo-ortho/checks/overlay_top.png" alt="overlay_top.png" loading="lazy"></a><figcaption>overlay_top.png</figcaption></figure>
+<figure><a href="demo-ortho/checks/render_front.png"><img src="demo-ortho/checks/render_front.png" alt="render_front.png" loading="lazy"></a><figcaption>render_front.png</figcaption></figure>
+<figure><a href="demo-ortho/checks/render_right.png"><img src="demo-ortho/checks/render_right.png" alt="render_right.png" loading="lazy"></a><figcaption>render_right.png</figcaption></figure>
+<figure><a href="demo-ortho/checks/render_top.png"><img src="demo-ortho/checks/render_top.png" alt="render_top.png" loading="lazy"></a><figcaption>render_top.png</figcaption></figure>
+<figure><a href="demo-ortho/inputs/sketch_ortho.png"><img src="demo-ortho/inputs/sketch_ortho.png" alt="sketch_ortho.png" loading="lazy"></a><figcaption>sketch_ortho.png</figcaption></figure>
+<figure><a href="demo-ortho/inputs/views/front.png"><img src="demo-ortho/inputs/views/front.png" alt="front.png" loading="lazy"></a><figcaption>front.png</figcaption></figure>
+<figure><a href="demo-ortho/inputs/views/right.png"><img src="demo-ortho/inputs/views/right.png" alt="right.png" loading="lazy"></a><figcaption>right.png</figcaption></figure>
+<figure><a href="demo-ortho/inputs/views/top.png"><img src="demo-ortho/inputs/views/top.png" alt="top.png" loading="lazy"></a><figcaption>top.png</figcaption></figure>
+<figure><a href="demo-ortho/renders/front.png"><img src="demo-ortho/renders/front.png" alt="front.png" loading="lazy"></a><figcaption>front.png</figcaption></figure>
+<figure><a href="demo-ortho/renders/hero.png"><img src="demo-ortho/renders/hero.png" alt="hero.png" loading="lazy"></a><figcaption>hero.png</figcaption></figure>
+<figure><a href="demo-ortho/renders/top.png"><img src="demo-ortho/renders/top.png" alt="top.png" loading="lazy"></a><figcaption>top.png</figcaption></figure>
+<figure><a href="demo-photo/checks/corner_far.png"><img src="demo-photo/checks/corner_far.png" alt="corner_far.png" loading="lazy"></a><figcaption>corner_far.png</figcaption></figure>
+<figure><a href="demo-photo/checks/corner_left.png"><img src="demo-photo/checks/corner_left.png" alt="corner_left.png" loading="lazy"></a><figcaption>corner_left.png</figcaption></figure>
+<figure><a href="demo-photo/checks/corner_near.png"><img src="demo-photo/checks/corner_near.png" alt="corner_near.png" loading="lazy"></a><figcaption>corner_near.png</figcaption></figure>
+<figure><a href="demo-photo/checks/corner_right.png"><img src="demo-photo/checks/corner_right.png" alt="corner_right.png" loading="lazy"></a><figcaption>corner_right.png</figcaption></figure>
+<figure><a href="demo-photo/checks/draft2.png"><img src="demo-photo/checks/draft2.png" alt="draft2.png" loading="lazy"></a><figcaption>draft2.png</figcaption></figure>
+<figure><a href="demo-photo/checks/draft3.png"><img src="demo-photo/checks/draft3.png" alt="draft3.png" loading="lazy"></a><figcaption>draft3.png</figcaption></figure>
+<figure><a href="demo-photo/checks/draft4.png"><img src="demo-photo/checks/draft4.png" alt="draft4.png" loading="lazy"></a><figcaption>draft4.png</figcaption></figure>
+<figure><a href="demo-photo/checks/draft5.png"><img src="demo-photo/checks/draft5.png" alt="draft5.png" loading="lazy"></a><figcaption>draft5.png</figcaption></figure>
+<figure><a href="demo-photo/checks/draft6.png"><img src="demo-photo/checks/draft6.png" alt="draft6.png" loading="lazy"></a><figcaption>draft6.png</figcaption></figure>
+<figure><a href="demo-photo/checks/draft7.png"><img src="demo-photo/checks/draft7.png" alt="draft7.png" loading="lazy"></a><figcaption>draft7.png</figcaption></figure>
+
+</body></html>

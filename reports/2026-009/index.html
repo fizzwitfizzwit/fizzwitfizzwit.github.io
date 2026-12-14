@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Who Pays for Immigrant Services in Oakland County?</title>
+<style>
+@page { size: letter; margin: 0.55in 0.7in; }
+body { font: 10.5pt/1.35 Georgia, "Times New Roman", serif; color: #1a1a1a; margin: 0; }
+h1 { font-size: 21pt; line-height: 1.15; margin: 0 0 0.15em 0; }
+h2 { font-size: 14pt; margin: 1.3em 0 0.4em 0; break-after: avoid; border-bottom: 1px solid #999; padding-bottom: 2px; }
+h3 { font-size: 11.5pt; margin: 1em 0 0.3em 0; break-after: avoid; }
+p { margin: 0 0 0.65em 0; }
+.dek { font-size: 11.5pt; color: #444; font-style: italic; margin-bottom: 1em; }
+.byline { font-size: 9pt; color: #666; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 1.2em; }
+table { border-collapse: collapse; width: 100%; font-size: 9pt; margin: 0.5em 0 0.8em 0; }
+th, td { border: 1px solid #bbb; padding: 3px 6px; text-align: right; vertical-align: top; }
+th { background: #f0f0f0; text-align: center; }
+td.l, th.l { text-align: left; }
+tr, .note, figure, .org { break-inside: avoid; }
+.note { font-size: 8.5pt; color: #555; margin: -0.4em 0 0.8em 0; }
+figure { margin: 0.6em 0 0.9em 0; text-align: center; }
+figure img { max-width: 100%; height: auto; }
+figcaption { font-size: 8.5pt; color: #555; margin-top: 3px; text-align: left; }
+sup.c { font-size: 7pt; color: #2166AC; }
+.org { border: 1px solid #ddd; border-left: 4px solid #2166AC; padding: 6px 10px; margin: 0 0 0.7em 0; break-inside: avoid; }
+.org h3 { margin: 0 0 0.25em 0; }
+.org p { margin: 0 0 0.35em 0; }
+.srcs { font-size: 8.5pt; line-height: 1.35; }
+.srcs li { margin-bottom: 0.3em; }
+.page-break { break-before: page; }
+.kicker { font-size: 9pt; color: #2166AC; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.3em; }
+</style>
+</head>
+<body>
+
+<div class="kicker">Investigative report &middot; Oakland County, Michigan &middot; December 2026</div>
+<h1>Who Pays for Immigrant Services in Oakland County?</h1>
+<p class="dek">Nine nonprofits in Oakland County serve immigrants and refugees &mdash; including undocumented residents. Their tax filings show an $807 million funding picture dominated by three large agencies, a handful of named funders &mdash; mostly government &mdash; and a growth story at the smallest end.</p>
+<p class="byline">Based on IRS Form 990 filings, cached at research/filings/, and public directories &middot; every figure traceable to data/orgs.csv, data/funding.csv, data/sector-totals.csv, data/top-funders.csv</p>
+
+<h2>The lede</h2>
+<p>Nine nonprofit organizations in Oakland County, Michigan serve immigrant and refugee communities &mdash; including undocumented immigrants, either explicitly or through status-blind services such as free healthcare and legal aid. <sup class="c">orgs.csv</sup> Across the tax years their IRS Form 990 filings cover (fiscal years 2020&ndash;2025, 40 organization-year records), they reported a pooled <b>$807,124,029 in revenue</b> &mdash; but that figure is a ceiling, not a program budget: three of the nine (Samaritas, Jewish Family Service of Metro Detroit, Catholic Charities Southeast Michigan) are multi-program agencies whose 990s cover everything they do, and together they account for <b>$685,860,509, or 85.0%</b>, of the pooled total. <sup class="c">analysis&mdash;&sect;2</sup> Samaritas alone is <b>62.9%</b> ($507,414,116). <sup class="c">analysis&mdash;&sect;5</sup> The six immigration-focused organizations split the remaining <b>$121,263,520 (15.0%)</b>. <sup class="c">analysis&mdash;&sect;2</sup></p>
+<p>Where the money is actually <i>named</i> in the public record, it is mostly government: the filings and organizational websites disclose <b>six named funders &mdash; four government (the State of Michigan, twice; the City of Detroit; Oakland County) and two private (the Presbytery of Detroit and Ford Philanthropy) &mdash; none with a stated dollar amount</b>. <sup class="c">top-funders.csv</sup> The clearest growth story belongs to the smallest end of the sector: the Detroit Immigrant Center grew revenue <b>+247%</b> from $239,054 (FY2020) to $830,407 (FY2024) as government grants went from $0 to $393,872 &mdash; 47.4% of its latest-year revenue. <sup class="c">analysis&mdash;&sect;3</sup></p>
+
+<h2>The landscape</h2>
+<p>The sweep found <b>nine organizations</b> to include, out of 34 candidates evaluated; 25 were excluded with reasons documented (headquartered outside Oakland County, national organizations, or no evidence of immigrant service). <sup class="c">orgs.csv</sup> The nine sit in Pontiac (three, including the clinic of one Detroit-headquartered organization), Troy (two, including one office of a Detroit-headquartered organization), West Bloomfield, Ferndale, and Beverly Hills (one organization with a Grand Rapids headquarters and a Beverly Hills office), with one serving the county as a whole. <sup class="c">orgs.csv</sup> What they do spans immigration legal services (DACA, adjustment of status, asylum, immigration court), refugee resettlement and integration, free primary care with no insurance-status screening, Latino family services, Arab and Chaldean community services, and business support for immigrant entrepreneurs. <sup class="c">src-2; src-8; src-15; src-20; src-27; src-28; src-7; src-3</sup></p>
+<p><b>How the list was built.</b> Discovery ran through 15 varied web searches, a 14-keyword sweep of the ProPublica Nonprofit Explorer API (~3,700 organization records, filtered client-side for Oakland County), and cross-checks against five independent directories: the national Immigration Legal Services directory (Michigan pages 1&ndash;2), the ACLUMICH 2017 nonprofit immigration-legal list, the University of Michigan&rsquo;s 2016 Michigan Immigrant Service Provider Reference Guide, an Oakland County Library research guide, and Oakland County community-resources documents. <sup class="c">notes.md; src-2; src-6; src-20; src-23; src-16; src-22</sup> Every included organization has at least two independent source types behind it (IRS record, the organization&rsquo;s own website, and an independent directory), and every exclusion cites the source that motivated it. <sup class="c">notes.md</sup> Few organizations literally say &ldquo;undocumented&rdquo; in their mission; several serve everyone regardless of status &mdash; FernCare Free Clinic, for example, screens only for lack of insurance, so undocumented residents are served. <sup class="c">src-7; orgs.csv</sup></p>
+
+<h2>Who gets the money, and where it comes from</h2>
+<p>Across the six filing years, sector revenue ran from $96.4 million (FY2020, 3 filers) to $173.5 million (FY2023, all 9 filers). <sup class="c">sector-totals.csv</sup> The membership changes year to year, so yearly totals are not like-for-like; FY2025 covers only four organizations because the rest had not yet filed. <sup class="c">analysis&mdash;&sect;2</sup></p>
+<table>
+<tr><th class="l">Fiscal year</th><th>Orgs filing</th><th>Total revenue</th><th>Total expenses</th><th>Contributions</th><th>Program service</th><th>Investment</th><th>Other</th></tr>
+<tr><td class="l">2020</td><td>3</td><td>$96,354,539</td><td>$94,992,285</td><td>39.9%</td><td>55.6%</td><td>3.1%</td><td>1.4%</td></tr>
+<tr><td class="l">2021</td><td>7</td><td>$153,424,993</td><td>$140,901,799</td><td>49.1%</td><td>48.7%</td><td>1.4%</td><td>0.8%</td></tr>
+<tr><td class="l">2022</td><td>8</td><td>$146,446,685</td><td>$159,057,086</td><td>46.4%</td><td>54.4%</td><td>&minus;0.4%</td><td>&minus;0.4%</td></tr>
+<tr><td class="l">2023</td><td>9</td><td>$173,454,351</td><td>$161,793,204</td><td>39.3%</td><td>54.2%</td><td>6.2%</td><td>0.3%</td></tr>
+<tr><td class="l">2024</td><td>9</td><td>$172,809,130</td><td>$160,812,282</td><td>42.8%</td><td>44.9%</td><td>1.6%</td><td>0.8%</td></tr>
+<tr><td class="l">2025</td><td>4</td><td>$64,634,331</td><td>$62,761,354</td><td>57.2%</td><td>41.0%</td><td>0.6%</td><td>1.3%</td></tr>
+</table>
+<p class="note">Shares of total revenue; from data/sector-totals.csv. A small unallocated residual (asset sales, fundraising-event amounts on older forms) carries +2.1% of pooled revenue and is documented row-by-row in data/analysis.md &sect;1, so categories plus residual sum to 100% every year.</p>
+<p><b>Contributions, gifts and grants dominate</b> &mdash; 39.3% to 57.2% of revenue in every year &mdash; with program-service revenue (fees for services such as clinics and contracted programs) between 41.0% and 55.6%. <sup class="c">sector-totals.csv</sup> FY2022 is the only year in which sector expenses exceeded revenue (&minus;$12,610,401), driven almost entirely by Samaritas, whose FY2022 expenses ($110,273,481) outpaced revenue ($97,312,278) by $12,961,203. <sup class="c">analysis&mdash;&sect;2</sup> FY2023&rsquo;s unusually large investment-income share (6.2%) is likewise one organization: Samaritas booked $10.6 million of investment income that year. <sup class="c">analysis&mdash;&sect;2</sup></p>
+<p><b>A two-speed sector.</b> The public record is dominated by the three large multi-program agencies (85.0% of pooled revenue); the six remaining immigration-focused organizations range from FernCare&rsquo;s $187,710 to ACC&rsquo;s $20.6 million in their latest filing year, and the four smallest together are just 2.1% of the latest-year total. <sup class="c">analysis&mdash;&sect;2, &sect;5</sup> Because the large agencies file entity-wide 990s, these totals are ceilings on immigration-related money, not program budgets &mdash; no program-level 990s exist for any of them. <sup class="c">analysis&mdash;&sect;7</sup></p>
+<figure>
+<img src="figures/category-shares.png" alt="Donut chart of sector revenue category shares">
+<figcaption>Sector revenue by category, pooled across all 40 organization-year filings (data/sector-totals.csv; chart generated by scripts/make_figures.py).</figcaption>
+</figure>
+<figure>
+<img src="figures/revenue-mix.png" alt="Stacked bar chart of revenue category mix per organization, latest fiscal year">
+<figcaption>Revenue mix per organization, latest filing year. Note the outliers: Arab American &amp; Chaldean Council runs on program-service revenue (85%), while Jewish Family Service, Oakland Thrive, Detroit Immigrant Center and FernCare run almost entirely on contributions (94&ndash;100%). (data/funding.csv; scripts/make_figures.py.)</figcaption>
+</figure>
+
+<h2>Following the funding</h2>
+<p>Form 990s do not itemize most donors, and Schedule B contributor lists are IRS-restricted in every filing pulled. <sup class="c">funding-notes.md</sup> So the named-funder record in this report is sparse by construction &mdash; and that sparseness is itself a finding. The dataset contains <b>six named funder entries: six distinct funders, three recipient organizations, four in the government category and two private, and zero of six with any dollar amount stated</b>. <sup class="c">top-funders.csv</sup> The government / religious / corporate split of named funders is <b>4 / 1 / 1</b> &mdash; a description of the disclosed record only, not of the money&rsquo;s true origin. <sup class="c">analysis&mdash;&sect;4</sup></p>
+<table>
+<tr><th class="l">Named funder</th><th class="l">Recipient</th><th>Program / year</th><th class="l">Amount</th><th class="l">Source</th></tr>
+<tr><td class="l">Office of Global Michigan (State of Michigan)</td><td class="l">Detroit Immigrant Center</td><td>Afghan Arrivals Program, FY2023</td><td class="l">not stated</td><td class="l">FY2023 990 narrative (cached filing XML)</td></tr>
+<tr><td class="l">City of Detroit</td><td class="l">Detroit Immigrant Center</td><td>New Arrivals Clinic, FY2023</td><td class="l">not stated</td><td class="l">FY2023 990 narrative (cached filing XML)</td></tr>
+<tr><td class="l">State of Michigan</td><td class="l">Arab American &amp; Chaldean Council</td><td>Sole provider of new-arrival refugee health assessments (Wayne/Oakland/Macomb), 2012</td><td class="l">not stated</td><td class="l">org history timeline <sup class="c">src-30</sup></td></tr>
+<tr><td class="l">Oakland County</td><td class="l">Oakland Thrive</td><td>Federal American Rescue Plan Act dollars plus project-management contracts, year not stated</td><td class="l">not stated</td><td class="l">org website <sup class="c">src-25</sup></td></tr>
+<tr><td class="l">Presbytery of Detroit</td><td class="l">Detroit Immigrant Center</td><td>Funding and location of the Pontiac clinic, FY2023</td><td class="l">not stated</td><td class="l">FY2023 990 narrative (cached filing XML)</td></tr>
+<tr><td class="l">Ford Philanthropy</td><td class="l">Detroit Immigrant Center</td><td>Generous support enabling the free Detroit legal clinics, FY2023</td><td class="l">not stated</td><td class="l">FY2023 990 narrative (cached filing XML)</td></tr>
+</table>
+<p class="note">From data/funders.csv and data/top-funders.csv. The only multi-org pattern on the record: Michigan state government appears for two different organizations (Detroit Immigrant Center and ACC) in different programs and years (2023 vs 2012); the record contains no evidence connecting them into a coordinated funding pattern. The two private entries name the same recipient (Detroit Immigrant Center) in the same FY2023 filing narrative. <sup class="c">analysis&mdash;&sect;4</sup></p>
+<p><b>Government vs private, at the sector level.</b> Because named donors are mostly unitemized, the money-mix picture comes from revenue categories instead: contributions/gifts/grants 39&ndash;57% of revenue, program service 41&ndash;56%, investment income 0.6&ndash;6.2%, other under 1.4% every year. <sup class="c">sector-totals.csv</sup> Reported government grants appear to fall from $50.3 million (FY2021) to $5.1 million (FY2024) &mdash; but that is largely a <i>reporting</i> artifact, not a funding collapse: Catholic Charities SE Michigan, Immigration Law &amp; Justice Michigan and Samaritas each stopped breaking out a government-grants line after different years, and government money can still sit inside the contributions category (for example, subgrants routed through intermediaries). <sup class="c">analysis&mdash;&sect;2</sup> Where organizations did break the line out, government grants are large: 63% of ACC&rsquo;s contributions and 61% of Centro Multicultural La Familia&rsquo;s in FY2025; 48% of Detroit Immigrant Center&rsquo;s in FY2024. <sup class="c">analysis&mdash;&sect;3</sup></p>
+<figure>
+<img src="figures/top-funders.png" alt="Chart of government grants per organization and named funders">
+<figcaption>Government grants reported per organization (latest filing year, where the filer broke the line out), plus the six named funders and supporters on the record. Amounts for the named funders are not disclosed anywhere in the public record. (data/funding.csv, data/top-funders.csv; scripts/make_figures.py.)</figcaption>
+</figure>
+
+<h2 class="page-break">The nine organizations</h2>
+<p>Short profiles, latest filing year per organization. All revenue figures from data/funding.csv (IRS Form 990 family, cached under research/filings/); &ldquo;&mdash;&rdquo; means the filer did not report a government-grants line that year (the 990-EZ form has no such breakout at all).</p>
+
+<div class="org"><h3>Samaritas &ndash; New Americans (Troy office; HQ Detroit) &mdash; FY2024</h3>
+<p><b>Mission:</b> refugee resettlement and integration &mdash; housing, employment, education, immigration legal aid, case management; &ldquo;one of Michigan&rsquo;s largest refugee resettlement services.&rdquo; <sup class="c">src-15; src-6</sup></p>
+<p><b>Money:</b> $106,378,070 revenue; contributions 35%, program service 47%; expenses $93,098,950; net assets $40,010,816. <b>Entity-wide figure</b> &mdash; New Americans is one division of a ~$100M statewide agency; this is a ceiling on immigration-program money, not a program budget. <sup class="c">analysis&mdash;&sect;3; funding-notes.md</sup> FY2022 was the sector&rsquo;s deficit year ($110.3M expenses vs $97.3M revenue); FY2023 included $10.6M investment income.</p></div>
+
+<div class="org"><h3>Jewish Family Service of Metro Detroit, Immigration Services (West Bloomfield) &mdash; FY2025</h3>
+<p><b>Mission:</b> social-services agency with an immigration legal program: adjustment of status, consular processing, DACA, employment authorization, naturalization. <sup class="c">src-20; src-14</sup></p>
+<p><b>Money:</b> $30,053,174 revenue; contributions were 89.3&ndash;96.0% of revenue every year FY2021&ndash;FY2025; government grants reported $3,110,509 (11% of contributions); revenue grew +57% over the window ($19,184,702 &rarr; $30,053,174). <b>Entity-wide figure.</b> <sup class="c">analysis&mdash;&sect;3; funding.csv</sup></p></div>
+
+<div class="org"><h3>Arab American &amp; Chaldean Council (Troy) &mdash; FY2025</h3>
+<p><b>Mission:</b> human-services nonprofit for Arab, Chaldean and other immigrant/refugee communities; PATH refugee program, refugee health assessments, workforce initiatives with Oakland County Michigan Works! <sup class="c">src-27</sup></p>
+<p><b>Money:</b> $20,645,475 revenue; the sector&rsquo;s program-service outlier &mdash; 85% program service, only 15% contributions; government grants $1,981,487 (63% of contributions); grew +27% FY2021&rarr;FY2025. The State of Michigan described ACC as sole provider of new-arrival refugee health assessments for Wayne/Oakland/Macomb counties in 2012. <sup class="c">analysis&mdash;&sect;3; src-30</sup></p></div>
+
+<div class="org"><h3>Catholic Charities Southeast Michigan &ndash; La Casa Amiga (Pontiac) &mdash; FY2025</h3>
+<p><b>Mission:</b> immigration legal clinic and community programs; &ldquo;we support the independence and dignity of legal immigrants and their families in Pontiac and southeast Michigan&rdquo;; the national directory lists DACA, adjustment of status and consular processing at 76 Williams St, Pontiac. <sup class="c">src-29; src-2</sup></p>
+<p><b>Money:</b> $11,970,920 revenue; contributions 31%, program service 64%; stable, +10% FY2021&rarr;FY2025. No government-grants line reported after FY2021 ($2,086,198 that year) &mdash; where its refugee/immigration funding runs through intermediaries is uncertain. <b>Entity-wide figure.</b> <sup class="c">analysis&mdash;&sect;3; funding-notes.md</sup></p></div>
+
+<div class="org"><h3>Oakland Thrive (Pontiac; legal name Oakland County Economic Development &amp; Growth Alliance) &mdash; FY2024</h3>
+<p><b>Mission:</b> business/economic-support nonprofit; Global Resource Program assists &ldquo;new immigrants, refugees, and asylum seekers who are interested in becoming entrepreneurs.&rdquo; <sup class="c">src-3; src-25</sup></p>
+<p><b>Money:</b> $3,497,438 revenue, 97% contributions; the cliff from $11,539,251 (FY2023) is &minus;69.7% and matches its funding model: FY2024 expenses ($4,411,229) exceeded revenue while net assets stayed at $7,428,414 &mdash; consistent with its self-described funding from &ldquo;significant funding from Oakland County&rsquo;s federal American Rescue Act funding&rdquo; plus project-management contracts. Only two filings exist; EIN 881664174 was matched in stage 2 via CauseIQ/ProPublica (same Pontiac address, ruling date 2023-05). <sup class="c">analysis&mdash;&sect;1, &sect;3; src-25</sup></p></div>
+
+<div class="org"><h3>Centro Multicultural La Familia (Pontiac) &mdash; FY2025</h3>
+<p><b>Mission:</b> multicultural center empowering the Latino community; &ldquo;advocating for access to resources&rdquo; and culturally-competent family support services. <sup class="c">src-28</sup> Caveat: the homepage does not explicitly state immigration status &mdash; the weakest inclusion row in the dataset. <sup class="c">orgs.csv</sup></p>
+<p><b>Money:</b> $1,964,762 revenue; 87% contributions; the sector&rsquo;s most volatile and most government-grant-dependent org in recent years: FY2023 revenue fell 48.7% to $1,015,169 with net assets at &minus;$593,456; FY2024 rebounded +103.7% to $2,067,828. Government grants were 92.3% of contributions in FY2022, easing to 61.1% in FY2025. <sup class="c">analysis&mdash;&sect;3; funding.csv</sup></p></div>
+
+<div class="org"><h3>Detroit Immigrant Center / Southwest Detroit Immigrant &amp; Refugee Center (Pontiac clinic at 99 Wayne St; HQ Detroit) &mdash; FY2024</h3>
+<p><b>Mission:</b> free/low-cost immigration legal services and advocacy; the largest provider of free and low-cost legal services to southeast Michigan&rsquo;s vulnerable communities, with clinics in Pontiac and Detroit&rsquo;s Eastside. <sup class="c">src-8; src-16</sup></p>
+<p><b>Money:</b> $830,407 revenue &mdash; the fastest riser in the sector, <b>+247%</b> from $239,054 (FY2020); government grants went from $0 to $393,872, or 47.4% of FY2024 revenue (21.0% in FY2023). Its FY2023 990 narrative names the funders: Office of Global Michigan&rsquo;s Afghan Arrivals Program and the City of Detroit&rsquo;s New Arrivals Clinic. <sup class="c">analysis&mdash;&sect;3; funders.csv</sup></p></div>
+
+<div class="org"><h3>Immigration Law &amp; Justice Michigan, formerly Justice for Our Neighbors &ndash; Southeastern Michigan (Beverly Hills office; HQ Grand Rapids) &mdash; FY2024</h3>
+<p><b>Mission:</b> immigration legal services: adjustment of status, asylum interviews (credible/reasonable fear), immigration court representation. <sup class="c">src-20; src-23; src-2</sup> Caveat: directory listings date from 2016&ndash;2017 and the org renamed; current Beverly Hills office status unverified. <sup class="c">orgs.csv</sup></p>
+<p><b>Money:</b> $702,253 revenue; shrank 42.2% from $1,215,565 (FY2023) and spent more than it took in (expenses $971,303; &minus;$269,050 for the year); first-to-latest change over its whole record is &minus;11% (FY2020 $789,465). <sup class="c">analysis&mdash;&sect;3; funding.csv</sup></p></div>
+
+<div class="org"><h3>FernCare Free Clinic (Ferndale) &mdash; FY2024</h3>
+<p><b>Mission:</b> free primary care for uninsured adults 19&ndash;64; eligibility is lack of insurance only, with no immigration-status screening &mdash; a status-blind basic-needs provider. <sup class="c">src-7; orgs.csv</sup></p>
+<p><b>Money:</b> $187,710 revenue, 100% contributions (990-EZ filer, no revenue breakout beyond contributions/investment); runs deficits every filed year: &minus;$31,657 (FY2022), &minus;$37,621 (FY2023), &minus;$19,172 (FY2024). FY2019&ndash;20 are 990-N-era gaps. <sup class="c">analysis&mdash;&sect;3; funding-notes.md</sup></p></div>
+
+<h2>Patterns</h2>
+<p>Stated factually, from the filings on the record; none of these is an accusation.</p>
+<ul>
+<li><b>Concentration.</b> Pooled across all 40 filings, Samaritas alone is 62.9% of sector revenue and the top three organizations by pooled revenue (Samaritas, Jewish Family Service, Arab American &amp; Chaldean Council) are 89.2%. In each organization&rsquo;s latest filing year, Samaritas is 60.4%, the top three 89.1%, the top five 97.9% &mdash; and the four smallest organizations together are 2.1% of the latest-year total. <sup class="c">analysis&mdash;&sect;5</sup> Funder-side concentration is not computable: all six named-funder rows have blank amounts. <sup class="c">analysis&mdash;&sect;5; top-funders.csv</sup></li>
+<li><b>Government money is visible exactly where filers broke it out.</b> The reported-government-grants series falls $50.3M (FY2021) &rarr; $5.1M (FY2024), but three organizations stopped reporting the line at different times; the drop is a reporting artifact, and government money can sit inside contributions. <sup class="c">analysis&mdash;&sect;2</sup> The one organization whose government share is documented rising year over year is Detroit Immigrant Center: $0 &rarr; 47.4% of revenue in four years, alongside the sector&rsquo;s only clear growth story (+247%). The only non-government money named anywhere in the record is support at one organization: the Presbytery of Detroit provides funding and the location of Detroit Immigrant Center&rsquo;s Pontiac clinic, and Ford Philanthropy&rsquo;s generous support covers its free Detroit clinics (FY2023 990 narrative); no dollar amounts are disclosed. <sup class="c">analysis&mdash;&sect;3, &sect;5</sup></li>
+<li><b>The dedicated small orgs are financially thin.</b> The four smallest organizations each report under $2M in their latest filing year; two ran deficits in FY2024 (Immigration Law &amp; Justice Michigan, &minus;$269,050; Oakland Thrive, expenses $4,411,229 vs revenue $3,497,438), FernCare has run deficits three straight years, and Centro Multicultural La Familia posted negative net assets (&minus;$593,456) in FY2023 before recovering. <sup class="c">analysis&mdash;&sect;3; funding.csv</sup></li>
+<li><b>One funder, two orgs, no connection on the record.</b> Michigan state government appears as a named funder for two different organizations (Office of Global Michigan &rarr; Detroit Immigrant Center, 2023; State of Michigan refugee-health grant &rarr; ACC, 2012) in different programs and years; nothing in the record connects them into a coordinated pattern. <sup class="c">analysis&mdash;&sect;4; funders.csv</sup></li>
+<li><b>ARPA money came and went.</b> Oakland Thrive&rsquo;s revenue cliff (&minus;69.7% FY2023&rarr;FY2024) matches the end of its self-described American Rescue Plan Act funding from Oakland County plus project-management contracts. <sup class="c">analysis&mdash;&sect;3; src-25</sup></li>
+</ul>
+
+<h2>Method</h2>
+<p><b>Discovery.</b> 15 web searches (query log: research/searches/q-01&hellip;q-15), a 14-keyword sweep of the ProPublica Nonprofit Explorer API (~3,700 organization records cached under research/api/), and five independent directory cross-checks (immigrationadvocates.org MI directory <sup class="c">src-2; src-6</sup>, ACLUMICH 2017 list <sup class="c">src-20</sup>, U-M OGC 2016 reference guide <sup class="c">src-23</sup>, Oakland County Library guide <sup class="c">src-16</sup>, ROMI community-resources doc <sup class="c">src-22</sup>). Inclusion criteria: a US tax-exempt organization based in, or primarily serving, Oakland County whose mission or services explicitly include immigrants or people regardless of immigration status; organizations headquartered elsewhere with Oakland County offices are included with a note. <sup class="c">plan.md</sup> Every include row has &ge;2 independent source types; every exclusion cites its motivating source; 25 of 34 candidates were excluded with reasons. <sup class="c">orgs.csv; notes.md</sup></p>
+<p><b>Funding trace.</b> Per-organization IRS Form 990 family filings were pulled from the IRS TEOS e-file index and cached as XML under research/filings/&lt;EIN&gt;/ (37 cached filing documents), with ProPublica Nonprofit Explorer as the index and fallback source. 40 organization-year rows (FY2020&ndash;FY2025) were parsed into data/funding.csv with category columns reconciled row-by-row: for 35 of 40 rows, contributions + program service + investment income + other revenue equals total revenue exactly; the five residual rows (+$17,028,094, 2.1% of pooled revenue) are each fully explained in data/analysis.md &sect;1 against the raw XML elements. <sup class="c">analysis&mdash;&sect;1; funding-notes.md</sup></p>
+<p><b>Named funders.</b> A keyword sweep (Foundation, United Way, Endowment, Kresge, Ford, Gilman, Dingell, McKnight, &hellip;) across all 37 cached filing XMLs surfaced the six entries in data/funders.csv: the four government programs plus two private supporters named in the Detroit Immigrant Center FY2023 narrative (the Presbytery of Detroit &mdash; funding and location of its Pontiac clinic; Ford Philanthropy &mdash; support enabling its free Detroit clinics). Endowment mentions in the Jewish Family Service filings (United Jewish Foundation, Community Foundation of Southeast Michigan) are endowment-holding arrangements, not grants, and are not recorded as funders. Schedule B contributor lists are IRS-restricted in every filing pulled. United Way SEM lists several of these orgs as partner agencies but publishes no allocation amounts, so they are not recorded as funders. <sup class="c">funding-notes.md; analysis&mdash;&sect;4</sup></p>
+<p><b>Figures and analysis</b> were generated by saved scripts (scripts/analyze.py, scripts/make_figures.py) reading only the CSVs in data/, so every chart is reproducible from the datasets. <sup class="c">plan.md</sup></p>
+
+<h2>Limits</h2>
+<ul>
+<li><b>&ldquo;All&rdquo; is aspirational.</b> This is the most defensible list public records support, not a provably complete set. Seven searches targeting DACA/citizenship help, local news coverage (MLive, Free Press), faith-based mutual aid, United Way 211, Michigan AG charitable registrations, and Troy newcomer services returned nothing new &mdash; negative results that are themselves evidence coverage is thin, logged in the discovery notes. <sup class="c">notes.md; orgs-discovery.md</sup></li>
+<li><b>990-N gaps.</b> Small filers sometimes file postcard-style 990-N returns with no financials. Known gaps: FernCare FY2019&ndash;20, Detroit Immigrant Center FY2015/FY2017, ILJM FY2019, Samaritas FY2025 not yet filed. No organization was dropped from the dataset for lack of filings; every included org has at least one full-form return. <sup class="c">funding-notes.md; analysis&mdash;&sect;1</sup></li>
+<li><b>Non-itemized donors.</b> Form 990s do not itemize most donors and Schedule B lists are IRS-restricted; foundation 990-PF Schedule I grants <i>to</i> these orgs were not cross-searched (ProPublica filing-text search is not exposed as a simple API; IRS 990-PF bulk XMLs were out of scope). <b>Absence of a named funder is not evidence of absence of funding.</b> <sup class="c">funding-notes.md; analysis&mdash;&sect;4</sup></li>
+<li><b>Entity-wide ceilings.</b> Samaritas, Jewish Family Service and CCSEM file 990s covering all their programs; their figures are ceilings on immigration-related revenue, not program budgets. <sup class="c">analysis&mdash;&sect;7</sup></li>
+<li><b>Uneven year coverage.</b> FY2020 has 3 filers, FY2025 has 4; only FY2023&ndash;24 have all 9. Yearly totals are not like-for-like. <sup class="c">analysis&mdash;&sect;7; sector-totals.csv</sup></li>
+<li><b>Reporting artifacts.</b> gov_grants/nongov_grants exist only where the filer broke the line out, and nongov_grants includes fundraising-event and related-organization amounts on older forms. <sup class="c">analysis&mdash;&sect;7</sup></li>
+<li><b>Two inclusion caveats.</b> Centro Multicultural La Familia&rsquo;s evidence of serving immigrants is indirect (weakest include row); Immigration Law &amp; Justice Michigan&rsquo;s Beverly Hills office listings date from 2016&ndash;2017 and its current office status is unverified. <sup class="c">orgs.csv</sup></li>
+<li><b>Unresolved:</b> where CCSEM&rsquo;s refugee/immigration funding runs after it stopped reporting a government-grants line (possibly through intermediaries); Oakland Thrive&rsquo;s ARPA funding year (not stated on its website). <sup class="c">funding-notes.md; src-25</sup></li>
+</ul>
+
+<h2 class="page-break">Sources</h2>
+<p class="srcs">Saved sources live in <code>research/src-NN.txt</code> (URL on line 1); citations in this report use the same <code>src-NN</code> ids. Datasets: <code>data/orgs.csv</code>, <code>data/funding.csv</code>, <code>data/funders.csv</code>, <code>data/sector-totals.csv</code>, <code>data/top-funders.csv</code>, <code>data/analysis.md</code>; logs: <code>research/notes.md</code>, <code>notes/funding-notes.md</code>, <code>notes/orgs-discovery.md</code>; cached filings: <code>research/filings/&lt;EIN&gt;/</code>.</p>
+<ol class="srcs">
+<li><b>src-2</b> &mdash; immigrationadvocates.org, National Immigration Legal Services Directory, Michigan p.1 (La Casa Amiga; Immigration Law &amp; Justice Michigan).</li>
+<li><b>src-3</b> &mdash; oaklandthrive.org/global-resource-program (Global Resource Program for immigrant/refugee/asylum-entrant entrepreneurs).</li>
+<li><b>src-4</b> &mdash; michiganimmigrant.org/find-services (MIRC, statewide; exclusion evidence).</li>
+<li><b>src-5</b> &mdash; refugees.org/uscri-detroit (USCRI Detroit; exclusion evidence).</li>
+<li><b>src-6</b> &mdash; immigrationadvocates.org directory, Michigan p.2 (Samaritas, Troy).</li>
+<li><b>src-7</b> &mdash; ferncare.org (free primary care, uninsured 19&ndash;64, no status screening).</li>
+<li><b>src-8</b> &mdash; detimmigrantcenter.com (Pontiac Legal Center, 99 Wayne St).</li>
+<li><b>src-9</b> &mdash; lighthousemi.org (poverty relief; no immigrant-service evidence; exclusion evidence).</li>
+<li><b>src-10</b> &mdash; migrantlegalaid.org (Grand Rapids; exclusion evidence).</li>
+<li><b>src-11</b> &mdash; weareallus.org (national coalition; exclusion evidence).</li>
+<li><b>src-12</b> &mdash; ndlon.org (national campaign; exclusion evidence).</li>
+<li><b>src-13</b> &mdash; ccsem.org (Catholic Charities SE Michigan homepage).</li>
+<li><b>src-14</b> &mdash; jfsdetroit.org (Jewish Family Service homepage).</li>
+<li><b>src-15</b> &mdash; samaritas.org/new-americans (resettlement &ldquo;from arrival through long-term integration&rdquo;).</li>
+<li><b>src-16</b> &mdash; oakland.libguides.com, Refugees &amp; displaced persons guide (SWIRC/Pontiac clinics).</li>
+<li><b>src-17</b> &mdash; oaklandchn.org immigrant-rights hub (directory; government health plan, not a CSV row).</li>
+<li><b>src-18</b> &mdash; liveunitedsem.galaxydigital.com, PFC Day Center listing (exclusion evidence).</li>
+<li><b>src-20</b> &mdash; aclumich.org, 2017 list of nonprofit immigration legal providers (JFS DACA/naturalization; JFON Beverly Hills).</li>
+<li><b>src-21</b> &mdash; immigrantmap.us (dead end: bot wall; documented, not used).</li>
+<li><b>src-22</b> &mdash; romi.gov, Oakland County community-resources document (exclusion evidence).</li>
+<li><b>src-23</b> &mdash; ogc.umich.edu, Michigan Immigrant Service Provider Reference Guide 2016 (exclusion addresses; JFON Beverly Hills).</li>
+<li><b>src-24</b> &mdash; lighthousemi.org/service (no sanctuary-program corroboration; exclusion evidence).</li>
+<li><b>src-25</b> &mdash; oaklandthrive.org/about (501(c)(3); Oakland County ARPA funding; project-management contracts).</li>
+<li><b>src-26</b> &mdash; justicespeakslegalaid.org (family-crisis legal aid; exclusion evidence).</li>
+<li><b>src-27</b> &mdash; myacc.org (ACC PATH refugee program, refugee health, Michigan Works! partnership).</li>
+<li><b>src-28</b> &mdash; centromulticultural.org (Centro Multicultural La Familia; advocacy for access to resources).</li>
+<li><b>src-29</b> &mdash; ccsem.org/la-casa-amiga (La Casa Amiga mission, 76 Williams St, Pontiac).</li>
+<li><b>src-30</b> &mdash; myacc.org/about-us (ACC timeline; 2012 State of Michigan refugee-health sole-provider grant).</li>
+<li><b>filings</b> &mdash; IRS TEOS e-file XMLs cached per org (research/filings/), incl. Detroit Immigrant Center FY2023 narrative (object 202433189349302333) naming Office of Global Michigan, City of Detroit, the Presbytery of Detroit and Ford Philanthropy; FernCare FY2022&ndash;24 XMLs (320246843).</li>
+<li><b>api</b> &mdash; ProPublica Nonprofit Explorer API caches (research/api/), incl. Samaritas FY2024 and Oakland Thrive FY2024 JSON-LD org pages.</li>
+</ol>
+
+<p class="note" style="margin-top:1.5em">Report generated December 2026 from project 2026-009 datasets. All dollar figures are as reported on IRS Form 990 family returns; percentages are shares of the stated totals. No organization was contacted; public records only.</p>
+
+</body>
+</html>

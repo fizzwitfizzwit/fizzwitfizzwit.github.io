@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Who paid Pivot Point Strategies LLC — and how much</title>
+<style>
+@page { size: A4; }
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; }
+body {
+  font-family: Charter, Georgia, "Times New Roman", "DejaVu Serif", serif;
+  font-size: 10.5pt; line-height: 1.42; color: #1a1a1a;
+  margin: 0; padding: 0;
+}
+h1 { font-size: 17pt; line-height: 1.25; margin: 0 0 2pt 0; }
+h2 {
+  font-size: 13pt; margin: 16pt 0 6pt 0; padding-bottom: 2pt;
+  border-bottom: 1.2pt solid #2b6ca3; page-break-after: avoid;
+}
+h3 { font-size: 11.5pt; margin: 10pt 0 4pt 0; page-break-after: avoid; }
+p { margin: 0 0 6pt 0; text-align: justify; }
+ul, ol { margin: 0 0 6pt 0; padding-left: 16pt; }
+li { margin-bottom: 3pt; }
+a { color: #1a1a1a; text-decoration: none; }
+code {
+  font-family: "DejaVu Sans Mono", monospace; font-size: 8.5pt;
+  background: #f2f2f2; padding: 0 2pt; border-radius: 2pt;
+}
+.meta { color: #555; font-size: 9pt; margin: 0 0 10pt 0; }
+table {
+  border-collapse: collapse; width: 100%; margin: 6pt 0 10pt 0;
+  font-size: 9pt; line-height: 1.3;
+}
+thead { display: table-header-group; }
+tr { page-break-inside: avoid; }
+th {
+  text-align: left; border-bottom: 1.2pt solid #444;
+  padding: 3pt 5pt; font-weight: bold; background: #eef3f8;
+}
+td { border-bottom: 0.5pt solid #ccc; padding: 2.5pt 5pt; vertical-align: top; }
+td.num, th.num { text-align: right; white-space: nowrap; }
+tr.total td { border-top: 1.2pt solid #444; border-bottom: none; font-weight: bold; }
+figure { margin: 8pt 0 10pt 0; text-align: center; page-break-inside: avoid; }
+figure img { width: 86%; }
+figcaption { font-size: 8.5pt; color: #555; margin-top: 3pt; text-align: center; }
+.sources li { font-size: 8.5pt; margin-bottom: 2pt; }
+blockquote { margin: 6pt 12pt; color: #444; }
+</style>
+</head>
+<body>
+<h1>Who paid Pivot Point Strategies LLC — and how much</h1>
+<p class="meta">Project 2026-011 · 2026-12-09 · Master data: <a href="pivot-payments.csv"><code>output/pivot-payments.csv</code></a> · All totals below come from <a href="../notes/stage5-numbers.md"><code>notes/stage5-numbers.md</code></a>, computed by <a href="../scripts/aggregate.py"><code>scripts/aggregate.py</code></a> from page-verified filing records.</p>
+<h2>Summary</h2>
+<ul>
+<li><strong>26 politicians</strong> paid Pivot Point Strategies LLC (Royal Oak, MI) <strong>$250,603.06</strong> in counted campaign expenditures — 97 payments from 27 politician committees, 2014-02-12 → 2026-11-06.</li>
+<li>One further payment, $3,000.00, came from a <strong>ballot-question committee</strong> (Michigan One Fair Wage — not a politician), bringing the counted grand total to <strong>$253,603.06</strong> across 98 payments and 28 committees.</li>
+<li>Biggest payers: <strong>Jim Nash</strong> (Oakland County Water Resources Commissioner) $86,181.89; <strong>Michael Fournier</strong> (Royal Oak mayor) $44,706.64; <strong>Melanie Macey</strong> $15,325.00 (city + state committees); <strong>Theresa Orlaske-Rich</strong> $13,825.00; <strong>Jim Ellison</strong> $11,050.00.</li>
+<li>Two flagged records (Cyndi Peltonen's twin MiTN entries, $0.50 apart) are <strong>excluded from totals</strong> pending review; if both are real, the grand total would be $269,000.28.</li>
+<li>Coverage: every Royal Oak city committee, 576 Oakland County committees (all 3,694 in-scope filings read), Michigan's state expenditure database, and the FEC. Payments from other Michigan counties are <strong>unknown, not absent</strong> — none of the counties examined has a searchable payee database.</li>
+<li>The purposes are ordinary vendor work — consulting, mailers, literature design, GOTV phones. Nothing in the records supports an allegation of wrongdoing.</li>
+</ul>
+<h2>The firm</h2>
+<p>PIVOT POINT STRATEGIES LLC is an active Michigan LLC (#801742829) registered at 312 Fairgrove Ave, Royal Oak, with <strong>Kyle Duboc</strong> (the records spell his surname <em>DuBuc</em>) as registered agent [1]. LARA's own registry blocks automated access (403 evidence saved [2]), so registry facts come from a mirror, one level removed from the primary source.</p>
+<ul>
+<li><strong>Dave Woodward — owner: medium-high confidence.</strong> Four independent outlets report he owns/co-owns the firm — The Oakland Press [3], WXYZ 7 Investigators [4], Michigan News Source [5], Wikipedia [6] — with consistent details and no denial of ownership. Not registry-verified.</li>
+<li><strong>Kyle Duboc — co-owner (the assignment's claim): low-medium confidence.</strong> Registered agent is a clerical role, not proof of ownership; no saved source states outright that he owns the LLC. The Detroit Free Press investigation whose headline questions a "business partner" is paywalled (402 saved; the snippet does not name the partner [7]). Duboc was a Royal Oak city commissioner 2011–2023 and is now VP for Communications &amp; Advocacy at United Way for Southeastern Michigan [8].</li>
+<li>Founded ~2013; political consulting firm [3]. Note: <code>pivotpointstrat.com</code> is a <strong>name collision</strong>, not the firm's site [9].</li>
+</ul>
+<p>The firm's second payee address, 1829 E Goulson Ave, Hazel Park, appears on 2021–2022 payments and on all six 2025 Bastian payments; its ownership is unresolved [10].</p>
+<h2>Findings</h2>
+<figure><img src="chart-payments-by-politician.png" alt="Bar chart: total paid to Pivot Point Strategies LLC by politician"><figcaption>Figure 1 — Total campaign payments to Pivot Point Strategies LLC, by politician (counted, deduped records; see notes for exclusions).</figcaption></figure>
+<p>Per-politician totals (deduped — amendments and memo lines counted once; the two needs_review rows excluded):</p>
+<table>
+<thead>
+<tr>
+<th>Politician</th>
+<th>Office</th>
+<th>Layer</th>
+<th style="text-align: right;">Payments</th>
+<th style="text-align: right;">Total</th>
+<th>Dates</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Jim Nash</td>
+<td>Water Resources Comm.</td>
+<td>county</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">$86,181.89</td>
+<td>2020-09 → 2024-11</td>
+</tr>
+<tr>
+<td>Michael Fournier</td>
+<td>Mayor, Royal Oak</td>
+<td>county</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">$44,706.64</td>
+<td>2021-10 → 2025-11</td>
+</tr>
+<tr>
+<td>Melanie Macey</td>
+<td>City comm. → State Rep-elect MI-6</td>
+<td>county+state</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">$15,325.00</td>
+<td>2021-09 → 2026-11</td>
+</tr>
+<tr>
+<td>Theresa Orlaske-Rich</td>
+<td>State rep candidate</td>
+<td>state</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">$13,825.00</td>
+<td>2014</td>
+</tr>
+<tr>
+<td>Jim Ellison</td>
+<td>State rep candidate</td>
+<td>state</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">$11,050.00</td>
+<td>2016</td>
+</tr>
+<tr>
+<td>William Miller</td>
+<td>County Comm.</td>
+<td>county</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">$8,919.05</td>
+<td>2020 → 2024</td>
+</tr>
+<tr>
+<td>Mari Manoogian</td>
+<td>State rep</td>
+<td>state</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">$7,000.00</td>
+<td>2020-10</td>
+</tr>
+<tr>
+<td>Melanie Hartman</td>
+<td>County Comm.</td>
+<td>county</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">$6,386.85</td>
+<td>2020-11</td>
+</tr>
+<tr>
+<td>Penny Luebs</td>
+<td>County Comm.</td>
+<td>county</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">$5,941.41</td>
+<td>2020-10</td>
+</tr>
+<tr>
+<td>John Coggeshall</td>
+<td>Berkley City Council</td>
+<td>county</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">$5,272.24</td>
+<td>2021 → 2022</td>
+</tr>
+<tr>
+<td>Gwen Markham</td>
+<td>County Comm.</td>
+<td>county</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">$5,125.91</td>
+<td>2020-10</td>
+</tr>
+<tr>
+<td>Monica Hunt</td>
+<td>City comm., Royal Oak</td>
+<td>county</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">$4,841.21</td>
+<td>2021 → 2023</td>
+</tr>
+<tr>
+<td>Mallory McMorrow</td>
+<td>State senate candidate</td>
+<td>state</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">$4,800.00</td>
+<td>2018</td>
+</tr>
+<tr>
+<td>Brandon Kolo</td>
+<td>City comm., Royal Oak</td>
+<td>county</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">$4,253.66</td>
+<td>2025</td>
+</tr>
+<tr>
+<td>Rebecca Cheezum</td>
+<td>City comm., Royal Oak</td>
+<td>county</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">$3,895.00</td>
+<td>2023-11</td>
+</tr>
+<tr>
+<td>Amanda Herzog</td>
+<td>City comm., Royal Oak</td>
+<td>county</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">$3,895.00</td>
+<td>2023</td>
+</tr>
+<tr>
+<td>Paul Bastian</td>
+<td>City comm., Royal Oak</td>
+<td>county</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">$3,875.00</td>
+<td>2025</td>
+</tr>
+<tr>
+<td>Woody Gontina</td>
+<td>City comm., Royal Oak</td>
+<td>county</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">$3,828.66</td>
+<td>2025</td>
+</tr>
+<tr>
+<td>Dave Woodward</td>
+<td>County Comm. (chair)</td>
+<td>county</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">$3,722.43</td>
+<td>2024-08</td>
+</tr>
+<tr>
+<td>Dave Coulter</td>
+<td>County Executive</td>
+<td>county</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">$2,477.55</td>
+<td>2020-09</td>
+</tr>
+<tr>
+<td>Debbie Stabenow</td>
+<td>US Senate</td>
+<td>federal</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">$1,500.00</td>
+<td>2018-06</td>
+</tr>
+<tr>
+<td>Ann Erickson Gault</td>
+<td>County Comm.</td>
+<td>county</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">$1,435.56</td>
+<td>2024-11</td>
+</tr>
+<tr>
+<td>Marcia Gershenson</td>
+<td>County Comm.</td>
+<td>county</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">$1,000.00</td>
+<td>2020-06</td>
+</tr>
+<tr>
+<td>Vicki Barnett</td>
+<td>Former state senator</td>
+<td>state</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">$745.00</td>
+<td>2022-10</td>
+</tr>
+<tr>
+<td>Rebecca Thompson</td>
+<td>State rep candidate</td>
+<td>state</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">$400.00</td>
+<td>2014-07</td>
+</tr>
+<tr>
+<td>Lisa Brown</td>
+<td>County Clerk/Register</td>
+<td>county</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">$200.00</td>
+<td>2020-11</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td></td>
+<td></td>
+<td style="text-align: right;"><strong>97</strong></td>
+<td style="text-align: right;"><strong>$250,603.06</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Notable: Melanie Macey is the <strong>same politician</strong> at city and state level — Royal Oak city commissioner (paid $4,175.00 in 2021) who won the 2026 general election for State House MI-6 (member-elect; assumes office 2027-01-01) and paid $11,150.00 from her state committee, 2022 and 2026 [11][12]. Dave Woodward's own committee paid the firm $3,722.43 in 2024 [10].</p>
+<p>The full 100-row payment list — every amount, date, purpose, filing URL and page — is in <a href="pivot-payments.csv"><code>output/pivot-payments.csv</code></a> [12]. The ten largest payments (purposes as filed):</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">Amount</th>
+<th>Date</th>
+<th>Politician</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">$22,980.35</td>
+<td>2020-09-30</td>
+<td>Jim Nash</td>
+<td>Mailing</td>
+</tr>
+<tr>
+<td style="text-align: right;">$13,874.01</td>
+<td>2024-10-28</td>
+<td>Jim Nash</td>
+<td>CAMPAIGN COSTS</td>
+</tr>
+<tr>
+<td style="text-align: right;">$9,676.00</td>
+<td>2020-10-23</td>
+<td>Jim Nash</td>
+<td>postage (payment of debt)</td>
+</tr>
+<tr>
+<td style="text-align: right;">$9,086.20</td>
+<td>2024-11-17</td>
+<td>Jim Nash</td>
+<td>FINAL CAMPAIGN COSTS</td>
+</tr>
+<tr>
+<td style="text-align: right;">$8,700.00</td>
+<td>2020-09-27</td>
+<td>Jim Nash</td>
+<td>Consultant fees</td>
+</tr>
+<tr>
+<td style="text-align: right;">$8,487.50</td>
+<td>2021-10-01</td>
+<td>Michael Fournier</td>
+<td>Mail Plan</td>
+</tr>
+<tr>
+<td style="text-align: right;">$8,421.66</td>
+<td>2022-01-19</td>
+<td>Michael Fournier</td>
+<td>Consulting/Mail</td>
+</tr>
+<tr>
+<td style="text-align: right;">$7,465.33</td>
+<td>2020-10-22</td>
+<td>Jim Nash</td>
+<td>printing</td>
+</tr>
+<tr>
+<td style="text-align: right;">$7,096.55</td>
+<td>2021-10-11</td>
+<td>Michael Fournier</td>
+<td>Consulting</td>
+</tr>
+<tr>
+<td style="text-align: right;">$7,000.00</td>
+<td>2020-10-23</td>
+<td>Mari Manoogian</td>
+<td>MAIL CONSULTING (NO OUTSIDE VENDORS)</td>
+</tr>
+</tbody>
+</table>
+<p>Excluded from the table above, listed for completeness: Cyndi Peltonen's two twin records ($7,698.36 + $7,698.86, 2022-08-02, "design print mail lit") are flagged needs_review and uncounted; Michigan One Fair Wage's $3,000.00 (2018-02-13) is a ballot-question committee, not a politician.</p>
+<h2>Name variants</h2>
+<p>Matched to the firm and counted: "PIVOT POINT STRATEGIES" (78 payments, $227,911.85), "PIVOT POINT STRATEGIES LLC" (10, $11,050.00 — all Ellison 2016), "Pivot Point Strategies" (4, $8,550.00), and the short form "PIVOT POINT" (6, $6,091.21 — each carries a firm address and firm-type purpose) [12].</p>
+<p>Flagged but <strong>not</strong> counted as the firm:</p>
+<ul>
+<li><strong>"Pivot Point Campaign Management" is not a separate entity.</strong> The phrase is the form's <em>purpose</em> column ("CAMPAIGN MANAGEMENR", typo on the form itself) printed next to payee "PIVOT POINT" — verified on the filing images [10].</li>
+<li><strong>"PIVOT POINT CONSULTING"</strong> (MiTN: 4 records, $7,950.00 — Barnett 2014 at 1718 W Farnum; Bedi 2016 at 312 Fairgrove) is a differently-named entity. The Bedi row sits at the firm's registered address, which is suggestive, but no registry evidence links the names; excluded and flagged [13].</li>
+<li><strong>Name collisions excluded:</strong> PIVOT GROUP / PIVOT MEDIA GROUP (Washington DC), PIVOT LLC (Lansing), an Illinois "Pivot Point Strategies" (FEC), and a "Pivot Point" in Salem OR (FEC) [13].</li>
+<li><strong>In-kind and debt records</strong> (services <em>donated by</em> the firm to a Dillaha committee; costs the firm fronted and a Coggeshall committee repaid; Schedule 1E debts) are not committee→firm payments and are excluded, documented in the stage notes [10].</li>
+</ul>
+<h2>Method and coverage</h2>
+<ul>
+<li><strong>Royal Oak (city):</strong> all 32 city committees' 4,382 parsed transaction rows swept; every one of the 56 Pivot rows verified against its filing page image; amendments, memo lines and a duplicate filing deduped to 40 unique payments (16 drops logged with reasons) [10].</li>
+<li><strong>Oakland County:</strong> the portal has no payee search [14], so coverage is by full enumeration — 576 committees, 3,694 in-scope filings (received ≥ 2019), <strong>all downloaded and text-extracted (3,694/3,694)</strong>; 41 hit files triaged against 300-dpi page renders → 25 payment records from 11 committees [15].</li>
+<li><strong>State (MiTN):</strong> the Committee Expenditure Analysis payee search, run with no date filter: "PIVOT" → 131 cards; "PIVOT POINT STRATEGIES" → 56 cards, the identical firm set; collapsed to 34 unique expenditures, every row citing its saved search page [13].</li>
+<li><strong>Federal (FEC):</strong> the site's own disbursement search, recipient "PIVOT POINT", all years → exactly 3 disbursements; the one to the firm (Stabenow for US Senate, $1,500.00, 2018-06-27) verified on the filing image [16].</li>
+<li><strong>Cross-check:</strong> Royal Oak's $73,470.17 differs from the earlier project's fact-checked $60,078.67 by a fully bridged $13,391.50 — that project missed 7 image-verified payments ($29,180.71) and counted 14 memo/amendment rows as payments ($15,789.21) [10]. No unexplained difference.</li>
+</ul>
+<h2>Limits and open questions</h2>
+<ul>
+<li><strong>Other Michigan counties are a coverage gap, not a finding of zero.</strong> Wayne and Washtenaw do not host a campaignfinance.us portal (DNS probes failed); Macomb and Kent have committee search but no payee-side expenditure search (probe evidence saved [17]). The same enumerate→OCR→verify pipeline would work per county but was not run. The ~49 remaining Oakland jurisdictions beyond the swept tiers are likewise unswept [15].</li>
+<li><strong>Pre-2019 local filings</strong> were out of the sweep's date filter; the earliest counted payment is a 2014 state record.</li>
+<li><strong>MiTN's data-entry completeness</strong> (older paper filings) can't be independently verified from its public search.</li>
+<li><strong>Peltonen twins:</strong> which record (if either) is the real payment — settled only by MiTN's correction history.</li>
+<li><strong>Ownership:</strong> a human-browser LARA lookup of entity #801742829's member roster would settle Woodward's and Duboc's status exactly [2]; the paywalled Free Press piece would identify the "business partner" [7].</li>
+<li><strong>Innocent explanations, plainly:</strong> hiring a well-known local consultant at market rates is normal campaign practice; the purposes here are mailers, design and phone work; the payments are disclosed in public filings; Woodward states campaigns and county business are legally separate and that nothing is done "under the table" [3]. Two commissioners who used the firm said they hired it for its experience and saw no conflict — the relationship was no mystery to them [3]. The records show payments, not misconduct — and this report makes no allegation.</li>
+</ul>
+<h2>Sources</h2>
+<ol class=\"sources\">
+<li><code>research/src-53-opencorporates-pivot-point.txt</code> — LLC registry record (OpenCorporates mirror)</li>
+<li><code>research/src-lara-blocked.txt</code> — LARA registry HTTP 403 to automated access</li>
+<li><code>research/src-oaklandpress-woodward-firm.txt</code> — The Oakland Press, 2025-11-13</li>
+<li><code>research/src-wxyz-disclosures.txt</code> — WXYZ 7 Investigators, "Amid controversy, Oakland County's leadership team posts financial disclosures" (saved copy carries no publication date)</li>
+<li><code>research/src-54-mns-woodward-pivot-point.txt</code> — Michigan News Source, 2025-11-14</li>
+<li><code>research/src-55-wikipedia-dave-woodward.txt</code> — Wikipedia, "Dave Woodward"</li>
+<li><code>research/src-freep-paywalled-woodward-votes.txt</code> — Detroit Free Press 2025-09-28 (paywall, 402 saved)</li>
+<li><code>research/src-56-unitedwaysem-dubuc.txt</code> — United Way for SE Michigan bio (DuBuc)</li>
+<li><code>research/src-pivotpointstrat-live.html</code>, <code>research/src-pivotpointstrat-wayback-2024.html</code> — domain collision evidence</li>
+<li><code>notes/stage2-notes.md</code> (+ <code>data/pivot-royaloak.csv</code>, <code>data/pivot-royaloak-drops.csv</code>, <code>notes/stage3-notes.md</code> §5b, <code>data/pivot-oakland-extra.csv</code>) — verification, dedupe and reconciliation</li>
+<li><code>research/src-web-ballotpedia-macey.txt</code>, <code>research/src-web-melaniemacey-com.txt</code> — Macey identity</li>
+<li><code>output/pivot-payments.csv</code> — master payment table (100 rows)</li>
+<li><code>notes/stage4-notes.md</code> (+ <code>research/mitn2/sweepB-page1.html</code>, <code>data/state-federal.csv</code>) — state/federal layer</li>
+<li><code>research/src-oakland-search-pivotpoint.html</code> — Oakland portal: no payee search</li>
+<li><code>notes/stage3-notes.md</code> — Oakland County sweep coverage</li>
+<li><code>research/fec/stabenow-2018-pivot-page2470.pdf</code> — FEC filing page image</li>
+<li><code>research/probe-macomb-home.html</code>, <code>research/probe-kent-home.html</code>, <code>research/probe-wayne-washtenaw-dns-fail.txt</code> — county-gap probes</li>
+<li><code>notes/stage5-numbers.md</code> — every number in this report, with the cross-check bridge</li>
+</ol>
+</body>
+</html>

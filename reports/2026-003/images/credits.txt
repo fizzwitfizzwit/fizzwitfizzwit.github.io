@@ -1,0 +1,26 @@
+# Photo credits — Leelanau foraging guide (stage 3)
+# file | author | license | Commons file page
+images/morel.jpg | Olga Aleksandra | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Morel_(Morchella).jpg
+images/chanterelle.jpg | Andreas Kunze | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:2007-07-14_Cantharellus_cibarius.jpg
+images/porcini.jpg | Holger Krisp | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:(Gemeine_Steinpilz)_Boletus_edulis.jpg
+images/chicken-of-the-woods.jpg | Andreas Eichler | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:2017.05.13.-04-Bruehl_Rohrhof--Laetiporus_sulphureus_(Gemeiner_Schwefelporling).jpg
+images/honey-mushroom.jpg | Holger Krisp | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Armillaria-mellea-hallimasch.jpg
+images/oyster-mushroom.jpg | Zinnmann | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:20210718_Pleurotus_ostreatus_116-138.jpg
+images/lobster-mushroom.jpg | Netherzone | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Hypomyces_lactifluorum_(Lobster_mushroom).jpg
+images/ramps.jpg | Doug McGrady from Warwick, RI, USA | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Allium_tricoccum_(ramps,_wild_leek),_Tiarella_stolonifera_(Creeping_Foamflower),_Mount_Greylock,_MA_(31358676333).jpg
+images/black-raspberry.jpg | Cstaffa at English Wikipedia | Public domain | https://commons.wikimedia.org/wiki/File:Black_Raspberries,_Underhill.jpg
+images/serviceberry.jpg | Steffen Bauer (www.saatpilot.de) | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Amelanchier_canadensis_(Canadian_serviceberry),_fruit_(SaatPilot).jpg
+images/lowbush-blueberry.jpg | Ryan Hodnett | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Lowbush_Blueberry_(Vaccinium_angustifolium)_-_St._John%27s,_Newfoundland_2019-08-08.jpg
+images/lowbush-cranberry.jpg | Christian Fischer | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:VacciniumOxycoccos.jpg
+images/american-hazelnut.jpg |  | Public domain | https://commons.wikimedia.org/wiki/File:Corylus_americana1.jpg
+images/black-cherry.jpg | Famartin | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:2020-07-25_10_49_26_Black_Cherry_leaves_and_immature_fruit_in_mid-summer_along_a_walking_path_in_mid-summer_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg
+images/black-walnut.jpg | Photo by and (c)2007 Derek Ramsey (Ram-Man).  Location credit to the Chanticleer Garden. | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Black_Walnut_Juglans_nigra_Nut_2400px.jpg
+images/birch.jpg | Evelyn Simak | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:A_Paper_bark_birch_(Betula_papyrifera)_-_geograph.org.uk_-_6059346.jpg
+images/wild-violet.jpg | Yuri Samoylov | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:2026-03-18_Violets_on_Mtatsminda.jpg
+images/elderberry.jpg | Rison Thumboor from Thrissur, India | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:American_elderberry_(Sambucus_canadensis)_(37257156270).jpg
+images/cattail.jpg | Terry.grignon | CC0 | https://commons.wikimedia.org/wiki/File:Typha_latifolia_female_and_male_spikes.jpg
+images/staghorn-sumac.jpg | Cbaile19 | CC0 | https://commons.wikimedia.org/wiki/File:Rhus_typhina,_2021-11-03,_Mount_Washington.jpg
+images/puffball.jpg | Rhododendrites | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Calvatia_gigantea_(51422).jpg
+images/fiddlehead.jpg | The Cosmonaut | CC BY-SA 2.5 ca | https://commons.wikimedia.org/wiki/File:Matteuccia_struthiopteris_fiddleheads.jpg
+images/wild-strawberry.jpg | Nichole Ouellette/ouellette001.com | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Fragaria_virginiana_028.jpg
+images/sugar-maple.jpg | Anna | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Acer_saccharum_(213110565).jpg

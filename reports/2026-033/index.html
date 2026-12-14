@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sunset Speedway — How to Play on Android &amp; iPhone</title>
+<style>
+  @page { size: letter; margin: 0.6in 0.7in; }
+  * { box-sizing: border-box; }
+  body { font: 10.5pt/1.4 Georgia, "Times New Roman", serif; color: #1c1c1c; margin: 0; }
+  h1 { font-size: 17pt; margin: 0 0 2pt; color: #7a2e12; }
+  .subtitle { font-size: 9pt; color: #666; margin-bottom: 10pt; }
+  h2 { font-size: 12.5pt; color: #7a2e12; border-bottom: 1.5pt solid #d8b090;
+       padding-bottom: 2pt; margin: 14pt 0 6pt; break-after: avoid; }
+  h3 { font-size: 10.5pt; margin: 10pt 0 4pt; break-after: avoid; }
+  p { margin: 4pt 0; }
+  ol, ul { margin: 4pt 0 6pt; padding-left: 20pt; }
+  li { margin: 2pt 0; }
+  code, code { font: 8.8pt/1.3 "DejaVu Sans Mono", monospace; background: #f4ede6;
+        padding: 0.5pt 3pt; border-radius: 2pt; }
+  pre { font: 8.6pt/1.3 "DejaVu Sans Mono", monospace; background: #f4ede6;
+        padding: 5pt 7pt; border-radius: 3pt; overflow-x: hidden; }
+  table { border-collapse: collapse; width: 100%; font-size: 9.2pt; margin: 5pt 0; break-inside: avoid; }
+  th, td { border: 0.6pt solid #cbb; padding: 3pt 6pt; text-align: left; }
+  th { background: #f0e2e0; }
+  tr { break-inside: avoid; }
+  .fig { margin: 8pt 0; break-inside: avoid; text-align: center; }
+  .fig img { max-width: 100%; border: 0.6pt solid #ccc; border-radius: 3pt; }
+  .fig.race img { max-height: 1.75in; }
+  .fig.phone img { max-height: 1.35in; }
+  .cap { font-size: 8.5pt; color: #555; margin-top: 2pt; }
+  .note { background: #fdf6ec; border-left: 3pt solid #e0a050; padding: 5pt 8pt;
+          font-size: 9.2pt; margin: 6pt 0; break-inside: avoid; }
+  .page-break { break-before: page; }
+</style>
+</head>
+<body>
+
+<h1>Sunset Speedway — How to Play on Android &amp; iPhone</h1>
+<div class="subtitle">Project 2026-033 · Godot 4.8 + Blender · prepared for the owner · December 2026</div>
+
+<h2>What you got</h2>
+<p>A complete 3D racing game, <b>Sunset Speedway</b>, built with Godot and Blender assets: you drive the
+<b>red Fiat X1/9</b> around a floodlit dusk oval speedway — the Florida look from your reference photo, with
+sunset sky, palm trees, grandstands and a city skyline — against <b>player 2, the green car driven by the
+game's AI</b>. You get two things: the <b>web build</b> (<code>output/webbuild/</code>), which runs in the
+browser of any Android or iPhone right away, and the <b>full Godot project</b> (<code>output/game/</code>)
+with export presets already configured, so you can build a native Android APK or iOS app on your own
+computer for a permanent install. The web build is the fast path — no installs, no developer accounts —
+and it is verified working at phone-screen size.</p>
+
+<h2>Play now on Android &amp; iPhone (web build)</h2>
+<p>The web build in <code>output/webbuild/</code> is a <b>single-threaded</b> HTML5 export, so it needs
+<b>no special server headers</b> (no COOP/COEP setup for SharedArrayBuffer) — any ordinary static host
+works, including iPhone Safari.</p>
+
+<h3>Option A — quick play on your own Wi-Fi (no internet needed)</h3>
+<ol>
+  <li>On a computer that has the project folder, from the project root run:
+      <code>python3 -m http.server 8093 --directory output/webbuild</code></li>
+  <li>On your Android or iPhone (same Wi-Fi network), open the browser and go to
+      <code>http://&lt;computer's-IP-address&gt;:8093/</code> (for example <code>http://192.168.1.20:8093/</code>).</li>
+  <li>Turn the phone <b>landscape</b>, tap <b>PLAY</b>, pick the lap count (2, 3 or 5 — 3 is selected by
+      default), and race.</li>
+</ol>
+
+<h3>Option B — host it once, play anywhere</h3>
+<ol>
+  <li>Zip the <b>contents</b> of <code>output/webbuild/</code> so that <code>index.html</code> sits at the
+      top level of the zip.</li>
+  <li>Upload to any static host: <b>itch.io</b> (zip it with <code>index.html</code> at the top level and
+      upload as an HTML project), <b>GitHub Pages</b>, or any ordinary static host.</li>
+  <li>Open the link on your phone in <b>Chrome</b> (Android) or <b>Safari</b> (iPhone), then tap PLAY.</li>
+</ol>
+<div class="note">The first load downloads about <b>32 MB</b> (the game engine file); enable gzip/brotli on
+your host — it compresses to roughly a quarter to a third of that. Wi-Fi is recommended. Note: <b>itch.io does
+not compress on the fly</b>, so there the full ~32 MB is downloaded; GitHub Pages gzip-compresses
+automatically. Any normal static host serves the <code>.wasm</code> file correctly.</div>
+
+<h3>Optional — make it feel like a real app</h3>
+<p>In the Web export preset you can enable the <b>Progressive Web App</b> options, then use the browser's
+<b>"Add to Home Screen"</b> on the phone. That gives a fullscreen, icon-launched experience — and after the
+first load it can play offline.</p>
+
+<div class="fig race">
+  <img src="guide-img/race-chase.png" alt="Race chase view">
+  <div class="cap">The race: red Fiat X1/9 (you) vs the green AI car on the dusk oval. HUD shows speed,
+  race timer, position, lap counter and the pause button.</div>
+</div>
+<div class="fig phone">
+  <img src="guide-img/phone-viewport.png" alt="Phone landscape view with touch controls">
+  <div class="cap">Phone landscape (844×390): touch controls — steer ◀ ▶ bottom-left, BRK + GAS
+  bottom-right.</div>
+</div>
+
+<h2>Controls</h2>
+<h3>On a phone (touch)</h3>
+<p>Four on-screen buttons, multitouch safe — you can steer while braking:</p>
+<table>
+  <tr><th>Button</th><th>Where</th><th>What it does</th></tr>
+  <tr><td>◀ / ▶</td><td>bottom-left pair</td><td>steer left / right</td></tr>
+  <tr><td>BRK</td><td>bottom-right, inner</td><td>brake (and reverse when stopped)</td></tr>
+  <tr><td>GAS</td><td>bottom-right, outer</td><td>accelerate</td></tr>
+  <tr><td>⏸</td><td>top-right</td><td>pause → RESUME / RESTART / MAIN MENU</td></tr>
+</table>
+<h3>On a desktop (keyboard)</h3>
+<table>
+  <tr><th>Key</th><th>Action</th></tr>
+  <tr><td>W or ↑</td><td>accelerate</td></tr>
+  <tr><td>S or ↓</td><td>brake / reverse</td></tr>
+  <tr><td>A or ← / D or →</td><td>steer left / right</td></tr>
+  <tr><td>Esc</td><td>pause / resume</td></tr>
+</table>
+<p>The race starts with a 3-2-1-GO countdown, then runs N laps (2, 3 or 5, chosen on the title screen).
+Beat the green AI to the finish; the results screen shows your time, best lap and finishing position, with
+RACE AGAIN / MAIN MENU buttons.</p>
+
+<h2>Install as a real app (optional)</h2>
+<p>The web build needs nothing installed. A native app is optional and <b>requires your own computer</b> —
+this project was built on a Linux server, so the APK/IPA were not built here; everything is prepared in the
+project for you.</p>
+
+<h3>Android — build an APK / AAB</h3>
+<p>Prerequisites on your machine:</p>
+<ol>
+  <li>Godot 4.8 editor plus matching <b>export templates</b> (Editor → Manage → Export Templates →
+      Download).</li>
+  <li><b>OpenJDK 17+</b> and the <b>Android SDK</b> — easiest: in the Godot editor,
+      Project → <b>"Setup Android Build…"</b> downloads and installs both SDKs automatically. Manual route:
+      Android CLI — <code>android sdk install platform-tools build-tools platforms/android-36</code> — then set
+      <b>Java SDK Path</b> and <b>Android SDK Path</b> in Editor Settings → Android.</li>
+  <li>Debug keystore: Godot 4.3+ generates one automatically once the Java SDK path is set — no
+      <code>keytool</code> needed for test builds.</li>
+</ol>
+<p>Build steps:</p>
+<ol>
+  <li>Open the <code>output/game/</code> project in the Godot 4.8 editor. The <b>Android preset is already
+      configured</b>: package <code>com.sunset.speedway</code>, app name "Sunset Speedway", armv7 + arm64,
+      landscape orientation.</li>
+  <li>Test install: enable Developer mode + USB debugging on the phone, then use the editor's Android
+      install/run button, or from a terminal:
+      <pre>godot --headless --path output/game --export-debug "Android" game.apk
+adb install game.apk</pre></li>
+  <li>For Google Play: in the preset enable <b>Use Gradle Build</b>, set export format <b>AAB</b>, create a
+      release keystore (<code>keytool -genkey …</code>), fill in the keystore paths, untick "Export With
+      Debug", and export.</li>
+</ol>
+
+<h3>iPhone — build an IPA (requires a Mac)</h3>
+<p>There is no way to build an iOS app without <b>macOS + Xcode</b>. On a Mac:</p>
+<ol>
+  <li>Install Godot 4.8 + export templates; open the <code>output/game/</code> project.</li>
+  <li>Project → Export → <b>iOS preset</b> (already configured: bundle id <code>com.sunset.speedway</code>,
+      iPhone + iPad, landscape). You must enter your <b>App Store Team ID</b> (from developer.apple.com; the
+      exporter errors if it is left blank).</li>
+  <li>Export Project → choose an output folder (no spaces in the path) → this produces an <b>Xcode
+      project</b>. Open it in Xcode, sign in with your Apple ID, set signing, and build to your device
+      (or archive for App Store distribution).</li>
+</ol>
+
+<h2>Troubleshooting</h2>
+<ul>
+  <li><b>Blank or black screen / game won't start:</b> the game needs a browser with <b>WebGL 2.0</b> —
+      update Chrome or Safari to a current version. If a specific browser still misbehaves, re-export the
+      web build with the <b>Compatibility renderer</b> (Project Settings → Rendering → Rendering Method →
+      Compatibility), then
+      <code>godot --headless --path output/game --export-release "Web" webbuild/index.html</code>.</li>
+  <li><b>Slow or stuttering:</b> close background apps; the first load downloads ~32 MB, so use Wi-Fi and
+      let it finish before racing. The scene itself is light (low-poly track, ~80 draw calls) and is
+      expected to run smoothly on real phone GPUs.</li>
+  <li><b>No sound:</b> that is by design — Sunset Speedway is deliberately silent (no music or sound
+      effects were added), so there is no sound setting and nothing to unlock.</li>
+  <li><b>Web build won't load from a host:</b> make sure <code>index.html</code> is at the top level of
+      what you uploaded, and that the host serves <code>.wasm</code> files (all normal static hosts do).</li>
+</ul>
+
+</body>
+</html>

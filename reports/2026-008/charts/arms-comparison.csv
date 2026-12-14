@@ -1,0 +1,11 @@
+arm,caliber,rate,range,weight,source
+"Brown Bess, Long Land Pattern (1722-1768)",0.75 bore / 0.69 ball,3-4 shots/min,~100 yd accurate; 200-300 yd volley effective,10.5 lb,tech-1-abt-glossary.txt; tech-5-atl-aim-british-soldiers.txt; tech-9-what-amer-long-rifle.txt
+"Brown Bess, Short Land Pattern (1768-1797)",0.75 bore / 0.69 ball,3-4 shots/min,80-100 yd effective; ~100 yd accurate,10.5 lb,tech-1-abt-glossary.txt; tech-9-what-amer-long-rifle.txt; tech-2-wikipedia-brown-bess.txt
+French Charleville M1763/1766,0.69 bore / 0.66 ball,3 shots/min,~100 yd,10 lb,tech-1-abt-glossary.txt; tech-14 (ammo not interchangeable with .75)
+Pennsylvania/Appalachian long rifle,0.40-0.48 most common (range 0.25-0.62),2-3 shots/min,200+ yd,7-10 lb,tech-12-what-history-amer-long-rifle.txt; tech-1-abt-glossary.txt; tech-3-wikipedia-long-rifle.txt
+"Ferguson rifle (British experimental, 1776-78)",0.65 bore / 0.615 ball,7 shots/min,300 yd accurate,7.5 lb,tech-1-abt-glossary.txt
+"Buck-and-ball musket load (load choice, not a different arm)",0.75 bore (ball + 3 or 6 buckshot),3-4 shots/min,~150 yd vs formation targets,—,tech-7-ridgefield-buck-ball.txt; tech-18-wikipedia-fowling-piece.txt
+Dueling pistol (matched pair),0.45-0.65,single shot,short range (duel distance),heavy barrels,tech-15-wikipedia-duelling-pistol.txt
+Horse/holster pistol,period pistol calibers,single shot,—,—,tech-15-wikipedia-duelling-pistol.txt
+Fowling piece,"smoothbore, gauge-scale (Brown Bess .75 ~ 10-ga)",— (no period rate documented),short (birding),—,tech-18-wikipedia-fowling-piece.txt
+3-pounder field gun (artillery context),named by ball weight (3-lb ball),crew-served,—,—,tech-19-ari-artillery.txt; tech-13-continentalline-logistics.txt

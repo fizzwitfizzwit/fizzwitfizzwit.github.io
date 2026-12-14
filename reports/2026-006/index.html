@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Client Memo — Wall Assembly Comparison</title>
+<style>
+  @page { size: letter; margin: 0.5in 0.7in 0.55in 0.7in; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: "Source Sans Pro", "Segoe UI", Arial, Helvetica, sans-serif;
+    font-size: 10pt; line-height: 1.27; color: #1a1a1a;
+  }
+  h1 { font-size: 15pt; margin: 0 0 2pt 0; letter-spacing: 0.2pt; }
+  h2 {
+    font-size: 11.5pt; margin: 6pt 0 3pt 0; padding-bottom: 2pt;
+    border-bottom: 1.2pt solid #33475b; color: #33475b;
+    page-break-after: avoid;
+  }
+  h3 { font-size: 10.5pt; margin: 6pt 0 2pt 0; page-break-after: avoid; }
+  p { margin: 0 0 4pt 0; text-align: justify; }
+  .memohead { border-bottom: 2.5pt solid #33475b; padding-bottom: 5pt; margin-bottom: 6pt; }
+  .memohead .title { font-size: 15pt; font-weight: 700; color: #14202e; }
+  .memohead .subtitle { font-size: 9.5pt; color: #5a6a7a; margin-top: 1pt; }
+  table.meta { width: 100%; border-collapse: collapse; margin-bottom: 8pt; font-size: 10pt; }
+  table.meta td { padding: 1pt 4pt 1pt 0; vertical-align: top; }
+  table.meta td.lbl { font-weight: 700; color: #33475b; width: 42pt; white-space: nowrap; }
+  table.cmp { width: 100%; border-collapse: collapse; font-size: 8.8pt; margin: 4pt 0 2pt 0; }
+  table.cmp th, table.cmp td { border: 0.6pt solid #9aa8b5; padding: 2.5pt 4pt; vertical-align: top; text-align: left; }
+  table.cmp thead th { background: #33475b; color: #fff; font-size: 9pt; }
+  table.cmp td.rowlbl { background: #eef2f6; font-weight: 700; width: 78pt; font-size: 8.5pt; }
+  table.cmp tr { page-break-inside: avoid; }
+  table.appx { width: 100%; border-collapse: collapse; font-size: 8pt; margin: 3pt 0; }
+  table.appx th, table.appx td { border: 0.5pt solid #b8c2cc; padding: 1.5pt 4pt; vertical-align: top; text-align: left; }
+  table.appx thead th { background: #eef2f6; color: #14202e; }
+  table.appx tr { page-break-inside: avoid; }
+  .rec { background: #f4f7f2; border-left: 3pt solid #4a7c3f; padding: 6pt 8pt; margin: 6pt 0; }
+  .rec p { margin-bottom: 3pt; }
+  ul { margin: 2pt 0 6pt 0; padding-left: 16pt; }
+  li { margin-bottom: 2pt; }
+  .note { font-size: 8.5pt; color: #4a5560; margin: 2pt 0 6pt 0; page-break-before: avoid; }
+  .est { color: #8a5a00; font-weight: 600; }
+  .keep { page-break-inside: avoid; }
+  .sources { font-size: 7.4pt; color: #3a4550; line-height: 1.2; column-count: 2; column-gap: 14pt; }
+  .sources p { text-align: left; margin-bottom: 3pt; }
+  .footer { margin-top: 8pt; border-top: 0.8pt solid #9aa8b5; padding-top: 4pt;
+            font-size: 8pt; color: #5a6a7a; }
+  .appendix { page-break-before: auto; }
+</style>
+</head>
+<body>
+
+<div class="memohead">
+  <div class="title">Client Memo — Wall Assembly Comparison</div>
+  <div class="subtitle">Project 2026-006 · Prepared for the client of record · December 8, 2026</div>
+</div>
+
+<table class="meta">
+  <tr><td class="lbl">To:</td><td>Client (owner), small energy-efficient house, Leelanau County, MI</td></tr>
+  <tr><td class="lbl">From:</td><td>Atlas Design — building science &amp; design team</td></tr>
+  <tr><td class="lbl">Date:</td><td>December 8, 2026</td></tr>
+  <tr><td class="lbl">Re:</td><td>Wall assembly comparison for a small energy-efficient house, Leelanau County, Michigan (climate zone 6)</td></tr>
+</table>
+
+<h2>Summary and recommendation</h2>
+<p>You asked us to compare three wall assemblies for your house — insulated CMU (concrete masonry)
+basement walls, 2×6 framing with continuous exterior insulation, and double-stud walls — on effective
+R-value, installed cost, moisture risk, and where each belongs. <strong>The short answer is that these
+three are not substitutes for one another; each solves a different problem, and the professional
+recommendation is to use all three in their natural places:</strong> insulated CMU for the
+basement/below-grade walls, 2×6 with continuous exterior insulation for the above-grade walls as the
+default, and double-stud walls where you want maximum performance and the modest premium is worth it.
+We assume a heated house of roughly <strong>1,500–2,500 ft²</strong> with an insulated basement and
+wood-frame above-grade walls, typical for the Leelanau area. For context, the Michigan in-force
+residential code is the <strong>2015 IECC with state amendments</strong> (the 2021 adoption was
+enjoined in July 2025) — its climate-zone-6 minimums are a floor, not a target, and all three
+assemblies below exceed them. [S4][S13]</p>
+
+<h2>Comparison table</h2>
+<table class="cmp">
+  <thead>
+    <tr><th style="width:78pt"></th><th>Insulated CMU basement wall</th><th>2×6 + continuous exterior insulation</th><th>Double-stud wall</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td class="rowlbl">Build-up</td>
+      <td>8″ hollow CMU + 2″ cavity insulation (XPS) and/or 4–6″ exterior rigid (XPS); exterior waterproofing [S1][S6]</td>
+      <td>2×6 @ 16″ o.c. + R-23 dense-pack cellulose + R-10 continuous mineral wool/EPS + drained/vented gap + cladding [S5]</td>
+      <td>Two independent stud frames @ 24″ o.c. (2×4s, or 2×3 outside; 4–6″ gap), dense-pack cellulose, taped air barrier at the inner wall, vented gap, cladding [S7][S15][S17]</td>
+    </tr>
+    <tr>
+      <td class="rowlbl">Effective R-value (whole-wall, IP)</td>
+      <td>≈ R-4 bare; ≈ R-14 with 2″ cavity fill; ≈ R-20–30 with 4–6″ exterior rigid (derived; 2026-002 bermed target R-22) [S1][S6][S11]</td>
+      <td>≈ R-33 as specified; R-20–30 with thinner ci (effective, bridging included) [S5][S17]</td>
+      <td>Installed R-33–35 (9½″ overall insulation thickness); whole-wall ≈ R-30 with rim-joist losses; R-42–46 option at 12″ (R-44 as built by Kolbert) [S7][S15][S17]</td>
+    </tr>
+    <tr>
+      <td class="rowlbl">Installed cost ($/ft² of wall, 2026)</td>
+      <td>$22–37/SF (masonry trade, incl. below-grade scope) [S12][S6]</td>
+      <td>≈ $18–30/SF <span class="est">(derived estimate)</span>: framing $7–15 + ci premium $3–8 + sheathing/cladding [S19][S17][S11]</td>
+      <td>≈ $20–35/SF <span class="est">(derived estimate)</span>: 2×6+ci plus $5–12/SF premium [S17][S18]; no direct 2026 bid data found</td>
+    </tr>
+    <tr>
+      <td class="rowlbl">Moisture / condensation risk</td>
+      <td><strong>Low</strong> with exterior insulation + waterproofing; interior poly-cavity-batt combos are a documented failure mode [S2][S3]</td>
+      <td><strong>Low</strong> — enough exterior insulation keeps sheathing above interior dew point; air leakage, not diffusion, is the real driver [S14]</td>
+      <td><strong>Low–moderate</strong> — needs disciplined airtightness of the inner wall; cellulose is vapor-open and forgiving once sealed [S15][S8]</td>
+    </tr>
+    <tr>
+      <td class="rowlbl">Best use</td>
+      <td>Below grade: basement, bermed walls [S6]</td>
+      <td>Above-grade default: code-plus baseline at best value [S5][S17]</td>
+      <td>Above-grade upgrade: highest performance per square foot where budget and space allow [S7][S17]</td>
+    </tr>
+  </tbody>
+</table>
+<p class="note">Costs are per square foot of wall elevation, not floor area. The framed-wall figures are built up from
+2026 framing and ci sources and are labeled estimates; the CMU figures cross-check between a 2026
+national benchmark and a northern-Michigan bid. Whole-house context: northern-Michigan custom homes ran
+$325–400/ft² above-grade in early 2026 [S-raw].</p>
+
+<h2>The three assemblies</h2>
+<div class="keep">
+<h3>Insulated CMU (basement / below-grade)</h3>
+<p>Eight-inch hollow CMU alone is a poor insulator — about R-4.2 per the NCMA's series-parallel
+method [S1] — so below-grade masonry only works with insulation added: 2″ cavity fill brings it to
+roughly R-14, and 4–6″ of exterior rigid (XPS, ≈ R-5/inch [S11]) reaches R-20–30 territory
+(derived; our earlier Leelanau project targeted R-22 for its bermed CMU face), which is what a
+zone-6 heated basement needs [S1][S6]. Exterior insulation keeps the masonry warm, which is exactly
+where basement condensation problems start, and the Waterloo field study documented mold failure in
+the opposite detail — interior fiberglass batts under an interior poly vapor barrier [S2]. Gotchas:
+waterproofing and drainage must be designed with the rigid insulation in place, and grouting at
+bearing points changes the R-value only slightly (&lt;5%) [S1].</p>
+</div>
+<div class="keep">
+<h3>2×6 framing + continuous exterior insulation (above-grade default)</h3>
+<p>This is the best-value high-performance framed wall we can recommend: a 2×6 @ 16″ o.c. wall with
+R-23 dense-pack cellulose in the cavity and R-10 continuous mineral wool outboard measures about R-33
+whole-wall as fact-checked in our earlier project [S5]; thinner ci layers still deliver R-20–30
+effective, well above the 2015 IECC zone-6 minimums [S17][S4]. The continuous layer is what makes it
+work thermally and hygrically: it keeps the sheathing warm enough that cold-weather condensation is
+largely eliminated even without an interior vapor barrier [S14], and mineral wool's vapor-open
+character lets the wall dry outward [S11]. Gotchas: the ci premium adds $3–8/SF of wall [S17], rim
+joists still bridge unless detailed, and the cladding must be detailed over a drained/vented gap [S5].</p>
+</div>
+<div class="keep">
+<h3>Double-stud walls (above-grade upgrade)</h3>
+<p>Two independent stud walls — typically 2×4s (or 2×3 outside) at 24″ o.c., structural inside
+and non-structural outside, with a 4–6″ gap — dense-pack with cellulose eliminate most framing
+bridging in the wall plane: installed values reach R-33–35 at the common 9½″ overall insulation
+thickness (whole-wall ≈ R-30 after rim-joist losses), and a 12″ version reaches R-42–46
+(R-44 as built by Kolbert) [S7][S8][S15][S17]. Cellulose is vapor-open and buffers
+moisture, and experienced builders report the modeled "cold sheathing" risk rarely appears in real
+builds [S8][S15]. The catch is that the interior wall <em>is</em> the air barrier: gaps there defeat
+the whole assembly, so taping and a blower-door test belong in the budget [S15][S8]. Cost runs about
+$5–12/SF of wall over a standard 2×6 wall — more lumber, more complex framing, experienced framers —
+and becomes competitive against 4″+ of ci at high R-values [S17][S18].</p>
+</div>
+
+<h2>Moisture and condensation</h2>
+<p>In climate zone 6, cold-weather condensation in framed walls is driven mainly by <strong>air
+leakage</strong>, not diffusion: with sufficient exterior insulation the sheathing stays above the
+interior dew point year-round, which is why 2×6 + ci needs no interior vapor barrier and why
+double-stud works at all [S14]. For the basement, exterior rigid insulation on the CMU keeps the
+masonry warm and lets it dry inward — the BSC-recommended detail — while the interior "fiberglass +
+poly sheet" approach is a documented failure mode and should be avoided outright [S2][S3].
+Double-stud walls need disciplined airtightness of the inner stud wall (taped seams, gasketed
+penetrations, services kept in a separate cavity); the vapor-open cellulose then buffers and dries
+moisture in both directions [S15][S8].</p>
+
+<h2>Recommendation by part of the house</h2>
+<div class="rec">
+<ul>
+  <li><strong>Basement / below-grade:</strong> insulated CMU with exterior rigid insulation (plus waterproofing and
+  drainage). Code floor for zone-6 basement walls is R-15 ci, R-19 cavity, or R-13+R-5 ci [S4]; our
+  recommendation targets R-20–30 effective.</li>
+  <li><strong>Main floors (default):</strong> 2×6 + R-23 dense-pack cellulose + R-10 ci ≈ R-33 effective — a
+  code-plus baseline with the best cost/performance of the three.</li>
+  <li><strong>Main floors (upgrade):</strong> double-stud with cellulose where maximum comfort, airtightness and
+  lowest operating energy justify the $5–12/SF premium and the extra wall thickness [S7][S17].</li>
+</ul>
+<p style="margin-bottom:0">Code context: Michigan's in-force code is the 2015 IECC + amendments (zone-6 framed-wall options
+R-20 cavity or R-13+R-5 ci [S4]); the 2021 adoption was enjoined in 2025 and remains stayed. Treat these
+as minimums, not targets [S4][S13].</p>
+</div>
+
+<div class="appendix">
+<h2>Appendix — fact provenance</h2>
+<table class="appx">
+  <thead><tr><th style="width:18pt">#</th><th>Key fact used in memo</th><th style="width:150pt">Source</th><th style="width:130pt">Origin</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td>MI in-force code = 2015 IECC + amendments; 2021 enjoined 2025-07-07</td><td>src-04, re-confirmed src-13</td><td>earlier (2026-004) + new re-check</td></tr>
+    <tr><td>2</td><td>CZ6 wall minimums: R-20 cavity or R-13+R-5 ci; basement R-15 ci / R-19 cavity / R-13+R-5 ci</td><td>src-04</td><td>earlier (2026-004)</td></tr>
+    <tr><td>3</td><td>Leelanau County = climate zone 6 (6A in IECC terms)</td><td>src-04</td><td>earlier</td></tr>
+    <tr><td>4</td><td>Bare 8″ CMU ≈ R-4.2; +2″ cavity ≈ R-14; grouting effect &lt;5%</td><td>src-01 (NCMA TEK 6-01C)</td><td>earlier (2026-002), re-verified against source</td></tr>
+    <tr><td>5</td><td>Exterior XPS ≈ R-5/inch; bermed CMU target R-22 w/ 4–6″ XPS</td><td>src-06, src-11</td><td>earlier (2026-002) + new</td></tr>
+    <tr><td>6</td><td>2×6 + R-23 cellulose + R-10 ci ≈ R-33 whole-wall</td><td>src-05 (fact-checked 2026-004 report)</td><td>earlier</td></tr>
+    <tr><td>7</td><td>Double-stud 9½″ insulation thickness: installed R-33–35, clear-wall R-34, whole-wall ≈ R-30; inner wall structural, outer non-structural</td><td>src-07 (BSC), src-08</td><td>new</td></tr>
+    <tr><td>8</td><td>Double-stud 12″ option R-42–46</td><td>src-17, src-15</td><td>new</td></tr>
+    <tr><td>9</td><td>CMU installed cost $14–32/SF ($22–32 insulated, 2026 national); below-grade bid $250–400/m² ≈ $23–37/SF</td><td>src-12, src-06 (A15 bid pricing)</td><td>new + earlier (cross-checked)</td></tr>
+    <tr><td>10</td><td>Framing $7–15/SF wall area (2026); ci premium $3–8/SF; double-stud premium $5–12/SF</td><td>src-19, src-17</td><td>new</td></tr>
+    <tr><td>11</td><td>Derived whole-wall cost ranges ($18–30, $20–35/SF framed)</td><td>built from #10; src-11</td><td>new — <span class="est">labeled estimates</span></td></tr>
+    <tr><td>12</td><td>2011 material-only parity of double-stud vs 2×6+foam (context only)</td><td>src-09, src-10, src-18</td><td>new (older data)</td></tr>
+    <tr><td>13</td><td>Interior poly-cavity-batt CMU = documented failure (Waterloo study)</td><td>src-02 (BSC BA-0202)</td><td>earlier (2026-002)</td></tr>
+    <tr><td>14</td><td>Exterior insulation keeps sheathing warm; air leakage is the condensation driver</td><td>src-14 (BSC BSD-163)</td><td>new</td></tr>
+    <tr><td>15</td><td>Double-stud airtightness critical; cellulose vapor-open; cold-sheathing risk rare in practice</td><td>src-15, src-08, src-16</td><td>new</td></tr>
+    <tr><td>16</td><td>Whole-house context: N. Michigan $325–400/ft² above-grade (Feb 2026)</td><td>raw/cost-nm-taylorbrown.txt</td><td>earlier (2026-004)</td></tr>
+  </tbody>
+</table>
+<p><strong>Corrections / weakened earlier facts:</strong> (a) 2026-002's CMU R-value figures were
+carried forward with a caution note and were re-verified against the NCMA TEK source — they hold.
+(b) The 2011 wall-material cost comparison (src-09) and the "most cost-effective" claim attributed to
+NREL (src-18) are old and, per GBA's editor, not well supported — used as context only, not for the
+memo's cost ranges. (c) No direct 2026 installed-bid data exists for double-stud walls; the
+double-stud cost range is a derived estimate from framing and premium sources and is labeled as such
+wherever it appears.</p>
+<p><strong>Corrections made at the fact-check stage (2026-12-08):</strong> (d) the double-stud build-up
+initially said "structural outside, non-structural inside" — the BSC and GBA sources have it the
+other way (inner wall structural/load-bearing, outer wall non-structural, often 2×3); corrected in
+text and table. (e) the "9½–12″ apart" phrasing conflated insulation thickness with gap width;
+corrected to "4–6″ gap, 9½″ overall insulation thickness." (f) src-13 (Spink) states zone-6 wall
+options as "R-20 + R-5 ci or R-13 + R-10 ci," which conflicts with the verified Michigan 2015-based
+table in src-04 ("R-20, or R-13 + R-5 ci"); the R-value options now cite src-04 only, and src-13 is
+cited for code status only. (g) the saved src-06 extract was missing the $250–400/m² below-grade bid
+line the memo cites; it was restored verbatim from the cited original (2026-002 concept.md,
+assumption A15). (h) an unsourced claim of a "3–6″ interior space gain" per double-stud wall was
+removed (no saved source supports the figure). (i) the XPS ≈ R-5/inch figure now cites src-11
+(which states it) rather than src-01.</p>
+</div>
+
+<div class="sources footer">
+<p><strong>Sources</strong> — saved in this project's <code>research/</code> folder (full text, URL first line):
+[S1] src-01-ncma-tek-06-01c-cmu-r-values.txt · [S2] src-02-buildingscience-ba0202-basement-insulation.txt ·
+[S3] src-03-buildingscience-bsd103-understanding-basements.txt · [S4] src-04-mi-codes-costs-notes.md ·
+[S5] src-05-p2026-004-report-assembly-table.txt (from project 2026-004) ·
+[S6] src-06-p2026-002-concept-basement-assembly.txt (from project 2026-002) ·
+[S7] src-07-bsc-double-stud-wall.txt · [S8] src-08-gba-double-stud-cellulose.txt ·
+[S9] src-09-gba-high-performance-wall-costs.txt · [S10] src-10-fhb-double-stud-cost.txt ·
+[S11] src-11-plansplace-ci-2x6.txt · [S12] src-12-terrapin-cmu-wall-cost.txt ·
+[S13] src-13-spink-muec-status.txt · [S14] src-14-bsd163-cold-weather-condensation.txt ·
+[S15] src-15-fhb-case-double-stud.txt · [S16] src-16-zep-three-wall-assemblies-costs.txt ·
+[S17] src-17-bcstepcode-wall-assemblies.txt · [S18] src-18-gba-double-stud-cost-question.txt ·
+[S19] src-19-costflow-framing-cost.txt · [S-raw] raw/cost-nm-taylorbrown.txt (project 2026-004).
+Earlier projects: 2026-002 (Leelanau Hillside House), 2026-004 (efficient contemporary house).</p>
+</div>
+
+</body>
+</html>

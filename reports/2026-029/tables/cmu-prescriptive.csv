@@ -1,0 +1,3 @@
+wall,mrc_table,presc_rebar,d_required_in,As_in2_ft,table_p_base_psf,Mu_service_inlb_ft_table_pressures,phiMn_inlb_ft,CD_flexure_service_table,CD_flexure_factored_table,CD_shear_factored_table
+8in,R404.1.1(2),#5 @ 48 o.c.,5.0,0.0775,240.0,12288.0,20249.0,1.65,1.03,5.19
+12in,R404.1.1(4),#5 @ 72 o.c.,8.75,0.0517,240.0,12288.0,24112.0,1.96,1.23,7.91
