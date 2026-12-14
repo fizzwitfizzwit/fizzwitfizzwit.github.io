@@ -1,0 +1,70 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>
+html,body{margin:0;padding:0;width:1080px;height:1350px;overflow:hidden}
+body{font-family:"DejaVu Sans",sans-serif;background:#fff;color:#1f2937;
+  display:flex;flex-direction:column;box-sizing:border-box;padding:48px 48px 34px}
+.kicker{align-self:flex-start;background:#f7f4ea;color:#0b4d40;border:1px solid #e4dcd2;
+  border-radius:999px;padding:7px 20px;font-size:19px;font-weight:bold;letter-spacing:.5px}
+h1{font-size:42px;line-height:1.14;margin:18px 0 0;font-weight:bold}
+.sub{font-size:23px;color:#6b7280;margin:10px 0 0;line-height:1.35}
+.chart{flex:1 1 auto;min-height:0;display:flex;align-items:center;justify-content:center;margin-top:18px}
+.chart img{max-width:100%;max-height:100%;object-fit:contain}
+.stats{display:flex;gap:16px;margin-top:18px}
+.stat{flex:1;background:#f7f4ea;border:1px solid #e7e0d8;border-radius:14px;padding:20px 22px}
+.stat .n{font-size:34px;font-weight:bold;color:#0b4d40;line-height:1.1}
+.stat .l{font-size:17px;color:#6b7280;margin-top:7px;line-height:1.35}
+.note{font-size:18px;color:#6b7280;margin:14px 0 0;line-height:1.45}
+.src{margin-top:auto;padding-top:14px;border-top:1px solid #e9e4da;font-size:15px;
+  color:#8a8578;display:flex;justify-content:space-between;gap:20px;line-height:1.4}
+.src .pg{white-space:nowrap;flex:0 0 auto}
+.vcenter{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;justify-content:center}
+/* horizontal bars (slide 7) */
+.bars{margin-top:26px}
+.bar{display:flex;align-items:center;gap:14px;margin-top:14px}
+.bar .lab{width:170px;font-size:20px;color:#6b7280;text-align:right}
+.bar .track{flex:1;background:#f1efe9;border-radius:9px;height:56px;position:relative}
+.bar .fill{height:100%;background:#2e7d5b;border-radius:9px}
+.bar .val{width:110px;font-size:26px;font-weight:bold;color:#0b4d40}
+/* ARRA share bar (slide 4) */
+.arrablock{margin-top:26px}
+.arratrack{height:88px;background:#f1efe9;border-radius:10px;position:relative;overflow:hidden}
+.arraseg{position:absolute;left:0;top:0;height:100%;width:1.7%;background:#0b4d40;border-radius:10px 0 0 10px}
+.arracall{display:flex;justify-content:space-between;font-size:20px;color:#6b7280;margin-bottom:10px}
+.arracall b{color:#0b4d40}
+.ladder{margin-top:8px}
+.lrow{display:flex;align-items:center;gap:12px;margin-top:12px}
+.llab{width:100px;font-weight:bold;color:#0b4d40;font-size:21px;text-align:right}
+.ltrack{flex:1;height:44px;background:#f1efe9;border-radius:8px}
+.lfill{height:100%;background:#6fa78a;border-radius:8px}
+.lval{width:210px;font-size:17px;color:#6b7280}
+/* two-column cards (slides 9, 10, 11) */
+.cols{display:flex;gap:18px;margin-top:22px}
+.col{flex:1;background:#f7f4ea;border:1px solid #e7e0d8;border-radius:14px;padding:24px 26px}
+.col h2{font-size:20px;margin:0 0 6px;color:#0b4d40}
+.col.no h2{color:#8a5a52}
+.item .mk{font-weight:bold;color:#2e7d5b;flex:0 0 26px}
+.col.no .item .mk{color:#b3403a}
+.item b{color:#1f2937}
+.col h2{font-size:23px;margin:0 0 12px;color:#0b4d40}
+.col.no h2{color:#8a5a52}
+.item{display:flex;gap:10px;margin-top:16px;font-size:19px;line-height:1.4}
+.item .mk{font-weight:bold;flex:0 0 22px}
+.col.yes .mk{color:#2e7d5b}
+.col.no .mk{color:#b3403a}
+.col b{color:#1f2937}
+/* source list (slide 11) */
+.srclist{margin-top:24px;columns:2;column-gap:28px;font-size:18px;line-height:1.5}
+.grp{break-inside:avoid;margin-bottom:24px}
+.grp h3{font-size:19px;color:#0b4d40;margin:0 0 6px}
+.grp p{margin:0 0 12px;color:#4b5563}
+.chips{margin-top:24px;display:flex;gap:12px;flex-wrap:wrap}
+.chip{background:#f7f4ea;border:1px solid #e4dcd2;border-radius:999px;
+  padding:10px 20px;font-size:18px;color:#0b4d40;font-weight:bold}
+</style></head>
+<body>
+<span class="kicker">12 · SOURCES</span>
+<h1>Sources</h1>
+
+<div class="vcenter"><div class="srclist"><div class="grp"><h3>Source post (src-01, src-02)</h3><p>USA Facts data page and the Instagram/X carousel post this deck reproduces and cross-checks.</p></div><div class="grp"><h3>Census / ACS (src-05–10)</h3><p>ACS 2025 1-Year Summary File (B25064, B25119); 2005–2009 Summary File zips; Census table APIs 2010–2025; 2020 5-year fallback and its documentation.</p></div><div class="grp"><h3>Policy & legislation (src-11, 12, 14, 15, 24, 28, 37)</h3><p>CRS on ARRA and Dodd-Frank; HUD ARRA archives; Federal Register moratorium extensions and ERA; TCJA SALT cap; CRS HUD funding trends.</p></div><div class="grp"><h3>Markets & rates (src-19–23, 25)</h3><p>FRED: 30-yr mortgage, fed funds, housing starts, construction employment, CPI rent, Case-Shiller prices.</p></div><div class="grp"><h3>Supply & shortage analysis (src-31, 32, 34, 36, 38, 39)</h3><p>Freddie Mac and Fannie Mae shortage research; NBER zoning studies (Glaeser–Gyourko, Gyourko–Molloy); Harvard JCHS investor activity.</p></div><div class="grp"><h3>Context (src-16, 33, 35)</h3><p>Federal Reserve history (subprime crisis); TARP; the 2000s housing bubble.</p></div></div></div>
+<div class="src"><span>Saved copies of every source live in research/; URLs are listed in data/sources.csv.</span><span class="pg">12 / 12</span></div>
+</body></html>

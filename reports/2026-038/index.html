@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Rent burden in the United States, 2005-2025</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+<style>
+body { font-family: Georgia, 'Times New Roman', serif; font-size: 11.5pt;
+       line-height: 1.45; margin: 0; color: #1a1a1a; }
+h1 { font-size: 19pt; line-height: 1.25; margin: 0 0 10pt; }
+h2 { font-size: 14.5pt; margin: 1.1em 0 0.4em; border-bottom: 1px solid #ccc; padding-bottom: 2px; }
+h3 { font-size: 13.5pt; margin: 1em 0 0.3em; }
+p { margin: 0.45em 0; }
+code { font-family: monospace; font-size: 10pt; background: #f4f4f4; padding: 0 2px; }
+table { border-collapse: collapse; font-size: 10pt; margin: 0.6em 0; }
+th, td { border: 1px solid #bbb; padding: 3px 6px; text-align: left; }
+hr { border: none; border-top: 1px solid #ccc; margin: 1em 0; }
+@page { margin: 2cm 1.9cm; }
+</style></head>
+<body>
+
+<h1
+id="rent-burden-in-the-united-states-20052025-what-the-data-behind-two-viral-slides-shows">Rent
+burden in the United States, 2005–2025: what the data behind two viral
+slides shows</h1>
+<p><strong>Status:</strong> FINAL — fact-checked (stage 6: 29 claim
+groups PASS, all corrections applied) and visually reviewed (stage 7,
+deck closed clean). All numbers cite saved sources
+(<code>research/src-NN.txt</code>, listed in
+<code>data/sources.csv</code>) and project CSVs
+(<code>data/rent-income-timeseries.csv</code> = TS;
+<code>data/state-rent-ratios.csv</code> = ST).</p>
+<h2 id="a-the-two-source-slides-and-the-data-behind-them">(a) The two
+source slides, and the data behind them</h2>
+<p>The owner attached two Instagram screenshots of a carousel post by
+<strong><span class="citation"
+data-cites="usafacts">@usafacts</span></strong> (map screenshot
+<code>intake/1000187872-jpg</code>, line-chart screenshot
+<code>intake/1000187873-jpg</code>; post status 2132481246320107941,
+posted 2026-12-14, src-02):</p>
+<ol type="1">
+<li><strong>Slide 1 — choropleth map</strong>, “Where is rent most and
+least affordable”: ratio of median gross rent to median renter household
+income by state, 2025, color scale 23.0%–37.0%, “Source: Census Bureau”
+(src-01).</li>
+<li><strong>Slide 2 — line chart</strong>, “Median rent was 32.8% of
+median renter household income in 2025”: national ratio 2005→2025 with
+the 30% HUD cost-burden threshold shaded, a “Great Recession” marker,
+and an annotation: median rent <strong>$1,557/month</strong>
+(incl. utilities), median renter household income
+<strong>$4,754/month</strong> (src-01).</li>
+</ol>
+<p><strong>What the data is.</strong> USA Facts’ own data page (src-01)
+cites “American Community Survey 1-Year Data”; the slide vintage is
+therefore the <strong>ACS 2025 1-year estimates</strong> (released Dec
+2025), not the 2024 release (2024 1-yr national rent is $1,487, ratio
+32.77% — does not match the $1,557 annotation). The two variables
+are:</p>
+<ul>
+<li><strong>B25064_001E</strong> — median gross rent (renter-occupied),
+<em>includes utilities</em>, matching the slide’s label (variable
+metadata: src-09);</li>
+<li><strong>B25119_003E</strong> — median household income of
+renter-occupied households (src-09).</li>
+</ul>
+<p>Ratio = median gross rent ÷ (median renter household income ÷ 12).
+The 30% shading is the HUD “housing cost-burdened” definition, quoted on
+the USA Facts page (src-01).</p>
+<p><strong>Reproduction from primary data</strong> (independently
+re-derived, per verify-numbers-pipeline):</p>
+<ul>
+<li>National 2025: rent <strong>$1,557</strong>, renter HH income
+<strong>$57,048/yr = $4,754/mo</strong> (src-05, Census 2025 ACS 1-yr
+summary file). Re-derived ratio: 1557 ÷ 4754 = <strong>32.75% →
+32.8%</strong> ✓ — both annotation values reproduce exactly.</li>
+<li>Cross-checks against the USA Facts page text: “high point of 33.8%
+in 2011” — our series gives <strong>33.79% (2011)</strong> ✓; “unchanged
+2024→2025 (−0.02 pp)” — ours: 32.77% → 32.75% ✓ (src-01, src-07).</li>
+<li><strong>All 51 state values</strong> (50 states + DC) reproduce from
+the 2025 ACS summary file within <strong>±0.05 pt</strong> (ST; src-05).
+Extremes: <strong>North Dakota 22.69%</strong> (slide: 22.7%, just below
+the map’s 23.0% floor), Wyoming 23.25%; <strong>Florida 37.15%</strong>
+(37.1% at 1 decimal — exact 37.1466%, matching USA Facts’ own page text;
+the original map image labels it 37.2%), Connecticut 36.08%.
+<strong>Puerto Rico is the true maximum at 38.8%</strong> (38.79%
+re-derived) but is excluded from the 50-state choropleth; USA Facts
+discusses it in the accompanying page text (src-01).</li>
+<li>The caption’s “$1,560/month” is the slide’s $1,557 rounded up — not
+a discrepancy (src-01, src-02).</li>
+</ul>
+<p><strong>Bottom line:</strong> every number on both source slides is
+reproducible from primary Census data. The deck in
+<code>output/slides/</code> reproduces both slides’ data and extends it
+into the 2005→2025 chronology below.</p>
+<h2 id="b-chronology-the-rent-to-income-ratio-20052025">(b) Chronology:
+the rent-to-income ratio, 2005–2025</h2>
+<p>Ratio = median gross rent ÷ (median renter HH income ÷ 12), ACS.
+National path: <strong>30.92% (2005) → 30.63% (2007) → 33.05% (2009) →
+33.79% peak (2011) → 30.99% (2019) → 32.75% (2025)</strong> (TS;
+src-05..08). The rent-burden “problem” is therefore a <strong>2021–2025
+phenomenon</strong>, not a decade-long trend.</p>
+<h3 id="era-1-the-boom-20042007-ratio-flat-at-30.630.9">Era 1 — the boom
+(2004–2007): ratio flat at ~30.6–30.9%</h3>
+<ul>
+<li>Home prices peaked 2006-07 (Case-Shiller 184.6, +31% from 2004-01);
+starts 1,911k (2004) → 2,273k (2006) (src-23, src-21). The ratio did not
+move: 30.92% (2005) → 30.88% (2006) → 30.63% (2007) (TS, src-06).</li>
+<li>The 2000s buildup involved GSE mandate effects: Fannie/Freddie
+“suffered large losses and were seized by the federal government in the
+summer of 2008,” having earlier pursued “federally mandated goals to
+increase homeownership” (src-16). <strong>Attribution: markets +
+bipartisan federal housing policy — no single-party
+decision.</strong></li>
+</ul>
+<h3 id="era-2-crash-and-aftershock-20072011-ratio-spikes-to-33.79">Era 2
+— crash and aftershock (2007–2011): ratio spikes to 33.79%</h3>
+<ul>
+<li>Prices −25% from the 2006-07 peak to early 2011 (184.6 → 139.0); the
+true trough was 2012-02 at 134.0, −27% from peak (src-23). The 2009
+ratio jump (31.01% → 33.05%) is an <strong>income-collapse
+effect</strong>: renter income fell 4.1% ($2,658 → $2,548/mo) while rent
+rose 2.2% ($824 → $842) (TS, src-06). <strong>Not a policy that raised
+rents.</strong></li>
+<li><strong>ARRA 2009</strong> (Democratic Congress; Obama signed
+2009-02-17): $787.2B CBO deficit impact (src-11). HUD administered only
+<strong>$13.61B (~1.7%)</strong>, “nearly 75 percent” passed to state
+and local recipients, focused on assisted-housing improvements —
+<strong>minimal direct housing-construction content</strong> (src-14).
+The ratio stayed elevated 2009–2011 because of the recession’s income
+losses, not stimulus construction. This is the item most often mis-cited
+as “Democrats caused rent burden”; the data does not support it.</li>
+<li><strong>Dodd-Frank + CFPB</strong> (Democratic Congress; Obama
+signed 2010-07-21; created CFPB) (src-12, src-15). Mortgage credit
+tightened (ability-to-repay/qualified-mortgage rules) while starts
+stayed depressed: 2,273k (2006) → 478k (2009-04) → 630k (2011),
+<strong>−72%</strong> (src-21); construction employment 4,546k (2007-09)
+→ 4,129k (2010-01), −9% (src-22). <strong>Blame assessment:
+partial</strong> — credit tightening is documented and plausibly slowed
+for-sale supply, but the rent ratio trended down from its 2011 peak to
+30.99% (2019), with a small uptick in 2018 (31.18% → 31.32%) (TS,
+src-07).</li>
+<li>Post-2007 building collapse and labor exit were driven by the crash,
+credit conditions, and local zoning — not a party decision (src-21,
+src-22, src-38). Fannie Mae: “Fewer new homes were built in the 10 years
+ended 2018 than in any decade since the 1960s” (src-38).</li>
+</ul>
+<h3 id="era-3-recovery-20122019-ratio-falls-back-to-31">Era 3 — recovery
+(2012–2019): ratio falls back to ~31%</h3>
+<ul>
+<li>Renter incomes rose 33% ($2,657 → $3,540/mo, 2012→2019) while rents
+rose 24%: ratio fell 33.27% → 30.99% (TS, src-07). HUD appropriations
+peaked FY2010 then were cut (FY2013 −15% vs FY2010; net budget authority
+−36%; but Section 8 rental assistance +120%) — congressional, bipartisan
+(src-37). Single-family rentals grew post-foreclosure to a 15.2M peak
+(2016); by 2021 14.3M renter households (~33% of renters) lived in
+single-family homes (src-39) — a market response, not a policy
+decision.</li>
+<li>Meanwhile the <strong>housing shortage</strong> estimates: 3.8M
+units by 2019 (Fannie Mae, src-38), growing 52% in 2018–2020
+(src-31).</li>
+</ul>
+<h3 id="era-4-pandemic-and-the-20212025-rise-31.21-32.75">Era 4 —
+pandemic and the 2021–2025 rise: 31.21% → 32.75%</h3>
+<ul>
+<li><strong>CDC eviction moratorium</strong>: order 2020-09-04 under the
+<strong>Trump</strong> administration/HHS (src-17); extended 2021-01-29
+and 2021-03-28 under <strong>Biden</strong>/CDC, and by Congress via CAA
+2021 §502 with <strong>$25B</strong> emergency rental assistance
+(bipartisan Congress, Trump signed) (src-24); <strong>ARPA 2021</strong>
+added <strong>$21.55B</strong> ERA (Democratic Congress, Biden, src-24).
+The moratorium blocked evictions — tenant protection, not a rent driver
+— and spanned both administrations. Rents rose anyway: BLS renters’ rent
+index, annual averages, +2.6% (2021), +5.7% (2022), +7.5% (2023)
+(src-25, CUSR0000SEHC); ACS rent $1,096 (2020) → $1,300 (2022)
+(TS).</li>
+<li><strong>2021–23 demand forces</strong>: pandemic demand shift plus
+materials/labor shortages (src-38); net international migration 376k
+(2021) → 1.67M (2022) → 2.26M (2023) (src-30). Border policy is
+bipartisan/complex — not a one-party rent decision.</li>
+<li><strong>Fed tightening (2022–23)</strong>: FEDFUNDS 0.08% (2021-12)
+→ 5.12% (2023-07) (src-20); 30-yr mortgage 2.65% (2021-01) → 7.79%
+(2023-10) (src-19). Lock-in suppressed for-sale inventory, pushing
+buyers into renting. <strong>The Fed is not a party</strong> — it
+responds to inflation.</li>
+<li><strong>Supply gap persists</strong>: Freddie Mac estimates
+<strong>3.7M units short as of 3Q24</strong> (src-32); wider estimates
+4–7M with rents +30% since 2017 (src-31). The ratio climbs back to
+32.75%
+<ol start="2025" type="1">
+<li>≈ the source slide’s 32.8% (TS; src-05).</li>
+</ol></li>
+<li><strong>TCJA 2017 SALT cap</strong> (Republican Congress; Trump
+signed, 2017): $10k deduction cap, raising costs for <em>homeowners</em>
+in high-tax states; limited direct effect on renters (src-28). Included
+for balance: the record contains Republican-era decisions too, but none
+is a clean cause of rent burden.</li>
+</ul>
+<h2 id="c-attribution-who-decided-what">(c) Attribution: who decided
+what</h2>
+<p>The owner asked for a narrative of “how Democrats created this
+issue.” The honest, data-based answer — stated plainly so the deck stays
+credible on social media — is:</p>
+<p><strong>The rise in rent burden is not attributable to any single
+party’s decisions.</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Actor (party/administration)</th>
+<th>Decision</th>
+<th>What the data shows</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Democratic Congress / Obama</td>
+<td>ARRA 2009, $787.2B (src-11)</td>
+<td>~1.7% ($13.61B) went to HUD, mostly pass-through to state/local;
+minimal construction content (src-14). Ratio rise tracks the recession’s
+income collapse, not stimulus (TS 2009–2011)</td>
+</tr>
+<tr class="even">
+<td>Democratic Congress / Obama</td>
+<td>Dodd-Frank + CFPB, 2010 (src-12, src-15)</td>
+<td>Credit tightening is documented and plausibly slowed supply, but the
+ratio trended down 2011–2019 (33.79% → 30.99%, small 2018 uptick, TS
+src-07). Effect on rent burden is indirect and contested →
+<strong>partial</strong></td>
+</tr>
+<tr class="odd">
+<td>Republican Congress / Trump</td>
+<td>TCJA SALT cap $10k, 2017 (src-28)</td>
+<td>Mechanism hits homeowners in high-tax states, not renters.
+<strong>Partial at best</strong></td>
+</tr>
+<tr class="even">
+<td>Bipartisan Congress / Trump</td>
+<td>CAA 2021: CDC moratorium extension + $25B ERA (src-24)</td>
+<td>Tenant protection/demand-side relief; did not raise rents</td>
+</tr>
+<tr class="odd">
+<td>Democratic Congress / Biden</td>
+<td>ARPA 2021, $21.55B ERA (src-24)</td>
+<td>Relief, not a rent driver</td>
+</tr>
+<tr class="even">
+<td>Trump admin → Biden admin (CDC) + Congress</td>
+<td>Eviction moratorium 2020–21 (src-17, src-24)</td>
+<td>Spanned both administrations; protected tenants</td>
+</tr>
+<tr class="odd">
+<td>Bush admin / Congress</td>
+<td>TARP 2008; GSE conservatorship (src-33, src-16)</td>
+<td>Crisis response, not a rent-burden cause</td>
+</tr>
+<tr class="even">
+<td>Bipartisan Congress</td>
+<td>HUD funding cuts post-FY2010 (src-37)</td>
+<td>Cross-party budget action; Section 8 assistance grew +120%</td>
+</tr>
+<tr class="odd">
+<td>Local governments (all parties)</td>
+<td>Zoning / land-use regulation (src-34, src-36, src-31)</td>
+<td>NBER consensus: constrains supply, raises costs. Municipal,
+bipartisan, decades old — <strong>not a federal party decision</strong>;
+the dominant structural force</td>
+</tr>
+<tr class="even">
+<td>Federal Reserve (not a party)</td>
+<td>2022–23 rate hikes (src-19, src-20)</td>
+<td>Anti-inflation response; lock-in suppressed for-sale supply</td>
+</tr>
+<tr class="odd">
+<td>Markets / private investors</td>
+<td>SFR buildup post-foreclosure, 15.2M peak 2016 (src-39)</td>
+<td>Market response to distress sales</td>
+</tr>
+</tbody>
+</table>
+<p><strong>What the data does not support:</strong> (1) single-party
+causation — the ratio rose across Democratic, Republican, and
+split-control eras; (2) ARRA as a rent driver; (3) the eviction
+moratorium as a rent-raiser. <strong>What it does support:</strong> the
+burden is a 2021–2025 phenomenon built on a 3.7M–7M-unit supply gap
+accumulated mostly 2008–2019 under mixed governance, compounded by
+pandemic forces, immigration demand 2021–2023, and Fed tightening — plus
+local zoning (src-31, src-32, src-38; TS). The two documented
+party-labeled decisions with the most plausible rent linkage (Dodd-Frank
+credit tightening; SALT cap) each show limited or contrary effects in
+the ratio series.</p>
+<h2 id="d-method-data-vintages-sources-limits">(d) Method, data
+vintages, sources, limits</h2>
+<p><strong>Data vintages.</strong> - Slide vintage: <strong>ACS 2025
+1-year estimates</strong> (released Dec 2025), tables B25064 (median
+gross rent) and B25119 (median renter HH income) — src-05, src-09. -
+Timeseries 2005–2009: Census ACS 1-yr Summary File zips (src-06).
+2010–2019 and 2021–2025: data.census.gov table API, keyless (src-07);
+api.census.gov itself is key-gated (“Missing Key” response saved as
+evidence). - <strong>2020 caveat:</strong> no official 2020 ACS 1-year
+estimates exist (pandemic; only experimental releases, src-10). The
+5-year 2016–2020 US estimate (rent $1,096, income $42,147/yr → 31.21%)
+is used for that year and flagged in the CSV <code>note</code> column
+(src-08). - Policy/market sources are a mix of primary documents (CRS,
+HUD, Federal Register, FRED/BLS/ Freddie data) and secondary syntheses
+(Wikipedia housing-shortage pages, NBER abstracts), flagged as such in
+<code>research/notes.md</code>.</p>
+<p><strong>Sources:</strong> 36 listed sources in
+<code>data/sources.csv</code> (src-01…src-39; ids 13, 18, 26 were
+failed/weak fetches, deleted); 28 saved as page text in
+<code>research/</code>, Census primary data under
+<code>data/raw/</code>, social posts cited by URL/ID (src-02…src-04).
+Full log with fetch failures in <code>research/notes.md</code>.</p>
+<p><strong>Limits.</strong> - ACS medians are survey estimates; the 2020
+timeseries point rests on a 5-year substitute. - Causal attribution from
+observational data is inherently limited; “partial” labels reflect
+contested mechanisms (credit tightening, investor concentration), not
+settled findings. - The source post’s caption rounds rent to $1,560; the
+slide’s $1,557 is the exact ACS value — both reported. - Puerto Rico
+(38.8%) is the true 2025 maximum but is excluded from the 50-state map,
+matching the source slide’s own coverage.</p>
+<p><strong>Assumption stated in plan.md:</strong> the owner asked for a
+“how Democrats caused this” narrative. This report and the deck
+attribute every documented decision to its actual party/administration
+and state honestly where the evidence does not support single-party
+causation. That is the most useful, postable reading of the request: a
+sourced, chronological, data-first story that survives fact-checking on
+social media.</p>
+</body>
+</html>
