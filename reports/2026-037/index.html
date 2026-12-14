@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Rebuild the Fiat X1/9 3D model so it is a faithful Fiat X1/9, then redo the phot…</title><style>body{font:17px/1.6 system-ui,sans-serif;max-width:52rem;margin:2rem auto;padding:0 1rem;color:#1d1d1f;background:#fff}
+<title>Fiat X1/9 — faithful rebuild + new photoreal drive video</title><style>body{font:17px/1.6 system-ui,sans-serif;max-width:52rem;margin:2rem auto;padding:0 1rem;color:#1d1d1f;background:#fff}
 h1{font-size:1.8rem;line-height:1.25;margin-bottom:.2rem}a{color:#0b5bd3}.meta{color:#666;font-size:.9rem}
 ul.reports{list-style:none;padding:0}ul.reports li{border-top:1px solid #e3e3e6;padding:.9rem 0}
 ul.reports b{font-size:1.05rem}img,video{max-width:100%;height:auto;border-radius:6px}figure{margin:1.5rem 0}
@@ -17,6 +17,15 @@ louvres, 13-in 5-spoke alloys, small mirrors). The new car was put into the 2026
 Italian street drive</strong> (same path and speed), rendered in Cycles, and restyled photoreal with the
 AI pipeline. The rebuilt car survives the restyle: same shape, orange paint, black targa, wheels
 visibly turning.</p>
+
+<figure><video src="ai/x1-9-drive-ai.mp4" controls muted playsinline preload="metadata"></video><figcaption>x1-9-drive-ai.mp4</figcaption></figure>
+<figure><video src="ai/x1-9-drive-compare.mp4" controls muted playsinline preload="metadata"></video><figcaption>x1-9-drive-compare.mp4</figcaption></figure>
+<figure><a href="ai/x1-9-drive-poster.png"><img src="ai/x1-9-drive-poster.png" alt="x1-9-drive-poster.png" loading="lazy"></a><figcaption>x1-9-drive-poster.png</figcaption></figure>
+<figure><a href="compare-front34.png"><img src="compare-front34.png" alt="compare-front34.png" loading="lazy"></a><figcaption>compare-front34.png</figcaption></figure>
+<figure><a href="compare-rear34.png"><img src="compare-rear34.png" alt="compare-rear34.png" loading="lazy"></a><figcaption>compare-rear34.png</figcaption></figure>
+<figure><a href="compare-side.png"><img src="compare-side.png" alt="compare-side.png" loading="lazy"></a><figcaption>compare-side.png</figcaption></figure>
+<figure><a href="render/hero-still.png"><img src="render/hero-still.png" alt="hero-still.png" loading="lazy"></a><figcaption>hero-still.png</figcaption></figure>
+<figure><video src="render/x1-9-drive-5s.mp4" controls muted playsinline preload="metadata"></video><figcaption>x1-9-drive-5s.mp4</figcaption></figure>
 <h2>Key numbers (all fact-checked — see <code>notes/factcheck.md</code>)</h2>
 <ul>
 <li><strong>Dimensions:</strong> modelled within <strong>±5 mm</strong> of published specs (wheels ±10 mm): length 3969 mm,
@@ -85,13 +94,4 @@ visibly turning.</p>
 - <code>scripts/compose_sheets.py</code> — render-vs-photo comparison sheets.
 - <code>scripts/swap_car.py</code> / <code>scripts/verify_scene.py</code> / <code>scripts/compare_paths.py</code> — scene swap + verification.
 - <code>scripts/make-clay2.py</code> — clay pass fix (HDRI hidden from camera rays, still lights the scene).</p>
-<h2>Images and video</h2>
-<figure><video src="ai/x1-9-drive-ai.mp4" controls muted playsinline preload="metadata"></video><figcaption>x1-9-drive-ai.mp4</figcaption></figure>
-<figure><video src="ai/x1-9-drive-compare.mp4" controls muted playsinline preload="metadata"></video><figcaption>x1-9-drive-compare.mp4</figcaption></figure>
-<figure><a href="ai/x1-9-drive-poster.png"><img src="ai/x1-9-drive-poster.png" alt="x1-9-drive-poster.png" loading="lazy"></a><figcaption>x1-9-drive-poster.png</figcaption></figure>
-<figure><a href="compare-front34.png"><img src="compare-front34.png" alt="compare-front34.png" loading="lazy"></a><figcaption>compare-front34.png</figcaption></figure>
-<figure><a href="compare-rear34.png"><img src="compare-rear34.png" alt="compare-rear34.png" loading="lazy"></a><figcaption>compare-rear34.png</figcaption></figure>
-<figure><a href="compare-side.png"><img src="compare-side.png" alt="compare-side.png" loading="lazy"></a><figcaption>compare-side.png</figcaption></figure>
-<figure><a href="render/hero-still.png"><img src="render/hero-still.png" alt="hero-still.png" loading="lazy"></a><figcaption>hero-still.png</figcaption></figure>
-<figure><video src="render/x1-9-drive-5s.mp4" controls muted playsinline preload="metadata"></video><figcaption>x1-9-drive-5s.mp4</figcaption></figure>
 </body></html>
