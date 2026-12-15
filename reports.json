@@ -250,5 +250,12 @@
   "date": "2026-12-14",
   "summary": "What was made. A validated AgentSkill that turns the assistant into a computational design specialist: every request is triaged into one of 7 branches (parametric, Blender procedural, visual-scripting guidance, surface-quality guidance, generative/optimization,\u2026",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-044",
+  "title": "Designing Like Raymond Loewy \u2014 a streamlining skill and three concept studies",
+  "date": "2026-12-15",
+  "summary": "What was made: a reusable industrial-design skill modeled on Raymond Loewy's streamlining method (silhouette-first teardrop bodies, grouped speed lines, one continuous shell, the MAYA \"most advanced yet acceptable\" balance, clutter stripping), proven with three original\u2026",
+  "thumb": "_thumb.jpg"
  }
 ]
