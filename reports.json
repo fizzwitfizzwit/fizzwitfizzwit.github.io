@@ -334,5 +334,12 @@
   "date": "2026-12-15",
   "summary": "What was made: a reusable AgentSkill package (newson-design) that makes an AI assistant design products in Marc Newson's visual language \u2014 fluid biomorphic surfacing, seamless capsule/lozenge monoliths, zero sharp corners, aerospace-grade metal finishes \u2014 plus an original demo\u2026",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-056",
+  "title": "Quiet Design: a Naoto Fukasawa skill and an original lamp",
+  "date": "2026-12-15",
+  "summary": "Built 2026-12-15. Three things: a reusable design skill package (fukasawa-design), an original demo product designed with it (\"Suna\", a press-to-glow ambient lamp), and a public web report.",
+  "thumb": "_thumb.jpg"
  }
 ]
