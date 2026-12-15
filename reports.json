@@ -243,5 +243,12 @@
   "date": "2026-12-14",
   "summary": "What was made: a professional, evidence-based criticism report covering all eight years of Gretchen Whitmer's terms as Michigan governor (2019\u20132026), organized chronologically around one question: what powers did she hold that she did not use \u2014 or used too late \u2014 and would using\u2026",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-040",
+  "title": "A computational-designer skill: designing with parameters, not clicks",
+  "date": "2026-12-14",
+  "summary": "What was made. A validated AgentSkill that turns the assistant into a computational design specialist: every request is triaged into one of 7 branches (parametric, Blender procedural, visual-scripting guidance, surface-quality guidance, generative/optimization,\u2026",
+  "thumb": "_thumb.jpg"
  }
 ]
