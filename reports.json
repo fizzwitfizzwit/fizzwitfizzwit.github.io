@@ -278,5 +278,12 @@
   "date": "2026-12-15",
   "summary": "A reusable AgentSkills package that encodes Charles and Ray Eames's design method \u2014 honest, experimental material-driven construction (molded plywood, bent steel wire, cast aluminum, fiberglass shells), mass-production-optimized structures, warm organic silhouettes, and joinery\u2026",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-048",
+  "title": "An Eero Saarinen\u2013style design skill \u2014 and a table that proves it",
+  "date": "2026-12-15",
+  "summary": "What was made. A reusable AgentSkills package (saarinen-design) that teaches an AI agent to design products in Eero Saarinen's industrial-design language \u2014 uniting base, stem and shell into one continuous, sculptural silhouette with no visible legs, fasteners or ornament \u2014 plus\u2026",
+  "thumb": "_thumb.jpg"
  }
 ]
