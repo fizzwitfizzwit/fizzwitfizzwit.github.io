@@ -257,5 +257,12 @@
   "date": "2026-12-15",
   "summary": "What was made: a reusable industrial-design skill modeled on Raymond Loewy's streamlining method (silhouette-first teardrop bodies, grouped speed lines, one continuous shell, the MAYA \"most advanced yet acceptable\" balance, clutter stripping), proven with three original\u2026",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-045",
+  "title": "Less, but better \u2014 a Dieter Rams industrial-design skill with enforced rules",
+  "date": "2026-12-15",
+  "summary": "What was made. A tested, installable skill package (output/skill/rams-industrial-design/) that makes an AI agent design products in the manner of Dieter Rams \u2014 strict functionalism with enforced rules \u2014 plus a demo (output/demo/) proving it works: an original desk clock, \"Kante\u2026",
+  "thumb": "_thumb.jpg"
  }
 ]
