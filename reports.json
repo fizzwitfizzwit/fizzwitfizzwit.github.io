@@ -320,5 +320,12 @@
   "date": "2026-12-15",
   "summary": "The ask: create an industrial design skill modeled after Philippe Starck \u2014 expressive, sculptural biomorphism and conceptual storytelling applied to mass-produced everyday goods, turning utilitarian household items into unexpected, organic, conversation-starting silhouettes in\u2026",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-054",
+  "title": "An industrial-design skill in the spirit of Jony Ive",
+  "date": "2026-12-15",
+  "summary": "Built a tested, installable AgentSkill (ive-design) that turns Jony Ive's documented Apple-era design language \u2014 extreme geometric reduction, one-piece CNC-machined aluminium, bead-blasted/anodised finish, family corner radii, flush glass-to-metal transitions, concealed\u2026",
+  "thumb": "_thumb.jpg"
  }
 ]
