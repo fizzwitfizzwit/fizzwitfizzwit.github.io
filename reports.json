@@ -285,5 +285,12 @@
   "date": "2026-12-15",
   "summary": "What was made. A reusable AgentSkills package (saarinen-design) that teaches an AI agent to design products in Eero Saarinen's industrial-design language \u2014 uniting base, stem and shell into one continuous, sculptural silhouette with no visible legs, fasteners or ornament \u2014 plus\u2026",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-049",
+  "title": "Designing the way Arne Jacobsen would \u2014 a scored design method and a demo chair",
+  "date": "2026-12-15",
+  "summary": "What was made: a reusable OpenClaw skill (jacobsen-design) that encodes Jacobsen's design doctrine as nine scored moves (J1\u2013J9, eleven checks, weights summing to 100, verdict GOOD \u2265 85), plus proof it works: an original demo lounge chair \"B\u00f8lge\" designed, scored, modelled and\u2026",
+  "thumb": "_thumb.jpg"
  }
 ]
