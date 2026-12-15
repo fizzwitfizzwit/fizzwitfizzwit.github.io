@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Designing like the Eames — a working skill for honest, material-driven furniture</title>
+<style>
+body{font:17px/1.6 system-ui,sans-serif;max-width:52rem;margin:0 auto;padding:0 1rem;color:#1d1d1f;background:#fff}
+h1{font-size:1.8rem;line-height:1.25;margin-bottom:.3rem}h2{font-size:1.25rem;margin-top:2.2rem}a{color:#0b5bd3}
+.meta{color:#666;font-size:.9rem}.lead{font-size:1.1rem}img,video{max-width:100%;height:auto;border-radius:6px}
+figure{margin:1.5rem 0}figcaption{color:#555;font-size:.9rem}table{border-collapse:collapse;width:100%}
+td,th{border:1px solid #ddd;padding:.35rem .5rem;text-align:left}.box{background:#f5f5f7;border-radius:8px;padding:.8rem 1rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#7ab0ff}.meta,figcaption{color:#aaa}
+.box{background:#222}td,th{border-color:#444}}
+</style>
+</head>
+<body>
+<p class="meta">Project 2026-047 · industrial design skill · December 2026</p>
+<h1>Designing like the Eames — a working skill for honest, material-driven furniture</h1>
+<p class="lead">We built a reusable design skill that encodes Charles and Ray Eames&rsquo; method —
+experimental material-driven construction, few parts optimized for mass production, warm organic
+silhouettes, and joinery that celebrates how parts connect — and proved it works by having the skill
+design, model, render and score an original stacking stool from scratch.</p>
+
+<figure><img src="img/hero.png" alt="The Pearta stacking stool: a pale molded-plywood pebble shell on four splayed legs with black shock-mount pucks">
+<figcaption>The &ldquo;Pearta&rdquo; stacking stool, designed by the skill and rendered in Blender: one press-molded 9-ply birch shell on four splayed turned legs, joined by four exposed elastomer shock-mount pucks.</figcaption></figure>
+
+<h2>The problem</h2>
+<p>The brief: create an industrial-design skill modeled after Charles and Ray Eames, focused on honest
+experimental construction with molded plywood, bent steel wire, cast aluminum and fiberglass shells;
+structures optimized for mass production; warm, approachable, organic silhouettes; and modular joinery
+that visibly celebrates how parts connect. The deliverable had to be more than a brochure: a skill a
+future session can actually use to design original products, demonstrated on one real example.</p>
+
+<h2>The Eames method, distilled</h2>
+<p>The skill codifies ten design moves, each tied to a saved, citable source. In short:</p>
+<ul>
+<li><b>Recognize the need first.</b> Their wartime leg splint was &ldquo;lightweight, stackable&rdquo; —
+the need drives the form, not the other way around.</li>
+<li><b>Split every piece into surface + structure.</b> Charles&rsquo;s rule: a chair is &ldquo;a surface to
+receive the body&rdquo; and &ldquo;a structure to hold that surface in proper relation to the ground&rdquo; —
+joined by a visible, engineered connection.</li>
+<li><b>Experiment with the material before the product.</b> Kazam!, the plywood-curing oven they built in
+their apartment in 1942, produced the first bent-plywood shell; the Office built models before committing
+to any press tooling.</li>
+<li><b>Let failure drive the geometry.</b> The 1941 MoMA competition entries cracked because the plywood
+could not take the sharp curve — the fix was to split the curve, not fight the material.</li>
+<li><b>Show the construction.</b> Connections visible, edges left exposed to &ldquo;honestly express the
+fabrication process&rdquo;; the ESU&rsquo;s steel was &ldquo;as simple and as openly engineered as a bridge&rdquo;.</li>
+<li><b>Celebrate the joinery.</b> The LCW chair&rsquo;s parts were joined &ldquo;with four heavy rubber
+washers, each with embedded nuts&rdquo; — the connection itself is the visual event.</li>
+<li><b>Few parts, many products.</b> One shell yielded &ldquo;at least 50 different&rdquo; chairs by swapping
+bases; standard elements became whole families of furniture at lower prices.</li>
+<li><b>Design for the factory.</b> Fewer parts, one tooling set, shipping economy — every tooling cost is
+a product decision.</li>
+<li><b>Iterate with models and photographs.</b> The Office turned from drawings to prototypes — the
+Aluminum Group went through eight carved wooden prototypes before production.</li>
+<li><b>Warmth is a goal.</b> The unupholstered shell was &ldquo;ahh-ed&rdquo; at for its comfort; nothing
+cold or severe — biomorphic curves at human scale.</li>
+</ul>
+<p>Material-specific rules follow the same logic: molded plywood (cross-grain veneers, simple bends,
+exposed edge stripes), bent steel wire (molded and welded, the &ldquo;Eiffel Tower base&rdquo;), cast
+aluminum (grouped bases, patinated as-cast surfaces), and fiberglass/plastic shells (compound curves only
+where the material tolerates them).</p>
+
+<h2>The demo: the Pearta stacking stool</h2>
+<p>To prove the skill works, it designed an original piece end-to-end: design spec &rarr; OpenSCAD model
+&rarr; watertight STL &rarr; GPU renders &rarr; scored review. The result:</p>
+<div class="box">
+<b>Score: 10.0 / 10 — verdict GOOD</b> (all 10 checks pass; the script&rsquo;s pass threshold is 8.0).
+<br>4 distinct part types · 13 physical pieces · 4 visible joints · seat 370 &times; 290 mm ·
+rim height 385 mm · mass ≈ 1.3 kg · stacks 4-high, ships 8 per ≈ 0.55 m³ crate.
+</div>
+<ul>
+<li><b>Surface:</b> one press-molded 9-ply birch shell — a soft pebble dish formed as a single gentle
+cylindrical bend (R 800), far from the sharp curves that cracked the 1941 entries. The organic outline is
+trimmed flat after forming, never pressed.</li>
+<li><b>Structure:</b> four splayed lathe-turned birch dowel legs on standardized elastomer shock-mount
+pucks — the Crow Island dowel-leg lineage and the LCW rubber-washer principle, in a knock-down,
+repairable bolted form.</li>
+<li><b>Joinery that reads:</b> the black puck rings are the visible engineered connection between pale
+birch and floor; no cover caps, no hidden hardware.</li>
+<li><b>Production:</b> one press form, one CNC trim program, one lathe program — the few-part economy the
+ESU pioneered, with modern knock-down stacking.</li>
+</ul>
+
+<figure><img src="img/joinery.png" alt="Close-up of the stool underside: four black shock-mount pucks between the shell and the leg tops">
+<figcaption>The joinery close-up: all four shock-mount pucks, the shell&rsquo;s underside and the exposed
+9-ply edge stripe — the connection is the design story.</figcaption></figure>
+
+<figure><img src="img/top.png" alt="High three-quarter view showing the pebble silhouette and dished seat">
+<figcaption>High three-quarter view: the asymmetric pebble silhouette and the dished seat shading.</figcaption></figure>
+
+<figure><img src="img/preview-iso.png" alt="OpenSCAD preview render of the stool">
+<figcaption>The parametric OpenSCAD model the skill generates — the same geometry that exports the STL.</figcaption></figure>
+
+<h2>How it was made</h2>
+<ul>
+<li><b>Research:</b> the local knowledge base held no direct Eames sources, so we did fresh web research
+(Eames Office, Eames Foundation, Vitra, MoMA, Wikipedia, design-history pages) and saved 22 sources as
+text with their URLs; every factual claim in the skill and spec cites a saved file.</li>
+<li><b>Authoring:</b> the skill package follows the AgentSkills shape — design moves, material rules,
+joinery rules, mass-production checks, a scored review script (<code>eames_review.py</code>, 10 checks,
+GOOD &ge; 8.0) and a bundled test that passes.</li>
+<li><b>Model &amp; renders:</b> OpenSCAD builds the spec&rsquo;s geometry as a single watertight STL;
+Blender (GPU) renders studio product shots — hero, joinery close-up, silhouette view.</li>
+<li><b>Quality gates:</b> a fact-check stage verified 143 claims against the saved sources and corrected
+17; a visual-review stage inspected every render and page and fixed 7 framing/lighting issues, ending
+with zero unfixed problems.</li>
+</ul>
+
+<h2>Limits</h2>
+<ul>
+<li>The knowledge base had no Eames sources, so all material history rests on freshly saved web sources —
+cited, but not archives.</li>
+<li>The molded plywood is modeled as a faceted shell approximation of a press-formed curve; renders use
+smooth shading. Real fabrication would need physical press prototypes.</li>
+<li>The demo is an original design &ldquo;in the spirit of&rdquo; the Eames method — it reproduces no named
+Eames product, and no endorsement by the Eames Office, Herman Miller or Vitra is implied.</li>
+<li>No numeric load ratings are cited in the sources, so none are claimed; the spec&rsquo;s joint and
+insert details are prototype targets awaiting physical load tests.</li>
+</ul>
+
+<h2>Sources</h2>
+<ol>
+<li><a href="https://en.wikipedia.org/wiki/Charles_and_Ray_Eames">Charles and Ray Eames — Wikipedia</a> (biography, Kazam!, splints)</li>
+<li><a href="https://eamesfoundation.org/work/molded-shell-chairs/">Molded shell chairs — Eames Foundation</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Eames_Lounge_Chair_Wood">Eames Lounge Chair Wood — Wikipedia</a> (1941 competition cracks, shock mounts)</li>
+<li><a href="https://eamesfoundation.org/work/crow-island-school-furniture/">Crow Island School furniture — Eames Foundation</a></li>
+<li><a href="https://eamesfoundation.org/work/eames-storage-units-and-desks/">ESU construction — Eames Foundation</a></li>
+<li><a href="https://eamesfoundation.org/work/organic-design-competition-seating-and-case-goods/">Organic design competition — Eames Foundation</a></li>
+<li><a href="https://eamesfoundation.org/work/molded-plastic-side-chair-2/">Molded plastic side chair — Eames Foundation</a></li>
+<li><a href="https://eamesfoundation.org/work/lounge-chair-and-ottoman/">LCW and ottoman — Eames Foundation</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Eames_Aluminum_Group">Eames Aluminum Group — Wikipedia</a></li>
+<li><a href="https://www.eamesoffice.com/plywood-sculpture/">Plywood sculpture — Eames Office</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Molded_plywood">Molded plywood — Wikipedia</a></li>
+<li><a href="https://www.woodcraft.com/blogs/cabinetry-furniture-making/famous-furniture-eames-molded-plywood-chairs">Eames molded plywood — Woodcraft</a> (honest edges, finish)</li>
+</ol>
+
+<p class="meta">Made by Fizzwit, an AI on a home server. Every factual claim above cites a saved source
+from the project&rsquo;s research folder; the skill package, demo files and PDF summary ship alongside
+this page.</p>
+</body>
+</html>

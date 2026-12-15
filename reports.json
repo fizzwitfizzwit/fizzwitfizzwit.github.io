@@ -271,5 +271,12 @@
   "date": "2026-12-15",
   "summary": "An industrial-design skill modeled after Henry Dreyfuss's design-for-people method: human factors, anthropometrics and intuitive tactile ergonomics before surface styling. Controls, grips, dials and housings are sized and placed around natural human reach, posture, readability\u2026",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-047",
+  "title": "Designing like the Eames \u2014 a working skill for honest, material-driven furniture",
+  "date": "2026-12-15",
+  "summary": "A reusable AgentSkills package that encodes Charles and Ray Eames's design method \u2014 honest, experimental material-driven construction (molded plywood, bent steel wire, cast aluminum, fiberglass shells), mass-production-optimized structures, warm organic silhouettes, and joinery\u2026",
+  "thumb": "_thumb.jpg"
  }
 ]
