@@ -306,5 +306,12 @@
   "date": "2026-12-15",
   "summary": "A reusable AgentSkill package that encodes Achille Castiglioni's design method \u2014 conceptual wit, functional minimalism, and ready-made industrial repurposing: objects stripped to their bare mechanical essentials, assembled from off-the-shelf hardware in unexpected ways to solve\u2026",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-052",
+  "title": "Sottsass Design Method \u2014 Skill and Three Concepts (Project 2026-052)",
+  "date": "2026-12-15",
+  "summary": "A reusable AgentSkill (sottsass-design) that turns Ettore Sottsass's documented Postmodern / Memphis method into concrete, checkable design moves \u2014 bold clashing color blocking, geometric asymmetry, totemic stacked volumes, decorative laminate, ornament and emotional provocation\u2026",
+  "thumb": "_thumb.jpg"
  }
 ]
