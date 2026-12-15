@@ -299,5 +299,12 @@
   "date": "2026-12-15",
   "summary": "The ask: create an industrial design skill modeled after Isamu Noguchi \u2014 organic biomorphic carved wood/stone bases paired with light balanced planes and diffused paper-and-ribbed-wire illumination; every functional product as one balanced spatial sculpture rooted in traditional\u2026",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-051",
+  "title": "Designing in Castiglioni's spirit \u2014 a reusable design skill",
+  "date": "2026-12-15",
+  "summary": "A reusable AgentSkill package that encodes Achille Castiglioni's design method \u2014 conceptual wit, functional minimalism, and ready-made industrial repurposing: objects stripped to their bare mechanical essentials, assembled from off-the-shelf hardware in unexpected ways to solve\u2026",
+  "thumb": "_thumb.jpg"
  }
 ]
