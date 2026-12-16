@@ -397,5 +397,12 @@
   "date": "2026-12-16",
   "summary": "What was made: research + an engineering design package. We researched how the NVIDIA A100 and the CMP 170HX mining card are water-cooled in practice, then sized the smallest DIY liquid-cooling loop that cools one card at 125 / 150 / 175 / 200 W power limits (nvidia-smi -pl),\u2026",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-066",
+  "title": "A stock-valuation skill you can trust \u2014 tested on Apple",
+  "date": "2026-12-16",
+  "summary": "A reusable OpenClaw skill, intrinsic-stock-valuation, that runs a disciplined Buffett / Graham / Klarman-style stock-valuation workflow end-to-end whenever you ask \"what is X worth?\", \"is X undervalued?\", or \"analyze X's fundamentals\". It was built, smoke-tested on real SEC\u2026",
+  "thumb": "_thumb.jpg"
  }
 ]
