@@ -404,5 +404,12 @@
   "date": "2026-12-16",
   "summary": "A reusable OpenClaw skill, intrinsic-stock-valuation, that runs a disciplined Buffett / Graham / Klarman-style stock-valuation workflow end-to-end whenever you ask \"what is X worth?\", \"is X undervalued?\", or \"analyze X's fundamentals\". It was built, smoke-tested on real SEC\u2026",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-067",
+  "title": "S&P 500 Undervalued Stocks \u2014 DCF Screen with Buy & Stop Prices",
+  "date": "2026-12-16",
+  "summary": "What was made: a full intrinsic-value screen of the current S&P 500 (503 constituents, as of 2026-12-16), using the owner's requested method \u2014 intrinsic value via DCF / owner earnings, paired with a margin of safety \u2014 producing for every stock a buy price and a stop-buying price\u2026",
+  "thumb": "_thumb.jpg"
  }
 ]

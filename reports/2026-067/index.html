@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S&amp;P 500 Undervalued Stocks — DCF Screen with Buy &amp; Stop Prices</title>
+<style>
+  :root { --bg:#fff; --fg:#1a1a1a; --line:#ddd; --soft:#666; --card:#f6f6f6; --accent:#b3261e; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#111; --fg:#eee; --line:#333; --soft:#aaa; --card:#1a1a1a; --accent:#e57373; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:20px 16px 48px; }
+  h1 { font-size:1.5em; line-height:1.25; margin:8px 0 4px; }
+  h2 { font-size:1.2rem; margin:28px 0 8px; border-bottom:1px solid var(--line); padding-bottom:4px; }
+  .meta { color:var(--soft); font-size:.85rem; margin-bottom:16px; }
+  .lede { font-size:1.05rem; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:12px 14px; margin:12px 0; }
+  table { border-collapse:collapse; width:100%; font-size:.92rem; }
+  th, td { border:1px solid var(--line); padding:6px 8px; text-align:right; }
+  th { background:var(--card); }
+  td:first-child, th:first-child { text-align:left; }
+  .scroll { overflow-x:auto; }
+  img { max-width:100%; height:auto; display:block; margin:10px 0 2px; border:1px solid var(--line); border-radius:6px; }
+  .cap { font-size:.85rem; color:var(--soft); margin:0 0 14px; }
+  .warn { color:var(--accent); font-weight:600; }
+  ul { padding-left:20px; }
+  a { color:inherit; }
+  code { font-size:.9em; }
+</style>
+</head>
+<body>
+<main>
+<h1>S&amp;P 500 undervalued stocks: what to buy at, and when to stop buying</h1>
+<p class="meta">Generated 2026-12-16 · Prices as of 2026-12-16 · Financial data from SEC filings (retrieved 2026-12-16). This is an analysis, not investment advice.</p>
+
+<p class="lede">All 503 S&amp;P 500 constituents were screened with a discounted-cash-flow (DCF) model based on <strong>owner earnings</strong> (net income + depreciation &amp; amortisation − maintenance capex), paired with a classic <strong>margin of safety</strong>. 18 stocks trade below their buy line.</p>
+
+<div class="card">
+<b>The two prices, defined:</b>
+<ul>
+<li><b>Buy price</b> = estimated intrinsic value × 0.70 — a 30% margin of safety (the Graham/Buffett convention). Below this price, the discount is at least 30%.</li>
+<li><b>Stop-buying price</b> = intrinsic value × 0.90 — the ceiling. Above it, stop adding to the position (a 10% margin of safety is the minimum acceptable discount).</li>
+</ul>
+</div>
+
+<h2>Top 3 most discounted</h2>
+<div class="scroll"><table>
+<thead><tr><th>Stock</th><th>Price</th><th>Intrinsic value (base)</th><th>Buy at</th><th>Stop buying above</th><th>Discount vs. IV</th></tr></thead>
+<tbody>
+<tr><td>Booking Holdings (BKNG)</td><td>$146.66</td><td>$2,764</td><td>$1,934.98</td><td>$2,487.83</td><td>94.7%</td></tr>
+<tr><td>Comcast (CMCSA)</td><td>$25.47</td><td>$101.20</td><td>$70.84</td><td>$91.08</td><td>74.8%</td></tr>
+<tr><td>APA Corp (APA)</td><td>$38.14</td><td>$115.74</td><td>$81.02</td><td>$104.17</td><td>67.1%</td></tr>
+</tbody>
+</table></div>
+<p class="cap">Also on the 18-stock shortlist: AT&amp;T, Super Micro Computer, Lululemon, EOG Resources, Solvay, CF Industries, Devon Energy, Expand Energy, ConocoPhillips, HP, PulteGroup, LDOS (Leidos) and Adobe — full table in the delivered PDF and CSV.</p>
+<p class="warn">Caution on BKNG: a ~95% discount this large almost always means a bad quote, an unrecorded share count, or that the market doubts the earnings entirely. The figures are arithmetically consistent with the saved sources, but the full report says <b>verify the price and share count before acting on this row</b>.</p>
+
+<img src="img/discount-to-iv-shortlist.png" alt="Bar chart: how far each of the 18 shortlist stocks' prices sits below its base-case intrinsic value, largest discount first, with the 30% buy line marked">
+<p class="cap">How far each shortlist stock's price sits below its base-case intrinsic value. The dashed line marks the 30% buy line (IV × 0.70). BKNG's 94.7% is extreme — see the caution above.</p>
+
+<img src="img/top5-scenarios.png" alt="Grouped bar chart: bear, base and bull intrinsic values versus current price for the five most-discounted stocks">
+<p class="cap">Bear / base / bull intrinsic value versus price for the five most-discounted stocks. Every top-5 stock trades below even its <em>bear</em>-case value — the market is pricing in worse than stagnation.</p>
+
+<img src="img/sector-distribution.png" alt="Bar chart: sector breakdown of the 18 shortlist stocks — Consumer Discretionary and Energy lead with 5 each">
+<p class="cap">The shortlist skews to Consumer Discretionary and Energy (5 each), then Information Technology (3).</p>
+
+<h2>How the screen works</h2>
+<ul>
+<li><b>Owner earnings</b> per company, from annual XBRL data in SEC filings (net income + D&amp;A − capex used as maintenance capex). Missing values are never guessed — gaps are flagged and left unvalued.</li>
+<li>A <b>10-year DCF</b> with three scenarios (Bear / Base / Bull) — base case: discount rate 9.5%, terminal growth 2.5% (capped at 3%), 10-year explicit horizon.</li>
+<li><b>Buy price</b> = base-case intrinsic value × 0.70; <b>stop-buying price</b> = intrinsic value × 0.90. 25% and 40% margin-of-safety levels are also computed for every stock.</li>
+<li><b>Excluded:</b> 149 of 503 stocks — banks, insurers, REITs and regulated utilities, where an owner-earnings DCF does not fit. 10 more were left unvalued because filing data was missing (gaps documented, never estimated).</li>
+<li>344 stocks valued; 18 came out undervalued.</li>
+</ul>
+
+<h2>Limits</h2>
+<ul>
+<li>A DCF is an estimate, not truth: it depends on growth assumptions that history may not repeat. This is an analysis exercise, not investment advice.</li>
+<li>Some shortlist rows carry data flags: APA is priced on its FY2021 filing (old fiscal year); one stock (SNDK) has a one-time earnings spike and was deliberately kept off the shortlist.</li>
+<li>Prices are a single-day snapshot (2026-12-16); share counts come from the latest annual filing and may be stale.</li>
+</ul>
+
+<h2>Sources</h2>
+<ul>
+<li>Constituent list: <a href="https://en.wikipedia.org/wiki/List_of_S%26P_500_companies">Wikipedia — List of S&amp;P 500 companies</a> (saved copy in the project archive).</li>
+<li>Financial data: <a href="https://www.sec.gov/cgi-bin/browse-edgar">SEC EDGAR</a> XBRL company-facts API and <a href="https://www.sec.gov/files/company_tickers.json">company_tickers.json</a> (retrieved 2026-12-16).</li>
+<li>Prices: Yahoo Finance chart API (quotes dated 2026-12-16).</li>
+<li>Method guardrails: plan and assumption ledger saved with the delivered project files.</li>
+</ul>
+
+<p class="cap">Full deliverables (18-page PDF report, full CSVs with every one of the 503 constituents, charts and reproducible scripts) are delivered with the project and are not part of this page.</p>
+</main>
+</body>
+</html>
