@@ -390,5 +390,12 @@
   "date": "2026-12-16",
   "summary": "What was made: a complete design concept package for a modern reinterpretation of the Ferrari F40 \u2014 a written concept, a script-built 3D model, five studio hero renders, a 360\u00b0 turntable video, a 12-page presentation PDF, and a public web report.",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-063",
+  "title": "Cooling a water-cooled A100 or CMP 170HX at 125\u2013200 W: the minimal loop",
+  "date": "2026-12-16",
+  "summary": "What was made: research + an engineering design package. We researched how the NVIDIA A100 and the CMP 170HX mining card are water-cooled in practice, then sized the smallest DIY liquid-cooling loop that cools one card at 125 / 150 / 175 / 200 W power limits (nvidia-smi -pl),\u2026",
+  "thumb": "_thumb.jpg"
  }
 ]

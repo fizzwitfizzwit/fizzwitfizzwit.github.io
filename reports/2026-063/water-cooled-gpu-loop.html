@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Water-Cooled NVIDIA A100 and CMP 170HX — Minimum Loop Specifications</title>
+<style>
+@page { size: letter; margin: 0.75in 0.75in 0.8in 0.75in; }
+html { -webkit-print-color-adjust: exact; }
+body { font: 10.5pt/1.45 Georgia, 'Times New Roman', serif; color: #1a2230;
+       max-width: 100%; margin: 0; }
+h1 { font-size: 17pt; line-height: 1.25; margin: 0 0 4pt; color: #0d2b45; }
+h2 { font-size: 13pt; margin: 1.3em 0 0.45em; color: #0d2b45;
+     border-bottom: 1.5pt solid #c8d4e0; padding-bottom: 2pt; break-after: avoid; }
+h3 { font-size: 11pt; margin: 1.1em 0 0.35em; color: #24466b; break-after: avoid; }
+p { margin: 0.55em 0; }
+ul, ol { margin: 0.4em 0 0.6em; padding-left: 1.4em; }
+li { margin: 0.18em 0; }
+strong { color: #0d2b45; }
+table { border-collapse: collapse; width: 100%; font-size: 8.8pt; margin: 0.7em 0; }
+th { background: #eef2f6; color: #0d2b45; text-align: left; }
+th, td { border: 0.6pt solid #b9c6d4; padding: 3.5pt 5pt; vertical-align: top; }
+tr { break-inside: avoid; }
+thead { display: table-header-group; }
+img { max-width: 100%; height: auto; display: block; margin: 0.6em auto;
+      border: 0.6pt solid #d7e0ef; border-radius: 3pt; }
+code { font: 9pt/1.3 'Courier New', monospace; background: #f1f4f8;
+       padding: 0 2pt; border-radius: 2pt; }
+hr { border: none; border-top: 0.8pt solid #c8d4e0; margin: 1.2em 0; }
+em { color: #40506a; }
+h1 + p { color: #4a5568; font-size: 9.5pt; }
+</style>
+</head>
+<body>
+<h1>Water-Cooled NVIDIA A100 and CMP 170HX: Minimum Loop Specifications for 125–200 W Power Limits</h1>
+<p><strong>Project 2026-063 — engineering report</strong> · 2026-12-16</p>
+<p>Scope: design the <em>minimal</em> off-the-shelf liquid-cooling loop that keeps a single
+NVIDIA A100 (PCIe) or CMP 170HX power-limited to 125 W, 150 W, 175 W, or 200 W
+(<code>nvidia-smi -pl</code>) within safe temperatures, and explain how the loop spec changes
+as the power limit rises. All board power is treated as heat into the loop.
+Design ambient 25 °C (35 °C checked). Citations <code>[n]</code> refer to the sources saved
+in <code>research/src-NN.txt</code> and listed at the end.</p>
+<hr />
+<h2>1. Executive summary</h2>
+<p><strong>One minimal loop covers all four power levels.</strong> A single-GPU loop — one full-cover
+GPU water block, one 360 mm radiator, one D5-class pump/reservoir, ~1.5 L of distilled
+coolant — cools either card at 125, 150, 175 <strong>or</strong> 200 W with tens of degrees of
+margin. The parts list does not change across the four limits; what changes is the
+coolant <em>flow</em> (linear in power) and the <em>margins</em> (flow and pump head shrink as power
+rises). Section 5 details how the spec evolves.</p>
+<p>Key findings:</p>
+<ul>
+<li><strong>Water flow needed is tiny.</strong> At a 5 K coolant temperature rise across the block,
+  200 W needs only <strong>0.57 L/min (~34 L/h)</strong> of coolant flow — versus 1100–1500 L/h a
+  D5 pump can deliver [9][16]. With water's ~4.2 kJ/(K·L) volumetric heat capacity
+  (cp [23], density [15]), flow is never the binding constraint; it is set by how much
+  you let the coolant warm up, not by the pump.</li>
+<li><strong>A 360 mm radiator is the right minimum for the whole range.</strong> The common sizing rule
+  (120 mm of radiator per 100 W + 120 mm overhead [8]) asks for 240–360 mm across
+  125–200 W; the field data point — a CMP 170HX at 180 W held at 45 °C GPU temperature
+  by a 360 mm radiator at <em>minimum</em> fan and pump speed [22] — confirms 360 mm is ample,
+  and the 240 mm stock size already covers the base rule at every level.</li>
+<li><strong>GPU temperatures stay far below throttle.</strong> With coolant entering the block at
+  28 °C (25 °C room), predicted GPU junction temperatures are <strong>39.8–46.9 °C</strong> across
+  the four limits — at least 36 K below the reported ~83 °C throttle point [20]. Even at
+  a 35 °C ambient check, the worst case (200 W) is ~57 °C.</li>
+<li><strong>The cards differ mainly in availability of blocks, not cooling physics.</strong> Both are
+  GA100-based; the CMP 170HX PCB closely matches the A100 40 GB PCIe reference design
+  [22], and the same block family (Bykski N-TESLA-A100 series) covers A100 40 GB PCIe,
+  A30, and CMP 170HX [10], with a separate block for 80 GB A100 [11].</li>
+</ul>
+<h3>The spec at a glance</h3>
+<table>
+<thead>
+<tr>
+<th>Power limit</th>
+<th>Coolant flow (ΔT = 5 K)</th>
+<th>Radiator</th>
+<th>Pump</th>
+<th>GPU temp @ 25 °C room</th>
+<th>@ 35 °C room</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>125 W</strong></td>
+<td>0.36 L/min (21.5 L/h)</td>
+<td>360 mm</td>
+<td>D5, low PWM</td>
+<td>39.8 °C</td>
+<td>49.8 °C</td>
+</tr>
+<tr>
+<td><strong>150 W</strong></td>
+<td>0.43 L/min (25.9 L/h)</td>
+<td>360 mm</td>
+<td>D5, low PWM</td>
+<td>42.2 °C</td>
+<td>52.2 °C</td>
+</tr>
+<tr>
+<td><strong>175 W</strong></td>
+<td>0.50 L/min (30.2 L/h)</td>
+<td>360 mm</td>
+<td>D5, low PWM</td>
+<td>44.5 °C</td>
+<td>54.5 °C</td>
+</tr>
+<tr>
+<td><strong>200 W</strong></td>
+<td>0.57 L/min (34.5 L/h)</td>
+<td>360 mm</td>
+<td>D5, low PWM</td>
+<td>46.9 °C</td>
+<td>56.9 °C</td>
+</tr>
+</tbody>
+</table>
+<p>One loop, one parts list, four power settings. Flow figures assume a 5 K coolant rise
+across the GPU block; the workable range is 3–7 K (chart in Section 5). GPU temperature
+is an estimate from calibrated block thermal resistance (Section 3.4); all values are
+comfortably below the ~83 °C throttle point [20].</p>
+<hr />
+<h2>2. Background: how these two GPUs are cooled in practice</h2>
+<h3>2.1 NVIDIA A100 — server-grade cooling, and real liquid-cooled variants</h3>
+<p>The A100 exists in several form factors with different stock power budgets [1]:</p>
+<table>
+<thead>
+<tr>
+<th>Variant</th>
+<th>Form factor</th>
+<th>Stock TDP</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A100 40 GB</td>
+<td>PCIe dual-slot</td>
+<td>250 W</td>
+</tr>
+<tr>
+<td>A100 80 GB</td>
+<td>PCIe dual-slot</td>
+<td>300 W</td>
+</tr>
+<tr>
+<td>A100 SXM4 40/80 GB</td>
+<td>HGX baseboard module</td>
+<td>400 W</td>
+</tr>
+</tbody>
+</table>
+<p>Like most server-grade GPUs, the PCIe card is a <strong>passive</strong>-cooler design meant to be
+ cooled by high-RPM fans in a server chassis [22]; NVIDIA lists the PCIe form factor as
+"dual-slot air-cooled or single-slot liquid-cooled" [3]. NVIDIA also ships an HGX A100
+80 GB "custom thermal solution" (CTS) SKU rated up to <strong>500 W</strong> for liquid cooling [3].
+Real liquid-cooled systems exist: Gigabyte's G262-ZL0 (2U, 4-GPU HGX A100 baseboard)
+and G492-ZL2 (4U, 8-GPU baseboard) use CoolIT direct liquid cooling, with the GPU
+baseboard in a dedicated liquid-cooled chamber; CoolIT supplies the CDUs, manifolds and
+facility-water connections [4]. Those are facility-scale systems, not something a
+single-card owner buys.</p>
+<p>For a <strong>single card in a DIY loop</strong>, off-the-shelf full-cover blocks exist: Bykski
+N-TESLA-A100-X-V2 covers A100 40 GB PCIe, A30 and CMP 170HX [10];
+N-TESLA-A100-80G-X-V2 covers 80 GB A100/A800 PCIe [11]. The two blocks are <strong>not
+interchangeable</strong> — the 40 GB and 80 GB card versions are incompatible [22].</p>
+<h3>2.2 CMP 170HX — a mining card with an A100 heart</h3>
+<p>The CMP 170HX is a data-center-compute product (CMP = "Cryptocurrency Mining Processor"
+[5]), launched in September 2021 [7] for Ethereum hashing [5]. It is a cut-down GA100
+die (GA100-105F-A1, TSMC 7 nm, 826 mm²) with a <strong>250 W</strong> TDP [5][7], 8 GB HBM2e on a
+4096-bit bus (~1500 GB/s [5]), and a PCIe edge limited to Gen1 ×4 in stock form [5].
+Its FP32 FMA throughput is hardware-throttled to ~0.39 TFLOPS [22], which is why it
+was a mining card rather than an AI card — but the silicon, the memory, and the PCB are
+essentially A100 40 GB PCIe hardware [22].</p>
+<p>Cooling facts that matter for this design:</p>
+<ul>
+<li><strong>Stock cooling is a passive fin stack</strong> meant for high-RPM server-chassis airflow
+  [22]. With ordinary desktop fans it throttles within ~90 s at 85 °C; even a
+  5000-RPM fan only holds it at 84–85 °C [17], because dense fin stacks need high
+  static pressure [8].</li>
+<li><strong>Measured power is workload-dependent</strong>: typical stress tools show &lt;75 W, but
+  modified compute workloads measured up to 180 W, and &gt;200 W is expected on
+  integer+memory-heavy loads [22]. Owners commonly power-limit the card with
+  <code>nvidia-smi</code> [17].</li>
+<li><strong>Its PCB closely matches the A100 40 GB PCIe reference design</strong> [22], which is why
+  A100 water blocks and mods fit it — and why A100-class cooling knowledge applies.</li>
+</ul>
+<h3>2.3 Why 125–200 W limits make sense for both cards</h3>
+<p>Both cards stock at 250 W (A100 PCIe 80 GB: 300 W) [1][5]. Limiting them to 125–200 W
+via <code>nvidia-smi -pl</code> is a real, supported practice: owners of the CMP 170HX routinely
+run power limits, and a ~10 % power cut costs only ~2–5 % performance [17]. At these
+limits the cards remain fully functional while shedding 30–60 % of their heat — which
+is exactly the regime where a <em>minimal</em> water loop becomes practical: the loop only has
+to reject 125–200 W, so a single 360 mm radiator and a small pump suffice.</p>
+<hr />
+<h2>3. Engineering method</h2>
+<p>All calculations live in <code>scripts/loop_calc.py</code> → <code>output/charts/calc-data.csv</code>,
+cross-checked by <code>scripts/verify_numbers.py</code> (25/25 checks pass).</p>
+<h3>3.1 Energy balance: Q = ṁ·c·ΔT</h3>
+<p>The loop removes heat by carrying it away with coolant: Q = ṁ·c·ΔT, with water's
+specific heat c ≈ 4186 J/(kg·K) [23] and density ≈ 998 kg/m³ [15]. Design choice:
+let the coolant warm at most <strong>5 K</strong> crossing the GPU block, giving</p>
+<ul>
+<li>125 W → 0.36 L/min (21.5 L/h)</li>
+<li>200 W → 0.57 L/min (34.5 L/h)</li>
+</ul>
+<p>Across the whole 125–200 W range and a 3–7 K design band, required flow stays within
+<strong>0.26–0.96 L/min</strong>. Any D5-class pump exceeds this by 30× or more; the flow figure is
+therefore a <em>design target</em> (how much you let the coolant warm), not a pump requirement.</p>
+<h3>3.2 Radiator sizing</h3>
+<p>Rule of thumb [8]: <strong>120 mm of 120 mm-fan radiator per 100 W, plus 120 mm of overhead</strong>
+for quiet (600–800 RPM) fans or 30 °C+ rooms; the rule keeps coolant below 50 °C with
+800–1200 RPM fans in a 22–25 °C room. Applied here:</p>
+<table>
+<thead>
+<tr>
+<th>Power</th>
+<th>Base rule</th>
+<th>+ overhead</th>
+<th>Stock size chosen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>125 W</td>
+<td>150 mm</td>
+<td>270 mm</td>
+<td>240 mm covers base; <strong>360 mm</strong> chosen for quiet margin</td>
+</tr>
+<tr>
+<td>150 W</td>
+<td>180 mm</td>
+<td>300 mm</td>
+<td>360 mm</td>
+</tr>
+<tr>
+<td>175 W</td>
+<td>210 mm</td>
+<td>330 mm</td>
+<td>360 mm</td>
+</tr>
+<tr>
+<td>200 W</td>
+<td>240 mm</td>
+<td>360 mm</td>
+<td>360 mm</td>
+</tr>
+</tbody>
+</table>
+<p>At low fan speeds, slim-and-long radiators beat short-and-thick stacks (dense fins need
+high static pressure to push air through [8][17]). The reference radiator — Hardware Labs
+Black Ice Nemesis GTS 360, 16 FPI copper, 398×133×29.6 mm, runs quietly at &lt;800 RPM
+[19] — matches this guidance. Field validation: 360 mm + Bykski block held a CMP 170HX
+at <strong>45 °C GPU at 180 W with minimum fan and pump speed</strong> [22].</p>
+<h3>3.3 Pump selection</h3>
+<p>D5-class pumps [9]: 1100–1500 L/h max flow, 3.5–3.9 m head, 18–23 W; the Watercool
+WCP D5-PWM is a representative 1500 L/h unit [16]. DDC pumps are smaller-flow/higher-head
+alternatives for restrictive loops [9]. A single-GPU loop with one radiator and soft
+tubing is a <strong>low-restriction</strong> loop: estimated loop head loss ~1.0 m (block + one
+radiator + G1/4 fittings + ~1 m of tubing, estimate), so a D5 at low PWM runs nearly
+silent with &gt;3× head margin and &gt;30× flow margin even at 200 W. A DDC would also work
+but is louder at equivalent duty; D5 is the right minimal choice [9].</p>
+<h3>3.4 GPU temperature estimate</h3>
+<p>Junction temperature is estimated as T_j = T_coolant,in + Q·R_th with a block thermal
+resistance <strong>R_th ≈ 0.094 K/W</strong> (band 0.07–0.12). No published block resistance exists,
+so this is calibrated from the single field point [22]: 180 W producing a 45 °C GPU at
+an estimated ~28 °C coolant inlet gives (45−28)/180 = 0.094 K/W. Treat absolute
+temperatures as estimates with ±20–30 % uncertainty; the <em>ranking</em> across power levels
+is robust. Throttle reference: A100-class cards reportedly throttle near <strong>83 °C</strong> [20]
+(semantics of NVIDIA's "max operating temperature" per [14]: clocks drop when approaching
+it — verify the exact limit on the actual card with <code>nvidia-smi -q</code> [14]).</p>
+<p>One physical effect helps: at high die temperatures, leakage current raises idle power
+(a dry-run CMP 170HX rose 40→60 W idle at 80 °C) [22], so better cooling reduces junction
+temperature by <em>more</em> than 1:1 relative to the air-cooled case.</p>
+<hr />
+<h2>4. Minimum loop specifications at 125 / 150 / 175 / 200 W</h2>
+<h3>4.1 Common minimum parts list (identical at all four power levels)</h3>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Representative choice</th>
+<th>Key spec</th>
+<th>Sources</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GPU block</td>
+<td>Bykski N-TESLA-A100-X-V2 (A100 40 GB PCIe / A30 / CMP 170HX) or N-TESLA-A100-80G-X-V2 (80 GB)</td>
+<td>Copper cold plate, full cover, G1/4 ports</td>
+<td>[10][11][22]</td>
+</tr>
+<tr>
+<td>Pump/reservoir</td>
+<td>D5-class (e.g. Watercool WCP D5-PWM)</td>
+<td>1100–1500 L/h max, 3.5–3.9 m head, 18–23 W</td>
+<td>[9][16]</td>
+</tr>
+<tr>
+<td>Radiator</td>
+<td>360 mm class (Hardware Labs Black Ice Nemesis GTS 360)</td>
+<td>398×133×29.6 mm, 16 FPI copper, 3×120 mm fans</td>
+<td>[19][8]</td>
+</tr>
+<tr>
+<td>Fans</td>
+<td>3×120 mm, 600–1200 RPM</td>
+<td>Static-pressure fans for dense fins; &lt;800 RPM = quiet</td>
+<td>[19][8][17]</td>
+</tr>
+<tr>
+<td>Fittings/tubing</td>
+<td>G1/4" standard, 14 mm ID tube</td>
+<td>Brass/nickel; <strong>no aluminum in the loop</strong></td>
+<td>[21][12]</td>
+</tr>
+<tr>
+<td>Coolant</td>
+<td>Distilled water &lt;5 µS/cm + biocide/corrosion inhibitor</td>
+<td>~1.5 L fill; replace ~12 months</td>
+<td>[12]</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Minimal single-GPU loop schematic" src="img/loop-schematic.png" /></p>
+<h3>4.2 Per-power-level specifications</h3>
+<table>
+<thead>
+<tr>
+<th>Power limit</th>
+<th>Required flow (ΔT = 5 K)</th>
+<th>Range (ΔT 3–7 K)</th>
+<th>Radiator</th>
+<th>GPU temp @ coolant 28 °C</th>
+<th>@ 35 °C ambient</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>125 W</td>
+<td>0.359 L/min</td>
+<td>0.26–0.60 L/min</td>
+<td>360 mm</td>
+<td>39.8 °C</td>
+<td>49.8 °C</td>
+</tr>
+<tr>
+<td>150 W</td>
+<td>0.43 L/min</td>
+<td>0.31–0.72 L/min</td>
+<td>360 mm</td>
+<td>42.2 °C</td>
+<td>52.2 °C</td>
+</tr>
+<tr>
+<td>175 W</td>
+<td>0.50 L/min</td>
+<td>0.36–0.84 L/min</td>
+<td>360 mm</td>
+<td>44.5 °C</td>
+<td>54.5 °C</td>
+</tr>
+<tr>
+<td>200 W</td>
+<td>0.57 L/min</td>
+<td>0.41–0.96 L/min</td>
+<td>360 mm</td>
+<td>46.9 °C</td>
+<td>56.9 °C</td>
+</tr>
+</tbody>
+</table>
+<p>Per-level notes:</p>
+<ul>
+<li><strong>125 W</strong> — the lightest case. A 240 mm radiator is thermally sufficient (base rule
+  150 mm [8]); 360 mm is chosen anyway so all fans can run at 600–800 RPM (near-silent)
+  and a 30 °C+ room still works [8]. Pump at lowest PWM. Expect GPU ≈ 40 °C — cooler
+  than most air-cooled idle temperatures.</li>
+<li><strong>150 W</strong> — identical parts, ~20 % more flow. Coolant rise and junction temps scale
+  linearly; no change to any component.</li>
+<li><strong>175 W</strong> — midway; the 360 mm radiator's overhead margin [8] is now "used up" by the
+  base rule alone (210 mm base + margin). Still one D5 at low PWM.</li>
+<li><strong>200 W</strong> — the top of the asked range and the design point that matters: 0.57 L/min
+  required flow, GPU ≈ 47 °C at 25 °C room, ≈ 57 °C in a 35 °C room. The field result
+  (180 W → 45 °C at min fan/pump [22]) sits right on this line, which is the strongest
+  evidence the minimal spec is real, not just arithmetic.</li>
+</ul>
+<p>At every level the coolant stays far below its 50 °C comfort ceiling [8], and junction
+temperatures are ≥26 K below the ~83 °C throttle point even in the 35 °C-ambient check
+(36 K below at the 25 °C design ambient).</p>
+<hr />
+<h2>5. How the specification changes as the GPU power limit changes</h2>
+<p>This is the question the design was asked to answer explicitly. Moving from 125 W to
+200 W (+60 % heat) changes the loop in four distinct ways — and, importantly, <strong>not</strong>
+in the parts list:</p>
+<h3>5.1 Coolant flow: linear in power</h3>
+<p>Required flow follows directly from Q = ṁ·c·ΔT: at a fixed 5 K design rise, flow is
+<em>exactly proportional</em> to power — 0.36 L/min at 125 W, 0.57 L/min at 200 W. If you allow
+a larger coolant rise (7 K), the 200 W case drops to 0.41 L/min; tighten to 3 K and it
+grows to 0.96 L/min. The chart below shows the full family; the design point (5 K) is
+marked.</p>
+<p><img alt="Required coolant flow vs allowed ΔT per power limit" src="img/flow-vs-deltat.png" /></p>
+<p>Practical reading: <strong>any</strong> D5 PWM setting from minimum to full comfortably covers
+every power level — the pump is never the limit. What flow <em>does</em> control is coolant
+temperature stability: higher flow means the radiator sees a smaller temperature swing
+along the loop, which matters more as power rises.</p>
+<h3>5.2 Radiator: size class stays, margin shrinks</h3>
+<p>The base rule [8] grows linearly — 150 mm at 125 W to 240 mm at 200 W — but standard
+radiator stock sizes (240/360 mm) mean the <em>chosen</em> size does not change across the
+range: <strong>360 mm covers all four levels</strong>, with the overhead margin [8] intact even at
+200 W. What changes is the margin, not the hardware:</p>
+<ul>
+<li>At 125 W the 360 mm radiator runs at ~42 % of its rule-of-thumb capacity (300 W at
+  120 mm per 100 W [8]) → fans can sit at 600 RPM, essentially silent.</li>
+<li>At 200 W it runs at ~67 % of capacity → fans at 800–1000 RPM keep coolant ≤ ambient+10 K.</li>
+</ul>
+<p>A 240 mm radiator would technically cover 125–200 W (base rule ≤ 240 mm) but with zero
+overhead margin [8] — acceptable only if fans are allowed to spin faster or the room is
+cool. Above ~250 W (stock TDP territory) the rule pushes to 420–480 mm: at that point
+you would step up to a 480 mm-class radiator, still with one D5.</p>
+<h3>5.3 Pump: unchanged, but margins shrink</h3>
+<p>The head requirement is set by loop <em>geometry</em> (block + radiator + fittings + tubing
+≈ 1.0 m of head loss), not by power — so the D5 choice is identical at every power
+level. What changes is headroom: flow margin falls from ~50× at 125 W to ~32× at 200 W
+(max required flow 0.57 L/min vs 1100–1500 L/h capability [9][16]). The pump still runs
+at low PWM everywhere; if the loop were extended (more radiators, restrictive blocks,
+longer runs), a DDC (higher head, lower flow [9]) would become the better pump — not
+because of power level but because of restriction.</p>
+<h3>5.4 GPU temperature: rises linearly, stays safe</h3>
+<p>With R_th ≈ 0.094 K/W (Section 3.4), junction temperature rises ~7 K across the whole
+125→200 W span (39.8 → 46.9 °C at 25 °C ambient; 49.8 → 56.9 °C at 35 °C ambient). The
+throttle point (~83 °C [20]) is never approached in any of the four cases, including
+the hot-room check — the third panel below plots all three coolant scenarios against
+the throttle line.</p>
+<p><img alt="Minimum loop spec vs power: flow, radiator, junction temperature" src="img/spec-vs-power.png" /></p>
+<p><strong>Summary of the scaling answer:</strong> raising the power limit 125 → 200 W multiplies
+coolant flow ~1.6×, shrinks pump/flow margins by roughly a third, raises GPU temperature
+~7 K, and leaves the radiator size class and every component choice unchanged. The loop
+spec only genuinely changes above ~250 W, where radiator area must grow to 420–480 mm
+and flow to ≥0.7 L/min — still one pump, still one GPU.</p>
+<hr />
+<h2>6. Parts guidance, sizing rules, and assembly practice</h2>
+<h3>6.1 Representative SKU list (single-GPU minimal loop)</h3>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Representative SKU</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GPU block (40 GB / CMP 170HX / A30)</td>
+<td>Bykski N-TESLA-A100-X-V2</td>
+<td>POM+copper all-metal V2, copper cold plate, G1/4 [10]; ~$100–150 street [22]</td>
+</tr>
+<tr>
+<td>GPU block (80 GB A100)</td>
+<td>Bykski N-TESLA-A100-80G-X-V2</td>
+<td>For 80 GB cards; <strong>not</strong> interchangeable with the 40 GB block [11][22]</td>
+</tr>
+<tr>
+<td>Pump/reservoir</td>
+<td>Watercool WCP D5-PWM (or any D5 pump/top)</td>
+<td>1500 L/h, 65×65×57 mm [16]; D5 platform [9]</td>
+</tr>
+<tr>
+<td>Radiator</td>
+<td>Hardware Labs Black Ice Nemesis GTS 360</td>
+<td>16 FPI copper, 3×120 mm, G1/4 [19]; thin-and-long class preferred at low RPM [8]</td>
+</tr>
+<tr>
+<td>Fans</td>
+<td>3×120 mm static-pressure fans, 600–1200 RPM</td>
+<td>Dense fins need static pressure [8][17]</td>
+</tr>
+<tr>
+<td>Fittings/tubing</td>
+<td>G1/4" brass/nickel fittings, 14 mm ID tubing</td>
+<td>G1/4" is the PC water-cooling standard [21]</td>
+</tr>
+<tr>
+<td>Coolant</td>
+<td>Distilled water + biocide/corrosion inhibitor (Mayhems X1 class)</td>
+<td>&lt;5 µS/cm distilled base [12]; ~1.5 L fill</td>
+</tr>
+</tbody>
+</table>
+<h3>6.2 Sizing rules used (so the design can be re-derived for other power levels)</h3>
+<ol>
+<li><strong>Flow:</strong> ṁ = Q / (c·ΔT_design), c = 4186 J/(kg·K) [23]; choose ΔT_design 3–7 K.</li>
+<li><strong>Radiator:</strong> 120 mm per 100 W + 120 mm overhead [8]; round up to stock sizes;
+   prefer slim (≤30 mm) stacks with more area at low fan speed [8].</li>
+<li><strong>Pump:</strong> D5 for low-restriction single-GPU loops; check head loss (~1 m for this
+   loop) against 3.5–3.9 m capability [9]; DDC only if the loop gets restrictive.</li>
+<li><strong>Coolant:</strong> distilled water + inhibitor, replaced ~12 months [12]; never mix
+   aluminum and copper [12].</li>
+</ol>
+<h3>6.3 Assembly practice specific to these cards</h3>
+<ul>
+<li><strong>Leak-test first:</strong> run the loop pressurized for 15 minutes <em>before</em> adding coolant
+  [22].</li>
+<li><strong>Thermal pads on every unpopulated footprint:</strong> the CMP 170HX (and some A100 cards)
+  have VRM/NVLink positions with no chips; the block needs pads over those footprints
+  or they short against the cold plate [22].</li>
+<li><strong>Watch the block screws:</strong> the Bykski kit's hex key is often the wrong size — have
+  a spare metric set [22].</li>
+<li><strong>Materials discipline:</strong> copper block ↔ copper/brass radiator and fittings; no
+  aluminum anywhere in the loop (galvanic corrosion clogs microchannels) [12].</li>
+</ul>
+<hr />
+<h2>7. Limits and confidence</h2>
+<ul>
+<li><strong>Block thermal resistance is an estimate</strong> (0.094 K/W, band 0.07–0.12) calibrated
+  from one field data point [22]. Absolute GPU temperatures carry that uncertainty;
+  the relative ordering and the large margins do not.</li>
+<li><strong>Throttle point ~83 °C is secondary-sourced</strong> [20]; NVIDIA does not publish the A100
+  max operating temperature in a saved primary source. Verify on the actual card with
+  <code>nvidia-smi -q</code> [14] before relying on exact margins.</li>
+<li><strong>Radiator rule of thumb</strong> [8] is a vendor blog heuristic, but it agrees with the
+  independent field measurement [22] and with pump datasheets [9][16][19].</li>
+<li><strong>Ambient assumptions:</strong> 25 °C design, 35 °C checked; coolant at radiator assumed to
+  settle ≤ ambient+10 K with a 360 mm radiator [8]. Rooms hotter than that erode margin
+  linearly (see 35 °C column).</li>
+<li><strong>All board power assumed to become loop heat.</strong> In reality a few percent of board
+  power leaves as airflow/radiation; ignoring it is conservative (safe).</li>
+<li><strong>CMP 170HX power behavior:</strong> measured stress power reached ~180 W on modified
+  workloads, with &gt;200 W expected on integer+memory loads [22] — so 200 W is a real
+  ceiling, not a hypothetical. At the 220–230 W limits some owners use [17], the 360 mm
+  radiator stays within its rule-of-thumb capacity (~300 W [8]); the field point [22]
+  was 180 W at minimum fan speed. Beyond ~250 W, grow the radiator per Section 5.</li>
+<li><strong>CMP 170HX unlock mods</strong> (fuse-blowing to expose more SMs/memory [6][18]) are out of
+  scope here; this design assumes stock behavior. Unlocked cards draw more power and
+  would need re-sizing per the Section 5 rules.</li>
+</ul>
+<hr />
+<h2>8. Sources</h2>
+<p>Saved in <code>research/src-NN.txt</code> (URL on line 1 of each file). Confidence: <strong>high</strong> =
+manufacturer/primary; <strong>med</strong> = vendor page or single first-hand source; <strong>low</strong> =
+secondary/forum.</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Source</th>
+<th>Used for</th>
+<th>Confidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01</td>
+<td>NVIDIA A100 datasheet (PDF)</td>
+<td>A100 variant/TDP table, form factors</td>
+<td>high</td>
+</tr>
+<tr>
+<td>02</td>
+<td>hmc-tech.com A100 SXM specs</td>
+<td>SXM 400 W confirmation (mirror)</td>
+<td>med</td>
+</tr>
+<tr>
+<td>03</td>
+<td>NVIDIA A100 product page</td>
+<td>Liquid-cooled/CTS SKU up to 500 W; "single-slot liquid-cooled"</td>
+<td>high</td>
+</tr>
+<tr>
+<td>04</td>
+<td>Gigabyte newsroom: liquid-cooled HGX A100</td>
+<td>G262-ZL0/G492-ZL2 servers, CoolIT DLC, CDU</td>
+<td>high</td>
+</tr>
+<tr>
+<td>05</td>
+<td>arXiv 2505.03782 (CMP 170HX study)</td>
+<td>GA100-105F-A1 spec table, 250 W TDP</td>
+<td>med</td>
+</tr>
+<tr>
+<td>06</td>
+<td>VideoCardz: CMP 170HX 80 GB unlock</td>
+<td>Fuse-mod context (out of design scope)</td>
+<td>med</td>
+</tr>
+<tr>
+<td>07</td>
+<td>Benchgame CMP 170HX specs</td>
+<td>Launch date, memory, 250 W class</td>
+<td>med</td>
+</tr>
+<tr>
+<td>08</td>
+<td>FormulaMod radiator sizing guide</td>
+<td>120 mm/100 W + 120 mm rule; slim+long at low RPM</td>
+<td>med</td>
+</tr>
+<tr>
+<td>09</td>
+<td>FormulaMod D5 vs DDC</td>
+<td>Pump class numbers; D5 for low-restriction loops</td>
+<td>med</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Bykski N-TESLA-A100-X-V2</td>
+<td>Block fitment A100 40 GB/A30/CMP 170HX; materials</td>
+<td>high</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Bykski N-TESLA-A100-80G-X-V2</td>
+<td>80 GB block; non-interchangeable</td>
+<td>high</td>
+</tr>
+<tr>
+<td>12</td>
+<td>FormulaMod coolant guide</td>
+<td>Distilled + inhibitor; 12-month change; no Al+Cu</td>
+<td>med</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Laing D5 Vario pump datasheet</td>
+<td>Pump-curve behavior (background only)</td>
+<td>high</td>
+</tr>
+<tr>
+<td>14</td>
+<td>NVIDIA dev forum: max operating temp</td>
+<td><code>nvidia-smi -q</code> temperature semantics</td>
+<td>med</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Engineering ToolBox: water properties</td>
+<td>Density ~998 kg/m³</td>
+<td>high</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Watercool WCP D5-PWM</td>
+<td>1500 L/h D5 unit</td>
+<td>high</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Level1Techs CMP 170HX thread</td>
+<td>Stock cooler throttling; power-limit practice; 10 %→2–5 % loss</td>
+<td>low-med</td>
+</tr>
+<tr>
+<td>18</td>
+<td>kate.land: GA100 voltage glitching</td>
+<td>Die facts (128 SMs fabbed; CMP ~70 SMs)</td>
+<td>med</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Hardware Labs GTS 360</td>
+<td>Radiator dimensions, 16 FPI, quiet fans</td>
+<td>high</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Kubenatives DCGM blog</td>
+<td>"A100 throttles ~83 °C" (secondary)</td>
+<td>low</td>
+</tr>
+<tr>
+<td>21</td>
+<td>ModMyMods G1/4 Multi-Link adapter</td>
+<td>G1/4" standard; fitting materials</td>
+<td>high</td>
+</tr>
+<tr>
+<td>22</td>
+<td>niconiconi CMP 170HX review + watercooling</td>
+<td>Field data (180 W→45 °C min fan/pump); power measurements; PCB match; leak-test</td>
+<td>med</td>
+</tr>
+<tr>
+<td>23</td>
+<td>Engineering ToolBox: water cp</td>
+<td>c = 4186 J/(kg·K)</td>
+<td>high</td>
+</tr>
+</tbody>
+</table>
+<p>Citation numbers <code>[n]</code> in the text match <code>research/src-NN.txt</code> (files 01–23) 1:1.</p>
+<p><em>Prepared by the 2026-063 project pipeline: research (stage 1), thermal calculations
+and verification (stage 2), report writing (stage 3). All numbers trace to
+<code>output/charts/calc-data.csv</code> and the cited sources.</em></p>
+</body>
+</html>
