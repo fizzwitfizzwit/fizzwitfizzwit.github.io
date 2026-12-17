@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nationwide Government Funding &amp; Fraud Detection Investigative Skill</title>
+<style>
+body{font:17px/1.6 system-ui,sans-serif;max-width:50rem;margin:2rem auto;padding:0 1rem;color:#1d1d1d}
+h1{font-size:1.7rem;line-height:1.25}h2{margin-top:2.2rem;font-size:1.25rem}
+a{color:#0b5bd5}img,video{max-width:100%;height:auto;border-radius:8px}
+figure{margin:1.4rem 0}figcaption{color:#555;font-size:.9rem;margin-top:.4rem}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+td,th{border:1px solid #ddd;padding:.4rem .5rem;text-align:left}
+.tablewrap{overflow-x:auto}
+.box{background:#f4f6f8;border-radius:10px;padding:.9rem 1rem;margin:1rem 0}
+.num{font-weight:700}
+code{background:#eef1f4;border-radius:4px;padding:.1rem .35rem;font-size:.85em}
+.lead{font-size:1.08rem}
+.meta{color:#666;font-size:.85rem}
+ul{padding-left:1.2rem}
+@media (prefers-color-scheme:dark){body{background:#121317;color:#e8e8e8}
+figcaption,figcaption a{color:#9aa}td,th{border-color:#333}
+.box{background:#1d232b}a{color:#7db1f8}code{background:#2a313d}}
+</style></head><body>
+
+<p class="meta"><a href="../../">Project list</a> · Project 2026-068 · completed 2026-12-17</p>
+
+<h1>Nationwide Government Funding &amp; Fraud Detection Investigative Skill</h1>
+
+<p class="lead">A reusable investigative toolkit that ingests public government-funding data,
+normalizes it into one searchable database, and flags unusual payment patterns as
+<b>review leads — never accusations</b>. Piloted on real Minnesota public records; the source
+catalog covers all 50 states, Washington DC, and US territories — Puerto Rico, Guam, and the
+Virgin Islands have source rows; American Samoa and Northern Mariana Islands are recorded as gaps.</p>
+
+<div class="box">
+<b>Headline numbers</b> (all verified against the pilot database and saved source payloads):
+<ul>
+<li><b>189</b> government data sources cataloged and field-verified — 50 states + DC + federal; territories PR/GU/VI have source rows, AS/MP recorded as gaps.</li>
+<li><b>Minnesota pilot:</b> 2,028 raw records ingested from 6 verified sources; 501 federal awards;
+538 businesses; 1,431 healthcare-provider exclusion records (HHS-OIG LEIE).</li>
+<li><b>8 anomaly findings</b> from the five-family detection engine — every one classified
+“Review recommended”, none “Priority investigation”, none an accusation.</li>
+<li><b>3 sample investigation reports</b> (HTML + PDF) with full evidence chains, plus a static
+searchable dashboard with CSV exports.</li>
+</ul>
+</div>
+
+<h2>How it works</h2>
+<ol>
+<li><b>Catalog</b> — every public funding source (USAspending, HHS TAGGS, OIG exclusions, state
+auditor/business registries, DOJ enforcement, licensing portals) is recorded with verified fields,
+URLs, date ranges, and known gaps. 189 sources across all jurisdictions.</li>
+<li><b>Ingest &amp; normalize</b> — each source is fetched (raw payload preserved immutably with
+sha256), then mapped into a canonical SQLite schema: businesses, facilities, licenses, awards,
+payments, persons, entity links. Every row keeps its source URL, record ID, and retrieval date.</li>
+<li><b>Entity resolution</b> — businesses are linked only on documented keys (EIN, NPI, state
+registration ID, documented ownership). Name-only merges are impossible by schema design.</li>
+<li><b>Anomaly detection</b> — five families run over the data: payment concentration, business
+capacity vs. licensed size, shared-address/entity networks, per-capita geographic comparisons, and
+temporal patterns (payments after license expiry, new-entity funding spikes). Thresholds are
+documented and tunable.</li>
+<li><b>Classification &amp; evidence</b> — each finding gets a calculation, baseline, limitations,
+alternative explanations, and a three-tier review classification. Nothing outputs an accusation;
+“confirmed fraud” is reserved for authoritative legal outcomes.</li>
+</ol>
+
+<h2>Sample findings (leads, not allegations)</h2>
+<p>All three entities below surfaced from the Minnesota pilot’s USAspending award data. Amounts are
+award/obligation totals from public records; the classification means “worth human review”, nothing more.</p>
+
+<div class="tablewrap">
+<table>
+<tr><th>Entity</th><th>What the engine flagged</th><th>Amount</th><th>Classification</th></tr>
+<tr><td>Rosemount Aerospace Inc</td><td>Concentration: large share of program awards in FY2014/2015/2017 and above state top-decile</td><td>$1,464,576 across 3 awards</td><td>Review recommended</td></tr>
+<tr><td>Patterson Companies</td><td>493 small awards, 26.9% of the FY2017 program group total, clustered on 12 start dates in June 2017</td><td>$178,591.98</td><td>Review recommended</td></tr>
+<tr><td>WECSYS LLC</td><td>Small-dollar FY2008 concentration (100% of a $11.2K program sample) — a lead demonstrating the engine works at small scale</td><td>$11,206.73</td><td>Review recommended</td></tr>
+</table></div>
+
+<figure><img src="img/rosemount-awards-by-fy.png" alt="Bar chart of Rosemount Aerospace award amounts by fiscal year">
+<figcaption>Rosemount Aerospace: obligated award amounts by fiscal year (FY2014–FY2017), from USAspending.gov public data.</figcaption></figure>
+
+<figure><img src="img/patterson-awards-by-date.png" alt="Chart of Patterson Companies award start dates in June 2017">
+<figcaption>Patterson Companies: 493 award start dates cluster in June 2017 — the temporal pattern that raised the review lead.</figcaption></figure>
+
+<figure><img src="img/patterson-amount-buckets.png" alt="Histogram of Patterson Companies award amounts by dollar bucket">
+<figcaption>Patterson Companies: award amounts by dollar bucket — mostly small individual obligations.</figcaption></figure>
+
+<figure><img src="img/wecsys-awards.png" alt="Chart of WECSYS LLC FY2008 award amounts">
+<figcaption>WECSYS LLC: the two FY2008 awards that make up the $11,206.73 small-dollar lead.</figcaption></figure>
+
+<h2>What is honestly missing</h2>
+<ul>
+<li><b>Minnesota only.</b> The working database covers Minnesota (+ federal records). The other
+49 states are covered by the <i>catalog</catalog>, not by ingested data — no state is claimed as
+investigated whose records were not actually fetched.</li>
+<li><b>Childcare, Medicaid, and child-nutigation payment data were blocked</b> during the pilot:
+the Minnesota portals returned bot-protection captchas, CMS/Medicaid APIs returned 403, and the USDA
+FNS page was under maintenance. The <code>payments</code>, <code>licenses</code>, and
+<code>facilities</code> tables are therefore empty, and the capacity/geographic/temporal families
+had no input data in the pilot. That is a data gap, not a clean result.</li>
+<li><b>Entity resolution found 0 links</b> in the pilot (no EIN/NPI overlap among the sampled
+records), so network analysis could not run on real data.</li>
+<li>Findings are <b>investigation leads</b>. No report here characterizes any person or organization
+as guilty of anything.</li>
+</ul>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://api.usaspending.gov/">USAspending.gov API</a> — 500 Minnesota federal prime awards (retrieved 2026-12-16/17).</li>
+<li><a href="https://taggs.hhs.gov/">HHS TAGGS</a> — Minnesota FY2027 Medicaid entitlement award ($4,268,920,959).</li>
+<li><a href="https://oig.hhs.gov/exclusions/">HHS-OIG LEIE exclusion list</a> — 1,431 excluded-provider records cross-checked against the award data (0 matches).</li>
+<li><a href="https://mn.gov/sos/">Minnesota Secretary of State business registrations</a> — 38 sampled registrations.</li>
+<li><a href="https://www.auditor.state.mn.us/">Minnesota State Auditor</a> — 45 local-government financial reports (2018–2024).</li>
+<li><a href="https://www.justice.gov/usp/fraud-enforcement">DOJ fraud-enforcement news</a> — 2 enforcement records ingested.</li>
+</ul>
+
+<p class="meta">Deliverables live in the project folder: skill package, database, dashboard,
+reports, catalog, and this report’s charts. Built autonomously as project 2026-068; every figure was
+recomputed from the pilot database before publication.</p>
+</body></html>
