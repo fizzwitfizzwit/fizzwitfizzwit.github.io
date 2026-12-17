@@ -460,5 +460,12 @@
   "date": "2026-12-17",
   "summary": "Fact-checked research guide, 2026-12-17. Every claim cites a saved source in research/; verification log in notes/factcheck.md, visual review in notes/visual-review.md.",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-075",
+  "title": "A FIRECalc clone in one HTML page \u2014 matched to the real site's numbers",
+  "date": "2026-12-17",
+  "summary": "What was made. A single standalone HTML file (~45 KB) that clones FIRECalc's core question: if you retired with this portfolio and this spending, would history have let it survive? FIRECalc (firecalc.com) replays your plan against every real market year since 1871; the clone\u2026",
+  "thumb": "_thumb.jpg"
  }
 ]
