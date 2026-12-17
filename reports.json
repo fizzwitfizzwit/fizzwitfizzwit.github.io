@@ -446,5 +446,12 @@
   "date": "2026-12-17",
   "summary": "Assignment: read https://www.cms.gov/fraud and find the best past ways to discover the fraud CMS looks for, plus new ideas. Delivered as a sourced research report (PDF + web report), six charts, and this README. Completed 2026-12-17.",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-073",
+  "title": "Can a pile of ballot photos audit an election? The numbers for Royal Oak, Michigan",
+  "date": "2026-12-17",
+  "summary": "The question (as asked): how many conservative voters would need to publicly share photos of their ballots for that to be statistically significant enough to act as a public audit of the election?",
+  "thumb": "_thumb.jpg"
  }
 ]
