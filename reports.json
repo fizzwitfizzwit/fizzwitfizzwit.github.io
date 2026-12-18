@@ -467,5 +467,12 @@
   "date": "2026-12-17",
   "summary": "What was made. A single standalone HTML file (~45 KB) that clones FIRECalc's core question: if you retired with this portfolio and this spending, would history have let it survive? FIRECalc (firecalc.com) replays your plan against every real market year since 1871; the clone\u2026",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-076",
+  "title": "U.S. Stock Market Outlook \u2014 December 2026",
+  "date": "2026-12-17",
+  "summary": "What was made: a professional scenario-analysis report on the current U.S. stock market and its direction over the coming days, weeks and months, built from ~10 years of daily price data and 12+ years of macro series, all fetched fresh from free sources (FRED, Yahoo Finance) and\u2026",
+  "thumb": "_thumb.jpg"
  }
 ]
