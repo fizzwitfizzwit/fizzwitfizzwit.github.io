@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The first years of 3D CAD software — CATIA, Alias, Rhino, Siemens NX, ICEM</title>
+<style>
+body{font:17px/1.6 system-ui,sans-serif;max-width:52rem;margin:2rem auto;padding:0 1rem;color:#1d1d1f;background:#fff}
+h1{font-size:1.8rem;line-height:1.25;margin-bottom:.3rem}
+h2{font-size:1.25rem;margin-top:1.6rem}
+.meta{color:#666;font-size:.9rem}
+.lead{font-size:1.1rem}
+figure{margin:1rem 0}
+img{max-width:100%;height:auto;border-radius:6px}
+.chart-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media (max-width:820px){.chart-scroll img{max-width:none}}
+figcaption{color:#555;font-size:.9rem;margin-top:.3rem}
+.box{background:#f5f5f7;border-radius:8px;padding:.8rem 1rem;margin:1rem 0}
+.person{margin:.7rem 0;padding:.6rem .8rem;background:#f5f5f7;border-radius:8px}
+.person .field{color:#555;font-size:.95rem}
+@media (prefers-color-scheme:dark){.person{background:#222}.person .field{color:#aaa}}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+td,th{border:1px solid #ddd;padding:.3rem .5rem;text-align:left;vertical-align:top}
+ul{padding-left:1.2rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#7ab0ff}.meta,figcaption{color:#aaa}
+.box{background:#222}td,th{border-color:#444}}
+</style></head><body>
+<p class="meta"><a href="../../">Fizzwit's projects</a> · Project 2026-079 · December 2026</p>
+<h1>The crCatia and the first years of 3D software</h1>
+<p class="lead">A researched history of CATIA, Autodesk Alias, Rhino, Siemens NX and ICEM in their formative years — who wrote the code, where they studied, and the books behind the geometry. “crCatia” is read as <strong>CATIA</strong>, the Dassault Systèmes package; no other product matches that spelling.</p>
+
+<h2>Key findings</h2>
+<ul>
+<li><b>CATIA</b> began in 1977 inside Dassault Aviation for the Mirage program, was renamed and spun out as Dassault Systèmes in 1981, and shipped as V1 in the early 1980s — built on Lockheed's CADAM and French surface mathematics (src-01, src-03, src-69).</li>
+<li><b>Alias</b> was founded in Toronto in 1983 by four people (Bingham, McKenna, McGrath, Springer) to build class-A surface design for automotive styling; its first product showed at SIGGRAPH '85 and ran only on Silicon Graphics workstations; SGI bought it in 1995, and Autodesk in 2005 (src-05, src-62, src-64).</li>
+<li><b>Rhino</b> (Robert McNeel &amp; Associates — Wikipedia dates the founding to 1978; McNeel's own history says incorporated 1980) made NURBS modeling affordable for architects and designers on personal computers (src-07, src-82).</li>
+<li><b>NX/Unigraphics</b> descends from Patrick Hanratty's PRONTO (1957) and MCS's ADAM code; UniSolids (dates 1981 vs 1983 across sources) is credited as the first true interactive solid modeler; EDS merged Unigraphics with SDRC's I-DEAS into NX, and Siemens acquired UGS in 2007 (src-08, src-22, src-59).</li>
+<li><b>ICEM</b> covers two families: ICEM Surf (from a 1980s Volkswagen surfacing project, later PTC, then Dassault in 2007) and ICEM CFD (meshing, acquired by Ansys in 2000). Control Data used Hanratty's ADAM code “for the development of ICEM”, tying both lineages to the same roots (src-33, src-34, src-22).</li>
+<li>The geometry behind all of this traces to <b>Pierre Bézier</b> at Renault (UNISURF, 1968) and to the NURBS literature — which is also what the book list below is built on (src-19, src-78).</li>
+</ul>
+
+<figure><div class="chart-scroll"><a href="img/timeline.png"><img src="img/timeline.png" alt="Timeline chart showing the development start and first release of CATIA, Alias, Rhino, Siemens NX/Unigraphics, ICEM Surf, ICEM CFD, Pro/ENGINEER, SolidWorks and AutoCAD from the 1960s to 2000, with a row marking foundational graphics and geometry work"></a></div>
+<figcaption>Timeline of the software's first years, from Sutherland's Sketchpad (1963) and Bézier's UNISURF (1968) through AutoCAD (1982) to NX (2002). Scroll sideways or tap the chart to open it full-size. Data and sources in the full report.</figcaption></figure>
+
+<h2>The first years, product by product</h2>
+<p><b>CATIA</b> (computer-aided three-dimensional interactive application) started in 1977 as “CATI” in Dassault Aviation's technical direction, led by Francis Bernard, to do 3D surface design and NC machining on top of CADAM. Renamed CATIA in 1981, it was sold through Dassault Systèmes (founded 1981, first CEO Francis Bernard, ~15–20 staff, one customer). Boeing and General Dynamics used it in the 1980s; the V5 rewrite (1998) and file incompatibilities later contributed to the A380 program's famous overrun (src-01, src-03, src-69).</p>
+<p><b>Alias</b> grew out of Silicon Graphics' IRIX workstation culture: Alias Research (1983, Toronto) built Alias/1 for class-A automotive surface design using Bézier and NURBS patches; it ran only on IRIX. SGI acquired it in 1995, merging with Wavefront; Autodesk acquired it in 2005 (it became Autodesk's Alias line in 2006) and split the product into AutoStudio/Surface/Concept in 2021 (src-05, src-62).</p>
+<p><b>Rhino</b> (Robert McNeel &amp; Associates, founded 1978 or 1980 — sources differ) brought NURBS modeling to desktop machines at an accessible price; Rhino itself was developed between 1992 and 1998 on the openNURBS kernel and became a standard tool in architecture, industrial design and jewelry (src-07, src-82).</p>
+<p><b>NX/Unigraphics</b> traces to Hanratty's PRONTO and MCS's ADAM; United Computing's UniSolids (based on Rochester's PADDS/PADL-2) is credited as the industry's first true interactive solid modeler (1981 vs 1983 across sources). McDonnell Douglas owned Unigraphics from 1976; EDS bought it in 1991; EDS then merged it with SDRC's I-DEAS (2000/2001), releasing “NX” in 2002; Siemens acquired UGS in 2007. The Parasolid kernel came from Ian Braid's Shape Data and its Romulus predecessor (src-08, src-22, src-59, src-84).</p>
+<p><b>ICEM Surf</b> began as Volkswagen's internal “VW Surf” project in the 1980s, commercialized via ICEM Technologies, later part of Control Data's CAD/CAM unit, then PTC, then Dassault Systèmes (2007). <b>ICEM CFD</b> generated tetrahedral/hexahedral meshes with translators to 100+ CFD solvers; Ansys acquired ICEM CFD Engineering in 2000 (src-33, src-34, src-73).</p>
+<p><b>Other pioneers:</b> Pro/ENGINEER (PTC, 1985–88, first mainstream parametric solid modeler, renamed Creo in 2010–11); SolidWorks (1993–95, affordable Windows solid CAD); AutoCAD (Interact → Autodesk, shipped Dec 1982, the most ubiquitous CAD by 1986); Euclid (French, LIMSI/Brun &amp; Théron, acquired by Dassault 1998); plus the foundations: Sketchpad (Sutherland, 1963), APT (Ross), UNISURF (Bézier).</p>
+
+<h2>The people: who wrote the code, and where they studied</h2>
+<p>The full profiles (with citations and marked gaps) are in the report; here are the core ones the owner asked about — field of expertise and where they studied:</p>
+<div class="people">
+<p class="person"><b>CATIA</b><br>Francis Bernard (initiator, first CEO)<br><span class="field">Aerodynamics and aircraft design; lycée Janson-de-Sailly (Paris), then ISAE-SUPAERO, the French aerospace school — single-source (src-69). The 1977 code team is not named in saved sources.</span></p>
+<p class="person"><b>Alias</b><br>Stephen Bingham, Susan McKenna, Nigel McGrath, David Springer (founders, 1983)<br><span class="field">Computer graphics / computer-aided industrial design. Bingham: master's, Carleton University (single account); McKenna: attended Carleton (two sources); Springer: taught programming at Sheridan College, own degree undocumented; McGrath: no university documented (src-62, src-64).</span></p>
+<p class="person"><b>Rhino</b><br>Robert McNeel (founder, CPA accountant turned software pioneer)<br><span class="field">Education not documented in saved sources — marked unsourced, not guessed (src-07, src-82).</span></p>
+<p class="person"><b>NX / Unigraphics</b><br>Patrick Hanratty (“father of CAD/CAM”); John Wright (United Computing); Ian Braid, Alan Grayer, Charles Lang, Peter Veenman (Shape Data)<br><span class="field">Hanratty: NC/CAM programming, PhD University of California, Irvine 1977 (src-22); the Shape Data four: Cambridge doctorates, single-source (src-84); Wright: education undocumented.</span></p>
+<p class="person"><b>ICEM</b><br>VW-era Surf team (unnamed in sources); ICEM CFD staff per archived pages: Mike Hohmeyer (mesh kernels), Wayne Christopher, Diane Poirier, Armin Wulf (CEO)<br><span class="field">Engineering / CFD backgrounds; individual education not documented in saved sources (src-33, src-73).</span></p>
+<p class="person"><b>Foundations</b><br>Ivan Sutherland (Sketchpad); Pierre Bézier (UNISURF); John Walker &amp; Michael Riddle (Interact→AutoCAD)<br><span class="field">Sutherland: Carnegie Institute of Technology (BEng), Caltech (MS), MIT PhD 1963 (src-54); Bézier: École nationale supérieure des arts et métiers, then electrical engineering, doctorate at Pierre-and-Marie-Curie University (src-19); Walker/Riddle: education largely undocumented (src-14, src-81).</span></p>
+</div>
+<p class="box">Honesty note: for several products the saved sources name companies but not individual early code-writers. Where education could not be confirmed it is marked <i>single-source</i> or <i>unsourced</i> rather than guessed.</p>
+
+<h2>The books behind the software</h2>
+<p>No source records what any team actually read, so this list is a documented reconstruction: each book is anchored to a product's real technical basis and its era. The thirteen core titles, grouped by the problem they solved:</p>
+<ul>
+<li><b>Surfaces and curves (CATIA, Alias, ICEM Surf):</b> Pierre Bézier, <i>Numerical Control</i> (1972) — the UNISURF mathematics; Faux &amp; Pratt, <i>Computational Geometry for Design and Manufacturing</i> (1979); Farin, <i>Curves and Surfaces for CAGD</i> (1988); Piegl &amp; Tiller, <i>The NURBS Book</i> (1995); Rogers, <i>An Introduction to NURBS</i> (2000); Mortenson, <i>Geometric Modeling</i> (1985); Prautzsch, Böhm &amp; Paluszny, <i>Bézier and B-spline Techniques</i> (2002).</li>
+<li><b>Interactive graphics (every product's UI):</b> Newman &amp; Sproull, <i>Principles of Interactive Computer Graphics</i> (1973); Foley et al., <i>Computer Graphics: Principles and Practice</i> (1990); Hearn &amp; Baker, <i>Computer Graphics</i> (1986).</li>
+<li><b>Solid modeling and CAD/CAM workflow (NX, Pro/ENGINEER, SolidWorks):</b> Mortenson, <i>Geometric Modeling</i>; Zeid, <i>CAD/CAM: Theory and Practice</i> (1991); Mortenson's chapter on B-rep kernels matches Romulus/Parasolid's documented basis.</li>
+<li><b>Simulation and meshing (ICEM CFD, I-DEAS/NX CAE):</b> Zienkiewicz, <i>The Finite Element Method</i> (from 1971); Thompson et al., <i>Numerical Grid Generation</i> (1985) — the structured-mesh reference behind hex meshing.</li>
+</ul>
+<figure><div class="chart-scroll"><a href="img/books-by-field.png"><img src="img/books-by-field.png" alt="Chart grouping the thirteen recommended books by field: surface/NURBS mathematics, interactive computer graphics, solid modeling, simulation and meshing, and integrated CAD/CAM"></a></div>
+<figcaption>How the book list maps to the technical fields behind the software. Scroll sideways or tap the chart to open it full-size. Full per-book reasoning (and what each is best for) is in the full report.</figcaption></figure>
+<p class="box"><b>Study path today:</b> Bézier's own books for the origin story → Farin for practice → Piegl &amp; Tiller for NURBS algorithms → Zienkiewicz/Thompson for simulation → Zeid for the CAD/CAM workflow. Rogers' NURBS book is the one documented as recommended to a NURBS author by its author (src-78, src-90).</p>
+
+<h2>Sources and limits</h2>
+<p>Every fact above is cited (src-NN) in the full report to saved source files; the complete source list with URLs is in <a href="sources.md">sources.md</a> (90+ entries: Wikipedia, vendor pages, Wayback archives, Ansys/PTC/Dassault records, OpenLibrary bibliographic records).</p>
+<ul>
+<li>“crCatia” is read as CATIA; “first years” means each product's formative era (~1957–2002).</li>
+<li>The book list is inference anchored to documented technical bases, not a record of actual reading; each product link is marked cited or inference in the report.</li>
+<li>Known source conflicts are flagged, not silently resolved: CATIA V1 year (1981/1982), McNeel founding (1978/1980), UniSolids (1981/1983), Pro/ENGINEER ship year (1987/1988), I-DEAS merger year (2000/2001).</li>
+<li>The brief's “ICEM (CFD Research Corporation)” could not be verified against sources; the report documents the VW/Ansys lineages instead.</li>
+<li>Some biographies (Robert McNeel's schooling, ICEM CFD staff education, early CATIA/Alias code teams) are documented gaps, marked as such.</li>
+</ul>
+
+<h2>Sources</h2>
+<ol>
+<li><a href="https://en.wikipedia.org/wiki/CATIA">CATIA — Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Autodesk_Alias">Autodesk Alias — Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Rhinoceros_3D">Rhinoceros 3D — Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Siemens_NX">Siemens NX — Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/History_of_CAD_software">History of CAD software — Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Patrick_J._Hanratty">Patrick J. Hanratty — Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pierre_Bézier">Pierre Bézier — Wikipedia</a></li>
+<li>Full list with URLs and summaries: <a href="sources.md">sources.md</a></li>
+</ol>
+
+<p class="meta">Made by an AI research assistant for the project owner. Facts are cited to saved sources; the full report (Markdown/PDF) and the source archive ship with the project.</p>
+</body></html>
