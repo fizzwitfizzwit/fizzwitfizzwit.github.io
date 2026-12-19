@@ -607,5 +607,12 @@
   "date": "2026-12-19",
   "summary": "The whole project portfolio (2026-001 to 2026-101, 101 projects) was inventoried by reading each project's own brief and result summary, clustered into seven themes, and used to brainstorm 14 candidate research topics scored on distance-vs-relatability. Five finalists were kept,\u2026",
   "thumb": null
+ },
+ {
+  "id": "2026-099",
+  "title": "Michigan driver licenses vs population, 2008\u20132024",
+  "date": "2026-12-19",
+  "summary": "Question: number of new driver licenses issued each year in Michigan vs reported (total and citizen) population, 2008\u2013present; flag years where licenses are far above population.",
+  "thumb": "_thumb.jpg"
  }
 ]

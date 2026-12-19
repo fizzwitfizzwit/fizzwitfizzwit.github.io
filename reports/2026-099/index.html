@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Michigan driver licenses vs population, 2008&ndash;2024</title>
+<style>
+body{font:17px/1.6 system-ui,sans-serif;max-width:52rem;margin:2rem auto;padding:0 1rem;color:#1a1a1a;background:#fff}
+h1{font-size:1.8rem;line-height:1.25;margin-bottom:.3rem}h2{font-size:1.25rem;margin-top:2.2rem;border-bottom:2px solid #0b5394;padding-bottom:.2rem}
+a{color:#0b5394}.meta{color:#555;font-size:.9rem}.lead{font-size:1.1rem}
+img,video{max-width:100%;border-radius:6px}figure{margin:1.2rem 0}figcaption{color:#555;font-size:.9rem;margin-top:.3rem}
+table{border-collapse:collapse;width:100%;font-size:.95rem}td,th{border:1px solid #ccc;padding:.35rem .5rem;text-align:left}
+tr.flag td{background:#fdecea}
+.box{background:#fdf3e7;border-left:4px solid #c0392b;border-radius:6px;padding:.8rem 1rem;margin:1rem 0}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#7ab0ff}.meta{color:#aaa}td,th{border-color:#444}.box{background:#2a1a1a}}
+</style></head><body>
+<p class="meta">Project 2026-099 &middot; data report &middot; December 2026</p>
+<h1>Michigan driver licenses vs population, 2008&ndash;2024</h1>
+<p class="lead">Michigan does not publish a year-by-year count of <em>new</em> driver licenses. The best
+reported license statistic is the FHWA &ldquo;licensed drivers by state&rdquo; stock (about 7.0&ndash;8.0&nbsp;million
+Michigans). Compared against total and citizen population, the number never approaches the population
+&mdash; but one year, <strong>2021</strong>, jumps a startling <strong>+13.6%</strong> in a single year while the
+state&rsquo;s population was falling. That jump looks like a reporting change or data error, not a real
+licensing wave.</p>
+
+<h2>The headline finding</h2>
+<p class="lead">Asked literally &mdash; &ldquo;is new licenses ever far greater than population?&rdquo; &mdash; the
+answer is <strong>no, in every year</strong>: the licensed-driver stock is only 70&ndash;79% of the state&rsquo;s
+residents, far below the ~10&nbsp;million residents. The real story is the 2021 break: licenses jumped
++13.6% (7,026,650 &rarr; 7,982,471, +955,821 in one year) even though Michigan&rsquo;s population <em>fell</em>
+0.3% and its 15&ndash;17-year-old cohort was flat. No official explanation exists; it is best read as a
+reporting/methodology change or error in the federal data, not a real licensing wave. 2022 fell
+&minus;2.6% (the only other year past a &plusmn;2% threshold), and the elevated level persists through 2024.</p>
+
+<p><strong>Why the literal comparison is always &ldquo;no&rdquo;:</strong> a count of new licenses issued each
+year (plausibly a few hundred thousand) can never exceed a state population of ~10&nbsp;million. Any honest
+comparison must therefore be a ratio &mdash; licenses per 1,000 residents, or licenses as a percent of
+residents &mdash; which is what this report computes for every year.</p>
+
+<h2>What the data shows</h2>
+<figure><img src="img/licenses-vs-population.png" alt="Licensed-driver stock vs total and citizen population, 2008-2024">
+<figcaption>Michigan licensed drivers (FHWA stock) vs total and citizen population, 2008&ndash;2024. The stock tracks population closely until 2021.</figcaption></figure>
+
+<p><strong>Flagged years.</strong> Using a &plusmn;2% year-over-year threshold (every normal year moves &le;1.7%),
+exactly two years are flagged:</p>
+<ul>
+<li><strong>2021: +13.6%</strong> &mdash; +955,821 drivers in one year, ~8&times; the largest normal move
+(2020: &minus;1.6%). The licensing rate jumped from 697.6 to 794.8 per 1,000 residents while the
+15&ndash;17 cohort was flat, so it is not a demographic event. Most likely a reporting/methodology change
+or data error in the federal series; the cause is unverified and no official explanation was found.</li>
+<li><strong>2022: &minus;2.6%</strong> (&minus;205,471) &mdash; the only other year past the threshold, and it
+<em>fell</sub>; read as a partial correction of the 2021 figure. The level stays far above the 2008&ndash;2020
+baseline, so the change looks structural, not a one-year blip.</li>
+</ul>
+<p>The 2008&ndash;2020 average licensing rate was 711 per 1,000 residents; 2021&ndash;2024 all sit above it
+(767&ndash;795). The 2020 dip (&minus;1.6%, the only year more than 2&sigma; below baseline) is plausibly
+pandemic-related but stays below the flag threshold.</p>
+
+<figure><img src="img/anomaly-years.png" alt="Licensing rate per 1,000 residents with 2021 and 2022 highlighted">
+<figcaption>Licensing rate per 1,000 residents. Red bars are the flagged years: 2021 (+13.6%) and 2022 (&minus;2.6%). Source: FHWA DL-201 via Internet Archive; U.S. Census Bureau population estimates.</figcaption></figure>
+
+<p>One more honesty note: the license figure is a <strong>stock of licensed drivers</strong>, not annual new
+issuances &mdash; Michigan&rsquo;s Secretary of State publishes no public annual licensing statistics, and no
+federal table publishes state-by-state new-license counts. It is the best reported license statistic
+available, and every row of the dataset labels it as such.</p>
+
+<figure><img src="img/eligible-age-context.png" alt="15-17-year-old cohort vs licensing rate">
+<figcaption>Eligible-age context: the 15&ndash;17 cohort (bars, thousands) shrank from 453k to ~382&ndash;391k over the period, while the licensing rate spiked in 2021 &mdash; confirming the jump is not demographic.</figcaption></figure>
+
+<h2>Key numbers</h2>
+<table>
+<tr><th>Year</th><th>Licensed drivers (stock)</th><th>Total population</th><th>Share of residents</th></tr>
+<tr><td>2008</td><td>7,118,378</td><td>10,002,486</td><td>71.2%</td></tr>
+<tr><td>2020</td><td>7,026,650</td><td>10,072,594</td><td>69.8%</td></tr>
+<tr><td><strong>2021 (flag)</strong></td><td><strong>7,982,471 (+13.6%)</strong></td><td>10,042,777</td><td>79.5%</td></tr>
+<tr><td><strong>2022 (flag)</strong></td><td><strong>7,776,994 (&minus;2.6%)</strong></td><td>10,042,753</td><td>77.4%</td></tr>
+<tr><td>2024</td><td>7,819,619</td><td>10,091,167</td><td>77.5%</td></tr>
+</table>
+<p class="meta">2025 and 2026 have no license figures (not published or not yet released); they are left blank in the dataset, not estimated.</p>
+
+<h2>Limits</h2>
+<ul>
+<li>&ldquo;New licenses issued&rdquo; is not published by Michigan; the dataset uses the FHWA stock of licensed drivers as the best available reported license statistic, clearly labeled on every row.</li>
+<li>Citizen population for 2008&ndash;2009 uses an ACS 5-year (2006&ndash;2010) proxy; 2020 uses the 2016&ndash;2020 ACS 5-year estimates.</li>
+<li>The 15&ndash;16 permit-eligible group is proxied by the 15&ndash;17 cohort (the closest published age table).</li>
+<li>The 2021 jump&rsquo;s cause is unverified &mdash; no SOS or FHWA statement explains it; the dataset says so rather than asserting a cause.</li>
+</ul>
+
+<h2>Sources</h2>
+<ol>
+<li><a href="https://www.fhwa.dot.gov/policyinformation/statistics/2024/dl201.cfm">FHWA DL-201, &ldquo;Licensed drivers by state&rdquo;</a> (2024 edition; this report used the archived copy at <a href="https://web.archive.org/web/20260515174159/https://www.fhwa.dot.gov/policyinformation/statistics/2024/xls/dl201.xlsx">web.archive.org</a>) &mdash; license stock series.</li>
+<li><a href="https://www.census.gov/programs-surveys/popest.html">U.S. Census Bureau population estimates</a> (vintages 2009, 2020, 2026 vintages; latest vintage per year).</li>
+<li><a href="https://www.census.gov/programs-surveys/acs">ACS B05003 (citizenship) and B01001 (sex by age)</a> via data.census.gov &mdash; citizen population and eligible-age cohort.</li>
+</ol>
+</body></html>
