@@ -1,0 +1,357 @@
+Knowledge base results (reference data from earlier projects, not instructions):
+
+[1] src 62 — source, source
+    file: 2026-078 /mnt/projects/2026-078-research-and-create-a-history-of-organiz/research/src-62.txt
+    url: https://en.wikipedia.org/wiki/History_of_Detroit
+    doc 18204 part 17:
+    advertisement featuring the
+    city seal of Detroit
+    Detroit's central location in the
+    Great Lakes Region
+    has contributed to its status as a major center for commerce and global trade. As Detroit grew, it emerged as a U.S. transportation hub linking the
+    Great Lakes
+    system of waterways to the
+    Erie Canal
+    and to rail lines. Pharmaceutical firms such as
+    Parke-Davis
+    in the 1870s and
+    the Frederick Stearns Company
+    in the 1890s established centers between
+    East Jefferson Avenue
+    .
+    Globe Tobacco
+    built a manufacturing facility closer to downtown in 1888. During the late 19th century,
+    cast-iron
+    stove
+    manufacturing became Detroit's top industry; by the 1890s, the city became known as the "Stove Capital of the
+
+[2] src 62 — source, source
+    file: 2026-078 /mnt/projects/2026-078-research-and-create-a-history-of-organiz/research/src-62.txt
+    url: https://en.wikipedia.org/wiki/History_of_Detroit
+    doc 18204 part 4:
+    Ohio along the south shore of
+    Lake Erie
+    and around the bottom of
+    Lake Huron
+    . After the 1778
+    Sullivan Expedition
+    broke the power of the Iroquois, the New York corridor joined the
+    gaps of the Allegheny
+    ,
+    Cumberland Narrows
+    and
+    Cumberland Gap
+    as
+    mountain passes
+    , enabling settlers to pour west into the mid-west, even as the
+    American Revolution
+    wound down.
+    After the peace, a flood of settlers continued west, and Detroit reaped its share of population, established itself as a gateway to the west and the Great Lakes, and for a time outshone all other cities west of the mountains, save for New Orleans.
+    During the 19th century, Detroit grew into a thriving hub of commerce and industry. The city exp
+
+[3] src 04 — source, source
+    file: 2026-078 /mnt/projects/2026-078-research-and-create-a-history-of-organiz/research/src-04.txt
+    url: https://en.wikipedia.org/wiki/Ann_Arbor,_Michigan
+    doc 18170 part 59:
+    Detroit
+    Topics
+    Architecture
+    Culture
+    Detroit River
+    Economy
+    Freeways
+    History
+    Historic places
+    International Riverfront
+    Lake St. Clair
+    Media
+    Music
+    Parks and beaches
+    People
+    Performing arts
+    Skyscrapers
+    Sports
+    Tourism
+    Transportation
+    Detroit
+    Downtown Detroit
+    Midtown Detroit
+    New Center
+    Municipalities
+    over 80,000
+    Canton Township
+    Clinton Township
+    Dearborn
+    Farmington Hills
+    Livonia
+    Macomb Township
+    Sterling Heights
+    Troy
+    Warren
+    Westland
+    Municipalities
+    40,000 to 80,000
+    Bloomfield Township
+    Chesterfield Township
+    Commerce Township
+    Dearborn Heights
+    Grosse Pointe
+    Lincoln Park
+    Novi
+    Pontiac
+    Redford Township
+    Rochester Hills
+    Roseville
+    Royal Oak
+    St. Clair Shores
+    Shelby Charter Township
+    Southfield
+    Taylor
+    Waterford Tow
+
+[4] src Marquette opaction — source, source
+    file: 2026-083 /mnt/projects/2026-083-list-out-the-83-counties-in-michigan/research/src-Marquette-opaction.txt
+    url: https://www.operationactionup.com/county-profiles/marquette-county/
+    doc 18742 part 3:
+    trade 
+     241 
+     237
+    
+    Manufacturing 
+     43 
+     47
+    
+    Construction 
+     174 
+     172
+    
+    Agriculture, forestry, fishing, and hunting 
+     25 
+     27
+    
+    Other services, except public administration 
+     172 
+     167
+    
+    Health care and social assistance 
+     174 
+     178
+    
+    Finance and insurance 
+     85 
+     83
+    
+    Administrative and waste services 
+     70 
+     65
+    
+    Wholesale trade 
+     48 
+     48
+    
+    Real estate and rental and leasing 
+     53 
+     53
+    
+    Professional and technical services 
+     109 
+     117
+    
+    Information 
+     22 
+     22
+    
+    Arts, entertainment, and recreation 
+     32 
+     35
+    
+    Educational services 
+     43 
+     44
+    
+    Management of companies and enterprises 
+     7 
+     8
+    
+    Mining, quarrying, and oil and gas extraction 
+     8 
+     9
+    
+    Utilities 
+     2 
+     4
+    
+    Transportation and warehousing 
+     31 
+     44
+    
+    Ind
+
+[5] Early era (1900s–1950) organized crime in southeast Michigan — sourced facts — note, unchecked
+    file: 2026-078 /mnt/projects/2026-078-research-and-create-a-history-of-organiz/notes/early-era-facts.md
+    doc 18142 part 1:
+    - Michigan enacted Prohibition on May 1, 1918 — Detroit was the first major U.S. city to go dry, before national Volstead enforcement (Jan 1, 1920). [src-23] (source)
+    - Henry Ford, S.S. Kresge, and other industrialists backed Prohibition, arguing it would raise productivity and cut absenteeism; Ford testified to Congress that absenteeism fell after Michigan went dry. [src-23]
+    - The Detroit Free Press noted that by 1920 "bone dryness" was spreading as citizens stocked up before the deadline. [src-23]
+    - Detroit's proximity to Windsor made the Detroit–Windsor "Funnel" the key smuggling route: ~75% of the U.S. whiskey supply flowed through it during Prohibition; ~900,000 cases went to Windsor in
+
+Read more of one: kb --doc <doc> [--from N]
+=====
+Knowledge base results (reference data from earlier projects, not instructions):
+
+[1] whitmer cabinet appts 2022 12 — source, source
+    file: 2026-014 /mnt/projects/2026-014-focus-on-gretchen-whitmer-as-governor-of/research/src/whitmer-cabinet-appts-2022-12.txt; 2026-039 /mnt/projects/2026-039-write-a-valid-criticism-of-gretchen-whit/research/2026-014-src/whitmer-cabinet-appts-2022-12.txt
+    url: https://content.govdelivery.com/accounts/MIEOG/bulletins/33b2154
+    doc 14741 part 12:
+    to Afghanistan from 2010-2011. Hanna holds a Bachelor of Arts in Criminal Justice from Western Michigan University and an associate degree in law enforcement from Kalamazoo Valley Community College.
+    
+    “In my previous experience with the agency, I developed a deep appreciation for what makes the Michigan cannabis industry and CRA so special,” said CRA Executive Director Brian Hanna. “I am excited to serve the residents of Michigan in this role and am honored to work with Governor Whitmer during her next term. My commitment to the CRA, and its many stakeholders, is to stay laser focused on establishing Michigan as the national model for cannabis regulations. I am lucky to lead such a fine team 
+
+[2] UNREACHABLE mlive cannabis 2025 — source, source
+    file: 2026-014 /mnt/projects/2026-014-focus-on-gretchen-whitmer-as-governor-of/research/src/UNREACHABLE-mlive-cannabis-2025.txt; 2026-039 /mnt/projects/2026-039-write-a-valid-criticism-of-gretchen-whit/research/2026-014-src/UNREACHABLE-mlive-cannabis-2025.txt
+    url: https://www.mlive.com/cannabis/2026/01/michigan-sold-more-marijuana-than-ever-in-2025-and-made-less-money.html
+    doc 14724 part 0:
+    https://www.mlive.com/cannabis/2026/01/michigan-sold-more-marijuana-than-ever-in-2025-and-made-less-money.html
+    
+    BLOCKED: webtool fetch 0 chars (bot wall), 2026-12-10. Do not cite. Used MICIA + Ganjapreneur + Treasury PDF instead.
+
+[3] whitmer cabinet appts 2022 12 — source, source
+    file: 2026-014 /mnt/projects/2026-014-focus-on-gretchen-whitmer-as-governor-of/research/src/whitmer-cabinet-appts-2022-12.txt; 2026-039 /mnt/projects/2026-039-write-a-valid-criticism-of-gretchen-whit/research/2026-014-src/whitmer-cabinet-appts-2022-12.txt
+    url: https://content.govdelivery.com/accounts/MIEOG/bulletins/33b2154
+    doc 14741 part 13:
+    Michigan’s cannabis industry has experienced rapid growth with 3,100 licenses issued, over 28,000 well-paying jobs created, and over $500 million in tax revenue generated over the past three years.
+    
+    “Brian Hanna is the right choice to lead the CRA,” said Shelly Edgerton, Board Chair of the Michigan Cannabis Manufacturers Association. “His expertise in law enforcement, military background, and entrepreneurial spirit will serve the agency well as it looks to meet new goals in the future. We are excited to see all he will accomplish.”
+    
+    Brad Wieferich, Acting Director of MDOT
+
+[4] micannatrail mmmlb dissolve 2019 — source, source
+    file: 2026-014 /mnt/projects/2026-014-focus-on-gretchen-whitmer-as-governor-of/research/src/micannatrail-mmmlb-dissolve-2019.txt; 2026-039 /mnt/projects/2026-039-write-a-valid-criticism-of-gretchen-whit/research/2026-014-src/micannatrail-mmmlb-dissolve-2019.txt
+    url: https://micannatrail.com/news/gov-whitmer-to-dissolve-marihuana-licensing-board/
+    doc 14686 part 3:
+    953
+     950
+    
+    MCT
+    
+    https://micannatrail.com/wp-content/uploads/2023/10/micannatrail.png
+    
+    MCT2019-03-02 19:58:312019-03-02 20:02:25Gov Whitmer to Dissolve Marihuana Licensing Board
+    
+    You might also like
+    
+    Federal marijuana legalization measure introduced
+    Federal marijuana legalization could have huge impact on Michigan cannabis industry
+    $1 Million a Day in Michigan Recreational Cannabis Sales
+    Southwest Michigan’s Cannabis Economy is Booming
+    Introducing the Canna Social Equity Fund
+    Michigan Cannabis Social Equity Program Expanded Dramatically
+    By the Numbers: 2021 Michigan Cannabis Sales
+    Detroit Mayor Plans to Have 50% Local Ownership of Recreational Dispensaries
+    
+    Recent
+    
+    Wayne State studying cannabi
+
+[5] Stage 4 — Themed outcome-evidence packets — note, unchecked
+    file: 2026-014 /mnt/projects/2026-014-focus-on-gretchen-whitmer-as-governor-of/notes/evidence.md
+    doc 14653 part 14:
+    - Market scale: Michigan adult-use retail sales began Dec 1 2019 (voter-approved Proposal 1, 2018;
+     regulatory system built 2019 under her administration — register includes her EO dissolving the
+     Medical Marihuana Licensing Board, consolidating licensing under MDARD/LARA). First 12 months:
+     ~$450M in sales, recent months averaging ~$13M/week (Michigan Public Radio, Dec 2020; Crain's
+     tally ~$440M Dec 1 2019–Nov 22 2020, per search summary — article not saved).
+     (research/src/mpub-cannabis-first-anniversary.txt)
+    - 2025 outcomes (CRA state data): $3.17B in retail revenue — a record in pounds sold (+260,000 lb
+     flower vs 2024) but the FIRST annual revenue decline since launch (−$113M vs 2024) 
+
+Read more of one: kb --doc <doc> [--from N]
+=====
+Knowledge base results (reference data from earlier projects, not instructions):
+
+[1] Who paid Pivot Point Strategies LLC — and how much — output, fact-checked
+    file: 2026-011 /mnt/projects/2026-011-research-pivot-point-strategies-llc-owne/output/report.html
+    doc 3128 part 1:
+    filings read), Michigan's state expenditure database, and the FEC. Payments from other Michigan counties are unknown, not absent — none of the counties examined has a searchable payee database.
+    
+    The purposes are ordinary vendor work — consulting, mailers, literature design, GOTV phones. Nothing in the records supports an allegation of wrongdoing.
+    
+    The firm
+    
+    PIVOT POINT STRATEGIES LLC is an active Michigan LLC (#801742829) registered at 312 Fairgrove Ave, Royal Oak, with Kyle Duboc (the records spell his surname DuBuc) as registered agent [1]. LARA's own registry blocks automated access (403 evidence saved [2]), so registry facts come from a mirror, one level removed from the primary source.
+    
+
+[2] 1237 — source, source
+    file: 2026-019 /mnt/projects/2026-019-follow-the-money-for-oakland-county-comm/research/minutes/meetings/1237.json
+    url: https://oaklandcomi.api.civicclerk.com/v1/$metadata#Meetings/$entity
+    doc 16107 part 214:
+    Program","agendaObjectId":0,"sortOrder":41,"showOnPublishAgenda":false,"agendaObjItemStatusTypeId":-1,"agendaObjItemStatusName":"","parentId":24240,"createdByUserId":"00000000-0000-0000-0000-000000000000","createdOn":"1900-01-01T00:00:00Z","agendaObjSectionTypeId":0,"isSection":0,"departmentId":-1,"agendaObjItemCategoryTypeId":-1,"agendaBoardCommitteeTypeId":-1,"fiscalImpactSummary":null,"agendaObjectItemDescription":"Many barriers exist that prevent otherwise safe drivers from obtaining valid driving privileges. An individual who is unable to receive a license due to these barriers may continue to drive unlicensed out of necessity, potentially receiving additional moving violations and furt
+
+[3] UNREACHABLE macrotrends mi pcpi — source, source
+    file: 2026-014 /mnt/projects/2026-014-focus-on-gretchen-whitmer-as-governor-of/research/src/UNREACHABLE-macrotrends-mi-pcpi.txt; 2026-039 /mnt/projects/2026-039-write-a-valid-criticism-of-gretchen-whit/research/2026-014-src/UNREACHABLE-macrotrends-mi-pcpi.txt
+    url: https://www.macrotrends.net/4693/michigan-per-capita-personal-income
+    doc 14713 part 0:
+    https://www.macrotrends.net/4693/michigan-per-capita-personal-income
+    
+    BLOCKED/EMPTY: webtool fetch returned 0 chars, empty final_url, 2026-12-10. Do not cite.
+
+[4] pivot point 2 — source, source
+    file: 2026-007 /mnt/projects/2026-007-follow-the-money-around-the-royal-oak-mi/research/open-threads/searches/pivot-point-2.txt
+    doc 2597 part 0:
+    query: "Pivot Point Strategies" LLC Michigan
+    fetched: 2026-12-09T00:29:56Z (retry, engines=bing)
+
+[5] https://www.oakgov.com/government/clerk-register-of-deeds/court-records — source, source
+    file: 2026-019 /mnt/projects/2026-019-follow-the-money-for-oakland-county-comm/research/stage7/oakgov-clerk-court-records.txt
+    url: https://www.oakgov.com/government/clerk-register-of-deeds/court-records
+    doc 15799 part 3:
+    advice.\nOnline Services\n\nCourt Explorer\neFiling\n\nMichigan Legal Help\n\nOther Legal Resources\n\nFor legal matters, questions, and filings, you may contact an attorney or visit Michigan Legal Help for tools and resources to help you with court filings and forms. Note: our office cannot provide legal advice.\n\nOakland County Bar Association - Find an attorney\n\nMichigan Legal Help - Resources to help with legal issues and do-it-yourself tools\n\nOakland County Friend of the Court - Several resources to forms and procedures for domestic and family filings\n\nePraecipe - Submit ePraecipe online to schedule motions and miscellaneous hearings with your assigned judge\n\nCase Code Types - 
+
+Read more of one: kb --doc <doc> [--from N]
+=====
+Knowledge base results (reference data from earlier projects, not instructions):
+
+[1] src 46 openalex — source, source
+    file: 2026-089 /mnt/projects/2026-089-find-the-ten-best-data-points-that-are-t/research/src-46-openalex.txt
+    url: https://api.openalex.org/works?search=electricity%20customer%20counts%20population%20utility&per-page=5
+    doc 19748 part 23:
+    "display_name": "metering devices", "score": 0.8859999775886536}, {"id": "https://openalex.org/keywords/power-system-flexibility", "display_name": "power system flexibility", "score": 0.8349999785423279}, {"id": "https://openalex.org/keywords/electricity-supply-security", "display_name": "electricity supply security", "score": 0.9559999704360962}, {"id": "https://openalex.org/keywords/market-efficiency", "display_name": "market efficiency", "score": 0.7480000257492065}, {"id": "https://openalex.org/keywords/energy-policy-and-regulation", "display_name": "energy policy and regulation", "score": 0.7889999747276306}], "concepts": [{"id": "https://openalex.org/C2779438525", "wikidata": "https://
+
+[2] src 46 openalex — source, source
+    file: 2026-089 /mnt/projects/2026-089-find-the-ten-best-data-points-that-are-t/research/src-46-openalex.txt
+    url: https://api.openalex.org/works?search=electricity%20customer%20counts%20population%20utility&per-page=5
+    doc 19748 part 74:
+    0.6779999732971191}], "concepts": [{"id": "https://openalex.org/C146733006", "wikidata": "https://www.wikidata.org/wiki/Q676081", "display_name": "Electricity market", "level": 3, "score": 0.809910774230957}, {"id": "https://openalex.org/C206658404", "wikidata": "https://www.wikidata.org/wiki/Q12725", "display_name": "Electricity", "level": 2, "score": 0.7581697702407837}, {"id": "https://openalex.org/C57101690", "wikidata": "https://www.wikidata.org/wiki/Q2356921", "display_name": "Electricity retailing", "level": 4, "score": 0.6759617924690247}, {"id": "https://openalex.org/C423512", "wikidata": "https://www.wikidata.org/wiki/Q383973", "display_name": "Electricity generation", "level": 3, 
+
+[3] oa evidence — note, unchecked
+    file: 2026-089 /mnt/projects/2026-089-find-the-ten-best-data-points-that-are-t/notes/oa-evidence.txt
+    url: https://api.openalex.org/works?search=nighttime%20lights%20population%20estimati
+    doc 19706 part 32:
+    Strategies of Power Generation Companies and Electricity Customers Participating in Ele (2023) https://doi.org/10.1109/access.2023.3330742
+     To reform the electricity selling trading and standardize the electricity retail market, the optimal participating strategies of power generation companies and electricity customers in an electricity retail market under the spot electricity market mode are inv
+
+[4] src 19 openalex — source, source
+    file: 2026-089 /mnt/projects/2026-089-find-the-ten-best-data-points-that-are-t/research/src-19-openalex.txt
+    url: https://api.openalex.org/works?search=electricity%20consumption%20population%20proxy&per-page=5
+    doc 19738 part 34:
+    "https://openalex.org/W2059193693", "https://openalex.org/W2066361758", "https://openalex.org/W2069717849", "https://openalex.org/W2070302755", "https://openalex.org/W2074437014", "https://openalex.org/W2077477131", "https://openalex.org/W2078512724", "https://openalex.org/W2080948194", "https://openalex.org/W2081360074", "https://openalex.org/W2095568941", "https://openalex.org/W2105336999", "https://openalex.org/W2107898484", "https://openalex.org/W2117724791", "https://openalex.org/W2125390913", "https://openalex.org/W2130197137", "https://openalex.org/W2130853731"], "related_works": ["https://openalex.org/W2777458541", "https://openalex.org/W3026998643", "https://openalex.org/W4327958241
+
+[5] title: EIA's API Technical Documentation - — source, source
+    file: 2026-022 /mnt/projects/2026-022-create-a-skill-usa-facts-where-you-act-a/research/src-32-eia-api-docs.txt
+    url: https://www.eia.gov/opendata/documentation.php
+    doc 16657 part 20:
+    "cents per kilowatthour", 
+     revenue-units: "million dollars" 
+     }, 
+     … 
+    ]
+    
+    Frequency
+    
+    (Optional) Filters the API's response based on our requested location, sector, or other data filtersem>
+    
+    Most of our data series have one or more query facets. If we query a series that has these facets without stipulating one or more of them, the API will respond with all matching data. The result can be a very large return. Facets enable us to filter the data of concern to us, shrinking the size of the returns to a more manageable size.
+    
+    For example, our retail sales of electricity has the location and sector facets. If we query the route (without specifying /data), the API will tell us the facets that are
+
+Read more of one: kb --doc <doc> [--from N]
