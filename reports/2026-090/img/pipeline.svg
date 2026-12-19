@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 340" role="img" aria-label="Pipeline diagram: eight steps from car modeling to final image">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#666"/></marker></defs>
+<rect width="940" height="340" fill="#f7f7f4"/>
+<text x="470" y="32" text-anchor="middle" font-family="system-ui,sans-serif" font-size="18" font-weight="bold" fill="#222">How a photorealistic 3D car image is made</text>
+<rect x="10" y="55" width="205" height="100" rx="10" fill="#e7eefb" stroke="#4a76c9"/>
+<text x="112" y="85" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="bold" fill="#1a1a1a">1. Car modeling</text>
+<text x="112" y="113" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#333">Alias, Rhino, Blender;</text>
+<text x="112" y="133" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#333">ready-made car models</text>
+<rect x="245" y="55" width="205" height="100" rx="10" fill="#e7eefb" stroke="#4a76c9"/>
+<text x="347" y="85" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="bold" fill="#1a1a1a">2. Sculpt &amp; detail</text>
+<text x="347" y="113" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#333">badges, panel gaps, tires:</text>
+<text x="347" y="133" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#333">ZBrush, Blender sculpt</text>
+<rect x="480" y="55" width="205" height="100" rx="10" fill="#e7eefb" stroke="#4a76c9"/>
+<text x="582" y="85" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="bold" fill="#1a1a1a">3. Texturing &amp; paint</text>
+<text x="582" y="113" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#333">layered car paint, wear;</text>
+<text x="582" y="133" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#333">Substance 3D, Quixel</text>
+<rect x="715" y="55" width="205" height="100" rx="10" fill="#e7eefb" stroke="#4a76c9"/>
+<text x="817" y="85" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="bold" fill="#1a1a1a">4. 3D environment</text>
+<text x="817" y="113" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#333">terrain, forests, studio;</text>
+<text x="817" y="133" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#333">SpeedTree, Megascans</text>
+<rect x="715" y="196" width="205" height="100" rx="10" fill="#e7eefb" stroke="#4a76c9"/>
+<text x="817" y="226" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="bold" fill="#1a1a1a">5. Lighting</text>
+<text x="817" y="254" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#333">HDRI maps, studio lights;</text>
+<text x="817" y="274" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#333">scanned materials</text>
+<rect x="480" y="196" width="205" height="100" rx="10" fill="#e7eefb" stroke="#4a76c9"/>
+<text x="582" y="226" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="bold" fill="#1a1a1a">6. Rendering</text>
+<text x="582" y="254" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#333">V-Ray, Corona, Redshift,</text>
+<text x="582" y="274" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#333">Octane, Unreal 5, Cycles</text>
+<rect x="245" y="196" width="205" height="100" rx="10" fill="#e7eefb" stroke="#4a76c9"/>
+<text x="347" y="226" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="bold" fill="#1a1a1a">7. Post &amp; composite</text>
+<text x="347" y="254" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#333">color, grain, atmosphere;</text>
+<text x="347" y="274" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#333">Photoshop, Nuke, AE</text>
+<rect x="10" y="196" width="205" height="100" rx="10" fill="#fdf3e3" stroke="#4a76c9"/>
+<text x="112" y="226" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="bold" fill="#1a1a1a">8. AI assist (opt.)</text>
+<text x="112" y="254" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#333">restyling a CG render toward</text>
+<text x="112" y="274" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#333">a photographic look</text>
+<line x1="222" y1="105" x2="243" y2="105" stroke="#666" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="452" y1="105" x2="478" y2="105" stroke="#666" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="687" y1="105" x2="713" y2="105" stroke="#666" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="817" y1="157" x2="817" y2="194" stroke="#666" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="713" y1="246" x2="687" y2="246" stroke="#666" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="478" y1="246" x2="452" y2="246" stroke="#666" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="243" y1="246" x2="217" y2="246" stroke="#666" stroke-width="2" marker-end="url(#ar)"/>
+</svg>

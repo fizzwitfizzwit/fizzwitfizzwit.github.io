@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Photorealistic 3D Car Images: Who Makes Them and What Software They Use</title>
+<style>
+body{font-family:system-ui,-apple-system,sans-serif;max-width:860px;margin:0 auto;padding:1.2rem;line-height:1.55;color:#1a1a1a}
+h1{font-size:1.55rem;line-height:1.25}
+h2{font-size:1.2rem;margin-top:2rem;border-bottom:1px solid #ddd;padding-bottom:.25rem}
+.lead{font-size:1.05rem}
+.meta{color:#666;font-size:.85rem}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0}
+th,td{border:1px solid #ccc;padding:.35rem .5rem;text-align:left;vertical-align:top}
+th{background:#eef1f4}
+tr:nth-child(even) td{background:#f7f9fb}
+.box{background:#f0f6f0;border:1px solid #b8d8b8;border-radius:8px;padding:.7rem .9rem;margin:.8rem 0}
+.note{color:#555;font-size:.88rem}
+figure{margin:1rem 0}
+figcaption{color:#555;font-size:.85rem;margin-top:.35rem}
+a{color:#0b57d0}
+img,svg{max-width:100%;height:auto}
+@media (prefers-color-scheme:dark){
+ body{background:#15171a;color:#e8e8e8}
+ th{background:#262b31}
+ th,td{border-color:#444}
+ .box{background:#1d2a22;border-color:#3f6b4d}
+ .meta,.note,figcaption{color:#aab}
+ a{color:#7ab3ff}
+}
+</style>
+</head>
+<body>
+
+<p class="meta">Project 2026-090 &middot; December 2026 &middot; research summary for a general reader</p>
+
+<h1>Photorealistic 3D Car Images: Who Makes Them, and What Software They Use</h1>
+
+<p class="lead">We researched artists and studios that create photo-realistic images of cars built entirely in 3D &mdash; a 3D-modeled car in a 3D-modeled environment &mdash; and assembled the complete software stack such work needs, from free to industry-standard. The full cited report (13-page PDF) comes with this project; this page is the short version.</p>
+
+<h2>What we found</h2>
+<ul>
+<li><strong>14 artists and studios</strong> were documented with evidence of the software they use; 12 have directly cited tool lists, one is inferred, one is low-confidence (page tags only).</li>
+<li>The recurring <strong>studio stack</strong> is 3ds Max or Cinema 4D with V-Ray / Corona / Redshift / Octane rendering, plus Unreal Engine for real-time work and Nuke / After Effects / Photoshop for post.</li>
+<li><strong>Indie artists increasingly use Blender</strong> (often with Substance 3D and Unreal Engine), and some of their renders are indistinguishable from photography.</li>
+<li>A <strong>zero-cost stack exists</strong> and is proven: Blender + free asset libraries + free post tools &mdash; used by indie artists we found and by our own test build of a Fiat X1/9 in Blender.</li>
+</ul></ul>
+
+<h2>Artists and studios (highlights)</h2>
+<table>
+<tr><th>Artist / studio</th><th>Known for</th><th>Software (cited)</th></tr>
+<tr><td>&Scaron;koda Auto design team (+ Mackevision)</td><td>OEM design renders and film visuals</td><td>V-Ray for Maya, Chaos Cosmos</td></tr>
+<tr><td>PX Group (Germany)</td><td>Automotive CGI for Audi, Mercedes-Benz</td><td>3ds Max, V-Ray, Forest Pack, VRscans</td></tr>
+<tr><td>Mondlicht Studios (Germany)</td><td>Automotive CGI films (Lamborghini Sian)</td><td>3ds Max, V-Ray, MultiScatter, Photoshop; Unreal Engine 4</td></tr>
+<tr><td>Night Wolves (India)</td><td>Car launch films (MG, Renault)</td><td>Cinema 4D, Redshift, Unreal Engine, Houdini, Nuke</td></tr>
+<tr><td>The Digital Bunch (India)</td><td>Automotive CGI studio</td><td>Blender, 3ds Max, Rhino, Unreal Engine, Corona, V-Ray</td></tr>
+<tr><td>Phil Derbyshire</td><td>&ldquo;The Mini Dream&rdquo; (Hum3D 2020)</td><td>3ds Max, Redshift, Megascans, Forest Pack</td></tr>
+<tr><td>Irakli Kurashvili</td><td>Photoreal car animations</td><td>Cinema 4D, Octane, SpeedTree, Megascans, DaVinci Resolve</td></tr>
+<tr><td>Julian Florea</td><td>&ldquo;Verso l&rsquo;Azzurro&rdquo; CGI film</td><td>Blender (+ car rig add-on)</td></tr>
+<tr><td>Geoffroy Espinasse</td><td>Ghostbusters &ldquo;Ecto-1&rdquo; 3D recreation</td><td>Maya, Unreal Engine</td></tr>
+</table>
+<p class="note">The full list of 14 entries, each with source links and a confidence note, is in the PDF report.</p>
+
+<h2>How such an image is made</h2>
+<figure>
+<img src="img/pipeline.svg" alt="Diagram of the eight-step pipeline: car modeling, sculpting and detail, texturing and paint, 3D environment, lighting, rendering, post and compositing, optional AI assist">
+<figcaption>The production chain every artist in our list follows: model the car, detail it, texture it, build the 3D world, light it, render it, then polish it in post.</figure>
+
+<h2>The software stack, by category</h2>
+<table>
+<tr><th>Category</th><th>Professional / studio tools</th><th>Free or low-cost alternatives</th></tr>
+<tr><td>Car-body modeling (CAD)</td><td>Autodesk Alias (subscription); Rhino $995 one-time</td><td>Blender (free); FreeCAD (free); Fusion 360 personal (free)</td></tr>
+<rt><td>Sculpting &amp; detail</td><td>ZBrush (~$39/month)</td><td>Blender sculpt mode (free)</td></tr>
+<tr><td>Texturing &amp; materials</td><td>Substance 3D ($24.99/month); Marvelous Designer ($39/month)</td><td>Quixel Mixer (free); Blender texturing (free)</td></tr>
+<tr><td>Rendering</td><td>V-Ray, Corona, Redshift, Octane, Arnold (subscriptions)</td><td>Cycles in Blender (free); Unreal Engine 5 (free); D5 / Twinmotion community editions</td></tr>
+<tr><td>Environments &amp; lighting</td><td>SpeedTree; VRscans scanned materials; Forest Pack</td><td>Megascans (free on Fab); Poly Haven HDRIs (free); World Machine basic (free)</td></tr>
+<tr><td>Post-production</td><td>Photoshop ($22.99/month); Nuke; After Effects</td><td>GIMP (free); DaVinci Resolve (free); Blender compositor (free); Upscayl (free)</td></tr>
+</table>
+<p class="note">Prices are list prices recorded in December 2026 from vendor pages and cited sources; they change &mdash; verify with the vendor before buying. The complete table with every tool, platform and source is in the PDF report.</p>
+
+<div class="box"><strong>Zero-cost stack (~$0):</strong> Blender (model, sculpt, texture, render, composite) + Poly Haven HDRIs and Quixel Megascans (free) + GIMP or DaVinci Resolve for finishing + Upscayl for upscaling. Several indie artists in our list work exactly this way.</div>
+
+<div class="box"><strong>Industry-standard studio stack:</strong> Autodesk Alias or 3ds Max / Cinema 4D + V-Ray / Corona / Redshift + Substance 3D + SpeedTree / Megascans / VRscans + Unreal Engine 5 for real-time + Nuke / Photoshop for post. This matches the cited stacks of the studios above.</div>
+
+<h2>Limits</h2>
+<ul>
+<li>Software evidence comes from public pages (studio sites, interviews, tutorials, job listings); many artists do not publish their tools, so the list reflects what is publicly documented.</li>
+<li>Prices vary by region and reseller and were recorded in December 2026.</li>
+<li>Three ArtStation artist pages were blocked during research and could not be verified; they are listed as unconfirmed in the PDF.</li>
+</ul>
+
+<h2>Sources</h2>
+<ol>
+<li><a href="https://www.chaos.com/px-group-vrscans">Chaos: PX Group case study (V-Ray + VRscans)</a></li>
+<li><a href="https://blog.chaos.com/how-skoda-accelerates-car-renders-with-chaos-cosmos-and-v-ray-for-maya">Chaos: &Scaron;koda Auto design renders</a></li>
+<li><a href="https://www.lightmap.co.uk/blog/mondlicht-studios-creating-atmosphere/">Lightmap: Mondlicht Studios interview</a></li>
+<li><a href="https://nightwolves.studio/automotive-advertising">Night Wolves: automotive CGI</a></li>
+<li><a href="https://www.thedigitalbunch.com/services/automotive-cgi">The Digital Bunch: automotive CGI services</a></li>
+<li><a href="https://80.lv/articles/this-incredibly-photorealistic-car-was-actually-made-in-blender">80.lv: photorealistic car made in Blender</a></li>
+<li><a href="https://80.lv/articles/real-time-audi-rsq8-render-made-with-unreal-engine-5-1">80.lv: ultra-real-time Audi RSQ8 in UE 5.1</a></li>
+<li><a href="https://www.maxon.net/en/zbrush">Maxon: ZBrush</a></li>
+<li><a href="https://www.adobe.com/products/substance3d-painter.html">Adobe Substance 3D Painter</a></li>
+<li><a href="https://quixel.com/mixer">Quixel Mixer</a></li>
+<li><a href="https://www.blender.org">Blender</a></li>
+<li><a href="https://polyhaven.com">Poly Haven (free HDRIs / textures)</a></li>
+</ol>
+<p class="note">96 source pages were saved during research and are kept with the project; the PDF report maps every claim to its saved source.</p>
+
+<p class="meta">Research report &middot; all facts cited to saved sources &middot; static page, no external scripts or fonts</p>
+</body>
+</html>
