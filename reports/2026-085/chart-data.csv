@@ -1,0 +1,8 @@
+label,value_min,value_max,note,sources
+Lower 25th,9,9,1.7% of 533 members,/mnt/projects/2026-085-list-out-all-535-members-of-congress-and/output/congress-wealth-classification.csv
+25th–50th,27,27,5.1% of 533 members,/mnt/projects/2026-085-list-out-all-535-members-of-congress-and/output/congress-wealth-classification.csv
+50th–75th,495,495,92.9% of 533 members,/mnt/projects/2026-085-list-out-all-535-members-of-congress-and/output/congress-wealth-classification.csv
+Upper 75th,2,2,0.4% of 533 members,/mnt/projects/2026-085-list-out-all-535-members-of-congress-and/output/congress-wealth-classification.csv
+confidence: high,10,10,1.9% of members,/mnt/projects/2026-085-list-out-all-535-members-of-congress-and/output/congress-wealth-classification.csv
+confidence: medium,88,88,16.5% of members,/mnt/projects/2026-085-list-out-all-535-members-of-congress-and/output/congress-wealth-classification.csv
+confidence: low,435,435,81.6% of members,/mnt/projects/2026-085-list-out-all-535-members-of-congress-and/output/congress-wealth-classification.csv

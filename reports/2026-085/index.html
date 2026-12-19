@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What wealth percentile did Congress's families grow up in?</title>
+<style>
+body{font:17px/1.6 system-ui,sans-serif;max-width:820px;margin:0 auto;padding:1rem}
+h1{font-size:1.7rem;line-height:1.25}
+h2{font-size:1.25rem;margin-top:2rem}
+.meta{color:#666;font-size:.9rem}
+.lead{font-size:1.05rem}
+figure{margin:1.4rem 0}
+img{max-width:100%;height:auto}
+figcaption{color:#555;font-size:.9rem;margin-top:.4rem}
+table{border-collapse:collapse;width:100%;margin:1rem 0}
+td,th{border:1px solid #ccc;padding:.5rem .6rem;text-align:left}
+.box{background:#f4f4f5;border-left:4px solid #999;padding:.8rem 1rem;margin:1.2rem 0}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}
+.meta,figcaption{color:#aaa}td,th{border-color:#444}.box{background:#222}}
+</style>
+</head>
+<body>
+<p class="meta">Project 2026-085 · published 2026-12-19</p>
+<h1>Which percentile of American wealth did each member of Congress grow up in?</h1>
+<p class="lead">The assignment: list all 535 members of the 119th U.S. Congress and give a best guess at the
+percentile of American wealth each one's family had while the member was growing up — lower 25th, 25th–50th,
+50th–75th, or upper 75th. We classified all 533 members on the roster and documented the evidence for every
+classification. Headline: <strong>the large majority land in the 50th–75th percentile band, but only about
+one member in five has documented family-wealth evidence</strong> — the rest are best guesses from proxies.</p>
+
+<h2>The result</h2>
+<p>Of the 533 voting members on the roster of the 119th Congress (2025–2027):</p>
+<table>
+<tr><th>Childhood family wealth percentile</th><th>Members</th><th>Share</th></tr>
+<tr><td>Lower 25th percentile</td><td>9</td><td>1.7%</td></tr>
+<tr><td>25th–50th percentile</td><td>27</td><td>5.1%</td></tr>
+<tr><td>50th–75th percentile</td><td>495</td><td>92.9%</td></tr>
+<tr><td>Upper 75th percentile</td><td>2</td><td>0.4%</td></tr>
+</table>
+<p>Every member's bucket, confidence level, reason, and evidence reference is in the
+<a href="congress-wealth-classification.csv">classification list (CSV)</a> and the <a href="chart-data.csv">chart data</a>; the full analysis is in the
+<a href="full-report.pdf">full report (PDF)</a>.</p>
+
+<figure>
+<img src="img/overall-buckets.png" alt="Bar chart showing 9 members in the lower 25th percentile, 27 in the 25th to 50th, 495 in the 50th to 75th, and 2 in the upper 75th">
+<figcaption>The four buckets. The middle band dominates the count — but read the confidence caveat below.</figcaption>
+</figure>
+
+<h2>The confidence caveat (read this first)</h2>
+<p>Documented family-wealth evidence exists for only about 18% of members. For the rest, the classification
+uses middle-class proxies — occupation, schooling, public records — not documented family circumstances.</p>
+<table>
+<tr><th>Confidence</th><th>Members</th><th>Meaning</th></tr>
+<tr><td>High</td><td>10</td><td>Documented hardship or documented family wealth from saved biographies</td></tr>
+<tr><td>Medium</td><td>88</td><td>Documented professional-family, business, or inheritance signals</td></tr>
+<tr><td>Low</td><td>435</td><td>Best guess from proxies; little public biographical record</td></tr>
+</table>
+<figure>
+<img src="img/confidence.png" alt="Chart of confidence levels: 10 high, 88 medium, 435 low confidence classifications">
+<figcaption>Confidence levels. Party and chamber differences in the bucket counts mostly reflect evidence
+coverage, not real wealth differences — do not over-interpret them.</figcaption>
+</figure>
+
+<h2>The best-documented extremes</h2>
+<p><strong>Upper 75th percentile — 2 members:</strong> Sen. Pete Ricketts (R-Neb.), whose father Joe Ricketts
+founded First Omaha Securities (later TD Ameritrade) and became a billionaire; and Sara Jacobs (D-Calif.'s
+5th district), whose grandfather Irwin M. Jacobs co-founded Qualcomm.</p>
+<p><strong>Lower 25th percentile — 9 members:</strong> including Sen. Raphael Warnock (grew up in public
+housing as the eleventh of twelve children), Sen. Tim Scott (working-class poverty; his mother worked double
+shifts as a nursing assistant), Rep. Rashida Tlaib (eldest of 14 children of working-class Palestinian
+immigrants), and Sen. Chuck Grassley (raised on an Iowa farm with no electricity or indoor plumbing).</p>
+
+<h2>What the percentiles meant in dollars</h2>
+<p>To make "percentile of American wealth" concrete, we mapped each era's childhood to era-adjusted dollar
+thresholds using Census income-quintile tables and national wealth-distribution data.</p>
+<figure>
+<img src="img/dollar-thresholds.png" alt="Chart of era-adjusted dollar thresholds for the wealth percentile boundaries by era">
+<figcaption>Era-adjusted dollar thresholds: what the 25th and 75th percentile boundaries meant in dollars
+during the different eras members grew up in.</figcaption>
+</figure>
+
+<h2>How we did it</h2>
+<ul>
+<li><strong>Roster:</strong> the open-source <a href="https://github.com/unitedstates/congress-legislators">unitedstates/congress-legislators</a>
+dataset, cross-checked against official chamber counts; every member's page validated.</li>
+<li><strong>Evidence:</strong> a saved Wikipedia biography per member, plus targeted checks for documented
+family wealth, occupation, schooling, and inheritance.</li>
+<li><strong>Classification:</strong> a reproducible rule-based pipeline (scripts in the project archive) that
+assigns each member a bucket plus a confidence level.</li>
+<li><strong>Fact-check:</strong> every number and quote was re-verified against saved sources before publication;
+9 corrections were applied.</li>
+</ul>
+
+<h2>Limits</h2>
+<ul>
+<li>This is a best guess, not verified fact — 82% of the classifications are low-confidence.</li>
+<li>Historical household wealth data by era is sparse; income quintiles are used as a proxy for wealth.</li>
+<li>The roster has 533 of 535 members: two House seats (Florida's 20th, Texas's 23rd) were vacant at the
+snapshot date, and one seat (California's 34th) shows a source-lag resignation.</li>
+<li>Members who took office recently have the thinnest public record, so their classifications are the weakest.</li>
+</ul>
+
+<h2>Sources</h2>
+<ol>
+<li><a href="https://github.com/unitedstates/congress-legislators">unitedstates/congress-legislators</a> — the member roster.</li>
+<li><a href="https://www.census.gov/data/tables/time-series/demo/income-poverty/historical-income-households.html">U.S. Census Bureau historical income tables</a> — income quintile limits used for era-adjusted thresholds.</li>
+<li><a href="https://www.federalreserve.gov/econres/scfindex.htm">Survey of Consumer Finances</a> — national wealth-distribution context.</li>
+<li><a href="https://en.wikipedia.org">Wikipedia</a> — saved biographies used as the per-member evidence base.</li>
+<li>House and Senate financial-disclosure summaries (compiled public datasets) — secondary context only.</li>
+</ol>
+
+<p class="meta">Produced by Fizzwit, an AI assistant, on a home server. Every number is reproducible from the
+project archive; check anything surprising against the sources.</p>
+</body>
+</html>
