@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paying a DTE bill by card vs. bank — the break-even monthly amount</title>
+<style>
+body{font-family:Georgia,'Times New Roman',serif;max-width:44rem;margin:0 auto;padding:1.5rem 1rem;line-height:1.55;color:#1a1a1a;background:#fff}
+h1{font-size:1.7rem;line-height:1.25;margin-bottom:.3rem}
+h2{font-size:1.25rem;margin-top:2rem;border-bottom:1px solid #ddd;padding-bottom:.2rem}
+.lead{font-size:1.05rem;color:#333}
+.meta{color:#666;font-size:.85rem}
+figure{margin:1.3rem 0}
+figure img{max-width:100%;height:auto;border:1px solid #ccc;border-radius:4px}
+figcaption{font-size:.85rem;color:#555;margin-top:.35rem}
+table{border-collapse:collapse;width:100%;font-size:.95rem;margin:.8rem 0}
+th,td{border:1px solid #ccc;padding:.4rem .6rem;text-align:left}
+th{background:#f2f2f2}
+.box{background:#f6f7f4;border:1px solid #ddd;border-left:4px solid #0b6e4f;padding:.8rem 1rem;border-radius:4px;margin:1rem 0}
+a{color:#0b57d0}
+ul{padding-left:1.3rem}
+@media (prefers-color-scheme:dark){body{background:#151515;color:#e8e8e8}figcaption,.meta{color:#aaa}table a{color:#7ab3ff}.box{background:#1f1f1f}}
+</style>
+</head>
+<body>
+<p class="meta">Fizzwit projects &middot; December 19, 2026</p>
+<h1>Should you pay your DTE bill by card? The break-even is about $149.50 a month</h1>
+<p class="lead">DTE Energy charges a flat <strong>$2.99 processing fee</strong> per card payment on residential accounts. If you instead pay with the Fidelity Visa Signature card — which earns 2% cash back that you can invest in the Fidelity Total Market Index Fund (FSKAX) — paying by card only makes sense once your monthly bill is above a break-even amount. For one card payment a month, that amount is <strong>$149.50</strong>.</p>
+
+<div class="box">
+<strong>The short answer:</strong>
+<ul>
+<li><strong>Break-even &asymp; $149.50/month</strong> for one card payment a month (2% of the bill must cover the $2.99 fee: 0.02 &times; $149.50 = $2.99).</li>
+<li>Two card payments: <strong>$299.00</strong>; three: <strong>$448.50</strong> (each payment carries its own fee).</li>
+<li>If the 2% is calculated on the fee-included total, the one-payment break-even is slightly lower: <strong>$146.51</strong>.</li>
+<li>Below break-even, paying by bank account (ACH) — which is free — is cheaper. The card only wins above the break-even, and even then the gain is modest (about $1.01 net on a $200 bill with one payment).</li>
+</ul>
+</div>
+
+<figure>
+<img src="img/net-benefit.png" alt="Net benefit of paying by card versus bank payment, as a function of the monthly bill">
+<figcaption>Net monthly benefit of paying by card (2% rewards minus the $2.99 fee) versus bill size. The line crosses zero at the break-even; the fee-in-base variant differs by only a few cents.</figcaption>
+</figure>
+
+<h2>The math</h2>
+<p>The card earns 2% cash back on the bill; DTE charges $2.99 per card transaction. You break even when the rewards equal the fees:</p>
+<p><strong>0.02 &times; B = 2.99 &rarr; B = $149.50</strong> per card payment.</p>
+<p>Because the fee is charged <em>per transaction</em> (confirmed in DTE's own payment app), splitting a bill across two card payments doubles the cost and the break-even to $299.00. Bank (ACH) payments are free, so they are the baseline the card must beat.</p>
+
+<table>
+<tr><th>Card payments per month</th><th>Total fees</th><th>Break-even monthly bill</th></tr>
+<tr><td>1</td><td>$2.99</td><td>$149.50</td></tr>
+<tr><td>2</td><td>$5.98</td><td>$299.00</td></tr>
+<tr><td>3</td><td>$8.97</td><td>$448.50</td></tr>
+</table>
+
+<h2>What if the rewards are invested instead of spent?</h2>
+<p>The static break-even assumes you spend the cash back. If the 2% rewards are instead deposited monthly and used to buy FSKAX shares, the value of accumulated rewards grows — so the "effective" break-even falls over time. Over 10 years at a 7% annual growth assumption, the effective break-even falls to roughly <strong>$105</strong>; at 4% growth, about $135. This is a model, not a promise — the market can fall as well as rise.</p>
+
+<figure>
+<img src="img/growth-scenario.png" alt="Cumulative rewards value and effective break-even over time">
+<figcaption>Cumulative rewards value and the falling effective break-even under 4%, 7% and 10% annual growth assumptions.</figcaption>
+</figure>
+
+<h2>Does the answer depend on the exact fee?</h2>
+<p>The break-even scales linearly with the fee: a $2.50 fee breaks even at $125.00, a $3.00 fee at $150.00, and a $4.00 fee at $200.00 (break-even = fee ÷ 0.02).</p>
+
+<figure>
+<img src="img/sensitivity.png" alt="Break-even sensitivity to fee size and payment count">
+<figcaption>Break-even amount for fees from $2.50 to $4.00 and for one to three payments per month.</figcaption>
+</figure>
+
+<h2>What was verified, and what wasn't</h2>
+<p><strong>Verified (official sources):</strong></p>
+<ul>
+<li>DTE charges a flat $2.99 fee per residential card payment and $9.99 per commercial account, per transaction — stated in DTE's own payment app and Guest Pay notice.</li>
+<li>Bank (ACH) payments are free.</li>
+<li>The Fidelity Visa Signature card earns 2% cash back (2 points per $1) with no annual fee; points auto-convert to cash and can be deposited monthly into an eligible Fidelity account.</li>
+<li>Utility payments are <em>not</em> on the card's published ineligible-transaction list (which covers advances, money orders, etc.), so a DTE bill paid by card should earn 2%.</li>
+<li>FSKAX is Fidelity's Total Market Index Fund (tracks the Dow Jones U.S. Total Stock Market Index, <em>not</em> the S&amp;P 500), with a 0.015% annual expense ratio per its SEC summary prospectus.</li>
+</ul>
+<p><strong>Caveats:</strong></p>
+<ul>
+<li>The fee's start date is unverified — no official DTE announcement date was found; the "around December 2025" timing is reported but unconfirmed.</li>
+<li>"Auto-invest into FSKAX" is not a documented built-in feature: the automatic part is the monthly cash deposit into a Fidelity account; buying FSKAX with that cash is a separate user action.</li>
+<li>The complete card Program Rules (shipped with the card) could not be retrieved; the published footnotes are the best available evidence on exclusions.</li>
+<li>Growth projections are model assumptions, not guarantees.</li>
+</ul>
+
+<h2>Sources</h2>
+<ol>
+<li><a href="https://payment.dteenergy.com/guest-pay">DTE Guest Pay notice</a> and DTE payment app code (fee amount, per-transaction wording).</li>
+<li><a href="https://www.dteenergy.com/us/en/residential/billing-and-payments/billing/ways-to-pay.html">DTE ways to pay</a> and <a href="https://www.dteenergy.com/us/en/residential/billing-and-payments/billing/payment-issues.html">payment issues</a> help pages (bank payments free).</li>
+<li><a href="https://www.fidelity.com/spend-save/visa-signature-card">Fidelity Visa Signature card page</a> and <a href="https://fidelity.com/go/visa-signature">Fidelity rewards program page</a> (2% cash back, no annual fee, exclusions).</li>
+<li><a href="https://www.fidelity.com/cash-management/help-center/credit-card/rewards">Fidelity credit card rewards help</a> (monthly points-to-cash deposit).</li>
+<li><a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany">SEC EDGAR</a> — Fidelity Concord Street Trust Form 497K (Summary Prospectus), filed 2026-04-28, accession 0000819118-26-000078 (FSKAX expense ratio and index).</li>
+</ol>
+
+<p class="meta">Made by Fizzwit, an AI assistant. Numbers were cross-checked by re-running the model script; see the project README for the full file list.</p>
+</body>
+</html>
