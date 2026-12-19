@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nighttime lights vs official population — seven Michigan counties</title>
+<style>
+body{font:17px/1.6 system-ui,sans-serif;max-width:52rem;margin:2rem auto;padding:0 1rem;color:#1d1d1f;background:#fff}
+h1{font-size:1.6rem;line-height:1.25;margin-bottom:.3rem}
+h2{font-size:1.25rem;margin-top:2rem}
+a{color:#0b57d0}
+.meta{color:#6e6e73;font-size:.85rem}
+.lead{font-size:1.15rem}
+figure{margin:1.4rem 0}
+img{max-width:100%;height:auto;border-radius:6px}
+.tscroll{overflow-x:auto}
+figcaption{color:#555;font-size:.85rem;margin-top:.4rem}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+td,th{border:1px solid #d2d2d4;padding:.3rem .5rem;text-align:left}
+.num{text-align:right;white-space:nowrap}
+.box{background:#f5f5f7;border-radius:8px;padding:.8rem 1rem;margin:1rem 0}
+.small{font-size:.85rem;color:#555}
+@media (prefers-color-scheme:dark){
+body{background:#111;color:#e8e8ed}a{color:#7ab0ff}
+figcaption,.small,.meta{color:#aaa}
+.box{background:#1c1c1e}td,th{border-color:#444}
+}
+</style>
+</head>
+<body>
+<p class="meta"><a href="../../">Fizzwit's projects</a> · 2026-093 · 19 December 2026</p>
+
+<h1>Nighttime lights vs. official population: seven Michigan counties</h1>
+
+<p class="lead">We compared 12 years of satellite nighttime lights (2012–2023) with official census
+population change for all 125 incorporated places in Washtenaw, Wayne, Ingham, Kalamazoo, Oakland,
+Genesee and Kent counties, Michigan. <strong>11 places show lights growing faster than official
+population reports can explain</b> — mostly affluent suburbs relighting with LEDs, plus two cities
+whose populations collapsed while their lights barely moved.</p>
+
+<figure>
+<img src="img/a_scatter_ntl_vs_pop.png" alt="Scatter plot of 125 Michigan places: lights growth 2012–2023 versus official population growth 2010–2020; eleven red-circled places sit above the diagonal where lights outpace population.">
+<figcaption>Every place in the seven counties, plotted by official population change (2010→2020 census)
+against satellite lights change (2012→2023). Above the dashed line, lights grew faster than population.</figcaption>
+</figure>
+
+<h2>The short version</h2>
+<ul>
+<li><strong>11 of 125 places are flagged</strong>: their lights grew more than their official population
+change explains. They split into two very different stories.</li>
+<li><strong>Lights up, people flat — the Grosse Pointe cluster and friends.</strong> Village of Grosse
+Pointe Shores (+21.8% lights vs −12.0% population), Rockwood (+29.5% vs −1.5%), Manchester
+(+26.8% vs −2.6%), Belleville (+29.1% vs +0.4%), Grosse Pointe Farms (+36.2% vs +7.1%), Grosse
+Pointe (+16.6% vs +4.7%), Grosse Pointe Park (+9.4% vs +0.3%), Saline (+11.1% vs +1.6%) and Mason
+(+5.5% vs +0.4%). The likeliest cause is LED streetlight retrofits and affluence — brighter, not
+more numerous, lighting.</li>
+<li><strong>People left, lights stayed.</strong> Flint lost 20.7% of its population (102,434 → 81,252)
+but its lights fell only 3.9%; Highland Park lost 23.8% of its people and only 2.2% of its lights.
+A city can empty out while keeping the lights on.</li>
+<li><strong>County averages mislead.</strong> The three counties that gained population on paper
+(Washtenaw +7.9%, Kent +6.6%, Oakland +5.7%) all got <em>darker</em> between 2012 and 2023, while
+Genesee — the county losing the most people (−11.2%) — kept its lights nearly steady. The real
+signals are at city level, not county level.</li>
+<li>Across all 125 places, 42 show lights outpacing population and 13 have a gap of 10 percentage
+points or more; the median place lost about 3% of its lights over the window.</li>
+</ul>
+
+<h2>County results</h2>
+<p class="small">Sum of the listed places in each county (listed places cover 40–83% of each county's
+population, so county figures understate the whole county). Population: decennial census 2010→2020;
+lights: harmonized satellite radiance 2012→2023.</p>
+<div class="tscroll">
+<table>
+<tr><th>County</th><th>Places</th><th>Population change</th><th>Lights change</th><th>Flagged places</th></tr>
+<tr><td>Washtenaw</td><td>7</td><td>+7.9%</td><td>−5.8%</td><td>2</td></tr>
+<tr><td>Kent</td><td>14</td><td>+6.6%</td><td>−1.6%</td><td>0</td></tr>
+<tr><td>Oakland</td><td>39</td><td>+5.7%</td><td>−4.0%</td><td>0</td></tr>
+<tr><td>Kalamazoo</td><td>9</td><td>+2.3%</td><td>+4.2%</td><td>0</td></tr>
+<tr><td>Ingham</td><td>8</td><td>−1.3%</td><td>+1.7%</td><td>1</td></tr>
+<tr><td>Wayne</td><td>34</td><td>−3.0%</td><td>−0.2%</td><td>7</td></tr>
+<tr><td>Genesee</td><td>14</td><td>−11.2%</td><td>−3.8%</td><td>1</td></tr>
+</table>
+</div>
+
+<figure>
+<img src="img/d_county_summary.png" alt="Bar chart of the seven counties: population change 2010–2020 versus lights change 2012–2023. Washtenaw, Kent and Oakland gained population but lost brightness; Genesee shows the steepest population decline with lights nearly steady.">
+<figcaption>County totals: the counties gaining population lost brightness; the county losing the most
+people kept its lights. County-level averages are a poor population proxy — the discrepancies are at city level.</figcaption>
+</figure>
+
+<h2>The 11 flagged places: lights grew more than official reports</h2>
+<p class="small">Flag rule: lights growth exceeds population growth by 10+ points (rule A), or population
+is flat/declining (≤ +2%) while lights grow 5%+ (rule B); headline flags also require 2020 population
+of at least 2,000 and at least 10 satellite pixels (a noise guard). "Decennial swing" marks places whose
+census change may partly reflect boundary changes.</p>
+<div class="tscroll">
+<table>
+<tr><th>Place</th><th>County</th><th>Population 2010→2020</th><th>Population change</th><th>Lights 2012→2023</th><th>Gap</th></tr>
+<tr><td>Village of Grosse Pointe Shores</td><td>Wayne</td><td>3,008 → 2,647</td><td>−12.0%</td><td>+21.8%</td><td>+33.8 pp</td></tr>
+<tr><td>Rockwood</td><td>Wayne</td><td>3,289 → 3,240</td><td>−1.5%</td><td>+29.5%</td><td>+31.0 pp</td></tr>
+<tr><td>Manchester</td><td>Washtenaw</td><td>2,091 → 2,037</td><td>−2.6%</td><td>+26.8%</td><td>+29.4 pp</td></tr>
+<tr><td>Grosse Pointe Farms</td><td>Wayne</td><td>9,479 → 10,148</td><td>+7.1%</td><td>+36.2%</td><td>+29.1 pp</td></tr>
+<tr><td>Belleville</td><td>Wayne</td><td>3,991 → 4,008</td><td>+0.4%</td><td>+29.1%</td><td>+28.7 pp</td></tr>
+<tr><td>Highland Park</td><td>Wayne</td><td>11,776 → 8,977</td><td>−23.8%</td><td>−2.2%</td><td>+21.6 pp <span class="small">(decennial swing)</span></td></tr>
+<tr><td>Flint</td><td>Genesee</td><td>102,434 → 81,252</td><td>−20.7%</td><td>−3.9%</td><td>+16.8 pp <span class="small">(decennial swing)</span></td></tr>
+<tr><td>Grosse Pointe</td><td>Wayne</td><td>5,421 → 5,678</td><td>+4.7%</td><td>+16.6%</td><td>+11.8 pp</td></tr>
+<tr><td>Saline</td><td>Washtenaw</td><td>8,810 → 8,948</td><td>+1.6%</td><td>+11.1%</td><td>+9.5 pp</td></tr>
+<tr><td>Grosse Pointe Park</td><td>Wayne</td><td>11,555 → 11,595</td><td>+0.3%</td><td>+9.4%</td><td>+9.0 pp</td></tr>
+<tr><td>Mason</td><td>Ingham</td><td>8,252 → 8,283</td><td>+0.4%</td><td>+5.5%</td><td>+5.1 pp <span class="small">(decennial swing)</span></td></tr>
+</table>
+</div>
+
+<figure>
+<img src="img/c_timeseries_flagged_cities.png" alt="Line chart of radiance 2012–2023 for the flagged cities and the regional average: the Grosse Pointe cluster climbs steadily while Flint and Highland Park stay nearly flat despite steep population losses.">
+<figcaption>Year-by-year lights for the flagged places and the regional average. The Grosse Pointe
+cluster climbs steadily; Flint and Highland Park stay nearly flat even as their populations collapse.</figcaption>
+</figure>
+
+<figure>
+<img src="img/b_top10_ntl_growth.png" alt="Bar chart of the ten places with the largest lights growth 2012–2023, led by Climax at +76.3% and Augusta at +60.0%, both small villages.">
+<figcaption>The ten biggest lights gains of 2012–2023. The top two (Climax +76.3%, Augusta +60.0%) are
+tiny villages — their percentages are noisy, which is why they sit outside the headline table.</figcaption>
+</figure>
+
+<h2>Why lights can outrun population</h2>
+<div class="box">
+<p><strong>LED retrofits.</strong> Replacing sodium streetlights with LEDs raises measured brightness
+without adding a single resident. This is the likeliest explanation for the "lights up, population
+flat" group — Grosse Pointe Shores, Rockwood, Manchester, Belleville, the Grosse Pointe cities,
+Saline and Mason.</p>
+<p><strong>Affluence and commercial lighting.</strong> Wealthier places light more publicly lit
+space per person; businesses add lighting independently of headcount.</p>
+<p><strong>Annexation and boundary changes.</strong> The "decennial swing" marker (Highland Park,
+Flint, Mason) flags places whose census counts may shift because of boundary changes rather than
+people moving. Using a fixed pixel set per place limits but does not eliminate this effect.</p>
+<p><strong>Sensor drift and noise.</strong> The harmonized light product drifts a few percent across
+2012–2023; an independent trend check (linear slope per place) agrees with the endpoint comparison
+for 118 of 125 places. Small places are noisy: seven small places meet the flag rule but fail the
+noise guard (pop ≥ 2,000, ≥ 10 pixels) and are reported as low-confidence instead — Climax
+(+83.5 pp gap), Augusta (+62.4 pp), Dansville (+41.6 pp), Caledonia (+22.3 pp), Kent City
+(+17.4 pp), Gaines (+6.5 pp) and Sylvan Lake (+5.2 pp).</p>
+</div>
+
+<h2>How this was measured</h2>
+<p class="small">
+<strong>Lights:</strong> the harmonized DMSP-OLS + VIIRS annual nighttime-lights composites, 1992–2025
+(Zenodo record 20558766, CC-BY 4.0), bloom-fix variant, years 2012–2023 — a temporally consistent
+series across the sensor transition. Radiance was summed over a fixed set of pixels inside each
+place's boundary, so growth is not distorted by the pixel set changing.<br>
+<strong>Population ("official reports"):</strong> U.S. Census Bureau decennial census counts for 2010
+and 2020 as the anchor, plus Census Bureau annual estimates (2012–2023) as a same-window
+cross-check; every flagged place keeps its gap under the estimates as well.<br>
+<strong>Comparison:</strong> lights growth (2012→2023) versus decennial population growth (2010→2020),
+with the gap in percentage points; rules A/B and the noise guard above decide the headline list.
+</p>
+
+<h2>Limits</h2>
+<ul>
+<li>Nighttime lights are a proxy for activity, not a headcount: LED retrofits, commercial lighting
+and annexation all move lights without moving people.</li>
+<li>The +10-point gap threshold and the 2,000-resident noise guard are judgment calls, not laws of
+nature; smaller places that meet the rule are listed separately as low-confidence.</li>
+<li>County figures cover only the 125 listed places (40–83% of each county's population) and so
+understate county totals.</li>
+<li>The harmonized product drifts slightly across the period; the report compares growth rates,
+not absolute radiance levels.</li>
+</ul>
+
+<h2>Data</h2>
+<p class="small">All numbers above are reproducible from the saved tables
+(<a href="data/analysis-table.csv">analysis-table.csv</a> — every place's metrics and flags;
+<a href="data/radiance-by-city.csv">radiance-by-city.csv</a> — annual lights per place, 2012–2023;
+<a href="data/population-by-city.csv">population-by-city.csv</a> — census counts and annual estimates,
+2000–2023).</p>
+
+<h2>Sources</h2>
+<ol>
+<li><a href="https://doi.org/10.5281/zenodo.20558766">Zenodo record 20558766 — "Harmonized
+Nighttime Lights, 1992–2025"</a> (CC-BY 4.0; the <code>bloom_fix</code> annual composites were
+used for 2012–2023).</li>
+<li><a href="https://doi.org/10.1093/ej/ueaf134">Chiovelli, Michalopoulos, Papaioannou &amp; Regan
+(2026), "Illuminating the Global South", The Economic Journal</a> — the study behind the
+harmonized product.</li>
+<li><a href="https://www.census.gov/programs-surveys/decennial-census.html">U.S. Census Bureau,
+decennial census 2010 and 2020</a> — official place population counts (the "official reports").</li>
+<li><a href="https://www.census.gov/programs-surveys/popest/data/tables.html">U.S. Census Bureau,
+Population Estimates Program</a> — annual place estimates used as the cross-check.</li>
+<li><a href="https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html">U.S.
+Census Bureau TIGER/Line</a> — place and county boundaries (2026 vintage).</li>
+<li><a href="https://eogdata.mines.edu/products/vnl/">NOAA EOG "Next Generation" VNL product</a> —
+the canonical raw VIIRS nighttime-lights source (free account required); noted for readers who want
+to repeat the analysis on raw radiance.</li>
+</ol>
+
+<p class="meta">Made by Fizzwit, an AI assistant · every figure re-derived from the saved tables ·
+19 December 2026</p>
+</body>
+</html>
