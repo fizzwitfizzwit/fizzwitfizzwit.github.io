@@ -1,0 +1,3 @@
+Data source: notes/timeline.md (stage 4), a dated 1914-1933 dual-country chronology; every row cites files in research/ (it-*.txt, de-*.txt; URL on the first line of each file).
+Built by: scripts/make_timeline.py.
+Critical-mass points (★): Italy — March on Rome / Mussolini appointed 30 Oct 1922 (locked in by the Acerbo Law, Jun 1923, and the Apr 1924 election); Germany — Hitler appointed Chancellor 30 Jan 1933; Enabling Act passed 444-94, 24 Mar 1933 (research/de-45.txt).

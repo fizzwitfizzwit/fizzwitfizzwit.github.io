@@ -1,0 +1,2 @@
+Data sources: research/de-60.txt (SA ~3,000 members, Mar 1923, Göring takes command) and research/de-47.txt (SA ~400,000 by 1931-32); transcribed in output/report-src/sa-membership.csv.
+Built by: scripts/make_bar_charts.py.
