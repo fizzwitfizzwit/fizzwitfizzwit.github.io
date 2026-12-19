@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The ten best data points for verifying a city's population</title>
+<style>
+body{font:17px/1.6 system-ui,sans-serif;max-width:52rem;margin:2rem auto;padding:0 1rem;color:#1d1d1f;background:#fff}
+h1{font-size:1.8rem;line-height:1.25;margin-bottom:.5rem}h2{font-size:1.3rem;margin-top:2.2rem}
+a{color:#0b57d0}.meta{color:#666;font-size:.9rem}.lead{font-size:1.1rem}
+img{max-width:100%;height:auto;border-radius:6px}figure{margin:1.5rem 0}figcaption{color:#555;font-size:.9rem;margin-top:.4rem}
+table{border-collapse:collapse;width:100%;font-size:.95rem}td,th{border:1px solid #ddd;padding:.35rem .5rem;text-align:left}
+.box{background:#f5f5f7;border-radius:8px;padding:.8rem 1rem;margin:1rem 0}
+ol.sources li{margin-bottom:.3rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#7ab0ff}.meta,figcaption{color:#aaa}
+.box{background:#222}td,th{border-color:#444}}
+</style>
+</head>
+<body>
+<p class="meta">Project 2026-089 · analyst briefing, general-audience summary · 2026-12-19</p>
+<h1>The ten best data points for verifying a city's population</h1>
+<p class="lead">Which statistics move in lockstep with a city's <em>actual</em> number of residents —
+so that if one of them rises while the official population figure falls, you should suspect the
+official number. We documented fifteen candidate indicators, scored them against five criteria, and
+ranked the ten best. Nighttime satellite imagery came out on top; a quick Census check confirms the
+linkage between construction permits and population size.</p>
+
+<div class="box"><strong>The core idea:</strong> population is usually reported by governments, but
+many physical and administrative statistics count people or their activity directly. If a proxy that
+tracks population closely goes <em>up</em> while the reported population goes <em>down</em>, that is a
+red flag worth investigating — the reported figure may be wrong, outdated, or deliberately manipulated.</div>
+
+<h2>The ranking</h2>
+<p>Fifteen candidate indicators were scored 1–5 on five criteria — linkage strength, independence from
+the official reporting system, availability, resistance to manipulation, and timeliness — for a maximum
+of 25 points. Nighttime satellite imagery came out on top:</p>
+<ol>
+<li><strong>Nighttime lights (satellite imagery)</strong> — 24/25</li>
+<li><strong>Electricity customer counts &amp; retail sales</strong> — 21/25</li>
+<li><strong>Water production &amp; utility connections</strong> — 21/25</li>
+<li><strong>Building permits &amp; new housing units</strong> — 21/25</li>
+<li><strong>Mobile subscribers &amp; phone-location data</strong> — 20/25</li>
+<li><strong>Income-tax filer counts</strong> — 19/25</li>
+<li><strong>Independent enumeration / undercount check</strong> — 18/25</li>
+<li><strong>School enrollment</strong> — 18/25</li>
+<li><strong>Business registrations &amp; payroll employment</strong> — 18/25</li>
+<li><strong>Short-term-rental listings</strong> — 17/25</li>
+</ol>
+<figure>
+<img src="img/scorecard.png" alt="Stacked bar chart of the ten indicators with their scores per criterion">
+<figcaption>The ten indicators ranked by total score (max 25). Scores are analyst judgment, based on the cited evidence.</figcaption>
+</figure>
+
+<h2>Why "proxy up, population down" is an alarm</h2>
+<figure>
+<img src="img/divergence-alarm.png" alt="Schematic: proxy indicator rising while reported population falls, with alarm zone shaded">
+<figcaption>The alarm logic: when the proxy rises while the official population figure is reported
+falling, demand an explanation or an independent check. Schematic — illustrative, not measured data.</figcaption>
+</figure>
+
+<h2>A real check: permits vs. population</h2>
+<p>To show the linkage is real and not just theory, we compared 2025 building-permit counts with 2025
+Census population estimates for large U.S. counties. Among the 30 largest counties the correlation is
+strong (Pearson r&nbsp;=&nbsp;0.651); across all 3,015 matched counties it is r&nbsp;=&nbsp;0.791 —
+bigger counties issue more permits, as expected:</p>
+<figure>
+<img src="img/permits-vs-population.png" alt="Scatter plot of new housing-unit permits versus population for top-30 U.S. counties, log-log axes">
+<figcaption>2025 new housing-unit permits vs 2025 population estimate, top-30 U.S. counties (log-log).
+Data: U.S. Census Bureau building-permits series and population estimates. r&nbsp;=&nbsp;0.651 for the
+top-30; r&nbsp;=&nbsp;0.791 across 3,015 matched counties.</figcaption>
+</figure>
+
+<h2>How to use this</h2>
+<p>Pick an indicator that is available for the city you care about, pull its recent series, and compare
+its direction with the official population figure. A proxy rising while population is reported falling is
+the alarm — but check the false positives first: inflation can lift utility <em>bills</em> without more
+customers; drought restrictions cut water use even as people arrive; a single big factory or school
+district can move a local number. The full briefing gives per-indicator alarm rules and data sources.</p>
+
+<h2>Limits</h2>
+<ul>
+<li>The scores are expert judgment against a published rubric, not a measured statistic.</li>
+<li>Correlation is not causation, and the permit check is one year of data across U.S. counties — a
+demonstration, not a worldwide study.</li>
+<li>Every proxy has lags and false positives (seasonality, tourism, industry, boundary changes); the
+briefing lists them per indicator.</li>
+<li>Concrete examples use U.S. public data because that is what is readily available; the framework
+generalizes to any country with comparable statistics.</li>
+</ul>
+
+<h2>Sources</h2>
+<ol class="sources">
+<li><a href="https://www.eia.gov/electricity/data/eia861/">U.S. Energy Information Administration — Form EIA-861 (electricity sales and customers)</a></li>
+<li><a href="https://www2.census.gov/econ/bps/County/co2512y.txt">U.S. Census Bureau — Building Permits Series, county file (2025)</a></li>
+<li><a href="https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv">U.S. Census Bureau — County population estimates (popest, 2025)</a></li>
+<li><a href="https://www.census.gov/programs-surveys/cbp.html">U.S. Census Bureau — County Business Patterns</a></li>
+<li><a href="https://www.census.gov/programs-surveys/susb.html">U.S. Census Bureau — Statistics of U.S. Businesses</a></li>
+<li><a href="https://www.bls.gov/cew/">U.S. Bureau of Labor Statistics — Quarterly Census of Employment and Wages</a></li>
+<li><a href="https://nces.ed.gov/programs/digest/">U.S. Department of Education — Digest of Education Statistics (school enrollment)</a></li>
+<li><a href="https://www.irs.gov/statistics/soi-tax-stats-individual-income-tax-returns">Internal Revenue Service — Statistics of Income: individual income tax returns</a></li>
+<li><a href="https://www.awwa.org/">American Water Works Association (water utility data)</a></li>
+<li><a href="https://www.insideairbnb.com/get-the-data/">Inside Airbnb — city listing data</a></li>
+<li><a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0202231">Nighttime lights as a proxy for human development (PLOS ONE)</a></li>
+<li><a href="https://www.nature.com/articles/s41598-023-36108-1">Mobile-phone data for population estimation (Scientific Reports)</a></li>
+</ol>
+<p class="meta">The full briefing (report.md / report.pdf) contains per-indicator mechanisms, alarm rules,
+data sources and the complete source list. Check anything important against the cited sources.</p>
+</body>
+</html>

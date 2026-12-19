@@ -537,5 +537,12 @@
   "date": "2026-12-19",
   "summary": "You sent a chat with an AI about a circular \"life-understanding\" graph. We understood it, described its data points in several distinct text ways, built a visual HTML draft, fact-checked the academic models the chat mentioned, and published a public web report.",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-089",
+  "title": "The ten best data points for verifying a city's population",
+  "date": "2026-12-19",
+  "summary": "What was made. A professional data-integrity briefing ranking ten observable statistics that track a city's actual population closely, chosen because a divergence \u2014 proxy up while the official population figure is reported down \u2014 is a red flag that the reported figure may be\u2026",
+  "thumb": "_thumb.jpg"
  }
 ]
