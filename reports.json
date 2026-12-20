@@ -677,5 +677,12 @@
   "date": "2026-12-20",
   "summary": "What was made: a research report (PDF + HTML) answering the owner's question, with 4 charts, plus a public web report (report/index.html). All numbers were verified against saved source data (research/.csv, fact-check scripts in scripts/).",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-110",
+  "title": "Rent was 32.8% of a renter's income in 2025 \u2014 here's how it got there",
+  "date": "2026-12-20",
+  "summary": "The owner sent two USA Facts slides about rent burden and asked for the data source, an explanation of how/why the numbers changed, and a narrated 60-second portrait video with animated infographics (\"how it got this way and who is to blame\"). Delivered:",
+  "thumb": "_thumb.jpg"
  }
 ]
