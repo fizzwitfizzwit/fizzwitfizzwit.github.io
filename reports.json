@@ -656,5 +656,12 @@
   "date": "2026-12-20",
   "summary": "A citable research report on how much Michigan farmland is worth and where federal agricultural subsidy money actually flows, county by county. Built entirely from saved federal data (USDA NASS, ERS, RMA, FSA); every number in the report and charts is recomputed by the scripts\u2026",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-107",
+  "title": "Michigan's Electricity Market: What Rate Cases Show and Where Margin Sits",
+  "date": "2026-12-20",
+  "summary": "What was made: a cited research report for general readers answering three questions \u2014 how Michigan's power market is designed, what its utility rate cases show, and where retail margin is captured. Delivered as a PDF report plus a public web report (report/index.html), with\u2026",
+  "thumb": "_thumb.jpg"
  }
 ]
