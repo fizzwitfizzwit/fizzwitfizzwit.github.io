@@ -1,0 +1,4 @@
+label,value_min,value_max,note,sources
+2026-004 estimate (Fibrex),14900,14900,"≈ $14,900 supply-only (est.)",research/costs.md §1; 2026-004 design/windows.md schedule
+Plastic-free — costs.md band,20000,30000,"≈ $20,000–30,000 (est.)",research/costs.md §3
+Plastic-free — candidates.md band,17900,23900,"delta band +$3,000–9,000 (est.)",research/candidates.md §5
