@@ -663,5 +663,12 @@
   "date": "2026-12-20",
   "summary": "What was made: a cited research report for general readers answering three questions \u2014 how Michigan's power market is designed, what its utility rate cases show, and where retail margin is captured. Delivered as a PDF report plus a public web report (report/index.html), with\u2026",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-108",
+  "title": "daft-punk-producer \u2014 an AI skill that makes Daft Punk\u2013style music",
+  "date": "2026-12-20",
+  "summary": "A reusable OpenClaw skill, daft-punk-producer, plus a demo package proving it works end to end. Given a short brief (era, tempo, mood, hook, length, format), the skill produces a complete, modular music-production package: an arrangement blueprint (section bar map + automation),\u2026",
+  "thumb": "_thumb.jpg"
  }
 ]
