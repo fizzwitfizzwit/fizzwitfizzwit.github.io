@@ -1,0 +1,4 @@
+label,value,pct,note,source
+USA — confirmed Gen-X,9,18%,research/us-top50.csv (Forbes 400 2026; https://www.forbes.com/forbes-400/; accessed 2026-12-20)
+Germany — confirmed Gen-X,5,10%,research/de-top50.csv (Vermögensmagazin top-50; vermogenmagazin.de; accessed 2026-12-20)
+Germany — upper bound,28,56%,research/de-top50.csv (23 of 50 birth years undocumented; upper bound only)

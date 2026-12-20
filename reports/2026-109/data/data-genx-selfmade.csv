@@ -1,0 +1,6 @@
+label,value,source
+us_selfmade,7,research/us-top50.csv (Forbes 400 2026; https://www.forbes.com/forbes-400/)
+us_inherited,2,research/us-top50.csv (Forbes 400 2026; https://www.forbes.com/forbes-400/)
+de_selfmade,0,research/de-top50.csv (Vermögensmagazin; vermogenmagazin.de)
+de_inherited,5,research/de-top50.csv (Vermögensmagazin; vermogenmagazin.de)
+de_undocumented,23,research/de-top50.csv (23 of 50 birth years undocumented; bound only)

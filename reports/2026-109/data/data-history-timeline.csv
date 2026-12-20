@@ -1,0 +1,10 @@
+year,year_label,event,up,source
+1862,1862,"Opel founds his company",yes,research/pages/hist-opel.txt
+1886,1886,"Bosch founds his workshop",no,research/pages/hist-bosch.txt
+1906,1906,"First uniform inheritance tax (Erbschaftsteuer)",yes,research/pages/hist-erbst-de.txt
+1948,1948,"Currency reform — start of the Wirtschaftswunder",no,research/pages/hist-wirtschaftswunder.txt
+2006,2006,"Constitutional Court (1 BvL 10/02) against valuation rules",yes,research/pages/hist-erbst-de.txt
+2009,2009,"Reform: 85%/100% business-asset exemption",no,research/pages/hist-erbst-de.txt
+2014,2014,"Constitutional Court (1 BvL 21/12) strikes exemptions down",yes,research/pages/hist-bverfg2014-entscheid.txt
+2016,2016,"Tightening keeps most reliefs",no,research/pages/hist-taz-beckert.txt
+2025,2025,"75% of German billionaires are heirs (Forbes)",yes,research/pages/hist-forbes-liste.txt

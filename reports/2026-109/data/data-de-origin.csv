@@ -1,0 +1,5 @@
+label,value,pct,source
+inherited,30,60%,research/de-top50.csv (Vermögensmagazin top-50; vermogenmagazin.de; accessed 2026-12-20)
+family_firm,8,16%,research/de-top50.csv (Vermögensmagazin top-50; vermogenmagazin.de)
+self-made,7,14%,research/de-top50.csv (Vermögensmagazin top-50; vermogenmagazin.de)
+unknown,5,10%,research/de-top50.csv (unclassified entries; recorded as gap)

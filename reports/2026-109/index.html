@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How much of the top 50 wealthiest people are Gen-X?</title>
+<style>
+body{font:17px/1.6 system-ui,sans-serif;max-width:52rem;margin:0 auto;padding:1rem;color:#1d1d1f;background:#fff}
+h1{font-size:1.6rem;line-height:1.25}h2{font-size:1.25rem;margin-top:2rem}
+a{color:#0b5bd3}
+.meta{color:#666;font-size:.9rem}.lead{font-size:1.05rem}
+img{max-width:100%;height:auto;border-radius:6px}
+figure{margin:1.2rem 0}figcaption{color:#555;font-size:.9rem;margin-top:.4rem}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+td,th{border:1px solid #ccc;padding:.4rem .5rem;text-align:left;vertical-align:top}
+.box{background:#f5f5f5;border-radius:8px;padding:.8rem 1rem;margin:1rem 0}
+.verdict{font-weight:700}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}
+.box{background:#1c1c1e}td,th{border-color:#333}figcaption,.meta{color:#aaa}img{background:#fff}}
+</style>
+</head>
+<body>
+<p class="meta">Project 2026-109 &middot; researched 2026-12-20</p>
+<h1>How much of the top 50 wealthiest people are Gen-X?</h1>
+<p class="lead">The owner asked how many of the top 50 wealthiest people in the USA and Germany are Generation X, how many of those are self-made vs inherited, and when Germany last had more self-made wealthy people. We checked four claims against the current published rich lists. Three of the four claims need correction; the details and sources are below.</p>
+
+<h2>The verdict on the four claims</h2>
+<table>
+<tr><th>Claim</th><th>Verdict</th><th>What the data shows</th></tr>
+<tr><td>In the USA, 12 of the 50 wealthiest are Gen-X</td><td class="verdict">Too high</td><td>9 of 50 are Gen-X (born 1965&ndash;1980) in the Forbes 400 2026 list.</td></tr>
+<tr><td>In Germany, 20 of the 50 are Gen-X</td><td class="verdict">Not confirmed</td><td>Only 5 of the 50 are confirmed Gen-X in the Verm&ouml;gensmagazin list; 23 of the 50 entries have no documented birth year, so the honest count is between 5 and 28. Nothing in the saved sources supports 20.</td></tr>
+<tr><td>In the USA, 9 of those 12 are self-made</td><td class="verdict">Corrected</td><td>Of the 9 Gen-X Americans, 7 are self-made and 2 are inherited.</td></tr>
+<tr><td>In Germany, all 20 are inherited</td><td class="verdict">Holds for what is confirmed</td><td>All 5 confirmed Gen-X Germans are heirs/family wealth; none is self-made. The number 20 itself is not confirmed.</td></tr>
+</table>
+
+<h2>USA findings</h2>
+<p>Source: the Forbes 400 (Forbes' annual US rich list, accessed 2026-12-20), top 50 US-resident billionaires. Gen-X = born 1965&ndash;1980 (Pew Research Center definition).</p>
+<ul>
+<li><strong>9 of the 50</strong> are Gen-X (18%): Elon Musk, Larry Page, Michael Dell, Sergey Brin, Ken Griffin, Peter Thiel, Lyndal Stephens Greth, Robert Pera, MacKenzie Scott.</li>
+<li>Of those 9: <strong>7 are self-made</strong> (Musk, Page, Dell, Brin, Griffin, Thiel, Pera &mdash; Forbes' own per-person self-made labels) and <strong>2 are inherited</strong> (Lyndal Stephens Greth &mdash; oil &amp; gas family; MacKenzie Scott &mdash; wealth from a divorce settlement, labelled &ldquo;inherited&rdquo; by Forbes).</li>
+<li>The 9 Gen-X members hold about 38% of the top-50's wealth ($1,888.4bn of $4,972.8bn).</li>
+</ul>
+<figure><img src="img/genx-share-us-de.png" alt="Bar chart: Gen-X share of the top 50 &mdash; USA 9 confirmed (18%), Germany 5 confirmed with an upper bound of 28"><figcaption>Gen-X share of the top 50. Germany's hatched bar is an upper bound (23 of 50 German birth years are undocumented). <a href="data/data-genx-share.csv">chart data</a></figcaption></figure>
+<figure><img src="img/genx-selfmade-vs-inherited.png" alt="Bar chart: self-made vs inherited among Gen-X members of the US and German top 50"><figcaption>USA: 7 self-made vs 2 inherited among the 9 Gen-X. Germany: all 5 confirmed Gen-X are inherited or family wealth. <a href="data/data-genx-selfmade.csv">data</a></figcaption></figure>
+
+<h2>Germany findings</h2>
+<p>Source: the Verm&ouml;gensmagazin &bdquo;Die reichsten Deutschen&rdquo; top-50 (individuals list, accessed 2026-12-20), cross-checked against Manager Magazin.</p>
+<ul>
+<li><strong>5 confirmed Gen-X</strong> in the top 50: Stefan Quandt, Ludwig Merckle, Christian Boehringer, Hubertus von Baumbach, Alexander Otto. <strong>23 of the 50 entries have no documented birth year</strong>, so the true Gen-X count is somewhere between 5 and 28 &mdash; the saved sources do not support 20.</li>
+<li>All 5 confirmed Gen-X Germans are heirs or founding-family members; <strong>none is self-made</strong>. The self-made founders in the top 50 (Dieter Schwarz, Andreas von Bechtolsheim, Hasso Plattner, the Struengmann brothers, Dirk Rossmann, Dietmar Hopp) were all born 1939&ndash;1955.</li>
+<li>Overall origins of the German top 50: <strong>30 inherited, 8 family-business, 7 self-made, 5 unknown</strong> &mdash; about 76% inherited or family wealth.</li>
+</ul>
+<figure><img src="img/de-fortune-origin.png" alt="Bar chart of the origins of wealth in Germany's top 50: 30 inherited, 8 family firm, 7 self-made, 5 unknown"><figcaption>Where the wealth of Germany's top 50 comes from: 60% inherited, 16% family business, 14% self-made, 10% unknown. <a href="data/data-de-origin.csv">data</a></figcaption></figure>
+
+<h2>History: when Germany had more self-made wealthy people</h2>
+<p>Two eras stand out: the <strong>Gr&uuml;nderzeit / Kaiserzeit founders</strong> (roughly 1860s&ndash;1914: Adam Opel, Robert Bosch, August Thyssen, Hugo Stinnes, Friedrich and Alfred Krupp &mdash; first-generation industrialists) and the <strong>post-war Wirtschaftswunder</strong> (from 1948), when old fortunes were shattered and new family firms were built. Caveat: even then the very top fortunes quickly became dynastic, so &ldquo;more self-made&rdquo; describes the founder generation, not the very top by 1914.</p>
+<p><strong>What changed in policy:</strong> Germany's inheritance tax (Erbschaftsteuer, first passed uniformly in 1906) was reshaped rather than abolished. A 2006 constitutional ruling forced market-value taxation; the 2008/09 reform added sweeping exemptions (85% standard, up to 100% for business assets); the Constitutional Court struck those exemptions down in December 2014 (1 BvL 21/12); the 2016 reform kept most reliefs. Measured results: about &euro;400bn of business assets passed tax-free between 2009 and 2020; two-thirds of heirs above &euro;100m paid no inheritance tax in 2018; inheritance tax raises only about &euro;7bn a year. Today roughly 75% of German billionaires are heirs.</p>
+<p><strong>Interpretation (stated as interpretation):</strong> the shift to inherited wealth is mostly the maturation and compounding of 19th/20th-century family firms in a mature economy; the tax reforms made passing dynastic wealth nearly tax-free, but no single law caused the change.</p>
+<figure><img src="img/germany-history-timeline.png" alt="Timeline of German founder eras and inheritance-tax policy events from 1862 to 2025"><figcaption>Timeline of the founder eras and the inheritance-tax policy chain, 1862&ndash;2025. <a href="data/data-history-timeline.csv">data</a></figcaption></figure>
+
+<h2>Method and sources</h2>
+<ul>
+<li><strong>USA list:</strong> Forbes 400, accessed 2026-12-20, filtered to US-resident billionaires, top 50 by net worth. Self-made labels are Forbes' own per-person flags. <a href="https://www.forbes.com/forbes-400/">forbes.com/forbes-400</a></li>
+<li><strong>Germany:</strong> Verm&ouml;gensmagazin &bdquo;Die reichsten Deutschen&rdquo; top-50 (individuals list, accessed 2026-12-20); each entry classified from saved biographical sources, cross-checked against Manager Magazin. <a href="https://www.vermoegenmagazin.de/die-reichsten-deutschen/">vermoegenmagazin.de/die-reichsten-deutschen</a></li>
+<li><strong>Gen-X definition:</strong> born 1965&ndash;1980, per Pew Research Center (via Wikipedia). <a href="https://en.wikipedia.org/wiki/Generation_X">en.wikipedia.org/wiki/Generation_X</a></li>
+<li><strong>History:</strong> de.wikipedia &bdquo;Erbschaftsteuer in Deutschland&rdquo; (policy chain 1906&ndash;2016); BVerfG ruling 1 BvL 21/12 (2014); reporting on inheritance outcomes by Spiegel and S&uuml;ddeutsche Zeitung; de.wikipedia &bdquo;Liste der reichsten Deutschen&rdquo; for the 75%-heirs figure.</li>
+</ul>
+
+<h2>Limits</h2>
+<ul>
+<li>The German list is a magazine list; 23 of its 50 entries have no documented birth year, so the German Gen-X count is a bound (5 confirmed, at most 28), not a point value.</li>
+<li>Rich lists change: both lists are 2026 snapshots; rankings and net worths move with markets.</li>
+<li>&ldquo;Self-made&rdquo; follows Forbes' own labels for the USA; some labelled self-made founders had family business backgrounds (noted in the full report). MacKenzie Scott's wealth came from a divorce settlement, not inheritance; Forbes' label is kept for consistency.</li>
+<li>The two lists count differently (Forbes counts some &ldquo;&hellip; and family&rdquo; entries as one row); counts here follow each list as published.</li>
+<li>Two historical sources (a Surplus analysis and a 2015 academic study on inheritance) could not be fetched directly; they are cited via the saved Wikipedia pages that reference them.</li>
+</ul>
+
+<p class="meta">Every number here is backed by the saved source data behind the charts (linked above) and the full report (report.pdf in the project archive). Researched and assembled 2026-12-20.</p>
+</body>
+</html>

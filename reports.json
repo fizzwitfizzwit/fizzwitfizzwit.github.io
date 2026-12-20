@@ -670,5 +670,12 @@
   "date": "2026-12-20",
   "summary": "A reusable OpenClaw skill, daft-punk-producer, plus a demo package proving it works end to end. Given a short brief (era, tempo, mood, hook, length, format), the skill produces a complete, modular music-production package: an arrangement blueprint (section bar map + automation),\u2026",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-109",
+  "title": "How much of the top 50 wealthiest people are Gen-X?",
+  "date": "2026-12-20",
+  "summary": "What was made: a research report (PDF + HTML) answering the owner's question, with 4 charts, plus a public web report (report/index.html). All numbers were verified against saved source data (research/.csv, fact-check scripts in scripts/).",
+  "thumb": "_thumb.jpg"
  }
 ]
