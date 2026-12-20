@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Filtering US rent and income by natural beauty</title>
+<style>
+body{font:17px/1.6 system-ui,sans-serif;max-width:52rem;margin:2rem auto;padding:0 1rem;color:#111;background:#fff}
+h1{font-size:1.7rem;line-height:1.25}h2{font-size:1.25rem;margin-top:2rem}a{color:#0b57d0}
+.meta{color:#666;font-size:.9rem}.lead{font-size:1.1rem}img{max-width:100%;height:100%}
+figure{margin:1.5rem 0}figcaption{color:#555;font-size:.9rem}table{border-collapse:collapse;width:100%;font-size:.95rem}
+td,th{border:1px solid #ddd;padding:.35rem .5rem;text-align:left}.box{background:#f6f8fa;border-radius:8px;padding:.8rem 1rem}
+code{background:#f0f0f0;padding:.1rem .3rem;border-radius:4px;font-size:.9em}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#7ab6ff}.meta,figcaption{color:#aaa}
+.box{background:#1c2128}td,th{border-color:#444}code{background:#222}}
+</style></head>
+<body>
+<p class="meta"><a href="../../">Fizzwit's projects</a> · Project 2026-114 · December 2026</p>
+<h1>Filtering US rent and income by natural beauty</h1>
+<p class="lead">Can national US rent and income statistics be filtered to exclude places nobody wants to live in — the Dakotas, Nebraska, Kansas, Oklahoma? We tested three ideas against every US county with real Census data. The suspicion that <em>population density</em> would fail turned out to be right; the other two ideas work only as parts of a documented composite score. That score keeps 873 of 3,144 counties — and it raises measured rent and income together, which is the honest catch.</p>
+
+<h2>What the national numbers actually measure</h2>
+<p>The official Census figure (ACS 5-year 2023) is <strong>$78,538</strong> median household income and <strong>$1,348</strong> median gross rent, a rent burden of 20.60%. That number is computed over <em>households</em>, so a state with half a million people moves it by pennies — the "empty states drag it down" feeling is mostly a cost-of-living contrast, not an arithmetic artefact. What does change the number is the weighting convention: if every county counts once, the figures fall to $66,073 and $938 — 19.6% and 32.1% below the population-weighted mean of the same county values ($82,146 and $1,381).</p>
+<table>
+<tr><th>Statistic (ACS 5-year 2023)</th><th>Median rent</th><th>Median income</th><th>Rent burden</th></tr>
+<tr><td>Official national row</td><td>$1,348</td><td>$78,538</td><td>20.60%</td></tr>
+<tr><td>Population-weighted mean of 3,144 county medians</td><td>$1,381</td><td>$82,146</td><td>20.21%</td></tr>
+<tr><td>Unweighted mean of 3,144 county medians</td><td>$938</td><td>$66,073</td><td>17.19%</td></tr>
+</table>
+
+<h2>The three ideas, tested</h2>
+<ul>
+<li><strong>(a) Within 1 hour's drive of a national park</strong> — keeps just 116 counties (19.7 M people, 5.9% of the US) and <em>lowers</em> measured income by 7.2%: park proximity picks remote small places, and misses beautiful Lassen County, CA, whose centroid is ~108 road-km from the nearest park. A booster, not a filter.</li>
+<li><strong>(b) A geological/biological description</strong> — the core of what works. EPA ecoregion class + mountain relief + distance to water, combined into a "geography" score, separates the two worlds: it keeps Alpine and Lassen, CA, and drops Dickey, ND and Sherman, KS.</li>
+<li><strong>(c) Population density</strong> — fails exactly as suspected. Any threshold that keeps Lassen (6.9 people/sq mi) also keeps Sherman, KS (5.6); any that drops Sherman also drops Lassen. Dickey, ND (4.4) is indistinguishable from Alpine, CA (2.3). Kept and dropped counties overlap across the whole density range.</li>
+</ul>
+<figure><img src="img/chart2-density-vs-amenity.png" alt="Scatter plot of population density versus amenity score for 3,144 US counties, showing kept and dropped counties overlapping across the entire density range, with named example counties marked">
+<figcaption>Chart 2 — density cannot separate beautiful-sparse counties (Lassen CA, kept) from featureless-sparse ones (Sherman KS, dropped).</figcaption></figure>
+
+<h2>The filter that works</h2>
+<p>The recommended filter is a documented composite: <code>amenity_score = 0.6·geography + 0.25·park access + 0.15·migration guard</code>, cut at 0.40. Geography is idea (b) made measurable; park access is idea (a) as a booster; the migration guard lifts counties where people actually moved in (2020–2025), but never vetoes. It keeps <strong>873 of 3,144 counties and 131.9 million people — 40% of the US population</strong> — and keeps every "beautiful but sparse" county we named as a test case while dropping every plains county we named.</p>
+<figure><img src="img/chart3-filter-map.png" alt="Map of the contiguous United States with 873 counties colored green where the recommended amenity filter keeps them and 2,271 in light gray where it drops them">
+<figcaption>Chart 3 — the recommended filter (amenity score ≥ 0.40). Green = kept. Alaska and Hawaii are in the analysis but omitted from the map.</figcaption></figure>
+<figure><img src="img/chart1-baseline-vs-filters.png" alt="Horizontal bar charts comparing median rent, median household income and rent burden across the unweighted and population-weighted baselines and seven candidate filters">
+<figcaption>Chart 1 — baselines and every candidate filter. The recommended filter raises rent +8.9% and income +4.8% over the population-weighted baseline.</figcaption></figure>
+
+<h2>What the filter changes — and what it does not</h2>
+<p>Filtered counties measure <strong>$1,504 rent and $86,123 income</strong> (+8.9% and +4.8% over the population-weighted baseline; burden 20.96% vs 20.21%). Beauty is not livability: filtering for scenery raises rent and income <em>together</em>, so the honest statistic is the ratio, not either level. The filter is biased by construction — it excludes the cheap regions where lower-cost housing concentrates — so it must always be printed beside the unfiltered baseline. It answers "what do scenic places cost and earn", never "what does a typical American face".</p>
+
+<h2>Do people agree? Mostly — with one caveat</h2>
+<p>Across 3,134 counties, the amenity score correlates +0.47 (Spearman) with net domestic migration 2020–2025 and +0.41 with rent: people did move toward scenic places, and those places cost more. But migration also tracks jobs and booms — Cass County, ND gained 6,297 people while scoring low on geography — which is why migration enters the filter only as a guard that lifts, never vetoes.</p>
+<figure><img src="img/chart4-revealed-preference.png" alt="Two scatter plots: amenity score versus net domestic migration 2020-2025 on a symlog scale, and amenity score versus median gross rent, showing a positive relationship in both">
+<figcaption>Chart 4 — people moved toward scenic places (left), and scenic places cost more (right).</figcaption></figure>
+
+<h2>How to ask an AI for this</h2>
+<p>The delivery includes a county-level dataset (<code>county-amenity-filter.csv</code>: one row per county with rent, income, burden, park metrics, geography components, amenity score and filter flags) and ready-to-paste prompts. Example:</p>
+<div class="box">"Using <code>county-amenity-filter.csv</code>, compute the population-weighted median household income and median gross rent across all counties with <code>recommended_filter = 1</code>. Show the result beside the unfiltered national values ($78,538 income / $1,348 rent, ACS 5-year 2023). State how many counties passed the filter."</div>
+
+<h2>Limits</h2>
+<ul>
+<li>Park drive time is an approximation: great-circle distance × one OSRM-calibrated road factor (median 1.337, ±30%), not full routing.</li>
+<li>Beauty is proxied by observables (ecoregion class, relief, water, park access); the ecoregion→scenic mapping and the 0.40 threshold are documented judgement calls, with published sensitivity.</li>
+<li>Protected-land share is western-biased and measures land, not enjoyment.</li>
+<li>10 rent and 2 income values are suppressed (empty, never 0); Alaska/Hawaii lack ecoregion data (a neutral class is applied); Puerto Rico has no composite score and is outside the 3,144-county frame.</li>
+<li>The filter overstates the typical American by design: it excludes cheap regions, so filtered rent and income rise together.</li>
+</ul>
+
+<h2>Sources</h2>
+<ol>
+<li><a href="https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/">US Census Bureau, ACS 5-year 2023 summary-file tables</a> (B01001 population, B19013 income, B25064 rent)</li>
+<li><a href="https://www2.census.gov/geo/tiger/GENZ2025/shp/cb_2025_us_county_20m.zip">Census TIGER cb_2025 county boundaries</a></li>
+<li><a href="https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv">Census PEP county population estimates, 2020–2025</a> (migration)</li>
+<li><a href="https://www.epa.gov/eco-research/level-iii-and-iv-ecoregions">US EPA Level-III ecoregions</a></li>
+<li><a href="https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States">List of national parks of the United States</a> (coordinates); <a href="https://www.nps.gov/subjects/gis/tools-and-data.htm">NPS GIS data and tools</a></li>
+<li><a href="https://www.sciencebase.gov/catalog/item/5cc0e871e4b09b8c0b729345">PAD-US 2.0 protected-areas database</a> (USGS ScienceBase)</li>
+<li><a href="https://project-osrm.org/">OSRM public demo router</a> (road-distance calibration)</li>
+<li><a href="https://www.nationalmap.gov/">USGS The National Map / 3D Elevation Program</a> (relief tiles)</li>
+<li><a href="https://www.naturalearthdata.com/">Natural Earth</a> (10 m coastlines and lakes)</li>
+</ol>
+<p class="meta">Made by an AI assistant on a home server. Every figure traces to a saved source file; the full 10-page report and the dataset ship with the project. Check anything before relying on it.</p>
+</body></html>
