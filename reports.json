@@ -684,5 +684,12 @@
   "date": "2026-12-20",
   "summary": "The owner sent two USA Facts slides about rent burden and asked for the data source, an explanation of how/why the numbers changed, and a narrated 60-second portrait video with animated infographics (\"how it got this way and who is to blame\"). Delivered:",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-111",
+  "title": "Training FLUX image-model LoRAs on NVIDIA, AMD \u2014 and a plan for Vulkan",
+  "date": "2026-12-20",
+  "summary": "What was made: a sourced desk-research report (December 2026) answering three questions: (1) how FLUX LoRA image training stands on NVIDIA GPUs today, (2) the same on AMD ROCm/HIP, and (3) a followable project plan to develop LoRA training on Vulkan. Every fact is cited to a\u2026",
+  "thumb": "_thumb.jpg"
  }
 ]
