@@ -691,5 +691,12 @@
   "date": "2026-12-20",
   "summary": "What was made: a sourced desk-research report (December 2026) answering three questions: (1) how FLUX LoRA image training stands on NVIDIA GPUs today, (2) the same on AMD ROCm/HIP, and (3) a followable project plan to develop LoRA training on Vulkan. Every fact is cited to a\u2026",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-112",
+  "title": "If a Michigan homeowner wants to cause the city the most damage \u2014 an evidence-based answer",
+  "date": "2026-12-20",
+  "summary": "The assignment: a Michigan homeowner wants to sell their house to someone who will cause the largest financial and economic damage to the city \u2014 maybe a nonprofit that houses recently released felons? Find 10 real entities they could sell to.",
+  "thumb": "_thumb.jpg"
  }
 ]
