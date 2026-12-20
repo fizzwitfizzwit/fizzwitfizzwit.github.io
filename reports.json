@@ -649,5 +649,12 @@
   "date": "2026-12-20",
   "summary": "A research report answering three questions: what the Great Lakes freight is, who owns the ships and ports, and where the shipping money goes. Full report as HTML + PDF, two charts with their underlying data, and a public web report for general readers.",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-106",
+  "title": "Michigan Farmland Prices & Farm Subsidy Flows",
+  "date": "2026-12-20",
+  "summary": "A citable research report on how much Michigan farmland is worth and where federal agricultural subsidy money actually flows, county by county. Built entirely from saved federal data (USDA NASS, ERS, RMA, FSA); every number in the report and charts is recomputed by the scripts\u2026",
+  "thumb": "_thumb.jpg"
  }
 ]
