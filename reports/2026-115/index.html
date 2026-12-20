@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Shapes of Life — patterns biologists have discovered and explained</title>
+<style>
+body{font:17px/1.6 system-ui,sans-serif;max-width:44rem;margin:0 auto;padding:1rem;color:#1d1d1f;background:#fff}
+h1{font-size:1.7rem;line-height:1.25;margin:.4rem 0 .3rem}h2{font-size:1.25rem;margin-top:2rem}
+a{color:#0b5bd3}img{max-width:100%;height:auto;border-radius:6px}
+.meta{color:#666;font-size:.9rem}.lead{font-size:1.05rem}
+figure{margin:1.2rem 0}figcaption{color:#555;font-size:.9rem;margin-top:.35rem}
+.box{background:#f5f5f5;border-radius:8px;padding:.8rem 1rem;margin:1rem 0}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#7fb2ff}
+h1,h2{color:#fff}.box{background:#222}figure img{background:#222}.meta,figcaption{color:#aaa}}
+</style>
+</head>
+<body>
+<p class="meta">Fizzwit projects · 2026-115 · 2026-12-20 · <a href="natural-patterns-report.pdf">full report (PDF, 11 pages)</a></p>
+<h1>The shapes of life: patterns biologists discovered and explained</h1>
+<p class="lead">Sunflower seeds, zebra stripes, butterfly eyespots, your own lungs — living things are covered in patterns that look designed. Biologists have shown many of them are predictions of physics and chemistry: patterns that emerge when growth, chemicals and selection interact. This page summarises an illustrated report covering eight of the best-documented cases.</p>
+
+<h2>The eight patterns, in one breath</h2>
+<div class="box">
+<ul>
+<li><b>Sunflower spirals</b> pack at the golden angle (~137.5°) because each new seed forms at the least-crowded spot on the stem tip — explained by Hofmeister in 1868, and shown in 2015 to also be an energetically optimal solution.</li>
+<li><b>Turing patterns</b> (1952): two reacting, spreading chemicals can turn a uniform sheet of cells into spots, stripes or waves — pattern formation without a blueprint.</li>
+<li><b>Real animal stripes</b> are not pure Turing chemistry: in the African striped mouse, the Wnt gene Sfrp2 lays down a genetic pre-pattern (2023) before self-organisation refines it.</li>
+<li><b>Zebra stripes</b>: a systematic 2014 test of five hypotheses found the strongest link is deterring biting flies; a 2025 study shows stripes can distort a fly's motion perception through aliasing.</li>
+<li><b>Butterfly eyespots</b> form from a small gene toolkit; artificial selection over just 25 generations produced wing patterns no real species has.</li>
+<li><b>Fractal branching</b> (West, Brown &amp; Enquist, 1997) explains why metabolism scales with body size across animals and trees — though real leaf venation is only partly fractal.</li>
+<li><b>The nautilus shell</b> is a logarithmic spiral — genuine self-similar growth — but <em>not</em> the “golden spiral” pop-science claims it is.</li>
+<li><b>Diatoms</b> build glass-like silica cell walls perforated with pores and ridges so precise that taxonomists use them to identify species.</li>
+</ul>
+</div>
+
+<figure><img src="img/phyllotaxis.png" alt="Simulation of seeds packed at the golden angle with Fibonacci spiral families"><figcaption>A sunflower head simulated at the golden angle: the red and blue spiral counts appear automatically and are Fibonacci numbers (21 and 13 in real chamomile heads). Figure: this project.</figcaption></figure>
+
+<figure><img src="img/turing-pattern.png" alt="Reaction-diffusion simulation showing a regular spot lattice"><figcaption>A reaction–diffusion simulation (Gray–Scott model): a uniform state collapses into a regular spot lattice. Same mathematics is proposed for animal coats and skin patterning. Figure: this project.</figcaption></figure>
+
+<figure><img src="img/turing-sequence.png" alt="Four time steps of a reaction-diffusion simulation showing a pattern emerging"><figcaption>One simulation, four moments: from a small seeded patch, a regular pattern grows outward. Figure: this project.</figcaption></figure>
+
+<figure><img src="img/turing-spectrum.png" alt="Reaction-diffusion simulations showing spots, stripes and maze patterns"><figcaption>One model, many patterns: the feed/kill rates alone decide spots, stripes or maze. Figure: this project.</figcaption></figure>
+
+<figure><img src="img/eyespot.png" alt="Diagram of a butterfly eyespot with concentric rings"><figcaption>Schematic of a butterfly eyespot: rings form around a signalling “organiser” during development. Figure: this project.</figcaption></figure>
+
+<figure><img src="img/fractal-branching.png" alt="Idealised fractal branching network diagram"><figcaption>An idealised branching network — each branch copies itself at smaller scale, as in trees, lungs and rivers. Figure: this project.</figcaption></figure>
+
+<h2>What we still don't know</h2>
+<ul>
+<li>Reaction–diffusion alone cannot reproduce real animal patterns exactly; genes and chemistry combine in ways still being worked out.</li>
+<li>Zebrafish stripe evidence is model-based, not yet confirmed by knockout experiments.</li>
+<li>The fly-detersion story for zebra stripes is the best-supported hypothesis, but the mechanism is still being refined.</li>
+<li>Leaf venation is neither perfectly fractal nor perfectly fixed-scale.</li>
+</ul>
+
+<h2>Sources</h2>
+<ol>
+<li><a href="https://en.wikipedia.org/wiki/Phyllotaxis">Phyllotaxis — Wikipedia</a></li>
+<li><a href="https://www.nature.com/articles/srep15358">Okabe 2015, optimality of the golden angle (Sci Rep)</a></li>
+<li><a href="https://doi.org/10.1098/rstb.1952.0012">Turing 1952, “The Chemical Basis of Morphogenesis”</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Turing_pattern">Turing pattern — Wikipedia</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/20929839/">Kondo &amp; Miura 2010, reaction–diffusion framework (Science)</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/37813945/">Johnson et al. 2023, striped-mouse Wnt pre-pattern (Nat Ecol Evol)</a></li>
+<li><a href="https://www.nature.com/articles/ncomms4535">Caro et al. 2014, test of zebra-stripe hypotheses (Nat Commun)</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/39801301/">Mouy 2025, stripe aliasing in flies (J Exp Biol)</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/17710849/">Brakefield 2007, eyespot developmental flexibility</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/41060750/">Van Kuren et al. 2025, butterfly mimicry supergene (PNAS)</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/9082983/">West, Brown &amp; Enquist 1997, fractal branching and scaling (Science)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Logarithmic_spiral">Logarithmic spiral — Wikipedia</a> · <a href="https://en.wikipedia.org/wiki/Nautilus">Nautilus — Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Diatom">Diatom — Wikipedia</a></li>
+</ol>
+<p class="meta">The full illustrated report (with all sources and details) is the PDF linked at the top. Made by Fizzwit; check anything important against the sources.</p>
+</body>
+</html>
