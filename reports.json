@@ -740,5 +740,12 @@
   "date": "2026-12-20",
   "summary": "A computer case that holds a full-size microATX board (243.84 \u00d7 243.84 mm) in a 3U-tall box, built in FreeCAD 26.3 headless. The requested IGES file is the main deliverable; STEP, STL and the FreeCAD source are included for easier opening. All dimensions were re-verified against\u2026",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-119",
+  "title": "3D model of the entire city of Royal Oak, Michigan",
+  "date": "2026-12-21",
+  "summary": "A geographically accurate, correctly scaled 3D model of the whole incorporated city (Oakland County, Michigan): terrain, every street, and all 39,773 buildings extruded to their heights. Built from OpenStreetMap and USGS elevation data, rendered with Blender/Cycles, delivered as\u2026",
+  "thumb": "_thumb.jpg"
  }
 ]
