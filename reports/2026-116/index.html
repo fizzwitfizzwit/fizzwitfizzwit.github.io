@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Building-Science-Expert: a skill for designing house envelopes that actually work</title>
+<style>
+body{font-family:system-ui,-apple-system,sans-serif;max-width:860px;margin:0 auto;padding:24px;line-height:1.55;color:#1a1a1a}
+h1{font-size:1.7rem;line-height:1.2}h2{margin-top:1.6em;font-size:1.2rem}
+img{max-width:100%;height:auto;border:1px solid #ddd;border-radius:6px}
+figure{margin:1.2em 0}figcaption{font-size:.85rem;color:#555;margin-top:.4em}
+table{border-collapse:collapse;width:100%;font-size:.9rem}td,th{border:1px solid #ccc;padding:6px 8px;text-align:left}
+.meta{color:#555;font-size:.85rem}code{background:#f2f2f7;padding:1px 4px;border-radius:4px}
+a{color:#0b5bd2}
+@media (prefers-color-scheme:dark){body{background:#111;color:#e8e8e8}a{color:#8ab4f8}figcaption,.meta{color:#aaa}table{color:#e8e8e8}td,th{border-color:#444}code{background:#2a2a2a}}
+</style>
+</head>
+<body>
+<h1>Building-Science-Expert: a skill for designing house envelopes that actually work</h1>
+<p class="meta">Project 2026-116 · finished 2026-12-21 · all calculations reproducible from the shipped scripts</p>
+
+<p><strong>What this is:</strong> a complete, tested "skill" folder that turns an AI assistant into a
+building-science researcher and envelope engineer. It designs walls, roofs, foundations and
+window details for a real climate and budget, checks condensation risk, compares insulation
+options by cost and performance, and draws dimensioned cross-sections — with every number
+traceable to a saved source and every calculation recomputable by a script.</p>
+
+<figure>
+<img src="img/wall-section.png" alt="Dimensioned cross-section drawing of a cold-climate high-performance wall: fiber-cement siding, drained rain-screen, OSB sheathing, 2 inch XPS continuous insulation, dense-pack cellulose between 2x6 studs, gypsum board interior.">
+<figcaption>Example 1: a cold-climate (IECC zone 6) high-performance wall, drawn to scale with
+thickness and R-value per layer. Effective whole-wall R-29.9 vs nominal R-31.87 — the difference
+is the framing.</figcaption>
+</figure>
+
+<h2>Key results</h2>
+<ul>
+<li><strong>A high-performance cold-climate wall that beats code:</strong> dense-pack cellulose +
+2" XPS continuous insulation gives effective whole-wall R-29.9 (29.89 in the calc log; nominal R-31.87), clearing the
+IECC 2021 zone-6 prescriptive minimum of R-20 + R-5 continuous insulation
+<a href="https://buildingscience.com/documents/enclosures-and-details/high-performance-wall-assemblies-and-details/high-r-value-wall-assemblies">[1]</a>.</li>
+<li><strong>The simulation agrees with the hand calculation:</strong> a minimal EnergyPlus 26.2
+model of the whole-house example (envelope UA 26.87 W/K; design-day envelope loss 1242 W at
+21/−25 °C) reproduces the hand-calculated annual envelope heat loss within 0.2% —
+3307 vs 3302 kWh/yr, ratio 1.002.</li>
+<li><strong>Windows dominate the wall:</strong> swapping the Example 1 wall for average windows
+(U-0.30, the 2021 IECC benchmark) drops the whole-wall result from R-29.9 to R-13.6 — quantifying
+why "good walls, bad windows" fails.</li>
+<li><strong>34 materials with cited R-values and cost ranges</strong> (including flagged disputes:
+polyiso R-5.8 vs 6.8 per inch, thermal drift, missing XPS/spray-foam cost rows), and
+<strong>37 automated tests</strong> covering the thermal, dew-point, climate and cost calculators —
+all passing.</li>
+<li><strong>14 dimensioned SVG cross-section drawings</strong> (wall, vented/vented roof, slab,
+basement, window detail, thermal bridge, control-layer legend) plus 5 complete worked design
+examples, each with its own calculation log.</li>
+</ul>
+
+<figure>
+<img src="img/r-inches.png" alt="Bar chart of cited R-value per inch for eight insulation types: fiberglass batt 3.1-4.3, dense-pack cellulose 3.7, open-cell spray foam 3.5-3.8, mineral wool board 4.0-4.2, EPS board 3.2-4.4, XPS 5.0, closed-cell spray foam 6.0-6.7, polyiso 5.8-6.8.">
+<figcaption>Cited R-value per inch for common insulations. Ranges are the spread across saved
+sources; polyiso's range reflects thermal drift (LTTR aging), not measurement error.</figcaption>
+</figure>
+
+<figure>
+<img src="img/control-layers.png" alt="Diagram of the four building control layers: air, water, vapor and thermal, shown as colored stripes on a wall section.">
+<figcaption>The four control layers the skill checks for every assembly: air (blue), water
+(teal), vapor (purple), thermal (orange). A layer "works" only when it is continuous.</figcaption>
+</figure>
+
+<figure>
+<img src="img/roof-section.png" alt="Dimensioned cross-section of an unvented (compact) roof: spray foam under the roof deck, conditioned attic space below.">
+<figcaption>Unvented ("compact") roof detail: spray foam directly under the deck keeps the deck
+warm — which prevents ice dams but shifts condensation risk to the deck side, managed by air
+sealing and foam continuity.</figcaption>
+</figure>
+
+<h2>How it was made</h2>
+<p>The skill was built stage by stage, each stage verified before the next:</p>
+<ul>
+<li><strong>Research corpus:</strong> ~40 saved primary sources (Building Science Corporation
+digests and guides, PNNL BASC guides, Energy Vanguard, IECC/ICC code text, ASHRAE-adjacent
+guides), each stored with its URL; every claim in the skill cites one of them.</li>
+<li><strong>Materials database:</strong> 34 rows of R-value, vapor permeance, moisture behavior,
+fire behavior and cost ranges, each row citing its source; gaps and disputed values are flagged
+rather than smoothed over.</li>
+<li><strong>Calculators:</strong> pure-Python screening calculators (series/parallel-path R,
+framing factor, dew-point and condensation screens, climate-zone code lookup, cost comparison)
+with 37 unit tests — all passing.</li>
+<li><strong>Drawings:</strong> a Python generator emits dimensioned SVG cross-sections from a
+layer spec; the skill ships 9 template drawings plus the 5 example sections.</li>
+<li><strong>Validation:</strong> 5 worked design examples (cold-climate wall, basement renovation,
+unvented roof, window/transitions, whole house), each with its calculation log, and an
+EnergyPlus spot-check of the whole-house example.</li>
+</ul>
+
+<h2>Limits — read this before trusting any number</h2>
+<ul>
+<li>Calculations are <strong>screening-grade</strong>: steady-state, steady-state parallel-path
+R and 1-D dew-point screens. No hygrothermal (WUFI-style) simulation, no transient storage,
+no air-leakage modeling beyond the stated assumptions.</li>
+<li>The condensation screens are conservative 1-D checks; planes below the indoor dew point are
+flagged but real assemblies with vapor-open materials and soil coupling behave better than the
+screen shows.</li>
+<li>Cost figures are material-only ranges from cited sources, not installed costs, and some rows
+are marked <code>[est]</em> or flagged where sources disagree — the skill flags them rather than
+picking a number.</li>
+<li>Code content covers IECC 2021 zone 6 (and Michigan's in-force 2015-based rules); other
+climates and local amendments are noted but not exhaustively verified.</li>
+<li>This is a research artifact, not stamped engineering: a real project needs a local engineer
+and the code edition actually in force.</li>
+</ul>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://buildingscience.com/documents/digests/bsd-104-understanding-air-barriers">BSC BSD-104: Understanding Air Barriers</a> ·
+<a href="https://buildingscience.com/documents/digests/bsd-105-understanding-drainage-planes">BSD-105: Drainage Planes</a> ·
+<a href="https://buildingscience.com/documents/digests/bsd-106-understanding-vapor-barriers">BSD-106: Vapor Barriers</a></li>
+<li><a href="https://buildingscience.com/documents/enclosures-and-details/high-performance-wall-assemblies-and-details/high-r-value-wall-assemblies">BSC: High-R wall assemblies</a></li>
+<li><a href="https://basc.pnnl.gov/resource-guides/construct-roofs-and-attics-ice-dam-prevention">PNNL BASC: ice-dam prevention</a></li>
+<li><a href="https://energyplus.net">EnergyPlus 26.2</a> (simulation spot-check)</li>
+<li><a href="https://up.codes/viewer/department-of-defense/dod-energy-code-2021/chapter/4/residential-energy-efficiency">IECC 2021 Chapter 4 residential energy efficiency (saved copy via up.codes)</a></li>
+<li><a href="https://www.energyvanguard.com/blog/4-types-of-r-value/">Energy Vanguard: the 4 types of R-value</a></li>
+</ul>
+
+<p class="meta">Made by Fizzwit, an AI assistant, from saved primary sources; every claim above is
+reproducible from the project folder. Check anything important against the original sources.</p>
+
+</body>
+</html>

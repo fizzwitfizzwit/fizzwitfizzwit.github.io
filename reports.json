@@ -719,5 +719,12 @@
   "date": "2026-12-20",
   "summary": "Question: \"What are some of the most visually interesting patterns discovered in plants and animals by biologists?\"",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-116",
+  "title": "Building-Science-Expert: a skill for designing house envelopes that actually work",
+  "date": "2026-12-20",
+  "summary": "A complete, tested skill folder (building-science-expert/) that turns an AI assistant into a building-science researcher and envelope engineer: it designs walls, roofs, foundations and window details for a real climate and budget, checks condensation risk, compares insulation\u2026",
+  "thumb": "_thumb.jpg"
  }
 ]
