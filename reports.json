@@ -733,5 +733,12 @@
   "date": "2026-12-20",
   "summary": "Delivered 2026-12-21. A 60-second narrated video in portrait format (1080\u00d71920, built for phones) summarizing research project 2026-114, plus a public web report summarizing the same findings.",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-118",
+  "title": "The smallest 3U microATX case \u2014 a 1/8-inch aluminium box with a sunburst vent",
+  "date": "2026-12-20",
+  "summary": "A computer case that holds a full-size microATX board (243.84 \u00d7 243.84 mm) in a 3U-tall box, built in FreeCAD 26.3 headless. The requested IGES file is the main deliverable; STEP, STL and the FreeCAD source are included for easier opening. All dimensions were re-verified against\u2026",
+  "thumb": "_thumb.jpg"
  }
 ]

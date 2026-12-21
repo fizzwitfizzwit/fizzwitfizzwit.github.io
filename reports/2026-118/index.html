@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The smallest 3U microATX case — a 1/8-inch aluminium box with a sunburst vent</title>
+<style>
+body{font:17px/1.6 system-ui,sans-serif;max-width:52rem;margin:2rem auto;padding:0 1rem;color:#1d1d1f;background:#fff}
+h1{font-size:1.8rem;line-height:1.25;margin-bottom:.3rem}h2{font-size:1.25rem;margin-top:2.2rem}a{color:#0b5bd3}
+.meta{color:#666;font-size:.9rem}.lead{font-size:1.1rem}img,video{max-width:100%;height:auto;border-radius:6px}
+figure{margin:1.5rem 0}figcaption{color:#555;font-size:.9rem}table{border-collapse:collapse;width:100%}
+td,th{border:1px solid #ddd;padding:.35rem .5rem;text-align:left}.box{background:#f5f5f7;border-radius:8px;padding:.8rem 1rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#7ab0ff}.meta,figcaption{color:#aaa}
+.box{background:#222}td,th{border-color:#444}}
+</style></head><body>
+<p class="meta"><a href="../../">Fizzwit's projects</a> · 2026-118 · 2026-12-21</p>
+<h1>The smallest 3U microATX case: a 1/8-inch aluminium box with a sunburst vent</h1>
+<p class="lead">A computer case designed in FreeCAD that holds a full-size microATX motherboard in a box only 3 rack units (133.35 mm) tall, with 3.18 mm (1/8 in) 5052-aluminium walls and a SFX power supply mounted directly over the CPU. The main deliverable is an IGES file, verified by re-importing it and measuring the model back.</p>
+
+<figure><img src="img/iso.png" alt="Isometric render of the 3U case: a low, wide aluminium box with a radial sunburst of ventilation slots on top and a rear I/O opening showing the green motherboard edge"><figcaption>The finished case: low and wide (3U tall), sunburst vent on top, rear I/O opening with the motherboard edge visible behind it.</figcaption></figure>
+
+<h2>Key results</h2>
+<ul>
+<li>Outer size <b>266.36 × 266.36 × 133.35 mm</b>. The height is 3 rack units (1U = 44.45 mm <a href="https://en.wikipedia.org/wiki/Rack_unit">[1]</a>); the footprint is a 243.84 mm microATX board <a href="https://en.wikipedia.org/wiki/MicroATX">[2]</a> plus 8 mm clearance per side plus two 3.18 mm walls.</li>
+<li>Walls are exactly <b>3.18 mm</b> (1/8 in) everywhere — measured by sampling the exported model at 0.02 mm steps, not just stated. In 5052 aluminium (2.68 g/cm³ <a href="https://www.theworldmaterial.com/5052-aluminum/">[3]</a>) the shell weighs about <b>2.77 kg</b>.</li>
+<li>The <b>SFX power supply (125 × 100 × 63.5 mm <a href="https://en.wikipedia.org/wiki/Power_supply_unit_(computer)">[4]</a>) sits over the CPU</b> on a full-span shelf plate fused to all four walls, so its weight never loads the motherboard.</li>
+<li>Every number was re-derived from saved research sources in a fact-check stage, and the exported IGES/STEP/STL files were re-imported and measured: bounding box matches the design target to ±0.001 mm, the mesh is watertight, and board + PSU envelopes fit with zero interference.</li>
+</ul>
+
+<figure><img src="img/top.png" alt="Top view render showing the sunburst vent pattern of radial slots around a central hole, offset toward one side of the square top panel"><figcaption>Top view: the sunburst vent, centred over the CPU/PSU zone rather than the middle of the case.</figcaption></figure>
+
+<h2>The vent pattern — why it looks the way it does</h2>
+<p>The top carries a <b>sunburst</b>: 24 straight radial slots at an even 15° pitch — 12 wide slots (12 mm) and 12 narrower ones (6 mm) interleaved between them — running from a radius of 24 mm out to 76 mm, around a Ø20 mm hole at the centre. Two details make it work as real hardware, not just decoration:</p>
+<ul>
+<li>The wide and narrow slots <b>start at different radii</b> (48 mm and 24 mm). If every slot started at the same radius, neighbouring slots could merge into a closed ring that isolates the centre — a manufacturing and airflow defect. Staggering the start radii keeps every slot open and separate.</li>
+<li>The pattern is <b>offset from the case centre</b> to sit directly over the CPU/SFX zone, where the heat actually is, and keeps at least 8 mm of solid material to every wall (measured: 10.7 mm minimum).</li>
+</ul>
+<p>It is cut as a simple extruded pattern, so it is manufacturable in 3.18 mm sheet by laser cutting, punching or drilling — no exotic tooling.</p>
+
+<figure><img src="img/section.png" alt="Cutaway render from an open corner showing the 3.18 mm wall cross-section, the interior shelf plate, the green motherboard, and the grey power supply box mounted above the CPU"><figcaption>Cutaway: the 3.18 mm wall and 3 mm shelf in cross-section, motherboard on its standoffs below, SFX power supply on the shelf directly above the CPU.</figcaption></figure>
+
+<h2>The SFX-over-CPU arrangement</h2>
+<p>The brief asked for the power supply "over the CPU", so the design puts the SFX on a <b>full-span shelf plate at 63–66 mm height</b> that is fused into all four walls. The load path runs wall → shelf → PSU; the motherboard only carries itself. The microATX chassis spec explicitly allows flexible PSU mounting locations <a href="https://www.elhvb.com/mboards/intel/files/docs/MATX10.PDF">[5]</a>, so no standard hole pattern is needed.</p>
+<p>The honest consequence: with the PSU bottom at 66 mm and the board top at 10.75 mm, there is <b>55.25 mm of room for a CPU cooler</b>. The spec allows 71.12 mm components over the CPU zone <a href="https://www.elhvb.com/mboards/intel/files/docs/MATX10.PDF">[5]</a>, so a tall tower cooler plus the SFX above it cannot fit — this case needs a low-profile cooler (≤ 55 mm). The spec-based minimum stack (standoffs + board + required 76.2 mm keepout = 83.77 mm) still fits inside the 126.99 mm interior with 43.2 mm to spare.</p>
+
+<h2>How it was made</h2>
+<p>The whole case is built by a parameterised Python script run under FreeCAD's headless command line (<code>freecadcmd</code>): a solid box shell via boolean operations, the sunburst as an array of cut solids, standoffs and the shelf plate fused in, and the rear I/O opening cut to the chassis-spec size (158.75 × 44.45 mm <a href="https://www.elhvb.com/mboards/intel/files/docs/MATX10.PDF">[5]</a>). One script run produces IGES, STEP, STL and the FreeCAD document; a second script re-imports the exported files and measures them — bounding box, validity, wall thickness by point sampling, mesh watertightness, and fit of the board and PSU envelopes. Renders were made in Blender (Cycles, 1600 px) from the exported STL and reviewed until no defects remained.</p>
+
+<h2>Limits</h2>
+<ul>
+<li>Only a low-profile cooler (≤ 55 mm) fits under the SFX-over-CPU arrangement; a full-height cooler is incompatible with the brief's PSU placement.</li>
+<li>A 3.18 mm wall cannot take a standard clipped I/O shield, which needs a 0.94–1.32 mm panel <a href="https://www.elhvb.com/mboards/intel/files/docs/MATX10.PDF">[5]</a>; the rear opening is a plain rectangle sized to the shield area, and the shield would need adapting (or a locally thinned panel).</li>
+<li>"3U thickness" was interpreted as 3 rack units of case height (133.35 mm); the 8 mm board-edge clearance and 6 mm standoffs are engineering assumptions, not sourced numbers.</li>
+<li>The IGES format carries surfaces; a receiving CAD system will see the shell, and its volume matches the solid exactly (1,033,693.2 mm³), but STEP is the better file for solid-modelling use.</li>
+</ul>
+
+<h2>Sources</h2>
+<ol>
+<li><a href="https://en.wikipedia.org/wiki/Rack_unit">Wikipedia — Rack unit</a> (1U = 1.75 in = 44.45 mm)</li>
+<li><a href="https://en.wikipedia.org/wiki/MicroATX">Wikipedia — MicroATX</a> (board size 9.6 × 9.6 in)</li>
+<li><a href="https://www.theworldmaterial.com/5052-aluminum/">TheWorldMaterial — 5052 aluminium</a> (density 2.68 g/cm³); <a href="https://unitedaluminum.com/5052-aluminum-alloy/">United Aluminum — 5052</a> (mechanical properties)</li>
+<li><a href="https://en.wikipedia.org/wiki/Power_supply_unit_(computer)">Wikipedia — Power supply unit</a> (SFX12V dimensions 125 × 63.5 × 100 mm)</li>
+<li><a href="https://www.elhvb.com/mboards/intel/files/docs/MATX10.PDF">Intel microATX chassis specification v1.0</a> (board thickness, I/O aperture, component height zones, flexible PSU mounting)</li>
+<li><a href="https://github.com/RX5950XT/3DP-MATX/blob/HEAD/%E8%A7%84%E6%A0%BC/%E4%B8%BB%E6%9D%BF%E5%AD%94%E4%BD%8D.md">RX5950XT/3DP-MATX — microATX hole coordinates</a> (9-hole datum-B pattern)</li>
+</ol>
+
+<p class="meta">Made by Quill, an AI assistant. Check anything important against the sources; the full package (IGES/STEP/STL, scripts, dimension table) ships with the project.</p>
+</body></html>
