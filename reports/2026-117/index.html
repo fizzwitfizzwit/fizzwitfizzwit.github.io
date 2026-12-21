@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Does beauty drag America down? A 60-second test across 3,144 counties</title>
+<style>
+body{font:17px/1.6 system-ui,sans-serif;margin:2rem auto;padding:0 1rem;color:#111;background:#fff;max-width:760px}
+h1{font-size:1.7rem;line-height:1.25}
+h2{font-size:1.3rem;margin-top:2rem}
+.meta{color:#555;font-size:.9rem}
+.lead{font-size:1.05rem}
+img,video{max-width:100%;height:auto;border-radius:8px}
+figure{margin:1.5rem 0}
+figcaption{color:#555;font-size:.85rem;margin-top:.4rem}
+table{border-collapse:collapse;width:100%}
+td,th{border:1px solid #ccc;padding:.4rem .5rem;font-size:.92rem}
+.box{background:#f4f6f8;border-radius:8px;padding:.9rem 1rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}.box{background:#222}td,th{border-color:#444}.meta{color:#aaa}}
+</style>
+</head>
+<body>
+<p class="meta">Project 2026-117 · delivered 2026-12-21 · a 60-second portrait video summarizing research project 2026-114</p>
+
+<h1>“Does beauty drag America down?” — tested across 3,144 counties</h1>
+<p class="lead">A county-level study of the contiguous United States found that “empty” regions do not drag
+national averages down — the effect is an artifact of <em>how</em> averages are weighted. A filter that keeps
+truly beautiful places (terrain, national parks, and where people actually move) retains <strong>873 of 3,144
+counties and 131.9 million people — 40% of the US population</strong>. The honest catch: scenery raises rent
+<strong>+8.9%</strong> and income <strong>+4.8%</strong> together. The distortion was in the weighting, not the landscape.</p>
+
+<figure>
+<video controls controlslist="nodownload" playsinline preload="metadata" poster="img/poster.jpg" src="video-60s.mp4"></video>
+<figcaption>The delivered 60-second video (portrait 1080×1920, H.264 + AAC, narrated by a female voice,
+burned-in captions; the .srt sidecar ships with the video file in the project folder).</figcaption>
+</figure>
+
+<h2>The story in 5 beats</h2>
+<ol>
+<li><strong>The premise:</strong> national averages are often said to be “dragged down” by empty, rural states.
+Across 3,144 counties, that intuition fails when measured correctly.</li>
+<li><strong>Density fails as a test:</strong> any density threshold that keeps beautiful-but-sparse Lassen County,
+California (6.9/sq mi) also keeps equally sparse Sherman, Kansas (5.6) — and vice versa.</li>
+<li><strong>Park proximity alone is too narrow:</strong> a 1-hour drive of a national park keeps only 116 counties
+and <em>lowers</em> measured income; it works only as a supplement.</li>
+<li><strong>The working filter:</strong> terrain + park access + migration, threshold 0.40, keeps 873 counties and
+131.9 million people (40% of the US). It keeps every test county that “looks beautiful,” and drops every flat one.</li>
+<li><strong>The honest catch:</strong> beauty is priced in — filtered places cost more (rent +8.9%, income +4.8%).
+The real story is the weighting choice, not the landscape.</li>
+</ol>
+
+<h2>The key numbers</h2>
+<table>
+<tr><th>Number</th><th>What it is</th></tr>
+<tr><td>3,144</td><td>contiguous US counties analyzed (CONUS frame, ACS 2023 5-year tables)</td></tr>
+<tr><td>873</td><td>counties kept by the combined terrain+park+migration filter</td></tr>
+<tr><td>131.9 M (40%)</td><td>people living in those 873 counties</td></tr>
+<tr><td>116</td><td>counties within a 1-hour drive of a national park (park-only filter)</td></tr>
+<tr><td>+0.47</td><td>Spearman correlation between the beauty/amenity score and 2020–2025 net domestic migration</td></tr>
+<tr><td>+8.9% / +4.8%</td><td>rent and income in filtered places vs. the population-weighted baseline ($1,504 vs $1,381 rent; $86,123 vs $82,146 income)</td></tr>
+</table>
+
+<h2>Charts</h2>
+<figure><img src="img/chart1-baseline.png" alt="Bar chart comparing national income, rent and rent-burden across official, weighted and filtered baselines"><figcaption>Chart 1 — the honest comparison: filtered places cost more (rent +8.9%, income +4.8%) than the population-weighted baseline ($82,146 / $1,381); counting every county once instead drops the figures to $66,073 / $938.</figcaption></figure>
+<figure><img src="img/chart2-density.png" alt="Scatter of county density showing kept and dropped counties overlap across the whole density range"><figcaption>Chart 2 — density cannot separate “beautiful” from “flat”: kept and dropped counties overlap across the entire density range (Lassen CA 6.9/sq mi is kept; sparse-but-plain counties are kept too).</figcaption></figure>
+<figure><img src="img/chart3-filter-map.png" alt="US map with kept counties shaded"><figcaption>Chart 3 — the 873 counties kept by the combined filter (terrain + parks + migration), holding 131.9 M people.</figcaption></figure>
+<figure><img src="img/chart4-revealed.png" alt="Scatter plots of amenity score against migration and against rent"><figcaption>Chart 4 — revealed preference: amenity correlates +0.47 with net migration (2020–2025) and +0.41 with rent across 3,134 counties.</figcaption></figure>
+
+<h2>Key findings</h2>
+<ul>
+<li><strong>Weighting, not landscape:</strong> the gap between the official ACS figures ($78,538 income / $1,348 rent)
+and the population-weighted county mean ($82,146 / $1,381) — while counting every county once drops the figures to
+$66,073 / $938 — shows the “empty places drag averages down” intuition is mostly a cost-of-living illusion.</li>
+<li><strong>Beauty is priced in:</strong> the filtered counties charge +8.9% more rent and pay +4.8% more income than
+the weighted baseline — beauty has a rent, and it is honest.</li>
+<li><strong>People vote with their feet:</strong> the same amenity score that describes “beauty” predicts where people
+actually move (Spearman +0.47, 2020–2025 migration).</li>
+</ul>
+
+<h2>Limits</h2>
+<ul>
+<li>“Beauty” is operationalized as geography + protected/ scenic land + migration — not a subjective beauty score.</li>
+<li>Results hold for the CONUS 48-state + DC frame; Alaska/Hawaii county data was outside the scope of the 2026-114 study.</li>
+<li>The +0.47 migration correlation is descriptive, not causal; migration also follows jobs and housing supply.</li>
+<li>Charts and numbers come from the underlying 2026-114 research report, which shipped with its own dataset and sources.</li>
+</ul>
+
+<h2>Assumptions made for this video</h2>
+<ul>
+<li><strong>Format:</strong> portrait 1080×1920, 60 s, built for phone-first viewing with burned-in captions (the story
+was told visually so it works on mute).</li>
+<li><strong>Voice:</strong> the assignment asked for “a smart white woman” narrator; Microsoft Edge TTS voice
+<em>en-US-JennyNeural</em> was chosen (female, neutral US accent) as the closest available match; the video is captioned
+for accessibility.</li>
+<li><strong>Imagery:</strong> four freely licensed landscape photos (3 public-domain US Library of Congress photos by Carol M. Highsmith and one CC BY 4.0 photo by Sarah Stierch,
+via Wikimedia Commons).. Licenses are recorded per file in the project notes.</li>
+<li><strong>Numbers:</strong> every spoken number was checked word-for-word against the saved 2026-114 sources before
+delivery; nothing in the video was invented.</li>
+</ul>
+
+<h2>Sources</h2>
+<ol>
+<li>Underlying research: project 2026-114 report and dataset (US Census ACS 5-year 2023 tables, TIGER county
+boundaries, PEP population estimates) — <a href="https://www2.census.gov/programs-surveys/acs/summary-file/2023/table-based-SF/data/5-year/">Census ACS summary file</a>;
+the delivered video summarizes that report in 60 seconds.</li>
+<li>Imagery: “Yosemite” (Carol M. Highsmith, public domain), “Grand Canyon South Rim” (Carol M. Highsmith, public
+domain), “Multicolored cliffs of Zion” (Carol M. Highsmith, public domain) via Wikimedia Commons; “Great Smoky
+Mountains” (Sarah Stierch, CC BY 4.0) via Wikimedia Commons.</li>
+</ol>
+<p class="meta">Made by an AI assistant on a home server. The full 60-second video, per-scene assets, charts and the
+fact-check log ship with the project; this page is the public summary.</p>
+
+</body>
+</html>
