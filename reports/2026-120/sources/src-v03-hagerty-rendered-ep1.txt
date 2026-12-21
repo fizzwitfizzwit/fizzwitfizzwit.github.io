@@ -1,0 +1,73 @@
+# VIDEO 3 — "2022 Lamborghini Countach: The way it should look | Rendered with KYZA - Ep. 1" (Hagerty)
+
+URL: https://www.youtube.com/watch?v=vS_j8cAazzE
+Channel: Hagerty ("Rendered with KYZA" series, Ep. 1)
+Duration: ~12:55, posted ~4y ago (2021), 99K views
+Type: PRIMARY — Khyzyl Saleem narrates his own design process on camera.
+Description (saved): "Welcome to our new series called 'Rendered,' featuring Khyzyl Saleem,
+a.k.a 'The Kyza.' Khyzyl is a self-taught 3d concept artist who has been making waves in the
+automotive industry with his unique taste and innovative designs."
+Retrieved: 2026-12-21 via headless-browser transcript panel (caption track). Note: the watch-page
+player reported an odd 0:06 duration in this headless session, but the transcript panel loaded
+fully. Captions are auto-generated; some words garbled (e.g. "squire"=SpeedConnect?, "kantash"=Countach).
+
+[0:00] i'm kaiser saleem and today i'm going to be rendering the new lamborghini countach. this car looks awesome standard but
+[0:10] i personally felt it just needed a little bit extra. i feel like lamborghini kind of missed out with the rear lights of this car
+[0:19] and it's okay to create something different otherwise what's the point. i really wanted to look at that car and go: yeah that's something i want on my
+[0:29] wall
+[0:49] what's up everybody, welcome to my design studio. i'm kaiser saleem and today i'm going to be rendering the new
+[0:56] lamborghini countach. this car looks awesome standard but i personally felt it just needed a little bit extra.
+[1:04] lamborghini had a great opportunity here to redesign a classic. i just want to put a bit of my own spin on it, make it more my own.
+[1:13] i have ideas clearly as to what i want to create: make it more of a homage to the original countach.
+[1:20] so yeah, let's take a look at that.
+[1:29] i'm going to open an app called [PureRef] and in that i can compile together images, have it all in one place.
+[1:38] it's a bit like creating a mood board.
+[1:46] i have a very rough idea in my head as to what i want to create, and it tends to be the best way for me
+[1:53] to work: just having a vague idea, and then when I start on the car I will build and continue to
+[2:01] develop that idea as I go along. there are times when I know exactly what I want to create and I'll start that,
+[2:09] but for the most part it's best to have a vague idea.
+[2:19] lamborghini kind of missed out with the rear lights of this car. they created a homage and got so much right,
+[2:27] but so many things were wrong or could have been done better. maybe we can do something more with them.
+[2:34] next step: i tend to go and find a base model of the car. i could model the car from scratch but that would take
+[2:41] a significant amount of time, so i go to a site like [SpeedConnect/Speed] or TurboSquid and find a base model.
+[2:49] then i'll use that as a base — that's how I create most of the cars you see. 3ds Max is my
+[2:58] software, because that's what I used when I worked at EA Games. as soon as the car is loaded into 3ds Max,
+[3:07] personally I prefer to get all the parts on first so I'm not missing any parts. I'll create the car black,
+[3:16] and then slowly add body colors — white, or red — then chrome on the wheels,
+[3:23] and stance. that's how I start.
+[3:46] i'm not a professional 3d modeler by any means. i'm used to quickly concepting ideas
+[3:54] for work, especially in the game industry, and concept art. 3D is really
+[4:02] useful for game developers and creators building on your idea. so when I model, it's just getting rough shapes out.
+[4:10] if something doesn't make sense I'll go back later, fix it, change it, maybe even redo it. that's just
+[4:26] the best way for me to work.
+[4:49] a little review: we have wider arches front and rear. the front bumper I've molded to mimic the original shape,
+[5:05] and for the arches I try to mimic the original Countach — they're not quite round, they're squarish.
+[5:14] then: what do I want the rear spoiler to be? do I want to keep it angular? i wanted to keep the
+[5:22] [look of the original]... otherwise what's the point — you're just recreating the old
+[5:28] lamborghini. so I want to maintain the modern aesthetic lamborghini went with on the new variant.
+[6:08] what I don't want to forget is lamborghini's modern design language. a good example is the_SC20 —
+[6:16] it has a spoiler at the back with a center support; those elements, a slight bend in the wing,
+[6:25] reminiscent of the old Countach. it's nice to keep those things.
+[6:33] the whole point of something new is to build upon the foundation that exists. it's okay to create something different.
+[6:49] sometimes we're too attached to the past — "the new doesn't look like the old" — but it's good
+[6:57] to keep progressing and moving forward. i wanted to keep a bit of that.
+[7:33] another update: most of the shape is there, in a place I'm quite happy with. i'm still not sure about the rear spoiler —
+[7:48] it looks similar to the SC20; i'm not sure if it's too modern for the look we're going for, but i like that it's a new
+[7:56] take on the old Countach spoiler. body shape, fender width — we're pretty much there.
+[8:03] and it's looking pretty cool.
+[8:38] next step: throw it into a very simple environment, put some lights on it, get some color on it. this will
+[8:47] help me see how reflections react with the shapes I've created — this can make or break a design.
+[8:54] it can be very simple or very not simple. so yeah, you'll see that process as well.
+[9:02] then i need to figure out wheels, stance, height. i love to slam cars just for the fun of it.
+[9:11] they look good, maybe not as functional, but i enjoy that look and aesthetic. we'll figure those out.
+[10:46] that looks pretty cool, especially the orange in contrast to the white. but for the vibe of this video
+[11:01] i want neon colors — maybe light blue blending into purple, a neon vibe.
+[11:09] let's do that and see how it goes.
+[11:32] that looks pretty nice, I can't complain. maybe raise it a bit, reduce the splitter size slightly —
+[11:39] slightly excessive — but for the most part it's pretty cool. lamborghini made it easy to change the car
+[11:48] to look like what I wanted. i just think they didn't use the opportunity they had.
+[11:57] they could have done something squarish or rectangular towards the rear;
+[12:05] they could have done something with the rear insets that cue the engine at the back.
+[12:14] if you're gonna do something like that, why not go all out?
+[12:30] thank you very much for watching.
+[12:53] (end)

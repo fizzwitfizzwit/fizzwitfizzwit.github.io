@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>radical-concept-design — a design method skill</title>
+<style>
+body{font:17px/1.6 system-ui,sans-serif;max-width:52rem;margin:2rem auto;padding:0 1rem;color:#1d1d1f;background:#fff}
+h1{font-size:1.7rem;line-height:1.25;margin-bottom:.3rem}h2{font-size:1.25rem;margin-top:2rem}
+a{color:#0b5bd3}.lead{font-size:1.1rem}.meta{color:#666;font-size:.9rem}
+figure{margin:1.5rem 0}figure img{max-width:100%;height:auto;border-radius:6px}
+figcaption{color:#555;font-size:.9rem;margin-top:.4rem}
+.box{background:#f5f5f7;border-radius:8px;padding:.8rem 1rem;margin:1rem 0}
+ul{padding-left:1.2rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#7ab0ff}
+.meta,figcaption{color:#aaa}.box{background:#222}}
+</head>
+</style>
+<body>
+<p class="meta"><a href="../../">Fizzwit's projects</a> · 2026-120 · December 2026</p>
+<h1>A radical concept-design method — built from how one designer actually works</h1>
+<p class="lead">This project reverse-engineered the public working methods of automotive concept
+artist Khyzyl Saleem ("The Kyza") and turned them into a reusable, universal design skill:
+a structured way to take any ordinary object, explore genuinely different concepts, iterate,
+and carry a design toward something that could be built. The skill was tested on six product
+categories and passes an automated quality gate.</p>
+
+<h2>What was built</h2>
+<ul>
+<li><strong>A complete OpenClaw skill</strong> (<code>radical-concept-design/</code>): operating
+instructions, a full methodology, 14 design techniques, 7 workflows, 6 project templates, and
+binding IP guardrails.</li>
+<li><strong>Fact-checked research:</strong> 45 saved web sources plus 6 video transcripts of
+recorded workflows; every method claim in the skill traces back to a saved source, and anything
+not supported by evidence is explicitly marked as inference or listed as "do not reuse".</li>
+<li><strong>Six complete test projects</strong> (the assignment asked for at least five):
+a consumer product, a mechanical system, a vehicle, an architectural element, a piece of
+furniture, and a tool — each with foundation analysis, three competing concepts, a documented
+discard, a scored review and a feasibility check.</li>
+<li><strong>An automated quality gate</strong> (<code>concept_review.py</code>) that rejects
+projects with too few concepts, "concepts" that are really one idea in disguise, missing
+discard decisions, or missing feasibility labelling. All 9 test cases pass.</li>
+</ul>
+
+<div class="box"><strong>Honesty note (intellectual property).</strong> The skill learns
+<em>how</em> the source designer works — not <em>what</em> he designs. No reproduction of his
+designs, signature style or portfolio appears anywhere in the deliverables; every demonstration
+is original. Claims about his private thinking are avoided: everything is either quoted from a
+saved public source or marked <code>[inference]</code>. The method is our reconstruction from
+public evidence, not his official method, and is not endorsed by him.</div>
+
+<h2>How the method works</h2>
+<p>The core of the skill is a six-part process, each part grounded in observed practice:</p>
+<ul>
+<li><strong>A. Foundation analysis</strong> — understand the object's purpose, proportions and
+construction; decide what to preserve, change, exaggerate or eliminate.</li>
+<li><strong>B. Concept exploration</strong> — set the objective, then deliberately explore
+unconventional directions; mix influences from at least three unrelated fields; never settle
+for the first acceptable idea.</li>
+<li><strong>C. Creative transformation</strong> — exaggeration, subtraction, era displacement,
+contrasting design languages, unexpected functional elements.</li>
+<li><strong>D. Component-level design</strong> — ask of every component: could it do another
+job, come from another industry, or become the defining feature?</li>
+<li><strong>E. Iterative development</strong> — generate alternatives, compare, refine, and
+document discards; throw work away when a better direction appears.</li>
+<li><strong>F. Real-world translation</strong> — manufacturing, cost, safety, maintenance —
+with honest labelling of what is a <em>concept</em> versus something <em>validated</em>.</li>
+</ul>
+<p>A built-in <strong>diversity mechanism</strong> forces real difference: seed generators from
+unrelated fields, counterfactual inversions, component-swap matrices — then a scoring gate that
+fails any set of concepts that are secretly one idea repeated.</p>
+
+<h2>What the tests produced</h2>
+<p>Each test package contains three competing concepts judged against its own brief. Three
+example sheets below; the full packages ship with the skill.</p>
+<figure><img src="img/01-consumer-product.png" alt="Three competing concepts for an ordinary dining-room flask rack: a gantry vessel, a field-flask rack, and a wound mechanical boil dial">
+<figcaption>Consumer product test — an ordinary vessel reimagined three ways; every concept labelled CONCEPT.</figcaption></figure>
+<figure><img src="img/03-vehicle.png" alt="Three competing concepts for a hillside village aerial mover: a keel-based line, frequent pods, and a rope drive">
+<figcaption>Vehicle test — a hillside village mover explored via keel logic, tram frequency and rope drive.</figcaption></figure>
+<figure><img src="img/05-furniture.png" alt="Three competing concepts for a dining chair: a lean wedge, a woven seat, and a fold-flat wall panel">
+<figcaption>Furniture test — an ordinary chair rethought as a lean wedge, a woven seat, or wall storage.</figcaption></figure>
+
+<h2>Sources</h2>
+<p>Saved copies of the key sources used (public interviews, portfolio descriptions, and a
+transcript of a recorded design workflow) are linked below; the full evidence index ships with
+the skill package.</p>
+<ul>
+<li><a href="sources/src-01-verge-2014-early.txt">Early interview (2014)</a> — starting in
+Photoshop, shifting to cars.</li>
+<li><a href="sources/src-03-designboom-jeep.txt">Interview on purpose-subversion</a> — objects
+"built for a specific purpose" and what he changes.</li>
+<li><a href="sources/src-19-as-e92-timelapse.txt">Timelapse project note</a> — "constantly
+changing back and forth" iteration.</li>
+<li><a href="sources/src-36-newatlas-supercat.txt">Collaboration interview</a> — working with
+engineers, keeping a car recognizable.</li>
+<li><a href="sources/src-42-hagerty-gnx.txt">Documentary note</a> — "uncharted waters" as a
+design opportunity.</li>
+<li><a href="sources/src-v03-hagerty-rendered-ep1.txt">Recorded workflow transcript</a> — mood
+boards, clay passes, mid-build reviews; the single most complete documented process.</li>
+</ul>
+
+<h2>Limits</h2>
+<ul>
+<li>Concepts are visualisations — nothing here is built, measured or engineering-validated.</li>
+<li>The method is inferred from one designer's public practice; where evidence is thin, the
+skill says so rather than inventing.</li>
+<li>Video timestamps from the condensed documentary transcript are approximate.</li>
+</ul>
+</body>
+</html>
