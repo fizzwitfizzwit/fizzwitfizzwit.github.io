@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Perforated metal for ventilation: the five best airflow patterns</title>
+<style>
+body{font:17px/1.6 system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;color:#1d1d1f;background:#fff}
+h1{font-size:1.7rem;line-height:1.25}h2{font-size:1.25rem;margin-top:2rem}a{color:#0b5bd3}
+.meta{color:#666;font-size:.9rem}.lead{font-size:1.1rem}img{max-width:100%;height:auto;border-radius:6px}
+figure{margin:1.2rem 0}figcaption{color:#555;font-size:.9rem}
+table{border-collapse:collapse;width:100%;font-size:.95rem}td,th{border:1px solid #ddd;padding:.35rem .5rem;text-align:left}
+.box{background:#f5f5f7;border-radius:8px;padding:.8rem 1rem}
+ol li{margin-bottom:.5rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#7ab0ff}
+.meta,figcaption{color:#aaa}.box{background:#222}td,th{border-color:#444}}
+</style>
+</head>
+<body>
+<p class="meta">Project 2026-131 · research report · 2026-12-22 · <a href="report.pdf">full report (PDF, 8 pages)</a></p>
+<h1>Perforated metal for ventilation: which hole pattern lets the most air through while keeping its strength?</h1>
+<p class="lead">We catalogued every perforated-metal style used for ventilation and ranked the five best on <b>open area delivered per unit of strength lost</b>. Hexagonal, round-staggered, square, expanded metal and small staggered slots come out on top — with hexagonal and square tying for the highest open area (56.25%) at a comparable metal-web thickness.</p>
+
+<h2>What was studied</h2>
+<p>“Perforated metal for ventilation” covers more than punched sheet: round-hole sheet (staggered and straight patterns), square-hole sheet, hexagonal-hole sheet, slotted sheet, micro-perforated sheet (tiny holes for acoustic panels), and expanded metal (sheet slit and stretched into a diamond mesh). Each style trades airflow against strength differently, so the report defines one clear metric and ranks by it.</p>
+
+<div class="box"><b>The metric.</b> Open area (OA%) is the fraction of the sheet that is hole — it drives airflow, because air resistance across a plate falls as open area rises. Strength loss is measured by the <i>ligament</i>: the metal web between holes. The score is A\* = open area ÷ strength lost, compared at a <i>matched web</i> (metal web = one quarter of the hole spacing), the geometry of the standard HVAC return grille, so the ranking reflects hole shape rather than how thin the webs happen to be.</div>
+
+<h2>The top five</h2>
+<ol>
+<li><b>Hexagonal holes</b> — 56.25% open area at matched web (joint best). Hexagons tile with no wasted space between holes; manufacturers describe hex perforation as ideal for ventilation, and it is used for data-center airflow. Caveat: far fewer catalog patterns than round-hole sheet.</li>
+<li><b>Round holes, staggered (60°)</b> — 51% open area on the standard grille pattern (3/16-inch holes on 1/4-inch centers); A\* = 68. Staggered rows keep continuous diagonal ligaments. The best-documented, most widely stocked ventilation style.</li>
+<li><b>Square holes</b> — 56.25% at matched web (joint best); manufacturer literature claims “enhanced strength, excellent ventilation”. Caveat: sharp corners concentrate stress.</li>
+<li><b>Expanded metal</b> — 35–75% open area, above every punched style, with continuous strands and no punched-hole stress concentration. Building code even allows a thinner gauge than punched sheet (0.047″ vs 0.070″ under the IRC crawl-space vent rule), giving more airflow per unit weight. Ranked on published data rather than the A\* score, which does not apply to its stretched geometry.</li>
+<li><b>Small staggered slots</b> — open area is tunable by slot length; 18.75% at matched web with short slots. Weaker along the slot direction, so best when slots can be aligned with the load; favored by manufacturers for ventilation and filtration.</li>
+</ol>
+<p>Below the line: <b>round straight</b> patterns are dominated by staggered ones (44.2% vs 51% open area at matched web), and <b>micro-perforated sheet</b> keeps almost all its strength but delivers only 0–5% open area — a specialist choice for acoustic absorbers, not for moving air.</p>
+
+<figure><img src="img/patterns.png" alt="Diagram of the six punched hole families: round staggered, round straight, square, hexagonal, slotted and micro-perforated">
+<figcaption>The punched hole families studied, with their open areas at matched web.</figcaption></figure>
+
+<figure><img src="img/open-area.png" alt="Bar chart of open area by perforation style, from 0-5% for micro-perforated sheet to 92% for HVAC grid cores">
+<figcaption>Open (free) area by style. Published catalog patterns span 3–51%; expanded metal reaches 35–75%; eggcrate HVAC grid cores reach about 92% free area — the benchmark for airflow-first designs.</figcaption></figure>
+
+<figure><img src="img/ranking.png" alt="Bar chart ranking the punched styles by open area at matched web: hexagonal and square 56%, round staggered 51%, round straight 44%, slotted 19%, micro-perforated 6%">
+<figcaption>Open area at matched web — the strength-to-airflow ranking for punched styles. Expanded metal is absent because it has no punched-hole ligament geometry.</figcaption></figure>
+
+<h2>Practical notes</h2>
+<ul>
+<li>For under-floor/crawl-space ventilation, the US IRC (R408.2, identical in the 2021 and 2024 codes) requires covers with openings no larger than ¼ inch and specifies minimum cover thicknesses: 0.070″ for punched sheet, 0.047″ for expanded metal, 0.035″ wire for hardware cloth.</li>
+<li>For airflow-first designs, eggcrate/grid grille cores reach about 92% free area with low resistance — the non-perforated benchmark.</li>
+<li>Practical limit: above roughly 70% open area, punched sheet can distort during manufacturing.</li>
+</ul>
+
+<h2>Limits</h2>
+<ul>
+<li>No published strength-retention-vs-open-area table was found, so “strength lost” is represented by the ligament-efficiency geometry plus code rules and tensile-test evidence that failure concentrates at the perforation.</li>
+<li>Expanded metal is ranked on published open-area ranges and code allowances, not on the A\* score.</li>
+<li>Corner stress effects of square and slot holes are not quantified in the saved sources.</li>
+</ul>
+
+<h2>Sources</h2>
+<p>The full report lists 22 cited sources; the key ones:</p>
+<ul>
+<li><a href="https://rmigsolutions.com/perforation/calculators/open-area/">RMIG — open-area method and pattern families</a></li>
+<li><a href="https://www.hendrickcorp.com/perforated/resources/open-area-calculator/">Hendrick — open-area calculation and pattern library</a>; <a href="https://www.hendrickcorp.com/perforated/perforated-metal/hexagon-hole/">hexagon</a>, <a href="https://www.hendrickcorp.com/perforated/perforated-metal/square-hole/">square</a>, <a href="https://www.hendrickcorp.com/perforated/perforated-metal/slotted-hole/">slotted</a> hole pages</li>
+<li><a href="https://www.tuttleandbailey.com/Product-Handbook-V11.pdf">Tuttle &amp; Bailey product handbook</a> — the 3/16″-on-1/4″ perforated return grille and 92% grid-core free area</li>
+<li><a href="https://up.codes/viewer/colorado/irc-2024/chapter/4">IRC 2024 Ch. 4 (up.codes)</a> and <a href="https://up.codes/viewer/colorado/irc-2021/chapter/4">IRC 2021</a> — crawl-space vent cover rules</li>
+<li><a href="http://web.archive.org/web/20260605010019/https://www.onlinemetals.com/en/buy/expanded">Expanded-metal open-area ranges</a> (archived product listing); <a href="https://en.wikipedia.org/wiki/Expanded_metal">expanded-metal geometry</a></li>
+<li><a href="https://arxiv.org/abs/2606.29628">Pressure losses across perforated plates</a> (arXiv, 2026)</li>
+<li><a href="https://www.mcnichols.com/perforated-metal">McNichols perforated-metal catalog</a> — pattern availability by style</li>
+</ul>
+<p class="meta">Every chart value in this page comes from the <a href="data.csv">cited data table</a>; the full report with all 22 sources is <a href="report.pdf">report.pdf</a>.</p>
+</body>
+</html>
