@@ -859,5 +859,12 @@
   "date": "2026-12-22",
   "summary": "A practical, fully cited guide to researching the Panama Papers yourself: what the leak is, where the data lives, how to search it, how to verify what you find, and the legal/ethical limits. Built as a Markdown guide plus a public static web report, with one cited chart.",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-133",
+  "title": "Michigan's Quartz Veins: Where They Are Known, and Where They Might Be",
+  "date": "2026-12-22",
+  "summary": "What was made: a research synthesis and poster map of Michigan's quartz veins \u2014 where they are documented (15 localities) and where they might exist (5 areas labeled \"inferred\") \u2014 plus a public web report, a PDF of the report, and the underlying data table.",
+  "thumb": "_thumb.jpg"
  }
 ]
