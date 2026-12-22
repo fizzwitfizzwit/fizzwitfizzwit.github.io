@@ -1,0 +1,46 @@
+chart,label,value,note,sources
+encounters,FY2010,447731,USBP SW border apprehensions (Obama D); display 447,731,research/src-johnstons-border-stats.txt L196
+encounters,FY2011,327577,USBP SW border apprehensions (Obama D); display 327,577,research/src-johnstons-border-stats.txt L198
+encounters,FY2012,356873,USBP SW border apprehensions (Obama D); display 356,873,research/src-johnstons-border-stats.txt L200
+encounters,FY2013,414397,USBP SW border apprehensions (Obama D); display 414,397,research/src-johnstons-border-stats.txt L202
+encounters,FY2014,479371,USBP SW border apprehensions (Obama D); display 479,371,research/src-johnstons-border-stats.txt L204
+encounters,FY2015,331333,USBP SW border apprehensions (Obama D); display 331,333,research/src-johnstons-border-stats.txt L206
+encounters,FY2016,408870,USBP SW border apprehensions (Obama D); display 408,870,research/src-johnstons-border-stats.txt L208
+encounters,FY2017,303916,USBP SW border apprehensions (Trump R); display 303,916,research/src-cbp-fy2017-table.txt L7
+encounters,FY2018,396579,USBP SW border apprehensions (Trump R); display 396,579,research/src-cbp-fy2018-table.txt L7
+encounters,FY2019,851508,USBP SW border apprehensions (Trump R); display 851,508,research/src-cbp-fy2019-table.txt L8
+encounters,FY2020,400651,USBP SW border apprehensions (Trump R); metric break begins FY2020; display 400,651,research/src-cbp-fy2020-table.txt L8
+encounters,FY2021,1734706,SW encounters USBP+OFO (Biden D; secondary compilation); display 1,734,706,research/src-johnstons-border-stats.txt L73
+encounters,FY2022,2378954,SW encounters USBP+OFO (Biden D; secondary compilation); display 2,378,954,research/src-johnstons-border-stats.txt L75
+encounters,FY2023,2475669,SW encounters USBP+OFO (Biden D; secondary compilation); display 2,475,669,research/src-johnstons-border-stats.txt L77
+encounters,FY2024,1530523,SW encounters summed from CBP monthly table (Biden D); display 1,530,523; nationwide 1,557,319,research/src-cbp-fy2024-table.txt
+encounters,FY2025,237538,SW encounters summed from CBP monthly table (Trump R); display 237,538,research/src-cbp-nationwide-encounters-fy2025-table.txt
+votes,S.4361 cloture yea-R,1,Senate Roll 182 May 23 2024 failed 43-50 (Murkowski R),research/src-s4361-senate-roll182.txt
+votes,S.4361 cloture yea-D,41,Senate Roll 182 May 23 2024,research/src-s4361-senate-roll182.txt
+votes,S.4361 cloture yea-other,1,King I-ME,research/src-s4361-senate-roll182.txt
+votes,S.4361 cloture nay-R,44,Senate Roll 182 May 23 2024,research/src-s4361-senate-roll182.txt
+votes,S.4361 cloture nay-D,4,Booker Butler Markey Padilla,research/src-s4361-senate-roll182.txt
+votes,S.4361 cloture nay-other,2,Sanders Sinema,research/src-s4361-senate-roll182.txt
+votes,LRA House Roll 66 yea-R,214,Mar 7 2024 passed 251-170,research/src-lakenriley-house-roll66-2024.txt
+votes,LRA House Roll 66 yea-D,37,Mar 7 2024,research/src-lakenriley-house-roll66-2024.txt
+votes,LRA House Roll 6 yea-R,216,Jan 7 2025 passed 264-159,research/src-lakenriley-house-roll6-2025.txt
+votes,LRA House Roll 6 yea-D,48,Jan 7 2025,research/src-lakenriley-house-roll6-2025.txt
+votes,LRA House Roll 6 nay-D,159,Jan 7 2025 (R nay 0),research/src-lakenriley-house-roll6-2025.txt
+votes,LRA Senate Roll 7 yea-R,52,Jan 20 2025 passed 64-35,research/src-lakenriley-senate-roll7-2025.txt
+votes,LRA Senate Roll 7 yea-D,12,Jan 20 2025,research/src-lakenriley-senate-roll7-2025.txt
+votes,LRA Senate Roll 7 nay-D,33,Jan 20 2025,research/src-lakenriley-senate-roll7-2025.txt
+votes,LRA Senate Roll 7 nay-other,2,Jan 20 2025,research/src-lakenriley-senate-roll7-2025.txt
+polling-handling,crisis-all,45,Pew Feb 2024: border situation is a crisis,research/src-pew-border-handling-2024.txt L47
+polling-handling,crisis-R,70,Pew Feb 2024,research/src-pew-border-handling-2024.txt L59
+polling-handling,crisis-D,22,Pew Feb 2024,research/src-pew-border-handling-2024.txt L59
+polling-handling,major-problem-all,32,Pew Feb 2024: major problem,research/src-pew-border-handling-2024.txt L47
+polling-handling,major-problem-R,20,Pew Feb 2024,research/src-pew-border-handling-2024.txt L61
+polling-handling,major-problem-D,44,Pew Feb 2024,research/src-pew-border-handling-2024.txt L61
+polling-handling,bad-job-all,80,Pew Feb 2024: government doing bad job,research/src-pew-border-handling-2024.txt L71
+polling-handling,bad-job-R,89,Pew Feb 2024,research/src-pew-border-handling-2024.txt L77
+polling-handling,bad-job-D,73,Pew Feb 2024,research/src-pew-border-handling-2024.txt L77
+polling-deportations,mass-deport-trump,88,Pew Sep 2024: Trump supporters favor mass deportations,research/src-pew-trump-harris-immigration-2024.txt L54
+polling-deportations,mass-deport-harris,27,Pew Sep 2024,research/src-pew-trump-harris-immigration-2024.txt L54
+polling-deportations,border-security-trump,96,Pew Sep 2024: favor improving border security,research/src-pew-trump-harris-immigration-2024.txt L62
+polling-deportations,border-security-harris,80,Pew Sep 2024,research/src-pew-trump-harris-immigration-2024.txt L62
+votes,LRA House Roll 66 nay-D,170,Mar 7 2024 (R nay 0),research/src-lakenriley-house-roll66-2024.txt
