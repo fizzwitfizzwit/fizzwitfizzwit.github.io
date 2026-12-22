@@ -852,5 +852,12 @@
   "date": "2026-12-22",
   "summary": "Assignment: catalogue the types of perforated metal used for ventilation and rank the 5 perforation styles with the best strength-to-airflow ratio.",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-132",
+  "title": "How to Research the Panama Papers",
+  "date": "2026-12-22",
+  "summary": "A practical, fully cited guide to researching the Panama Papers yourself: what the leak is, where the data lives, how to search it, how to verify what you find, and the legal/ethical limits. Built as a Markdown guide plus a public static web report, with one cited chart.",
+  "thumb": "_thumb.jpg"
  }
 ]

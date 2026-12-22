@@ -1,0 +1,4 @@
+label,value_min,value_max,note,sources
+Panama Papers (2016),11.5,11.5,2.6 TB of data; published from 3 April 2016,research/src-01-wikipedia-panama-papers.txt:18
+Paradise Papers (2017),13.4,13.4,~1.4 TB of data; released 5 November 2017,research/src-06-wikipedia-paradise-papers.txt:605,619
+Pandora Papers (2021),11.9,11.9,2.9 TB of data; published from 3 October 2021,research/src-07-wikipedia-pandora-papers.txt:605
