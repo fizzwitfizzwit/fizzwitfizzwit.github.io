@@ -768,5 +768,12 @@
   "date": "2026-12-21",
   "summary": "You asked for something interactive and visually spectacular with p5.js, themed on NURBS (non-uniform rational B-splines). I built a small artwork you play with in any browser: three night-garden scenes where every glowing ribbon is a true rational B-spline, and you sculpt it\u2026",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-083",
+  "title": "Michigan's 83 counties \u2014 the biggest employer in each",
+  "date": "2026-12-21",
+  "summary": "What was made: a 60-second vertical (cell-phone format) animated video that goes through all 83 Michigan counties in alphabetical order, naming for each the company/organization that employs the most people there; plus a fact-checked data table (CSV) behind every name, and a\u2026",
+  "thumb": "_thumb.jpg"
  }
 ]

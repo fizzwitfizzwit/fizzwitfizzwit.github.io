@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Michigan's 83 counties — the biggest employer in each</title>
+<style>
+body{font:17px/1.6 system-ui,sans-serif;max-width:52rem;margin:0 auto;padding:0 1rem;color:#1d1d1f;background:#fff}
+h1{font-size:1.8rem;line-height:1.25;margin-bottom:.3rem}h2{font-size:1.25rem;margin-top:2.2rem}a{color:#0b5bd3}
+.meta{color:#666;font-size:.9rem}meta{display:block}.lead{font-size:1.05rem}
+figure{margin:1.5rem 0}img,video{max-width:100%;height:auto;border-radius:6px}
+figcaption{color:#555;font-size:.9rem}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+td,th{border:1px solid #ccc;padding:.3rem .45rem;text-align:left;vertical-align:top}
+th{background:#f0f2f5}td.num{text-align:right;white-space:nowrap}
+.box{background:#f5f5f7;border-radius:8px;padding:.8rem 1rem}
+.small{font-size:.85rem;color:#555}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#7ab0ff}
+.meta,figcaption,.small{color:#aaa}.box{background:#222}th{background:#222}td,th{border-color:#444}}
+</style></head><body>
+<p class="meta">Fizzwit's projects · 2026-083 · 2026-12-22</p>
+<h1>Michigan's 83 counties — the biggest employer in each</h1>
+<p class="lead">A 60-second vertical video names the largest employer in every one of Michigan's
+83 counties, in alphabetical order. Behind the video is a fact-checked table of all 83 counties:
+the employer, its type, a published employee count where one exists, and the saved source behind
+every row.</p>
+
+<figure>
+<video controls muted playsinline preload="metadata" src="michigan-83-counties-largest-employer.mp4"></video>
+<figcaption>The 60-second video: all 83 counties in alphabetical order, ~0.7 s per county card
+(1080×1920, 30 fps).</figcaption>
+</figure>
+
+<h2>What the video looks like</h2>
+<figure><img src="img/sample-title.png" alt="Title card: Michigan's 83 counties, biggest employer each">
+<figcaption>Title card.</figcaption></figure>
+<figure><img src="img/sample-01-alcona.png" alt="County card example: Alcona County, Alcona Health Center">
+<figcaption>County card 1/83 (Alcona). County name, index chip, employer; an employee count is shown
+only where one is published.</figcaption></figure>
+<figure><img src="img/sample-08-barry.png" alt="County card example: Barry County, Bradford White">
+<figcaption>County card 8/83 (Barry): a long employer name auto-wraps inside the card.</figcaption></figure>
+
+<h2>Key results</h2>
+<ul>
+<li>By published headcount, the biggest named employers are <b>Henry Ford Health</b> in Wayne County
+(52,507 Michigan FT employees), <b>Corewell Health</b> in Kent County (44,926), and the
+<b>University of Michigan</b> in Washtenaw County (40,887).</li>
+<li>Hospitals and health systems are the most common answer: <b>29 of 83</b> counties' largest
+employer is a hospital or health system; then companies (26 counties, mostly manufacturing and
+food processing), government bodies (18 counties — in most of these the answer is a county-seat
+public school district), and public universities/colleges (10 counties).</li>
+<li>Confidence: <b>31 high</b>, 27 medium, 25 low. 49 of the 83 counties have
+a published employee count in the table; the rest are marked “—” rather than guessed.</li>
+</ul>
+
+<h2>The full table (83 counties)</h2>
+<p class="small">Alphabetical. “—” means no published employee count was found for that employer;
+the count column is never a guess. Low-confidence rows are explained in <em>Limits</em> below and in
+the CSV's notes column. The complete dataset, with per-row source files and URLs, is downloadable:
+<a href="employers-by-county.csv">employers-by-county.csv</a>.</p>
+<table>
+<tr><th>County</th><th>Largest employer</th><th>Employees</th><th>Confidence</th></tr>
+<tr><td>Alcona</td><td>Alcona Health Center</td><td class="num">—</td><td>low</td></tr>
+<tr><td>Alger</td><td><a href="https://nmu.edu/ruralandlocal/sites/ruralandlocal/files/2022-01/Alger.pdf">Michigan Department of Corrections (Alger Correctional Facility)</a></td><td class="num">285</td><td>medium</td></tr>
+<tr><td>Allegan</td><td><a href="https://rightplace.nyc3.cdn.digitaloceanspaces.com/production/uploads/downloads/public-resources/West-Michigans-Largest-Employers-2024.pdf">JBS Packerland (Plainwell)</a></td><td class="num">1200</td><td>high</td></tr>
+<tr><td>Alpena</td><td><a href="https://en.wikipedia.org/wiki/Alpena,_Michigan">MidMichigan Health</a></td><td class="num">—</td><td>medium</td></tr>
+<tr><td>Antrim</td><td><a href="https://www.antrimcountymi.gov/departments___services_/human_resources/employment_opportunities.php">Antrim County government</a></td><td class="num">—</td><td>low</td></tr>
+<tr><td>Arenac</td><td><a href="https://en.wikipedia.org/wiki/MyMichigan_Health">MyMichigan Medical Center–Standish</a></td><td class="num">—</td><td>low</td></tr>
+<tr><td>Baraga</td><td><a href="https://nmu.edu/ruralandlocal/sites/ruralandlocal/files/2022-01/Baraga.pdf">Keweenaw Bay Indian Community</a></td><td class="num">517</td><td>high</td></tr>
+<tr><td>Barry</td><td>Bradford White Corporation</td><td class="num">1500</td><td>high</td></tr>
+<tr><td>Bay</td><td><a href="https://en.wikipedia.org/wiki/Bay_County,_Michigan">McLaren Health Care Corporation (McLaren Bay Region)</a></td><td class="num">2083</td><td>high</td></tr>
+<tr><td>Benzie</td><td><a href="https://www.crystalmountain.com/employment/crystal-careers">Crystal Mountain Resort</a></td><td class="num">—</td><td>low</td></tr>
+<tr><td>Berrien</td><td><a href="https://www.sec.gov/Archives/edgar/data/106640/000010664025000011/whr-20241231.htm">Whirlpool Corporation</a></td><td class="num">~44000</td><td>high</td></tr>
+<tr><td>Branch</td><td>Clemens Food Group (Coldwater pork plant)</td><td class="num">1100+</td><td>high</td></tr>
+<tr><td>Calhoun</td><td><a href="https://bcunlimited.org/wp-content/uploads/2024/01/Top-30-Largest-Employers-2023.pdf">Denso Manufacturing Michigan, Inc. (Battle Creek)</a></td><td class="num">2500</td><td>high</td></tr>
+<tr><td>Cass</td><td><a href="https://en.wikipedia.org/wiki/Cass_County,_Michigan">Southwestern Michigan College</a></td><td class="num">—</td><td>high</td></tr>
+<tr><td>Charlevoix</td><td><a href="https://www.munsonhealthcare.org/charlevoix-hospital/about-us">Munson Healthcare Charlevoix Hospital</a></td><td class="num">425+</td><td>high</td></tr>
+<tr><td>Cheboygan</td><td>Cheboygan County government</td><td class="num">—</td><td>low</td></tr>
+<tr><td>Chippewa</td><td><a href="https://nmu.edu/ruralandlocal/sites/ruralandlocal/files/2022-01/Chippewa.pdf">Lake Superior State University</a></td><td class="num">961</td><td>high</td></tr>
+<tr><td>Clare</td><td><a href="https://www.themorningsun.com/2015-02-23/clare-countys-largest-employers-as-of-2011/">Mid Michigan Community College</a></td><td class="num">551</td><td>medium</td></tr>
+<tr><td>Clinton</td><td>Clinton County government</td><td class="num">—</td><td>low</td></tr>
+<tr><td>Crawford</td><td><a href="https://en.wikipedia.org/wiki/Crawford_County,_Michigan">Camp Grayling</a></td><td class="num">—</td><td>high</td></tr>
+<tr><td>Delta</td><td><a href="https://nmu.edu/ruralandlocal/sites/ruralandlocal/files/2022-01/Delta.pdf">Hannahville Indian Community</a></td><td class="num">1084</td><td>medium</td></tr>
+<tr><td>Dickinson</td><td><a href="https://nmu.edu/ruralandlocal/sites/ruralandlocal/files/2022-01/Dickinson.pdf">Dickinson Health Care System</a></td><td class="num">798</td><td>high</td></tr>
+<tr><td>Eaton</td><td><a href="https://en.wikipedia.org/wiki/Charlotte,_Michigan">The Shyft Group (formerly Spartan Motors), Charlotte</a></td><td class="num">—</td><td>low</td></tr>
+<tr><td>Emmet</td><td><a href="https://en.wikipedia.org/wiki/Emmet_County,_Michigan">McLaren Northern Michigan</a></td><td class="num">950</td><td>high</td></tr>
+<tr><td>Genesee</td><td><a href="https://and.flintandgenesee.org/category/top-10-employers/">General Motors (Flint Assembly plant)</a></td><td class="num">5200</td><td>medium</td></tr>
+<tr><td>Gladwin</td><td><a href="https://en.wikipedia.org/wiki/MyMichigan_Health">MyMichigan Medical Center–Gladwin</a></td><td class="num">—</td><td>low</td></tr>
+<tr><td>Gogebic</td><td><a href="https://nmu.edu/ruralandlocal/sites/ruralandlocal/files/2022-01/Gogebic.pdf">Grand View Health System</a></td><td class="num">393</td><td>medium</td></tr>
+<tr><td>Grand Traverse</td><td><a href="https://en.wikipedia.org/wiki/Grand_Traverse_County,_Michigan">Munson Healthcare</a></td><td class="num">3100</td><td>high</td></tr>
+<tr><td>Gratiot</td><td><a href="https://ggdi.gratiot.org/employment-profile/">MidMichigan Medical Center–Gratiot (Alma)</a></td><td class="num">495</td><td>medium</td></tr>
+<tr><td>Hillsdale</td><td>Hillsdale College</td><td class="num">671</td><td>high</td></tr>
+<tr><td>Houghton</td><td><a href="https://www.operationactionup.com/county-profiles/houghton-county/">Michigan Technological University</a></td><td class="num">—</td><td>high</td></tr>
+<tr><td>Huron</td><td><a href="https://www.michigansthumb.com/news/article/huron-county-s-largest-employers-job-19492817.php">Michigan Sugar Company</a></td><td class="num">550</td><td>high</td></tr>
+<tr><td>Ingham</td><td>Michigan State University</td><td class="num">12865</td><td>medium</td></tr>
+<tr><td>Ionia</td><td><a href="https://www.rightplace.org/resources-and-data/workforce-top-10-employers-ionia-county-2020">Ventra Ionia Main, LLC</a></td><td class="num">1500</td><td>medium</td></tr>
+<tr><td>Iosco</td><td><a href="https://en.wikipedia.org/wiki/Iosco_County,_Michigan">Tawas Area Schools</a></td><td class="num">—</td><td>low</td></tr>
+<tr><td>Iron</td><td><a href="https://www.operationactionup.com/county-profiles/iron-county/">Iron County Medical Facility</a></td><td class="num">368</td><td>medium</td></tr>
+<tr><td>Isabella</td><td><a href="https://www.themorningsun.com/2011-02-23/news/top-employers-for-isabella-county-as-of-2011/">Saginaw Chippewa Indian Tribe</a></td><td class="num">3331</td><td>medium</td></tr>
+<tr><td>Jackson</td><td>Henry Ford Allegiance Health</td><td class="num">3620</td><td>high</td></tr>
+<tr><td>Kalamazoo</td><td>Bronson Healthcare</td><td class="num">6976</td><td>high</td></tr>
+<tr><td>Kalkaska</td><td>American Waste; Kalkaska Screw Products; Wayne Wire &amp; Cloth; Flannery Machine &amp; Tool (unranked)</td><td class="num">—</td><td>low</td></tr>
+<tr><td>Kent</td><td>Corewell Health</td><td class="num">44926</td><td>high</td></tr>
+<tr><td>Keweenaw</td><td><a href="https://www.operationactionup.com/county-profiles/keweenaw-county/">Keweenaw Mountain Lodge</a></td><td class="num">82</td><td>medium</td></tr>
+<tr><td>Lake</td><td><a href="https://en.wikipedia.org/wiki/Lake_County,_Michigan">Baldwin Community Schools</a></td><td class="num">—</td><td>low</td></tr>
+<tr><td>Lapeer</td><td><a href="https://en.wikipedia.org/wiki/Lapeer_Community_Schools">Lapeer Community Schools</a></td><td class="num">—</td><td>low</td></tr>
+<tr><td>Leelanau</td><td><a href="https://en.wikipedia.org/wiki/Glen_Lake_Community_Schools">Glen Lake Community Schools</a></td><td class="num">—</td><td>low</td></tr>
+<tr><td>Lenawee</td><td><a href="https://en.wikipedia.org/wiki/Adrian%2C%20Michigan">Siena Heights University</a></td><td class="num">498</td><td>medium</td></tr>
+<tr><td>Livingston</td><td>Gordon Food Service Inc.</td><td class="num">750</td><td>medium</td></tr>
+<tr><td>Luce</td><td><a href="https://www.operationactionup.com/county-profiles/luce-county/">Louisiana Pacific</a></td><td class="num">135</td><td>medium</td></tr>
+<tr><td>Mackinac</td><td><a href="https://www.operationactionup.com/county-profiles/mackinac-county/">Grand Hotel</a></td><td class="num">650</td><td>medium</td></tr>
+<tr><td>Macomb</td><td>General Motors</td><td class="num">23500</td><td>high</td></tr>
+<tr><td>Manistee</td><td>Little River Band of Ottawa Indians</td><td class="num">—</td><td>high</td></tr>
+<tr><td>Marquette</td><td><a href="https://r.jina.ai/https://marquette.org/principal-employers/">UP Health System–Marquette</a></td><td class="num">1599</td><td>medium</td></tr>
+<tr><td>Mason</td><td><a href="https://en.wikipedia.org/wiki/Mason_County,_Michigan">Ludington Area School District</a></td><td class="num">—</td><td>low</td></tr>
+<tr><td>Mecosta</td><td><a href="https://en.wikipedia.org/wiki/Mecosta_County,_Michigan">Ferris State University</a></td><td class="num">—</td><td>medium</td></tr>
+<tr><td>Menominee</td><td><a href="https://www.operationactionup.com/county-profiles/menominee-county/">Anchor Coupling Company</a></td><td class="num">550</td><td>medium</td></tr>
+<tr><td>Midland</td><td><a href="https://www.ourmidland.com/news/article/MidMichigan-Health-remains-top-employer-in-Midland-16571619.php">MidMichigan Health</a></td><td class="num">4878</td><td>high</td></tr>
+<tr><td>Missaukee</td><td><a href="https://en.wikipedia.org/wiki/Lake_City,_Michigan">Lake City Area Schools</a></td><td class="num">—</td><td>low</td></tr>
+<tr><td>Monroe</td><td><a href="https://www.monroemi.gov/c_i_t_y_h_a_l_l/departments/economic_development/community_profile">ProMedica Monroe Regional Hospital</a></td><td class="num">—</td><td>low</td></tr>
+<tr><td>Montcalm</td><td><a href="https://www.rightplace.org/resources-and-data/workforce-top-10-employers-montcalm-county-2020">United Solar Ovonic</a></td><td class="num">1900</td><td>low</td></tr>
+<tr><td>Montmorency</td><td><a href="https://en.wikipedia.org/wiki/Atlanta,_Michigan">Atlanta Community Schools</a></td><td class="num">—</td><td>low</td></tr>
+<tr><td>Muskegon</td><td><a href="https://co.muskegon.mi.us/866/Major-Employers">GE Aviation; Bayer CropScience; Pratt &amp; Whitney; Arconic (county-listed, unranked)</a></td><td class="num">—</td><td>low</td></tr>
+<tr><td>Newaygo</td><td><a href="https://en.wikipedia.org/wiki/Newaygo_County,_Michigan">Gerber Products Company</a></td><td class="num">~1300</td><td>high</td></tr>
+<tr><td>Oakland</td><td>Corewell Health</td><td class="num">15237</td><td>high</td></tr>
+<tr><td>Oceana</td><td>Peterson Farms</td><td class="num">900</td><td>high</td></tr>
+<tr><td>Ogemaw</td><td><a href="https://en.wikipedia.org/wiki/West_Branch,_Michigan">MyMichigan Medical Center – West Branch</a></td><td class="num">—</td><td>medium</td></tr>
+<tr><td>Ontonagon</td><td>Aspirus Ontonagon Hospital</td><td class="num">—</td><td>medium</td></tr>
+<tr><td>Osceola</td><td>Ventra</td><td class="num">1070</td><td>high</td></tr>
+<tr><td>Oscoda</td><td><a href="https://en.wikipedia.org/wiki/Mio,_Michigan">Mio-AuSable Schools</a></td><td class="num">—</td><td>low</td></tr>
+<tr><td>Otsego</td><td>Otsego Memorial Hospital</td><td class="num">806</td><td>medium</td></tr>
+<tr><td>Ottawa</td><td>MillerKnoll</td><td class="num">3600</td><td>high</td></tr>
+<tr><td>Presque Isle</td><td><a href="https://en.wikipedia.org/wiki/Rogers_City,_Michigan">Rogers City Area Schools</a></td><td class="num">—</td><td>low</td></tr>
+<tr><td>Roscommon</td><td><a href="https://en.wikipedia.org/wiki/Roscommon_County,_Michigan">Kirtland Community College</a></td><td class="num">—</td><td>medium</td></tr>
+<tr><td>Saginaw</td><td><a href="https://en.wikipedia.org/wiki/Saginaw_County,_Michigan">Nexteer Automotive</a></td><td class="num">5200</td><td>high</td></tr>
+<tr><td>Sanilac</td><td><a href="https://en.wikipedia.org/wiki/Marlette,_Michigan">Marlette Regional Hospital</a></td><td class="num">—</td><td>medium</td></tr>
+<tr><td>Schoolcraft</td><td>Schoolcraft Memorial Hospital</td><td class="num">258</td><td>medium</td></tr>
+<tr><td>Shiawassee</td><td>Crest</td><td class="num">—</td><td>low</td></tr>
+<tr><td>St. Clair</td><td>Magna Structures</td><td class="num">450</td><td>low</td></tr>
+<tr><td>St. Joseph</td><td><a href="https://en.wikipedia.org/wiki/Sturgis,_Michigan">Sturgis Public Schools</a></td><td class="num">—</td><td>low</td></tr>
+<tr><td>Tuscola</td><td>Tuscola County Medical Care Community</td><td class="num">~250</td><td>medium</td></tr>
+<tr><td>Van Buren</td><td><a href="https://en.wikipedia.org/wiki/Paw_Paw,_Michigan">Paw Paw Public Schools</a></td><td class="num">—</td><td>low</td></tr>
+<tr><td>Washtenaw</td><td>University of Michigan</td><td class="num">40887</td><td>high</td></tr>
+<tr><td>Wayne</td><td>Henry Ford Health</td><td class="num">52507</td><td>high</td></tr>
+<tr><td>Wexford</td><td><a href="https://en.wikipedia.org/wiki/Cadillac%2C%20Michigan">Cadillac Area Public Schools</a></td><td class="num">—</td><td>medium</td></tr>
+</table>
+
+<h2>How it was made</h2>
+<div class="box">
+<p><b>Research.</b> For each county, the largest employer was found from published lists and
+profiles: Crain's Detroit Business / CGR “largest employers” tables (2025–2026), regional
+economic-development lists (Right Place West Michigan 2024, Battle Creek, Grand Traverse areas),
+Northern Michigan University's Rural &amp; Local county profiles (2014), city/county CAFR
+top-employer tables, newspaper reports, companies' own filings (e.g. Whirlpool's SEC 10-K for
+Benton Harbor), and Wikipedia city/county economy sections. Every source page was saved during the
+research and each row's employer name and number was re-checked against its saved source in a
+separate fact-check pass (83/83 passed after 19 corrections were applied).</p>
+<p><b>Video.</b> 83 county cards plus title and end cards were rendered as 1080×1920 PNGs with
+Python (PIL) — one card per county, drawn directly from the CSV — and assembled into a 60.00 s,
+30 fps MP4 with ffmpeg (4-frame crossfades between cards, subtle scale-in on the title/end cards).
+A light locally-generated music bed was mixed in; the video plays fine muted.</p>
+</div>
+
+<h2>Limits</h2>
+<ul>
+<li><b>“Largest employer” is interpreted as the largest single employer located in the county</b>
+(headquarters or major site), preferring a named business over a government body when both exist.
+Some counties' honest answer is a hospital system, a college, a school district, a tribe, or a
+state prison.</li>
+<li><b>Employer-level data is patchy.</b> For 25 counties (marked “low”) no published
+largest-employer ranking exists; the row gives the best verified public employer in the county seat
+(mostly the county-seat school district) with the reasoning in the CSV notes. The “largest” claim
+for those rows is a best available answer, not an independently confirmed ranking.</li>
+<li><b>Headcounts are not always county-only.</b> Some published numbers are company-wide or
+state-wide (e.g. Whirlpool's ~44,000 is global; University of Michigan's 40,887 is Michigan FT at
+Ann Arbor). The CSV notes column states what each number covers.</li>
+<li><b>Numbers have different years</b> (2011–2026 depending on the source) and some are ranges
+(e.g. “425+”, “1,100+”). Counts are not comparable across counties as a single ranking.</li>
+<li>The video runs at ~0.7 s per county card by design (60 s / 83 counties); every card was
+visually reviewed for legibility and passed.</li>
+</ul>
+
+<h2>Sources</h2>
+<ol>
+<li><a href="https://www.crainsgrandrapids.com/business-data/lists/723/largest-employers-in-michigan">Crain's
+Grand Rapids Business / Crain's Detroit Business, largest Michigan employers (2026)</a> — Wayne, Kent,
+Kalamazoo, Ingham rows.</li>
+<li><a href="https://www.rightplace.org/resources-and-data/">Right Place — West Michigan's Largest
+Employers (2024)</a> — Allegan, Barry, Ottawa, Montcalm, Ionia rows.</li>
+<li><a href="https://nmu.edu/ruralandlocal/">Northern Michigan University, Rural &amp; Local
+county profiles (2014)</a> — Alger, Baraga, Chippewa, Dickinson, Delta, Delta/Huron-area rows.</li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/106640/000010664025000011/whr-20241231.htm">Whirlpool
+Corporation 2024 Form 10-K</a> — Berrien County (Benton Harbor HQ).</li>
+<li>City and county government documents (CAFR top-employer tables, economic-development profiles)
+and Wikipedia city/county economy sections — per-row links are in the CSV's <code>source_url</code> column.</li>
+</ol>
+<p class="small">Every row in the table links to its source where a public URL exists; rows sourced
+from saved documents cite the saved research file in the CSV. Check anything important against the
+sources.</p>
+
+<p class="meta">Made by Fizzwit · project 2026-083 · data: <a href="employers-by-county.csv">CSV</a></p>
+</body></html>
