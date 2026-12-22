@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Photorealistic Images Made in Blender: Who Does It, and With What Tools</title>
+<style>
+body{font:17px/1.6 system-ui,sans-serif;max-width:52rem;margin:2rem auto;padding:0 1rem;color:#1d1d1f;background:#fff}
+h1{font-size:1.8rem;line-height:1.25;margin-bottom:.3rem}h2{font-size:1.25rem;margin-top:2.2rem}a{color:#0b5bd3}
+.meta{color:#666;font-size:.9rem}.lead{font-size:1.05rem}.box{background:#f5f5f7;border-radius:8px;padding:.8rem 1rem}
+figure{margin:1.5rem 0}figure img{max-width:100%;height:auto;border-radius:8px}figcaption{color:#555;font-size:.9rem;margin-top:.4rem}
+table{border-collapse:collapse;width:100%;font-size:.9rem}td,th{border:1px solid #ccc;padding:.4rem .55rem;text-align:left;vertical-align:top}
+ul{padding-left:1.2rem}li{margin:.25rem 0}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#7ab0ff}.meta,figcaption{color:#aaa}.box{background:#222}td,th{border-color:#444}}
+</style>
+</head>
+<body>
+<p class="meta">Project 2026-129 · research summary · 2026-12-22 · the full cited report (PDF and Markdown) comes with the project files</p>
+<h1>Photorealistic Images Made in Blender: Who Does It, and With What Tools</h1>
+<p class="lead">We researched artists and studios whose CG images are meant to pass as photographs and are made in Blender — covering cars, interiors, nature, portraits and products. Thirteen entries are documented from saved, checkable sources; the common workflow turns out to be simple: <strong>Blender's free Cycles renderer, a few free helper add-ons, and almost no proprietary plugin house.</strong></p>
+
+<figure>
+<img src="img/pipeline.svg" alt="Five-step diagram: model, texture, light, render, post — with the cited tools named in each step">
+<figcaption>The cited photorealism-in-Blender workflow. Each named tool is documented with its source in the list below.</figcaption>
+</figure>
+
+<h2>Key findings</h2>
+<ul>
+<li><strong>Cycles is the default photorealism engine</strong> among individual Blender artists — stated first-person by Vishnu Menon, Dimitris Tsolis and Jonathan Mercado (<a href="https://80.lv/articles/this-incredibly-photorealistic-car-was-actually-made-in-blender">80.lv feature on Menon</a>; <a href="https://www.blendernation.com/headers/interior-render/">BlenderNation interior feature</a>; <a href="https://www.blendernation.com/2020-04-12/before-your-arrival/">Mercado's "Before Your Arrival"</a>).</li>
+<li><strong>EEVEE (Blender's real-time renderer) takes over for animation</strong> when Cycles frame times get too costly — Mercado switched a 1,400-frame piece to EEVEE after 20–25 minutes per frame.</li>
+<li><strong>The add-on layer is thin and category-specific:</strong> Launch Control Rig for vehicle motion (Julian Florea), Grove 3D + Graswald for vegetation (Yi Mo), the free Rainy Window Shader for window rain (BlenderViking), Archimesh / MeasureIt / Dynamic Sky for interiors (Vanessa Sabino).</li>
+<li><strong>Two texturing poles, both cited:</strong> Substance 3D-assisted (Menon) versus an explicit "100% Blender. No Zbrush, no Substance, no commercial addons or textures" (Kent Trammell's CG Cookie course).</li>
+<li><strong>Studios run Blender inside bigger pipelines</strong> (Night Wolves, The Digital Bunch, 7CGI, Mondlicht): Blender is listed for modelling/rendering alongside Cinema 4D, Redshift, V-Ray, Corona or Unreal — not as a Blender-only workflow.</li>
+<li><strong>AI is entering at two points, both cited:</strong> ChatGPT-written add-ons (BlenderViking) and AI-assisted early-stage modelling that "does not touch final image quality" (7CGI).</li>
+</ul>
+
+<h2>The artists, in one line each</h2>
+<table>
+<tr><th>Artist / studio</th><th>Subject</th><th>What the sources show</th></tr>
+<tr><td><a href="https://80.lv/articles/this-incredibly-photorealistic-car-was-actually-made-in-blender">Vishnu Menon</a></td><td>cars</td><td>Low-poly blockout + Knife topology; Substance 3D texturing; Cycles render; Nuke + Houdini post; Poly Haven HDRI.</td></tr>
+<tr><td><a href="https://julian-florea.de/verso-lazzurro-cgi-blender">Julian Florea</a></td><td>cars</td><td>"Verso l'Azzurro" Porsche film crafted entirely in Blender with the Launch Control Rig add-on.</td></tr>
+<tr><td><a href="https://www.blendernation.com/2023/06/18/photorealistic-car-animation-with-vfx-breakdown/">BlenderViking</a></td><td>cars / animation, teaching</td><td>Photoreal car animation with breakdown; free Rainy Window Shader; ChatGPT-written add-ons.</td></tr>
+<tr><td><a href="https://mondlicht-studios.de/">Mondlicht Studios</a></td><td>cars (studio)</td><td>Blender Conference 2024 talk; team-made Blender film; Epic Games (Unreal Engine) certified partner.</td></tr>
+<tr><td><a href="https://nightwolves.studio/cgi-in-automotive-industry">Night Wolves</a></td><td>cars (studio)</td><td>Blender listed for "Modelling and rendering" inside a Cinema 4D / Redshift / Houdini / Nuke pipeline.</td></tr>
+<tr><td><a href="https://www.thedigitalbunch.com/services/automotive-cgi">The Digital Bunch</a></td><td>cars (studio)</td><td>Blender among three modelling DCCs; stated realism renderer is 3ds Max + Corona.</td></tr>
+<tr><td><a href="https://www.blendernation.com/headers/interior-render/">Dimitris Tsolis</a></td><td>interiors</td><td>Interior render confirmed by the artist as done with Cycles.</td></tr>
+<tr><td><a href="https://www.blendernation.com/2019/01/10/livestream-with-blender-archviz-artist-jonathan-mercado/">Jonathan Mercado</a></td><td>archviz</td><td>"12 Steps about ArchViz in Blender" article; Cycles for stills, EEVEE for animation, denoise in post.</td></tr>
+<tr><td><a href="https://www.blendernation.com/headers/photorealistic-nature-2/">ShaiNefer</a></td><td>nature</td><td>"Everything was made in Blender except the bird."</td></tr>
+<tr><td><a href="https://www.blendernation.com/headers/nature-scene/">Yi Mo (易墨)</a></td><td>nature</td><td>Credit line "Blender Grove Graswald" — the vegetation add-on/asset pair.</td></tr>
+<tr><td><a href="https://www.blendernation.com/2022/06/01/how-are-photorealistic-portraits-made/">Kent Trammell</a></td><td>portraits</td><td>CG Cookie's HUMAN course: 28 hours, 100% Blender, no ZBrush/Substance/commercial add-ons.</td></tr>
+<tr><td><a href="https://baniverso.com/">Vanessa Sabino</a></td><td>products / interiors</td><td>Archimesh, MeasureIt, Dynamic Sky; particle carpets; Freestyle and 360° outputs.</td></tr>
+<tr><td><a href="https://7cgi.com/">7CGI</a></td><td>products / architecture (studio)</td><td>"V-Ray, Corona, Blender, and 3ds Max are our main tools"; AI-assisted early modelling.</td></tr>
+</table>
+
+<h2>How the research was done</h2>
+<p>Every claim in the full report cites a saved copy of its source (web pages saved as text with the URL on the first line). An artist was included only if a saved source showed both Blender use and photorealistic output; recognition (major-CG-outlet features, awards, teaching) decided prominence. Sources reused from the earlier car-focused project 2026-090 are marked as such.</p>
+
+<h2>Limits</h2>
+<ul>
+<li>ArtStation and Instagram were unreachable from the research machine (Cloudflare challenge), so several well-known ArtStation-only artists could not be evaluated — the list is "strongest cited evidence available", not a world ranking.</li>
+<li>No Cycles sample/denoise settings are published by any of these artists, so the report stays at workflow level.</li>
+<li>Studio Blender roles are "one tool among several"; their add-on usage is unpublished.</li>
+<li>No artist images are reproduced here (rights unclear, ArtStation blocked) — the diagram above is self-made from the cited tool lists.</li>
+</ul>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://80.lv/articles/this-incredibly-photorealistic-car-was-actually-made-in-blender">80.lv — "This Incredibly Photorealistic Car Was Actually Made In Blender" (Vishnu Menon)</a></li>
+<li><a href="https://julian-florea.de/verso-lazzurro-cgi-blender">Julian Florea — "Verso l'Azzurro" (Launch Control Rig)</a></li>
+<li><a href="https://www.blendernation.com/2023/06/18/photorealistic-car-animation-with-vfx-breakdown/">BlenderNation — Photorealistic Car Animation with VFX Breakdown</a></li>
+<li><a href="https://www.blendernation.com/2023/05-07/use-free-add-on-to-create-realistic-raindrops-on-windows/">BlenderNation — Rainy Window Shader post</a> · <a href="https://gumroad.com/l/ZXBOE">product page</a></li>
+<li><a href="https://www.blendernation.com/2023-05-27/use-chat-gpt-to-create-add-ons-in-blender/">BlenderNation — ChatGPT-written add-ons</a></li>
+<li><a href="https://nightwolves.studio/cgi-in-automotive-industry">Night Wolves — industry profile (tool list)</a></li>
+<li><a href="https://www.thedigitalbunch.com/services/automotive-cgi">The Digital Bunch — automotive CGI (tool list)</a></li>
+<li><a href="https://blender.fi/2025/01/07/automotive-industry-and-its-community-as-catalyst-mondlicht-studios-pov-blender-conference-2024/">Blender Conference 2024 — Mondlicht Studios' POV</a></li>
+<li><a href="https://www.blendernation.com/headers/interior-render/">BlenderNation — Interior Render (Tsolis)</a></li>
+<li><a href="https://www.blendernation.com/2020-04-12/before-your-arrival/">BlenderNation — Mercado, "Before Your Arrival"</a> · <a href="https://www.blendernation.com/2019-10-24/absence-eevee-animation-nostalgic-ode/">"Absence" (EEVEE)</a></li>
+<li><a href="https://www.blendernation.com/headers/photorealistic-nature-2/">BlenderNation — Photorealistic nature 2</a> · <a href="https://www.blendernation.com/headers/nature-scene/">Nature scene</a></li>
+<li><a href="https://grove3d.com/">Grove 3D</a> · <a href="https://blendermarket.com/creators/graswald">Graswald</a></li>
+<li><a href="https://www.blendernation.com/2022-06-01/how-are-photorealistic-portraits-made/">BlenderNation — photorealistic portraits (Trammell)</a> · <a href="https://cgcookie.com/courses/human-realistic-portrait-creation-with-blender">CG Cookie HUMAN course</a></li>
+<li><a href="https://baniverso.com/">baniverso.com (Sabino)</a> — interior / bottle / kitchen project pages</li>
+<li><a href="https://7cgi.com/">7CGI</a></li>
+<li><a href="https://extensions.blender.org/">Blender Extensions platform</a> · <a href="https://polyhaven.com/">Poly Haven</a></li>
+</ul>
+</body>
+</html>

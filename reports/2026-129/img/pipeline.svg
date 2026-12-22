@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 590" width="460" height="590" role="img" font-family="system-ui,sans-serif">
+  <rect width="460" height="590" fill="#f7f7f7"/>
+  <text x="230" y="26" text-anchor="middle" font-size="16" font-weight="bold" fill="#1d1d1f">The cited photorealism-in-Blender workflow</text>
+  <text x="230" y="42" text-anchor="middle" font-size="10" fill="#666">every tool named here is documented with its source in the report</text>
+
+  <!-- arrows: box bottoms 134/242/350/458, next tops 158/266/378/490 -->
+  <g stroke="#0b5bd3" stroke-width="1.5">
+    <line x1="230" y1="136" x2="230" y2="150"/>
+    <line x1="230" y1="244" x2="230" y2="258"/>
+    <line x1="230" y1="352" x2="230" y2="370"/>
+    <line x1="230" y1="460" x2="230" y2="482"/>
+  </g>
+  <g fill="#0b5bd3">
+    <path d="M224 150 L236 150 L230 158 Z"/>
+    <path d="M224 258 L236 258 L230 266 Z"/>
+    <path d="M224 370 L236 370 L230 378 Z"/>
+    <path d="M224 482 L236 482 L230 490 Z"/>
+  </g>
+
+  <rect x="20" y="50" width="420" height="84" rx="8" fill="#ffffff" stroke="#0b5bd3"/>
+  <text x="36" y="74" font-size="13" font-weight="bold" fill="#0b5bd3">1. Model</text>
+  <text x="36" y="98" font-size="12" fill="#1d1d1f">low-poly blockout, Knife topology, vertex polish (Menon);</text>
+  <text x="36" y="118" font-size="12" fill="#1d1d1f">Archimesh + modifiers (Sabino interiors)</text>
+
+  <rect x="20" y="158" width="420" height="84" rx="8" fill="#ffffff" stroke="#0b5bd3"/>
+  <text x="36" y="182" font-size="13" font-weight="bold" fill="#0b5bd3">2. Texture / material</text>
+  <text x="36" y="206" font-size="12" fill="#1d1d1f">Substance 3D (Menon) or 100% Blender nodes (Trammell,</text>
+  <text x="36" y="226" font-size="12" fill="#1d1d1f">Sabino); image maps + procedural mixes (Sabino kitchen)</text>
+
+  <rect x="20" y="266" width="420" height="84" rx="8" fill="#ffffff" stroke="#0b5bd3"/>
+  <text x="36" y="290" font-size="13" font-weight="bold" fill="#0b5bd3">3. Light</text>
+  <text x="36" y="318" font-size="12" fill="#1d1d1f">Poly Haven HDRI (Menon); Dynamic Sky + fixtures (Sabino)</text>
+
+  <rect x="20" y="378" width="420" height="84" rx="8" fill="#ffffff" stroke="#0b5bd3"/>
+  <text x="36" y="390" font-size="13" font-weight="bold" fill="#0b5bd3">4. Render</text>
+  <text x="36" y="414" font-size="12" fill="#1d1d1f">Cycles for stills (Menon, Tsolis, Mercado);</text>
+  <text x="36" y="434" font-size="12" fill="#1d1d1f">EEVEE for animation (Mercado)</text>
+
+  <rect x="20" y="490" width="420" height="84" rx="8" fill="#ffffff" stroke="#0b5bd3"/>
+  <text x="36" y="514" font-size="13" font-weight="bold" fill="#0b5bd3">5. Post</text>
+  <text x="36" y="538" font-size="12" fill="#1d1d1f">denoise in post (Mercado); Nuke / Houdini / After Effects</text>
+  <text x="36" y="558" font-size="12" fill="#1d1d1f">(studios); Freestyle, 360° output</text>
+</svg>
