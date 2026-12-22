@@ -817,5 +817,12 @@
   "date": "2026-12-22",
   "summary": "What was made: a scripted, parametric 3D model of the NVIDIA A100 data-center GPU (2020, Ampere) in both of its form factors, built in one OpenSCAD file where every dimension is a named parameter you can change. Exports are checked 3D files (STL, GLB) that open in any viewer or\u2026",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-127",
+  "title": "An SFX power supply, built from parameters",
+  "date": "2026-12-22",
+  "summary": "A script-built, fully parametric 3D model of an SFX-form-factor PC power supply (Intel SFX12V, 125 \u00d7 63.5 \u00d7 100 mm), built in FreeCAD from one parameter file (params.json) and verified by re-measuring the exported STEP file: bounding box 125.000 \u00d7 100.000 \u00d7 63.500 mm exact, 3\u2026",
+  "thumb": "_thumb.jpg"
  }
 ]
