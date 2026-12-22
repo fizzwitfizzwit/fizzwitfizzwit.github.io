@@ -1,0 +1,232 @@
+https://www.microsoft.com/en-us/power-platform/products/power-automate/topics/robotic-process-automation/what-is-rpa
+[status] 200	204037	https://www.microsoft.com/en-us/power-platform/products/power-automate/topics/robotic-process-automation/what-is-rpa
+What Is RPA (Robotic Process Automation)? | Power Automate This is the Trace Id: 8706877ad2643e4fc4b3590d7ceb6c93 
+ Skip to main content 
+ Power Platform 
+ Build an agentic enterprise 
+ Get Started 
+ Security & Governance 
+ Dataverse 
+ Connectors 
+ Power BI 
+ Desktop 
+ Pro 
+ Premium 
+ Embedded 
+ Report Server 
+ Power Apps 
+ Power Automate 
+ Power Pages 
+ Copilot Studio 
+ Pricing 
+ Resources by Product 
+ Power Platform Learn 
+ Power Platform Blog 
+ Documentation 
+ Power Platform Topics 
+ Contact us 
+ Start free 
+ Power Platform 
+ Power Automate 
+ Topics 
+ What is RPA? 
+ Power Automate 
+ Microsoft Digital Defense Report 2024</h1> "> What is RPA?
+ Robotic process automation uses software bots to carry out repetitive, rule-based digital tasks across the applications your business already runs. 
+ Try free 
+ Overview 
+ Overview 
+ Key takeaways 
+ Definition 
+ How it works 
+ Types of RPA 
+ Benefits 
+ Use cases 
+ Evolution 
+ RPA vs. AI 
+ Implementation 
+ Choosing a platform 
+ Microsoft solutions 
+ Related products 
+ FAQ 
+ READ TIME 
+ 10 minutes 
+ We are Microsoft</h2> "> How robotic process automation streamlines business processes 
+ Robotic process automation (RPA) is software that uses bots to carry out repetitive, rule-based digital tasks across the applications a business already runs. An RPA bot works the way a person does: it logs in, moves through screens, reads and enters data, and passes information between systems. The point is to take high-volume manual work off people so they can spend their time on judgment calls instead of keystrokes.
+ Key takeaways 
+ Key takeaways</h2> "> Key takeaways 
+ RPA uses software bots to perform repetitive, rule-based tasks across existing applications, without replacing or re-engineering the systems underneath.
+ Three types cover most needs: attended automation runs alongside a person, unattended runs on a schedule or trigger, and hybrid combines both.
+ The returns come from productivity, accuracy, scalability and cleaner audit trails, and deployments are measured in weeks because no custom code is required.
+ RPA and AI agents are complements: agents reason and decide, while RPA provides the execution layer that performs each task the same way every time.
+ Most failed programs fail for organizational reasons, so process selection, governance and a maintenance budget matter more than the tooling.
+ Definition 
+ Section header</h2> "> What is robotic process automation? 
+ Robotic process automation uses software robots, usually called bots, to perform tasks a person would otherwise do by hand. Software bots can be configured to trigger responses, manipulate data, and communicate with other digital systems. A bot might open an emailed invoice, pull out the vendor name and amount, enter both into an accounting system, and flag anything unusual for a person to check.
+ What separates RPA from most automation projects is where it sits. A bot works at the interface layer, on top of the ERP, CRM, and line-of-business applications already in place. Nothing gets replaced and no integration has to be built first, which is why an RPA deployment can go live in weeks rather than quarters.
+ If you have used macros in Excel, RPA will feel familiar. Both run on rules and triggers. The difference is reach: a bot works across multiple applications, handles conditional logic, and can be built with low-code tools by someone who is not a developer.
+ How it works 
+ Section header</h2> "> How RPA works 
+ Most RPA deployments follow the same five stages.
+ First comes process selection: the best candidates are high volume, rule based, and use structured data, and larger programs use task mining and process mining to find them from system logs rather than relying on who complains loudest.
+ Second, the process gets recorded, as RPA software captures the clicks, keystrokes, and data operations a person performs across email, web portals, spreadsheets, and business applications.
+ Third, a person refines that recording, adding rules, loops, and exception handling so the bot can cope with variations rather than stopping at the first one.
+ Fourth, the bot is tested in a sandbox before it touches production, because a bot that handles fifty transactions cleanly still has to handle fifty thousand.
+ Fifth, it goes into production on a schedule or an event trigger, with monitoring in place. When a bot hits something it cannot complete, it routes that transaction to a person instead of guessing, which is what keeps automated processes auditable.
+ Types of RPA 
+ Section header</h2> "> Attended, unattended, and hybrid automation 
+ Attended automation 
+ Attended automation is triggered by a person and runs alongside them, which suits front-office work in customer service and help desks. It mimics actions performed on a desktop or browser, like mouse clicks, by recording and playing them back in real time. A service agent clicks once and a bot pulls a customer's history from three separate systems.
+ Unattended automation 
+ Unattended automation runs on a schedule or a system event with nobody at the computer, which makes it suited to high-volume back-office work such as batch data processing and report generation. A bot processes the previous day's orders overnight and generates a sales report before anyone arrives.
+ Hybrid automation 
+ Hybrid automation covers end-to-end processes that need both. A bot does the mechanical steps and a person makes the call that requires judgment, so a loan application is processed by a bot and the approval decision is routed to a loan officer. Most organizations end up using more than one of the three.
+ Benefits 
+ Section header</h2> "> The benefits of RPA 
+ Workforce productivity and process accuracy 
+ Anyone who has copied the contents of one spreadsheet into another knows that repetitive work is a poor use of human attention. People move to work that uses their judgment rather than their keystrokes, and employee satisfaction tends to follow, because the tedious portion of the job is the portion nobody wanted. A bot programmed once follows the rule every time, without fatigue or drift, so results are consistent and reliable across every run.
+ Cost reduction, rapid implementation and scalability 
+ Because bots require no custom code from a development team, they are inexpensive to build and quick to put in place, and return on investment is often achieved within weeks rather than quarters. Capacity flexes with demand, so seasonal surges across business units, locations, and desktop-to-cloud environments can be absorbed without hiring.
+ Compliance and audit trails 
+ Bots execute the same steps in the same order every run and log what they did, which produces clean audit trails and makes documenting compliance requirements straightforward. Human error drops out of the process and reporting speeds up because everything is monitored and quantifiable. The gains compound where volume is highest, including customer onboarding, order fulfillment, and invoice processing, which is why RPA is often the first practical step in a broader digital transformation program rather than the end of one.
+ Use cases 
+ Section header</h2> "> RPA use cases and industry applications 
+ Finance, insurance and healthcare</h3> "> Finance, insurance and healthcare 
+ Finance and accounting teams automate invoice processing, reconciliations, compliance reporting, and the order-to-cash cycle, where volume is high and the rules rarely change. In insurance, bots handle claims automation and policy validation, pulling data from submitted documents, checking it against policy terms, and routing anything ambiguous to an adjuster. Banking and financial services use the same pattern for fraud detection support. Healthcare organizations apply RPA to patient records administration, claims processing, and eligibility checks, and paired with intelligent document processing (IDP), bots handle data extraction from forms and scanned documents that were previously typed in by hand.
+ HR, customer operations and supply chain</h3> "> HR, customer operations and supply chain 
+ HR teams automate employee onboarding end to end: a bot collects a new hire's details from the recruiting system, creates accounts and access credentials, sends the welcome email and device instructions, and generates the required compliance forms. Customer operations use RPA for customer service automation, order entry, inventory updates, and the digital steps of fulfillment. Supply chain teams use it for purchase order creation, shipment tracking updates, and supplier data synchronization across systems.
+ IT support and management</h3> "> IT support and management 
+ IT teams use bots for system monitoring and service desk operations, which lets infrastructure teams investigate and resolve problems faster. Call centers and any organization handling a lot of customer interaction get a second benefit, because recent developments allow bots to provide answers in normal language rather than in code, which conserves resources on high-volume, low-complexity contacts. The common thread is the process profile rather than the industry: rule-based, non-subjective, high-volume work is where RPA pays, whatever the sector.
+ Evolution 
+ Section header</h2> "> How RPA evolved 
+ From screen scraping to commercial platforms</h3> "> From screen scraping to commercial platforms 
+ The earliest ancestors were screen scraping and the keystroke macros written for business applications in the 1990s. Both automated work by reading and driving an interface rather than connecting to a system properly. That lineage is why RPA still works through front-end integrations, and why it succeeds against legacy systems that were never given an API. RPA proper emerged when those techniques were packaged as commercial off-the-shelf (COTS) technology with recorders, schedulers, and central management. Low- to no-code tooling was the change that mattered commercially, because it moved automation out of IT and into the hands of citizen developers who understood the process being automated. Enterprise automation followed, with governance, security, and the ability to run thousands of bots at once.
+ Intelligent automation and the agentic stage</h3> "> Intelligent automation and the agentic stage 
+ The next stage paired RPA with AI, usually called intelligent automation or intelligent process automation (IPA). The constraint being addressed was structured data, because a classic bot needs consistent, predictable inputs. Intelligent document processing (IDP) applies OCR, machine learning, and natural language processing to invoices, contracts, and scanned forms so that unstructured content becomes something a bot can act on. Process mining developed alongside it, analyzing event logs to show what a process actually does rather than what a flowchart claims it does. The current stage is agentic automation, where AI agents plan and decide across autonomous workflows while RPA performs the steps those decisions require. Each stage extended the previous one rather than replacing it.
+ RPA vs. AI 
+ Section header</h2> "> RPA vs. AI agents: what's the difference? 
+ Process-driven versus data-driven 
+ RPA and artificial intelligence get conflated, and the distinction matters when you are deciding what to buy. RPA is process-driven: a bot follows the process an author defined, and it does that reliably at high volume. AI is data-driven: an AI agent works from a goal rather than a script, reasons about how to reach it, interprets unstructured content like emails and scanned documents, and adapts when conditions change.
+ Where each one fits 
+ The boundaries are practical. RPA is the right tool for stable, high-volume processes running on structured data, and for connecting systems that have no usable API. It is a poor fit for work that requires interpretation or a judgment call, and bots need maintenance when the interfaces they depend on change. The two technologies are complements rather than alternatives: agents handle the reasoning and the exceptions, while RPA provides the execution layer those agents call on when a task needs to be performed the same way every time, at scale. An investment in well-documented, well-governed automations holds its value as agents enter the picture.
+ Hyperautomation 
+ This is also what hyperautomation describes: bringing together several components of process automation and integrating the tools and technologies that extend what can be automated, including APIs, AI, process mining, and analytics. For a buyer, it is an argument for platform choice over point solutions. Getting a strong end-to-end automation capability in place comes first, and choosing one that already includes the surrounding pieces is what keeps you from re-platforming when the scope grows.
+ Implementation 
+ Section header</h2> "> How to implement RPA 
+ Build the business case and pick the right processes 
+ Most RPA programs that stall do so for organizational reasons rather than technical ones. Establish what the process costs today in hours and errors, and what automation ROI you expect, because without a baseline nobody can tell later whether the program worked. Process mining and task mining find candidates from system logs rather than from whoever asks loudest. The best candidates are high volume, governed by clear process rules, and stable. Automating a broken process makes a bad workflow faster, and automating one full of exceptions produces a bot that needs constant attention. Poor process selection is the most common cause of a failed program.
+ Govern the program before you scale it 
+ A pilot proves the mechanics, but scaling is a different problem: the hundredth automation is a governance question, not a technical one. Without central oversight, organizations accumulate bot sprawl, meaning undocumented automations, unclear ownership, and bots still running against processes that no longer exist. Many organizations formalize this as a center of excellence (CoE) or a robotic operating model (ROM), giving one team ownership of standards, intake, security, and the automation lifecycle. That team also handles exception management: deciding what a bot does when it meets something unexpected, and making sure those cases reach a person with context attached.
+ Budget for maintenance and invest in people 
+ Bots work through application interfaces, so UI changes and process updates break them. Maintenance is a running cost, not a one-time build cost, and security belongs in the same conversation, since bots hold real credentials against real systems. Training programs turn process owners into citizen developers who can build and maintain their own automations, and organizations that scale well develop skilled process designers who understand both the business process and the tooling.
+ Choosing a platform 
+ Section header</h2> "> How to choose RPA software 
+ Development, connectivity and intelligence 
+ Low-code tools and recorders should let a business user build a working automation, with a path to deeper customization when a process needs it. Look at the breadth of API connectors, the quality of front-end integrations for legacy systems with no API, and open interoperability so automations are not trapped in one vendor's format. AI integration is now a baseline requirement rather than a premium tier, so ask specifically about OCR integration and intelligent document processing, since unstructured input is where most classic bots stop.
+ Orchestration, exception handling and monitoring 
+ An orchestration platform that schedules work, queues it, allocates bots, and gives one view of the whole portfolio is what separates a program from a collection of scripts. Find out what happens when a bot encounters something unexpected: whether it fails silently, retries, or routes the case to a person with context attached. Built-in analytics dashboards, audit trails, and process mining tell you which automations are earning their maintenance cost and which have stopped running.
+ Security, deployment model and support 
+ Role-based access control, credential management, and least-privilege design belong in the evaluation, because bots hold real credentials against real systems. Confirm whether the deployment model is cloud, on-premises, or hybrid, and whether it matches your data residency and compliance obligations. Finally, weigh central management across locations, plus a support model, documentation, and community that hold up when something breaks in production.
+ Microsoft solutions 
+ Section header</h2> "> Get started with RPA and Power Automate 
+ Microsoft Power Automate is an RPA tool that helps organizations rapidly create and scale attended and unattended automations. It is low-code, so people outside IT can build automations, and it works across Microsoft 365 and Azure alongside AI capabilities including AI Builder and Copilot. Try Power Automate free to start automating your first process.
+ Related products 
+ Explore related products</h2> "> Explore related products
+ Previous Slide 
+ Next Slide 
+ Power Automate Desktop</h3> "> Product 
+ Power Automate Desktop 
+ Build and run desktop RPA flows that automate work across your existing applications. 
+ Learn more 
+ Power Apps</h3> "> Product 
+ Power Apps 
+ Build low-code apps alongside your automations, with the same citizen-developer tooling. 
+ Learn more 
+ AI Builder</h3> "> Product 
+ AI Builder 
+ Add AI models for forms, documents and prediction to the automations you already run. 
+ Learn more 
+ Back to tabs 
+ Frequently asked questions 
+ Expand all
+ Collapse all
+ 01 
+ What does RPA stand for? 
+ RPA stands for robotic process automation. It is software that uses bots to perform repetitive, rule-based digital tasks across existing business applications, working through the interface the way a person would rather than requiring a new integration. 
+ 02 
+ Is RPA the same as AI? 
+ No. RPA is process-driven and follows rules defined by a person. AI is data-driven, works toward a goal, and can interpret unstructured information. They are often used together, with AI handling decisions and RPA carrying out the tasks. 
+ 03 
+ What is the difference between attended and unattended automation? 
+ Attended automation is started by a person and runs alongside them, which suits front-office work such as customer service and help desks. Unattended automation runs on a schedule or system trigger with nobody present, which suits high-volume back-office processing. Hybrid automation combines the two, letting a bot handle the mechanical steps while a person makes the decision that requires judgment. 
+ 04 
+ Do I need developers to use RPA? 
+ Not for most automations. Modern RPA platforms use low-code interfaces and recorders, so business users can build bots. Complex automations still benefit from IT involvement, particularly around governance and security. 
+ 05 
+ What are the main challenges of RPA? 
+ The most common are poor process selection, ongoing maintenance when application interfaces change, governance as the number of bots grows, security around bot credentials, and adoption among the people whose work is being automated. Most are addressed by documenting processes thoroughly and setting up central oversight early. 
+ 06 
+ What is an RPA center of excellence? 
+ A center of excellence is a small central team that owns automation standards, evaluates which processes to automate, manages the bot portfolio, and handles orchestration across departments. It is the usual answer to bot sprawl as a program scales beyond its first deployments. 
+ Follow Power Platform 
+ Surface Laptop Ultra 
+ Surface Pro 
+ Surface Laptop 
+ Surface RTX Spark Dev Box 
+ Explore Copilot 
+ Explore Microsoft products 
+ Windows 11 apps 
+ Account profile 
+ Download Center 
+ Microsoft Store support 
+ Returns 
+ Order tracking 
+ Certified Refurbished 
+ Why buy from Microsoft Store 
+ Flexible Payments 
+ Microsoft in education 
+ Devices for education 
+ Microsoft Teams for Education 
+ Microsoft 365 Education 
+ How to buy for your school 
+ Educator training and development 
+ Deals for students and parents 
+ AI for education 
+ Microsoft AI 
+ Microsoft Security 
+ Dynamics 365 
+ Microsoft 365 
+ Microsoft Power Platform 
+ Microsoft Teams 
+ Microsoft Copilot 
+ Small Business 
+ Azure 
+ Microsoft Developer 
+ Microsoft Learn 
+ Support for AI marketplace apps 
+ Microsoft Tech Community 
+ Microsoft Marketplace 
+ Software companies 
+ Visual Studio 
+ Careers 
+ About Microsoft 
+ Company news 
+ Privacy at Microsoft 
+ Investors 
+ Diversity and inclusion 
+ Accessibility 
+ Sustainability 
+ English (United States) 
+ Your Privacy Choices Opt-Out Icon 
+ Your Privacy Choices 
+ Consumer Health Privacy 
+ Sitemap 
+ Contact Microsoft 
+ Privacy 
+ Manage cookies 
+ Terms of use 
+ Trademarks 
+ Safety & eco 
+ Recycling 
+ About our ads 
+ .ow-link-wrapper #chatEngagement{ height: 35px; bottom: 0!important; } .ow-pro-c-body { background-color: #d5d5d5; padding-block-end: 100%; } .ow-pro-c-container-modal { position: fixed; right: 60px; bottom: 50px; z-index: 10040; height: 355px; width: 355px; /* background: #243A5E; */ background-image: linear-gradient(#1278D4 170px, 170px, white 355px 170px); box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.15); } .ow-pro-c-button-container { display: flex; justify-content: flex-end; } .ow-pro-c-close-button { height: 20px; width: 20px; display: flex; margin-block-start: 16px; margin-inline-end: 20px; background: none; border: none; color: #FFFFFF; } .ow-pro-c-h-text, .ow-pro-c-h-text-var-2 { color: #FFFFFF; font-size: 29px; margin-block-start: 0px; text-align: center; } .ow-pro-c-h-text { margin-block-start: 0px; } .ow-pro-c-h-text-var-2 { margin-block-start: 28px; } .ow-pro-c-p-text { color:#FFFFFF; font-size: 16px; margin-block-start: 16px; text-align: center; } .ow-pro-c-image-container { text-align: center; flex-direction: column; } .ow-pro-c-image { height: 75px; width: 75px; margin-block-start: 22px; border-radius: 50%; } button.ow-pro-c-chat-button { margin-block-start: 26px; } .ow-pro-c-button-glyph-container { display: flex; background: none; border: none; margin-block-start: 20px; } .ow-pro-c-no-button { font-size: 16px; font-family: 'Segoe UI'; } .ow-pro-c-no-button.c-glyph { margin-inline-start: 5px; margin-block-start: 2px; } .ow-pro-c-container-modal-var-2 { position: fixed; right: 60px; top: 50%; transform: translateY(-50%); z-index: 10040; height: 355px; width: 355px; background-color: #243A5E; box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.15); } .ow-pro-c-d-flex { display: flex; align-items: center; } .ow-link-wrapper button.ow-pro-c-chat-button-var-2 { background: #ffffff; margin-block-start: 30px; } .ow-link-wrapper button.ow-pro-c-chat-button-var-2:focus:not(.x-hidden-focus) { background: #e5e5e5; } button.c-button.f-primary{ color: #fff!important; background: #0067b8!important; } button.c-button.f-primary:hover{ color: #fff; background: #4e596b; } .ow-pro-c-image-container .c-glyph.glyph-cancel:before{ font-size: 15px; position: relative; top: 1px; } .ow-pro-c-image-container ul {list-style: none; padding-left: 0;} </style> <div class="ow-pro-c-container-modal proactive-chat-hidden" id="proactive-chat-dialog"> <div class="ow-pro-c-button-container"> <button class="ow-pro-c-close-button c-glyph glyph-cancel" aria-label="{{chat-disengagement.aria-label}}" data-bi-cn="Chat_invite_decline" data-bi-bhvr="15" onclick="(window.chatInst.getProactiveChat()).toggle(false)" ></button> </div> <div class="ow-headinghelper-2 ow-pro-c-h-text">{{module.heading}}</div> <div class="c-button f-primary ow-pro-c-p-text"> {{chat-engagement.prompt}} </div> <div class="ow-pro-c-image-container ow-pro-c-d-flex"> <img src="{{module.img-src}}" alt="{{module.img-alt-txt}}" class="ow-pro-c-image" /> <ul data-cta-count="1"> <li class="ow-link-wrapper"> <button id="chatEngagement" aria-label="{{chat-engagement-aria-label}}" class="c-button f-primary ow-pro-c-chat-button" data-bi-cn="Chat_invite_accept" data-bi-bhvr="180" > <span> {{chat-engagement.btn-txt}} </span> </button> </li> </ul> <button id="chatDisengagement" class="ow-pro-c-button-glyph-container ow-pro-c-d-flex" aria-label="{{chat-disengagement.aria-label}}" data-bi-cn="Chat_invite_decline" data-bi-bhvr="15" > <div class="ow-pro-c-no-button">{{chat-disengagement.btn-txt}}</div> <div class="ow-pro-c-no-button c-glyph glyph-cancel"></div> </button> </div> </div>'/>
