@@ -803,5 +803,12 @@
   "date": "2026-12-22",
   "summary": "A research package tracing where the two contested terms for people without authorization to live in a country came from, who first used them in print, and how each became a political fight \u2014 built as a cited report, two charts, and a public web report. Every fact cites a source\u2026",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-125",
+  "title": "A parametric Mini-ITX motherboard model",
+  "date": "2026-12-22",
+  "summary": "What was made: a professional, fully parametric 3D model of a generic Mini-ITX motherboard (170 \u00d7 170 mm), built entirely by script in FreeCAD: one Python file where every dimension is a named parameter, verified by re-measuring the exported model, plus studio renders, a\u2026",
+  "thumb": "_thumb.jpg"
  }
 ]
