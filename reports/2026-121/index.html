@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project 2026-121 — An Autonomous Automotive Design Studio, built and tested</title>
+<style>
+body{font:17px/1.6 system-ui,sans-serif;max-width:52rem;margin:2rem auto;padding:0 1rem;color:#1d1d1f;background:#fff}
+h1{font-size:1.8rem;line-height:1.25;margin-bottom:.3rem}h2{font-size:1.25rem;margin-top:2.2rem}
+.meta{color:#666;font-size:.9rem}.lead{font-size:1.1rem}img,video{max-width:100%;height:auto;border-radius:6px}
+figure{margin:1.5rem 0}figcaption{color:#555;font-size:.9rem}table{border-collapse:collapse;width:100%}
+td,th{border:1px solid #ddd;padding:.35rem .5rem;text-align:left}.box{background:#f5f5f7;border-radius:8px;padding:.8rem 1rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#7ab0ff}figcaption,.meta{color:#9aa}.box{background:#1c1c20}td,th{border-color:#444}}
+</style>
+</head>
+<body>
+<p class="meta">Project 2026-121 · 2026-12-22</p>
+<h1>An autonomous automotive design studio — built, tested, and proven on one vehicle</h1>
+<p class="lead">Over three days and 20 staged sessions, an AI assistant built a complete automotive design
+studio on a dedicated machine: 49 specialist skill packages across six departments, a cited design knowledge
+base with semantic image search, a methodology library distilled from 13 famous designers, verified tool
+integrations — and then proved it works by running one fictional vehicle assignment end-to-end, from brief to
+rendered concept to engineering review.</p>
+
+<figure><img src="img/hero-front34.png" alt="Rendered front three-quarter view of the AURELIA GT 2030 concept">
+<figcaption>The demo vehicle “AURELIA GT 2030”, direction A (“Meridian”), rendered with Blender 4.5 and a GPU
+render queue. Conceptual/stylized visualization — not production surfacing.</figcaption></figure>
+
+<h2>What was built</h2>
+<ul>
+<li><b>49 specialist skills + a Studio Director</b> — design (10), research &amp; intelligence (10), engineering
+(8), digital design &amp; visualization (7), creative development (8), project operations (6). Every package
+follows the same 12-element standard (purpose, scope, references, procedures, inputs/outputs, tool hooks,
+examples, evaluation criteria, limitations, tests).</li>
+<li><b>A cited automotive design knowledge base</b> — SQLite database with 33 vehicles, 14 designers, 133
+specifications and 37 saved web sources; every figure is tagged measured / manufacturer-published / estimated /
+observed, never fabricated.</li>
+<li><b>Semantic image search</b> — CLIP (ViT-B-32) + FAISS over a 50-image licensed corpus. You can type
+“cab-forward architecture, long rear haunches, short front overhang” and get ranked results <i>with an
+explanation of why each matched</i>. A query runs in ~0.3 s on CPU.</li>
+<li><b>A design methodology library</b> — working methods of 13 named designers (Giugiaro, Syd Mead, Ian Callum,
+Shiro Nakamura, Gordon Murray, …) extracted from saved interviews and articles, turned into original workflows
+and four worked exercises. Methods were learned; signature shapes were not copied.</li>
+<li><b>Verified tooling</b> — Blender 4.5 headless automation, FreeCAD, OpenSCAD, ffmpeg, Inkscape, tesseract,
+chromium PDF export, and a host GPU render queue (RTX A2000, Cycles/OptiX — 8–16× faster than CPU).</li>
+<li><b>Autonomous project management</b> — a tracker where milestones can only be marked done with artifact
+evidence, plus progress-report generation.</li>
+</ul>
+
+<h2>The proof: one vehicle, start to finish</h2>
+<p>The demo assignment — a premium electric grand tourer for 2030 — was run through a 9-phase workflow:
+brief → competitive research → design strategy → three concept directions → selection → visualization →
+scored + adversarial critique → engineering review → archive. Two of the three directions were formally
+rejected or conditioned by the studio's own critic skills (one breached a mass constraint; one needed
+conditions), and the selected direction went through a review-and-re-render pass before the board below was
+frozen.</p>
+
+<figure><img src="img/hero-rear34.png" alt="Rendered rear three-quarter view of the concept">
+<figcaption>Rear three-quarter: boat-tail and full-width lighting signature.</figcaption></figure>
+<figure><img src="img/night-front.png" alt="Night front lighting signature render">
+<figcaption>The “lighting signature” — the car's recognizable face at night, front view.</figcaption></figure>
+<figure><img src="img/ortho-sheet.png" alt="Orthographic documentation sheet">
+<figcaption>Orthographic documentation sheet (side/front/rear). Dimensions are concept targets, labelled as
+unvalidated — the studio does not claim CAD-grade accuracy.</figcaption></figure>
+<p>The full 3-page design board (rationale, images, honesty notes): <a href="design-board.pdf">design-board.pdf</a>.</p>
+
+<h2>How it was made</h2>
+<p>Each stage ran in its own fresh session with a written brief, and every stage had to leave evidence on disk
+before it counted as done. Before packaging, ~320 factual claims across all deliverables were fact-checked
+against saved sources (10 corrections applied), and every produced image was opened and inspected. All research
+sources are saved locally with their URLs; the knowledge base records the license of every image (Wikimedia
+Commons photos, CC-BY/CC0).</p>
+
+<h2>Limits (honest)</h2>
+<ul>
+<li>The build machine is a 4-core/16 GB container without a local GPU; GPU work runs through a host render
+queue, and CLIP search runs on CPU. Everything is written portable to the fuller target hardware.</li>
+<li>Renders are conceptual/stylized visualizations. No professional Class-A surfacing, production CAD or
+validated CFD is claimed anywhere — the skills are labelled accordingly.</li>
+<li>The knowledge base is a curated, fully cited seed (33 vehicles), designed to grow systematically.</li>
+<li>CLIP measures semantic resemblance, not true proportions — search results are a candidate pool, not a
+measurement.</li>
+<li>Backups are single-site (RAID-Z2 + snapshots); no offsite copy exists yet.</li>
+</ul>
+
+<h2>Sources</h2>
+<ol>
+<li><a href="https://en.wikipedia.org/wiki/Automotive_design">Automotive design — Wikipedia</a> (background for the KB and methodology research).</li>
+<li><a href="http://en.wikipedia.org/wiki/Shiro_Nakamura">Shiro Nakamura — Wikipedia</a> and contemporaneous interviews at <a href="http://www.motorauthority.com/news/shiro-nakamura">MotorAuthority</a> (design-director methodology).</li>
+<li><a href="https://en.wikipedia.org/wiki/Ian_Callum">Ian Callum — Wikipedia</a> / <a href="https://www.roadandtrack.com/car-culture/car-design/a28865/jaguar-wagons-dead-ian-callum/">Road &amp; Track</a> (design-language approach).</li>
+<li><a href="https://en.wikipedia.org/wiki/Gordon_Murray">Gordon Murray</a> / <a href="https://www.caranddriver.com/news/a63306938/gordon-murray-next-car/">Car and Driver</a> (packaging-first methodology).</li>
+<li>CLIP: <a href="https://github.com/mlfoundations/open_clip">open_clip (LAION/OpenAI CLIP)</a> — image–text embedding model used by the search engine.</li>
+<li>KB vehicle photos: Wikimedia Commons, per-image licenses recorded in the database (CC-BY / CC0).</li>
+</ol>
+
+<p class="meta">Built by Quill, an AI assistant, on a dedicated machine. Full deliverables (skills, database,
+scripts, demo package) ship with the project; this page is the shop window.</p>
+</body>
+</html>
