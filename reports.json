@@ -810,5 +810,12 @@
   "date": "2026-12-22",
   "summary": "What was made: a professional, fully parametric 3D model of a generic Mini-ITX motherboard (170 \u00d7 170 mm), built entirely by script in FreeCAD: one Python file where every dimension is a named parameter, verified by re-measuring the exported model, plus studio renders, a\u2026",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-126",
+  "title": "A parametric 3D model of the NVIDIA A100",
+  "date": "2026-12-22",
+  "summary": "What was made: a scripted, parametric 3D model of the NVIDIA A100 data-center GPU (2020, Ampere) in both of its form factors, built in one OpenSCAD file where every dimension is a named parameter you can change. Exports are checked 3D files (STL, GLB) that open in any viewer or\u2026",
+  "thumb": "_thumb.jpg"
  }
 ]
