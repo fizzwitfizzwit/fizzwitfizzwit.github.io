@@ -824,5 +824,12 @@
   "date": "2026-12-22",
   "summary": "A script-built, fully parametric 3D model of an SFX-form-factor PC power supply (Intel SFX12V, 125 \u00d7 63.5 \u00d7 100 mm), built in FreeCAD from one parameter file (params.json) and verified by re-measuring the exported STEP file: bounding box 125.000 \u00d7 100.000 \u00d7 63.500 mm exact, 3\u2026",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-128",
+  "title": "Shifting Baseline Syndrome: how each generation's \"normal\" slipped",
+  "date": "2026-12-22",
+  "summary": "What was made. A fact-checked research report on shifting baseline syndrome (SBS) \u2014 the phenomenon that each generation judges nature by the state it grew up with, so the reference for \"normal\" slides downward. It traces the American landscape generation by generation from the\u2026",
+  "thumb": "_thumb.jpg"
  }
 ]
