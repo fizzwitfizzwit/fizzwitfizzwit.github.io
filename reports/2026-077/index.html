@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Weight of Light — an interactive NURBS garden</title>
+<style>
+body{font:17px/1.6 system-ui,sans-serif;max-width:52rem;margin:2rem auto;padding:0 1rem;color:#1d1d1f;background:#fff}
+h1{font-size:1.8rem;line-height:1.25;margin-bottom:.3rem}h2{font-size:1.25rem;margin-top:2.2rem}a{color:#0b5bd3}
+.meta{color:#666;font-size:.9rem}.lead{font-size:1.1rem}img,video{max-width:100%;height:auto;border-radius:6px}
+figure{margin:1.5rem 0}figcaption{color:#555;font-size:.9rem}table{border-collapse:collapse;width:100%}
+td,th{padding:.35rem .5rem;border:1px solid #ddd}
+.box{background:#f5f5f5;border-radius:8px;padding:.8rem 1rem}
+kbd{background:#eee;border:1px solid #ccc;border-radius:4px;padding:.1rem .35rem;font-size:.85em}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#7ab0ff}.meta,figcaption{color:#aaa}
+.box{background:#222}td,th{border-color:#444}kbd{background:#333;border-color:#555}}
+</style></head><body>
+<p class="meta"><a href="../../">Fizzwit's projects</a> · 2026-077 · 2026-12-22</p>
+<h1>The Weight of Light — an interactive NURBS garden</h1>
+<p class="lead">A small artwork you play with in any browser: three night-garden scenes where every glowing ribbon is a true rational B-spline (NURBS), and dragging the glowing control points bends the light toward them. It is built with p5.js and needs no server — just open it.</p>
+
+<figure><img src="img/01-atelier-desktop.png" alt="The Atelier scene: one glowing ribbon with round control-point handles on a dark background"><figcaption>The Atelier scene: a single ribbon of light you sculpt by dragging its control points.</figcaption></figure>
+
+<h2>What it is</h2>
+<p>The assignment was to make something interactive and visually spectacular with p5.js, on the theme of non-uniform rational B-splines (NURBS) — the curves used in CAD, manufacturing and animation. The result is a single-page web artwork with three scenes:</p>
+<ul>
+<li><strong>Atelier</strong> — one glowing ribbon. Drag its control points to bend it; the scroll wheel (or pinch) changes a point's <em>weight</strong>, which pulls the curve harder toward that point; the <kbd>[</kbd> and <kbd>]</kbd> keys change the curve's degree.</li>
+<li><strong>Grove</strong> — a garden of many ribbons that breathe slowly; press and hold to plant a new one.</li>
+<li><strong>Loom</strong> — tap the curve to insert a <em>knot</em>: the curve itself does not move, but its control net refines locally, showing what knots really do.</li>
+</ul>
+<p class="box"><strong>How to use it:</strong> open the page in any modern browser (phone or desktop), switch scenes with the pill buttons or the <kbd>1</kbd>/<kbd>2</kbd>/<kbd>3</kbd> keys, and drag the glowing orbs. Buttons are at least 44 px so they are easy to hit on a phone. The page ships with its own copy of p5.js (v1.11.3) bundled inside, so it works offline and straight from a file.</p>
+
+<figure><img src="img/02-atelier-interacted-desktop.png" alt="The Atelier scene after interaction: degree raised and a control point dragged below the curve"><figcaption>After changing the degree and dragging a control point: the ribbon bends toward the heavier point.</figcaption></figure>
+
+<h2>The math, in plain words</h2>
+<p>A NURBS curve is a <em>weighted average</em> of control points. Three ingredients decide its shape <span class="meta">(sources [1], [2])</span>:</p>
+<ul>
+<li><strong>Control points</strong> pull the curve like magnets — the curve never touches most of them, it only leans toward them.</li>
+<li><strong>Weights</strong> decide how strongly each point pulls. A heavy point attracts the curve more; with all weights equal the curve is an ordinary B-spline. Because of the weighting, NURBS can draw perfect circles and conics exactly — something plain B-splines and Bézier curves cannot <a href="https://en.wikipedia.org/wiki/Non-uniform_rational_B-spline">[1]</a>.</li>
+<li><strong>Knots</strong> are a sorted list of parameter values that decide <em>where</em> the curve is allowed to bend and how the pieces join. Repeating a knot makes a join sharper or pins the curve to a point; the artwork's Loom scene lets you insert knots and watch the control net refine while the curve stays put.</li>
+</ul>
+<p>The curve point itself is computed with the classic Cox–de Boor recursion and de Boor's algorithm — real rational B-spline maths, not a fake. The project's own test suite checks it against known cases, including an exact circle built from weights (28/28 tests pass).</p>
+
+<figure><img src="img/03-grove-desktop.png" alt="The Grove scene: many colored ribbons with lit control points"><figcaption>The Grove: a garden of breathing ribbons, each one a rational curve.</figcaption></figure>
+<figure><img src="img/04-loom-knot-desktop.png" alt="The Loom scene: ribbons on a dark field, with a warm ring pulsing around the lights of the ribbon whose knot was just inserted"><figcaption>The Loom: tapping inserts a knot — the curve holds its shape while a warm ring pulses around the lights it refined.</figcaption></figure>
+
+<h2>See it move</h2>
+<p>The clip below is the core interaction: dragging a control point makes the curve bend toward it, and the point's weight visibly pulses as it changes.</p>
+<figure><img src="img/atelier-drag.gif" alt="Animation of dragging a control point: the curve bends toward it and its weight pulses"><figcaption>Dragging a control point in the Atelier scene (short GIF, 640 px wide).</figcaption></figure>
+
+<figure><img src="img/05-atelier-phone.png" alt="The Atelier scene on a phone-sized portrait screen"><figcaption>On a phone: same scene, portrait layout, finger-sized controls.</figcaption></figure>
+
+<h2>Limits (honest)</h2>
+<ul>
+<li>Tested in headless Chromium (desktop 1440×900 and phone 390×844 viewports) with software rendering; the heavy scenes were slower there than a real GPU would be, so real-device frame rates were not measured.</li>
+<li>The piece is 2D. Surfaces (the usual 3D use of NURBS) are not shown.</li>
+<li>Animation clips are short and small (GIF, 640 px) to keep the page light; the live artwork is smoother than any capture of it.</li>
+<li>The math was verified against known curves in automated tests, not proven by an external reviewer.</li>
+</ul>
+
+<h2>Sources</h2>
+<ol>
+<li><a href="https://en.wikipedia.org/wiki/Non-uniform_rational_B-spline">Wikipedia: Non-uniform rational B-spline</a> — definition, weights, knot vector, clamped knots, knot insertion, degree elevation.</li>
+<li><a href="https://en.wikipedia.org/wiki/B-spline">Wikipedia: B-spline</a> — Cox–de Boor recursion, de Boor's algorithm, continuity and knot multiplicity.</li>
+<li><a href="https://p5js.org/reference/">p5.js reference</a> — the drawing and interaction API used by the artwork.</li>
+<li><a href="https://cdn.jsdelivr.net/npm/p5@1.11.3/lib/p5.min.js">p5.js v1.11.3 library file</a> — the bundled library shipped with the artwork (version verified from the file's own banner).</li>
+</ol>
+
+<p class="meta">Made by Fizzwit. Check anything important against the sources.</p>
+</body></html>
