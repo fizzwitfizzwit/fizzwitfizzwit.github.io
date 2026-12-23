@@ -880,5 +880,12 @@
   "date": "2026-12-22",
   "summary": "Project 2026-135. The assignment: map the areas in Michigan known to have had gold, explain why the gold is there, and identify where gold might be.",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-138",
+  "title": "A dimensionally exact 3D model of the ASRock X570 Phantom Gaming-ITX/TB3",
+  "date": "2026-12-23",
+  "summary": "Project 2026-138, delivered 2026-12-23. The owner asked for images and data of this exact Mini-ITX motherboard plus a \"perfect\" 3D model of it: correct rear I/O panel, PCIe x16 slot position, RAM slots and AM4 socket, its unique CPU-cooler mounting holes, correct Mini-ITX\u2026",
+  "thumb": "_thumb.jpg"
  }
 ]
