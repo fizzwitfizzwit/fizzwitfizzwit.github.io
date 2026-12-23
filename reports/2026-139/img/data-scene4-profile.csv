@@ -1,0 +1,5 @@
+label,r,ci_min,ci_max,note,sources
+Neuroticism,0.217,0.217,0.217,positive correlation,research/src-07b.txt
+Agreeableness,-0.213,-0.213,-0.213,negative correlation,research/src-07b.txt
+Conscientiousness,-0.168,-0.168,-0.168,negative correlation,research/src-07b.txt
+Life satisfaction,-0.29,-0.29,-0.29,negative correlation,research/src-07b.txt

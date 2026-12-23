@@ -1,0 +1,5 @@
+label,r,ci_min,ci_max,note,sources
+Psychological distress,0.51,0.37,0.62,95% CI 0.37-0.62,research/src-22.txt
+Anxiety,0.35,0.27,0.43,95% CI 0.27-0.43,research/src-22.txt
+Depression,0.35,0.16,0.52,95% CI 0.16-0.52,research/src-22.txt
+Life satisfaction,-0.25,-0.37,-0.13,95% CI -0.37 to -0.13,research/src-22.txt
