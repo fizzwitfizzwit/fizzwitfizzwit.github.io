@@ -1,0 +1,650 @@
+https://en.wikipedia.org/wiki/Entrapment
+# fetched 2026-12-24T11:51Z status=200
+Jump to content
+
+Main menu
+
+Main menu
+
+move to sidebar
+
+hide
+
+Navigation
+
+-   Main page
+-   Contents
+-   Current events
+-   Random article
+-   About Wikipedia
+-   Contact us
+
+Contribute
+
+-   Help
+-   Learn to edit
+-   Community portal
+-   Recent changes
+-   Upload file
+-   Special pages
+
+[] [Wikipedia] [The Free Encyclopedia]
+
+Search
+
+Search
+
+Appearance
+
+-   Donate
+-   Create account
+-   Log in
+
+Personal tools
+
+-    Donate
+-    Create account
+-    Log in
+
+Contents
+
+move to sidebar
+
+hide
+
+-   
+    (Top)
+-   
+    1 Etymology and usage
+-   
+    2 Canada
+
+    Toggle Canada subsection
+    -   
+        2.1 History
+-   
+    3 Germany
+-   
+    4 United Kingdom
+
+    Toggle United Kingdom subsection
+    -   
+        4.1 England and Wales
+    -   
+        4.2 Scotland
+-   
+    5 United States
+
+    Toggle United States subsection
+    -   
+        5.1 History
+    -   
+        5.2 Entrapment by estoppel
+    -   
+        5.3 Federal court
+    -   
+        5.4 State court
+-   
+    6 European Convention of Human Rights
+-   
+    7 See also
+-   
+    8 Notes
+-   
+    9 References
+-   
+    10 Further reading
+
+Toggle the table of contents
+
+Entrapment
+
+14 languages
+
+-   Español
+-   فارسی
+-   Français
+-   Bahasa Indonesia
+-   한국어
+-   Nederlands
+-   Norsk bokmål
+-   Polski
+-   Simple English
+-   Shqip
+-   Svenska
+-   Türkçe
+-   Українська
+-   中文
+
+Edit links
+
+-   Article
+-   Talk
+
+English
+
+-   Read
+-   Edit
+-   View history
+-    Save
+
+Tools
+
+Tools
+
+move to sidebar
+
+hide
+
+Actions
+
+-    Read
+-    Edit
+-    View history
+-    Save
+
+General
+
+-   What links here
+-   Related changes
+-   Upload file
+-   Permanent link
+-   Page information
+-   Cite this page
+-   Get shortened URL
+-   Switch to legacy parser
+
+Print/export
+
+-   Download as PDF
+-   Printable version
+
+In other projects
+
+-   Wikimedia Commons
+-   Wikidata item
+
+Appearance
+
+move to sidebar
+
+hide
+
+From Wikipedia, the free encyclopedia
+
+Legal doctrine
+
+For the film, see Entrapment (film).
+
++-----------------------------------------------------------------------+
+| Criminal defenses                                                     |
++-----------------------------------------------------------------------+
+| Part of the common law series                                         |
++-----------------------------------------------------------------------+
+| -   Actual innocence                                                  |
+| -   Immunity                                                          |
+| -   Mental disorder (Insanity)                                        |
+| -   Diminished responsibility                                         |
+| -   Intoxication                                                      |
+| -   Infancy                                                           |
+| -   Automatism                                                        |
+| -   Alibi                                                             |
+| -   Consent                                                           |
+| -   Mistake                                                           |
+| -   Duress                                                            |
+| -   Age                                                               |
+| -   Necessity                                                         |
+| -   Pardon                                                            |
+| -   Political                                                         |
+| -   Provocation                                                       |
+| -   Self-defense                                                      |
+| -   Sanctuary                                                         |
+| -   Statute of limitations                                            |
+| -   False confession                                                  |
+| -   Entrapment                                                        |
++-----------------------------------------------------------------------+
+| See also                                                              |
+|     Criminal law and procedure                                        |
++-----------------------------------------------------------------------+
+| Other common law areas                                                |
++-----------------------------------------------------------------------+
+| -   Criminal                                                          |
+| -   Contract                                                          |
+| -   Tort                                                              |
+| -   Property                                                          |
+| -   wills                                                             |
+| -   Trusts                                                            |
+| -   Estates                                                           |
+| -   Evidence                                                          |
++-----------------------------------------------------------------------+
+| Portals                                                               |
++-----------------------------------------------------------------------+
+| -   [icon] Law portal                                                 |
++-----------------------------------------------------------------------+
+| -   v                                                                 |
+| -   t                                                                 |
+| -   e                                                                 |
++-----------------------------------------------------------------------+
+
+Entrapment is a practice in which a law enforcement agent or an agent of the state induces a person to commit a crime that the person would have otherwise been unlikely or unwilling to commit.^([1]) In US law, it is defined as "the conception and planning of an offense by an officer or agent, and the procurement of its commission by one who would not have perpetrated it except for the trickery, persuasion or fraud of the officer or state agent".^([2])
+
+Police conduct rising to the level of entrapment is broadly discouraged and thus, in many jurisdictions, is available as a defense against criminal liability. Sting operations, through which police officers or agents engage in deception to try to catch persons who are committing crimes, raise concerns about possible entrapment.^([3])
+
+Depending on the law in the jurisdiction, the prosecution may be required to prove beyond a reasonable doubt that the defendant was not entrapped or the defendant may be required to prove that they were entrapped as an affirmative defense.
+
+In the practice of journalism and whistle-blowing, entrapment means "deceptive and trust-breaking techniques ... applied to trick someone to commit a legal or moral transgression".^([4][5])
+
+Etymology and usage
+
+[edit]
+
+The word "entrapment", from the verb "to entrap," meaning to catch in a trap, was first used publicly in this sense in 1899^([6]) in the United States Court of Appeals for the Tenth Circuit case of People v. Braisted.^([7][8])
+
+The 1828 edition of Noah Webster's American Dictionary of the English Language defines entrap as:
+
+  To catch as in a trap; to insnare [sic]; used chiefly or wholly in a figurative sense. To catch by artifices; to involve in difficulties or distresses; to entangle; to catch or involve in contraindications; in short, to involve in any difficulties from which an escape is not easy or possible. We are entrapped by the devices of evil men. We are sometimes entrapped in our own words.^([9])
+
+Canada
+
+[edit]
+
+The Supreme Court of Canada developed the doctrine of entrapment in three major decisions: R. v. Amato^([10]), [1982] 2 S.C.R. 418, R. v. Mack^([11]), [1988] 2 S.C.R. 903, and R. v. Barnes^([12]), [1991] 1 S.C.R. 449.
+
+There are two different forms of entrapment in Canadian law.
+
+1.  Random virtue testing: This form of entrapment occurs when the police offer an individual the opportunity to commit a crime without reasonable suspicion that either that individual or where that individual is located is associated with the criminal activity under investigation. If police have such a reasonable suspicion, they are still limited to providing only an opportunity to commit the offence.
+2.  Inducement of an offence: This form of entrapment occurs when the police go beyond merely providing an opportunity to commit an offence but actually induce the commission of the offense. Some factors a court may consider when deciding whether police have induced the offence include the type of crime being investigated, whether an average person would have been induced, the persistence and number of attempts made by the police, the type of inducement used (fraud, deceit, reward, etc.), and the existence of express or implied threats.
+
+The question of entrapment is considered only after there has been a finding of guilt. If, after finding the accused guilty, the court determines that the accused was entrapped, the court enters a judicial stay of proceedings. That is similar to an acquittal.
+
+History
+
+[edit]
+
+In 2013, a British Columbia couple was found guilty of attempting to blow up the British Columbia Parliament Buildings. In 2016, the verdict was overturned because the couple were found to have been entrapped into the plot by the Royal Canadian Mounted Police.
+
+It was the first time entrapment had been successfully argued in a terrorism case. Three previous attempts failed.^([13])
+
+Germany
+
+[edit]
+
+In German law, it is normally forbidden^([14]) to induce or persuade someone to commit a crime or to attempt to do so.^([15]) However, the German Federal Court of Justice has held that entrapment by undercover police agents is not a reason to stay the case per se.^([16]) If undercover agents have been used without proper justification, punishment for the committed offense may be reduced.^([17])
+
+In the case of persons who are not initially under suspicion and unlikely to commit a certain crime, a decision from 1999^([18]) stated that entrapment of such persons violates the right to a fair trial, and the punishment for the committed offense may thus be reduced.
+
+United Kingdom
+
+[edit]
+
+England and Wales
+
+[edit]
+
+The main authority on entrapment in England and Wales, held to be equally applicable in Scotland, is the decision of the House of Lords in R v Loosely (2001).^([19][20]) A stay is granted if the conduct of the state was so seriously improper that the administration of justice was brought into disrepute. In deciding whether to grant a stay, the Court will consider, as a useful guide, whether the police did more than present the defendant with an unexceptional opportunity to commit a crime.
+
+In Loosely, Lords Hoffman and Hutton indicated certain factors that should be considered in deciding whether proceedings against a defendant should be stayed:
+
+-   Whether the police acted in good faith;
+-   Whether the police had good reason to suspect the accused of criminal activities;
+-   Whether the police suspected that crime was particularly prevalent in the area in which the investigation took place (Williams v DPP);
+-   Whether pro-active investigatory techniques were necessary because of the secrecy and difficulty of detection of the criminal activity in question;
+-   The defendant's circumstances and vulnerability; and
+-   The nature of the offence.
+
+It has been held that it is generally acceptable for the police to conduct test purchases (DPP v Marshall) or pose as passengers to catch unlicensed taxi drivers (Nottingham City Council v Amin).
+
+Historically, entrapment was common in the eighteenth and nineteenth century, and was used frequently by the Bank of England and Royal Mint to catch people involved in currency crime during the Restriction Period of 1797–1820.^([21])
+
+Entrapment by plainclothes policemen was often used to prosecute gay men, even after the Sexual Offences Act 1967 exempted consensual gay sex in private from prosecution.^([22][23][24][25])
+
+Scotland
+
+[edit]
+
+In Scotland the main authority is the case of Brown v HMA (2002) which stated that entrapment will occur when law enforcement officials cause an offense to be committed which would not have occurred had it not been for their involvement.^([26]) The remedies available correspond with those in England and are considered to be either a plea in bar of trial or a challenge to the admissibility of evidence obtained through entrapment.
+
+United States
+
+[edit]
+
+In the United States, two competing tests exist for determining whether entrapment has taken place, known as the "subjective" and "objective" tests.^([27])
+
+-   The "subjective" test looks at the defendant's state of mind; entrapment can be claimed if the defendant had no "predisposition" to commit the crime.
+-   The "objective" test looks instead at the government's conduct; entrapment occurs when the actions of government officers would usually have caused a normally law-abiding person to commit a crime.
+
+Contrary to popular belief, the United States does not require police officers to identify themselves as police in the case of a sting or other undercover work, and police officers may lie when engaged in such work.^([28]) The law of entrapment instead focuses on whether people were enticed to commit crimes they would not have otherwise considered in the normal course of events.^([1])
+
+History
+
+[edit]
+
+Entrapment defenses in the United States have evolved mainly through case law.
+
+Courts took a dim view of the defense at first. The New York Supreme Court said in 1864 that "[It] has never availed to shield crime or give indemnity to the culprit, and it is safe to say that under any code of civilized, not to say Christian, ethics, it never will".^([29][Note 1]) Forty years later, another judge in that state affirmed that rejection, arguing "[courts] should not hesitate to punish the crime actually committed by the defendant" when rejecting entrapment claimed in a grand larceny case.^([30])
+
+Other states, however, had already begun reversing convictions on entrapment grounds.^([31]) Federal courts recognized entrapment as a defense starting with Woo Wai v. United States.^([32][33]) The U.S. Supreme Court declined to consider the question of entrapment in Casey v. United States,^([34]) since the facts in the case were too vague to definitively rule on the question; but, four years later, it did. In Sorrells v. United States,^([2]) the Supreme Court unanimously reversed the conviction of a North Carolina factory worker who gave in to an undercover Prohibition officer's repeated entreaties to get him some liquor. It identified the controlling question as "whether the defendant is a person otherwise innocent whom the government is seeking to punish for an alleged offense which is the product of the creative activity of its own officials".^([2])
+
+In Sherman v. United States,^([35]) the Court considered a similar case in which one recovering drug addict working with agents of the Federal Bureau of Narcotics (a predecessor agency to today's Drug Enforcement Administration (DEA)) solicited another to sell him drugs on the premise that his own efforts were failing. Again unanimous, its opinion focused more clearly on the defendant's predisposition to commit the offense and, on that basis, overturned Sherman's conviction as well since, although he had two prior drug convictions, the most recent dated back five years. Furthermore, he was attempting to rehabilitate himself, he had made no profit on the sales, and no drugs were found in his apartment when it was searched, suggesting the absence of a predisposition to break drug laws. "To determine whether entrapment has been established", it said, "a line must be drawn between the trap for the unwary innocent and the trap for the unwary criminal".^([36])
+
+Prosecutors won the next two times entrapment came before the Court, in United States v. Russell^([37]) and Hampton v. United States,^([38]) albeit by narrow margins. In the former, the Court upheld the conviction of a Washington man for manufacturing methamphetamine even though an undercover agent had supplied some of the ingredients, and also pondered an outrageous government conduct defense, though it did not enable it. Hampton let stand, by a similar margin, the conviction of a Missouri man who had, upon seeing track marks on the arms of a DEA informant, expressed interest in obtaining heroin to sell. The DEA informant arranged a meeting between the Missouri man and undercover DEA agents in which the Missouri man sold a small quantity of heroin to agents and indicated that he could obtain larger quantities. After a second sale to the undercover agents, he was arrested. The defendant alleged that the informant supplied the drugs and that he had been led to believe, by the informant, that he was not selling heroin but a counterfeit with which he intended to defraud the buyers. Regardless, the Court found he was sufficiently predisposed to sell heroin so as to be criminally liable.^([38])
+
+The argument employed in the majority opinion on Hampton became known as the "subjective" test of entrapment, since it focused on the defendant's state of mind. However, in all cases, concurring opinions had advocated an "objective" test, focusing instead on whether the conduct of the police or other investigators would catch only those "ready and willing to commit crime".^([39]) Under the objective approach the defendant's personality (i.e., his predisposition to commit the crime) would be immaterial, and the potential for the police conduct to induce a law-abiding person considered in the abstract would be the test. This, supporters argued, avoided the dubious issue of an unexpressed legislative intent on which the Sorrells court had relied and instead grounded the entrapment defence, like the exclusionary rule, in the court's supervisory role over law enforcement. And like the exclusionary rule, they would have had judges, not juries, decide whether a defendant had been entrapped as a matter of law.^([40])
+
+Since the subjective test focusing on predisposition had, unlike the exclusionary rule, not been applied to the states, they were free to follow it as they saw fit. The state courts or legislatures of 37 states have chosen the subjective test, while the others use the objective test.^([41]) Some have allowed both the judge and the jury to rule on whether the defendant was entrapped.^([40])
+
+In the Supreme Court's last major ruling on entrapment, Jacobson v. United States,^([42]) which overturned the conviction of a Nebraska man for receiving child pornography via the mail, the subjective vs. objective debate was completely absent. Both the majority and dissenting opinions focused solely on whether the prosecution had established that the defendant had a predisposition for purchasing such material (which had only recently been outlawed at the time of his arrest). Since no other material was found in his home save what he had purchased from the undercover postal inspectors, Justice Byron White believed the operation had implanted the idea in his mind through mailings decrying politicians for assaulting civil liberties by passing laws such as the one the inspectors hoped he would break. Justice Sandra Day O'Connor disagreed in her dissent, arguing that the record did indeed establish that Jacobson was interested in continuing the purchases.
+
+Entrapment by estoppel
+
+[edit]
+
+A subset of the entrapment defense was first recognized by the Supreme Court in Raley v. Ohio.^([43]) There, four defendants were testifying before a committee of the Ohio State Legislature. The chairman of the committee told them that they could assert their right against self-incrimination. They asserted this right, and refused to answer questions. However, Ohio law provided them immunity from prosecution, so the right against self-incrimination was inapplicable, and they were subsequently prosecuted for their failure to answer questions. The Supreme Court overturned three of the four convictions based on the doctrine of entrapment by estoppel. (The fourth refused to state his address, at which point the committee expressed the view that the right against self-incrimination did not apply to that question.)
+
+As described in United States v. Howell,^([44]) the defense "applies when, acting with actual or apparent authority, a government official affirmatively assures the defendant that certain conduct is legal and the defendant reasonably believes that official".
+
+The entrapment by estoppel defense exists in both federal and city jurisdictions; however, case law remains inconsistent as to whether the misleading advice of e.g. a state official provides protection against federal criminal charges. Examples exist of an appellate court failing to allow an entrapment by estoppel defense where a municipal official provided misleading instructions regarding a state law.^([45])
+
+Federal court
+
+[edit]
+
+Federal courts apply a subjective test for claims of entrapment.^([46]) In federal criminal prosecutions, if a defendant proves entrapment the defendant may not be convicted of the underlying crime.^([47]) A valid entrapment defense has two related elements:^([48])
+
+1.  government inducement of the crime, and
+2.  the defendant's lack of predisposition to engage in the criminal conduct.
+
+The federal entrapment defense is based upon statutory construction, the federal courts' interpretation of the will of Congress in passing the criminal statutes. As this is not a constitutional prohibition, Congress may change or override this interpretation by passing a law.^([49])
+
+State court
+
+[edit]
+
+Each state has its own case law and statutory law that defines when and how the entrapment defense is available, and states may choose to adopt either the subjective or objective test for what government action constitutes entrapment.^([46]) The essential elements of an entrapment defense are:
+
+1.  Improper inducement: the government induced the defendant to commit the crime; and
+2.  Lack of predisposition: the defendant (or, under the objective test, an ordinary person in the position of the defendant) would not have committed the crime but for the government's inducement.
+
+European Convention of Human Rights
+
+[edit]
+
+Article 6 of the European Convention on Human Rights has been interpreted as forbidding prosecution of acts induced by undercover officers. In the case of Teixeira de Castro v Portugal, the European Court of Human Rights found that the prosecution of a man for drugs offences after being asked by undercover police to procure heroin was a breach of the defendant's rights under Article 6 as the investigating officers's actions "went beyond those of undercover agents because they instigated the offence and there is nothing to suggest that without their intervention it would have been committed".^([50]) The decision in Teixeira de Castro has been used by signatory countries in interpreting domestic law (e.g. in the United Kingdom in the Looseley case described above).
+
+See also
+
+[edit]
+
+-   Mr. Big (police procedure), a legal technique used in Canada, Australia and New Zealand, similar to entrapment
+-   Sting operation – Deceptive way to catch a person committing a crime
+-   Agent provocateur – Person who incites others to commit incriminating acts
+-   DPP v Armstrong
+-   Outrageous government conduct
+-   Frameup – Falsely prove someone guilty of a crime
+-   Abscam
+-   Provocatie (België)
+
+Notes
+
+[edit]
+
+1.  ↑ A fuller quote includes a reference to original sin. Even if inducements to commit crime could be assumed to exist in this case, the allegation of the defendant would be but the repetition of the plea as ancient as the world, and first interposed in Paradise: "The serpent beguiled me and I did eat." That defense was overruled by the great Lawgiver, and whatever estimate we may form, or whatever judgment pass upon the character or conduct of the tempter, this plea has never since availed to shield crime or give indemnity to the culprit, and it is safe to say that under any code of civilized, not to say Christian ethics, it never will.
+
+References
+
+[edit]
+
+1.  1 2 Sloane (1990) 49 A Crim R 270. See also agent provocateur.
+2.  1 2 3 Sorrells v. United States, 287 U.S. 435, 451.
+3.  ↑ Missouri Law Review, Volume 70, Issue 2, Spring 2005: Sting Operations, Undercover Agents and Entrapment: by Bruce Hay.
+4.  ↑
+    Kampf, Zohar (17 April 2019). "To bark or to bite? Journalism and entrapment". Routledge Companion to Media and Scandal. Routledge Handbooks Online. pp. 245–253. doi:10.4324/9781351173001-25. ISBN 978-0-8153-8759-6. S2CID 191717797.
+5.  ↑ Liebes, Tamar; Blum-Kulka, Shoshana (May 2004). "It Takes Two to Blow the Whistle: Do Journalists Control the Outbreak of Scandal?". American Behavioral Scientist. 47 (9): 1153–1170. doi:10.1177/0002764203262341. ISSN 0002-7642. S2CID 143852103.
+6.  ↑ "Online Etymology Dictionary".
+7.  ↑ People v Braisted (13 Colo. App. 532, 58 Pac. 796)
+8.  ↑ THE DEFENCE OF ENTRAPMENT IN THE FEDERAL COURTS LESTER B. ORFIELD
+9.  ↑ Noah Webster (1985). The American Dictionary of the English Language (Fourth ed.). San Francisco: The Foundation for American Christian Education. p. ENT. ISBN 978-0-912498-03-4.
+10. ↑ "Amato v. The Queen, 1982 CanLII 31 (SCC)". www.canlii.org. 9 August 1982. Archived from the original on 17 June 2023. Retrieved 17 November 2026.
+11. ↑ "R. v. Mack, 1988 CanLII 24 (SCC)". www.canlii.org. 15 December 1988. Archived from the original on 19 March 2023. Retrieved 17 November 2026.
+12. ↑ "R. v. Barnes, 1991 CanLII 84 (SCC)". www.canlii.org. 28 February 1991. Archived from the original on 1 March 2021. Retrieved 17 November 2026.
+13. ↑ Omand, Geordon (29 July 2016). "B.C. bomb plotters set free after judge rules RCMP entrapped pair". The Globe and Mail. Archived from the original on 20 December 2018. Retrieved 20 December 2018.
+14. ↑ § 26 StGB
+15. ↑ § 30 StGB, in German
+16. ↑ e.g. GA 1975, 333, 334.
+17. ↑ 1st Senate's decision in 1 StR 148/84 - 23 May 1984.
+18. ↑ "18th of November, BGH 1 StR 221/99", in German
+19. ↑ "Regina v Loosely". Parliament.uk. House of Lords. 25 October 2001. Retrieved 25 October 2017.
+20. ↑ "Abuse of Process | The Crown Prosecution Service". www.cps.gov.uk. Retrieved 28 September 2021.
+21. ↑ Crymble, Adam (9 February 2017). "How Criminal were the Irish? Bias in the Detection of London Currency Crime, 1797–1821". The London Journal. 43: 36–52. doi:10.1080/03058034.2016.1270876. hdl:2299/19710.
+22. ↑ Livia, Anna; Hall, Kira (1997). Queerly Phrased: Language, Gender, and Sexuality. Oxford University Press. p. 337. ISBN 9780195104707. Retrieved 4 February 2018.
+23. ↑ Tatchell, Peter (26 July 2017). "Men convicted under anti-gay laws deserve an apology". The Independent. Retrieved 4 February 2018.
+24. ↑ Thane, Pat (2010). Unequal Britain: Equalities in Britain Since 1945. A&C Black. p. 135. ISBN 9781847062987. Retrieved 4 February 2018.
+25. ↑ Lavalette, Michael (2011). Radical Social Work Today: Social Work at the Crossroads. Policy Press. p. 81. ISBN 9781847428172. Retrieved 4 February 2018.
+26. ↑ Calum Jones & John Doyle v HM Advocate [2009] HCJAC 86, Appeal Court, High Court of Justiciary (auto)
+27. ↑ Criminal Law, Sec. 6.3 Entrapment. University of Minnesota Libraries Publishing. 17 December 2015. ISBN 9781946135087. Retrieved 25 October 2017.
+28. ↑ "Snopes on Entrapment". Snopes.com. 12 March 1998. Retrieved 29 August 2009.
+29. ↑ Board of Commissioners v. Backus, 29 How. Pr. 33, 42 (1864) cited in Lord, Kenneth (1998). "Entrapment and Due Process: Moving Toward A Dual System of Defences" (PDF). Fl St. U. Law Rev. 25: 468. Archived from the original (PDF) on 21 June 2007.
+30. ↑ People v. Mills, 70 N.E. 786, 791 (N.Y. 1904), cited at Lord, supra.
+31. ↑ See John D. Lombardo, "Causation and 'Objective' Entrapment: Toward a Culpability-Centred Approach", 43 UCLA L. REV. 209, 219-20 (1995). See, e.g., People v. McCord, 42 N.W. 1106 (Mich. 1889)
+32. ↑ Woo Wai v. United States 223 F.1d 412 (9th Cir. 1915)
+33. ↑ Chin, Gabriel J., "The Story of Jacobson v United States: Catching Criminals or Creating Crime?", Arizona Legal Studies Discussion Paper N. 06-12, February 2006, retrieved 10 August 2006, 39. Archived 21 June 2007 at the Wayback Machine. This draft is described as a chapter in the author's forthcoming Criminal Law Stories.
+34. ↑ Casey v. United States 276 U.S. 413 (1928)
+35. ↑ Sherman v. United States 356 U.S. 369 (1958)
+36. ↑ Sherman v. United States, 356 U.S. 369, 375.
+37. ↑ United States v. Russell 411 U.S. 423 (1973)
+38. 1 2 Hampton v. United States 425 U.S. 484 (1976)
+39. ↑ Sorrells, Id., 287 U.S. at 384 (Frankfurter, J., concurring.
+40. 1 2 Chin, p. 6, citing Marcus, Paul, The Entrapment Defence.
+41. ↑ Paton, Scott C. (1994). "'The Government Made Me Do It': A Proposed Approach to Entrapment Under Jacobson v. United States". Cornell L. R. 79 (45): 995, 1002.
+42. ↑ Jacobson v. United States 503 U.S. 540 (1992)
+43. ↑ Raley v. Ohio 360 U.S. 423 (1959)
+44. ↑ United States v. Howell, 37 F.3d 1197, 1204 (7th Cir. 1994)
+45. ↑ "C.A. Bars Former Councilwoman's 'Entrapment by Estoppel' Defense".
+46. 1 2 Marcus, Paul (2015). The Entrapment Defense. LexisNexis. p. 118. ISBN 978-1579115258. Retrieved 25 October 2017.
+47. ↑ "645. Entrapment—Elements". U.S. Attorneys' Manual, Criminal Resource Manual. U.S. Department of Justice. 19 February 2015. Retrieved 25 October 2017.
+48. ↑ "Mathews v. United States, 485 U.S. 58, 63 (1988)". Google Scholar. Retrieved 25 October 2017.
+49. ↑ Roth, Jessica A. (2013). "The Anomaly of Entrapment". Washington University Law Review. 91 (4): 1022. Retrieved 25 October 2017.
+50. ↑ Teixeira de Castro v Portugal, paragraph 39
+
+Further reading
+
+[edit]
+
+-   Gerald Dworkin, "Entrapment and the Creation of Crime", in Controversies in Criminal Law: Philosophical Essays on Responsibility and Procedure (Boulder, Colorado: Westview Press, 1992), pp. 220–231.
+-   Michael J. Gorr and Sterling Harwood, eds., Controversies in Criminal Law: Philosophical Essays on Responsibility and Procedure (Boulder, Colorado: Westview Press, 1992), 273pp.
+-   Daniel J. Hill, Stephen K. McLeod and Attila Tanyi, "The Concept of Entrapment", Criminal Law and Philosophy, https://doi.org/10.1007/s11572-017-9436-7.
+-   The Government Made Me Do It
+
++-----------------------------------+---------------------------------------------------------------+
+| -   v                             |                                                               |
+| -   t                             |                                                               |
+| -   e                             |                                                               |
+|                                   |                                                               |
+| Miscarriage of justice            |                                                               |
++-----------------------------------+---------------------------------------------------------------+
+| Types of misconduct               | -   Prosecutorial misconduct                                  |
+|                                   | -   Police misconduct                                         |
+|                                   | -   Police corruption                                         |
+|                                   | -   Political trial                                           |
+|                                   |     -   Political prisoner                                    |
+|                                   | -   Selective prosecution                                     |
+|                                   | -   Malicious prosecution                                     |
+|                                   | -   Selective enforcement                                     |
+|                                   |     -   Two-tier policing                                     |
+|                                   | -   Abuse of process                                          |
+|                                   | -   Attorney misconduct                                       |
+|                                   | -   Bad apples                                                |
+|                                   | -   Abuse of discretion                                       |
+|                                   | -   Entrapment                                                |
+|                                   | -   Error of impunity                                         |
+|                                   | -   False arrest                                              |
+|                                   | -   Gaming the system                                         |
+|                                   | -   Gross negligence                                          |
+|                                   | -   Justice delayed is justice denied                         |
+|                                   | -   Legal malpractice                                         |
+|                                   | -   Kangaroo court                                            |
+|                                   | -   Sentencing disparity                                      |
+|                                   | -   Show trial                                                |
+|                                   | -   Trial by media                                            |
+|                                   | -   Sharp practice                                            |
+|                                   | -   Jury tampering                                            |
+|                                   | -   Witness tampering                                         |
+|                                   | -   Brady disclosure                                          |
+|                                   | -   Spoliation of evidence                                    |
+|                                   | -   Civil wrong                                               |
++-----------------------------------+---------------------------------------------------------------+
+| False evidence                    | -   False confession                                          |
+|                                   |     -   Forced confession                                     |
+|                                   | -   False accusation                                          |
+|                                   |     -   Rape                                                  |
+|                                   |     -   Child sexual abuse                                    |
+|                                   | -   Police perjury                                            |
+|                                   | -   Mistaken identity                                         |
+|                                   | -   Eyewitness memory                                         |
+|                                   | -   Misidentification                                         |
+|                                   |     -   Cross-race effect                                     |
+|                                   | -   Misinformation effect                                     |
+|                                   | -   Tampering with evidence                                   |
+|                                   | -   Frameup                                                   |
++-----------------------------------+---------------------------------------------------------------+
+| Wrongful convictions              | -   List of wrongful convictions in the United States         |
+|                                   | -   List of exonerated death row inmates                      |
+|                                   | -   List of miscarriage of justice cases                      |
+|                                   | -   Overturned convictions in the United States               |
+|                                   | -   Wrongful execution                                        |
++-----------------------------------+---------------------------------------------------------------+
+| Advocacy                          | -   Innocence Project                                         |
+|                                   | -   National Registry of Exonerations                         |
+|                                   | -   Investigating Innocence                                   |
++-----------------------------------+---------------------------------------------------------------+
+| Contributing factors              | -   Correlates of crime                                       |
+|                                   |     -   Race and crime                                        |
+|                                   |         -   Race in the United States criminal justice system |
+|                                   |     -   Sex differences in crime                              |
+|                                   | -   Judicial misconduct                                       |
+|                                   | -   Juror misconduct                                          |
+|                                   | -   Jury nullification                                        |
+|                                   | -   Innocent prisoner's dilemma                               |
+|                                   | -   Obstructionism                                            |
+|                                   | -   Offender profiling                                        |
+|                                   |     -   Racial profiling                                      |
+|                                   | -   Perverting the course of justice                          |
+|                                   | -   Blue wall of silence                                      |
+|                                   | -   Loophole                                                  |
+|                                   | -   Ineffective assistance of counsel                         |
+|                                   | -   Prosecutor's fallacy                                      |
++-----------------------------------+---------------------------------------------------------------+
+| Norms and remedies                | -   Blackstone's ratio                                        |
+|                                   | -   Exculpatory evidence                                      |
+|                                   | -   Legal ethics                                              |
+|                                   | -   Right to a fair trial                                     |
+|                                   | -   Actual innocence                                          |
+|                                   | -   Equal Protection Clause                                   |
+|                                   | -   Innocence Protection Act                                  |
++-----------------------------------+---------------------------------------------------------------+
+| Related concepts                  | -   Capital punishment in the United States                   |
+|                                   | -   Batson v. Kentucky                                        |
+|                                   | -   List of death row inmates in the United States            |
++-----------------------------------+---------------------------------------------------------------+
+| [icon] Law portal                 |                                                               |
++-----------------------------------+---------------------------------------------------------------+
+
++-----------------------------------+-----------------------------------+
+| -   v                             |                                   |
+| -   t                             |                                   |
+| -   e                             |                                   |
+|                                   |                                   |
+| Manipulation (psychology)         |                                   |
++-----------------------------------+-----------------------------------+
+| Positive manipulation             | -   Big lie                       |
+|                                   | -   Brainwashing                  |
+|                                   | -   Bribery                       |
+|                                   | -   Disinformation                |
+|                                   | -   Flattery                      |
+|                                   | -   Love bombing                  |
+|                                   | -   Predatory marriage            |
+|                                   | -   Propaganda                    |
+|                                   | -   Seduction                     |
+|                                   | -   Sexual grooming               |
++-----------------------------------+-----------------------------------+
+| Negative manipulation             | -   Bullying                      |
+|                                   | -   Character assassination       |
+|                                   | -   Coercion                      |
+|                                   | -   Intimidation                  |
+|                                   | -   Mind games                    |
+|                                   | -   Mobbing                       |
+|                                   | -   Smear campaign                |
+|                                   | -   Social rejection              |
++-----------------------------------+-----------------------------------+
+| Other manipulation                | -   Entrapment                    |
+|                                   | -   Gaslighting                   |
+|                                   | -   Good cop, bad cop             |
+|                                   | -   Indoctrination                |
+|                                   | -   Influence-for-hire            |
+|                                   | -   Interrogation                 |
+|                                   | -   Spin (propaganda)             |
++-----------------------------------+-----------------------------------+
+| Related manipulation topics       | -   Boosting                      |
+|                                   | -   Crowd manipulation            |
+|                                   | -   Confidence trick              |
+|                                   | -   Internet manipulation         |
+|                                   | -   Market manipulation           |
+|                                   | -   Media manipulation            |
+|                                   | -   Nudge theory                  |
+|                                   | -   Shill                         |
+|                                   | -   Undue influence               |
+|                                   | -   Emotional blackmail           |
+|                                   | -   Guilt trip                    |
+|                                   | -   Passive-aggressive behavior   |
++-----------------------------------+-----------------------------------+
+| -   [] Category                   |                                   |
++-----------------------------------+-----------------------------------+
+
+[]
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Entrapment&oldid=1386979097"
+
+Categories:
+
+-   Entrapment
+-   Abuse of the legal system
+-   Blackmail
+-   Criminal justice ethics
+-   Crimes by proxy
+
+Hidden categories:
+
+-   Articles with short description
+-   Short description is different from Wikidata
+-   Use dmy dates from May 2018
+-   Webarchive template wayback links
+
+-   This page was last edited on 21 November 2026, at 20:38 (UTC).
+-   Page was rendered with Parsoid.
+-   Text is available under the Creative Commons Attribution-ShareAlike 4.0 License; additional terms may apply. By using this site, you agree to the Terms of Use and Privacy Policy. Wikipedia® is a registered trademark of the Wikimedia Foundation, Inc., a non-profit organization.
+
+-   Privacy policy
+-   About Wikipedia
+-   Disclaimers
+-   Contact Wikipedia
+-   Legal & safety contacts
+-   Code of Conduct
+-   Developers
+-   Statistics
+-   Cookie statement
+-   Mobile view
+
+-   [Wikimedia Foundation]
+-   [Powered by MediaWiki]
+
+Search
+
+Search
+
+Toggle the table of contents
+
+Entrapment
+
+14 languages
+
+Add topic

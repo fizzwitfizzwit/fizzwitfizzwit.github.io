@@ -1,0 +1,1009 @@
+https://en.wikipedia.org/wiki/New_York_Times_Co._v._Sullivan
+# fetched 2026-12-24T11:51Z status=200
+Jump to content
+
+Main menu
+
+Main menu
+
+move to sidebar
+
+hide
+
+Navigation
+
+-   Main page
+-   Contents
+-   Current events
+-   Random article
+-   About Wikipedia
+-   Contact us
+
+Contribute
+
+-   Help
+-   Learn to edit
+-   Community portal
+-   Recent changes
+-   Upload file
+-   Special pages
+
+[] [Wikipedia] [The Free Encyclopedia]
+
+Search
+
+Search
+
+Appearance
+
+-   Donate
+-   Create account
+-   Log in
+
+Personal tools
+
+-    Donate
+-    Create account
+-    Log in
+
+Contents
+
+move to sidebar
+
+hide
+
+-   
+    (Top)
+-   
+    1 Background
+-   
+    2 Decision
+
+    Toggle Decision subsection
+    -   
+        2.1 Opinion
+    -   
+        2.2 Concurrences
+-   
+    3 International comparisons
+-   
+    4 50th anniversary
+-   
+    5 Later developments
+-   
+    6 Subsequent developments and legacy
+-   
+    7 See also
+-   
+    8 References
+
+    Toggle References subsection
+    -   
+        8.1 Footnotes
+    -   
+        8.2 Citations
+    -   
+        8.3 Works cited
+-   
+    9 Further reading
+-   
+    10 External links
+
+Toggle the table of contents
+
+New York Times Co. v. Sullivan
+
+6 languages
+
+-   Deutsch
+-   Español
+-   Suomi
+-   עברית
+-   Türkçe
+-   中文
+
+Edit links
+
+-   Article
+-   Talk
+
+English
+
+-   Read
+-   Edit
+-   View history
+-    Save
+
+Tools
+
+Tools
+
+move to sidebar
+
+hide
+
+Actions
+
+-    Read
+-    Edit
+-    View history
+-    Save
+
+General
+
+-   What links here
+-   Related changes
+-   Upload file
+-   Permanent link
+-   Page information
+-   Cite this page
+-   Get shortened URL
+-   Switch to legacy parser
+
+Print/export
+
+-   Download as PDF
+-   Printable version
+
+In other projects
+
+-   Wikiquote
+-   Wikisource
+-   Wikidata item
+
+Appearance
+
+move to sidebar
+
+hide
+
+From Wikipedia, the free encyclopedia
+
+Not to be confused with New York Times Co. v. United States.
+
+1964 United States Supreme Court case
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| The New York Times Co. v. Sullivan                                                                                                                                           |                                                                                                                                                                                                            |
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| []                                                                                                                                                                           |                                                                                                                                                                                                            |
+|                                                                                                                                                                              |                                                                                                                                                                                                            |
+| Supreme Court of the United States                                                                                                                                           |                                                                                                                                                                                                            |
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Argued January 6, 1964                                                                                                                                                       |                                                                                                                                                                                                            |
+| Decided March 9, 1964                                                                                                                                                        |                                                                                                                                                                                                            |
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Full case name                                                                                                                                                               | -   The New York Times Company v. L. B. Sullivan                                                                                                                                                           |
+|                                                                                                                                                                              | -   Ralph D. Albernathy, et al. v. L. B. Sullivan                                                                                                                                                          |
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Citations                                                                                                                                                                    | 376 U.S. 254 (more)                                                                                                                                                                                        |
+|                                                                                                                                                                              |                                                                                                                                                                                                            |
+|                                                                                                                                                                              | 84 S. Ct. 710; 11 L. Ed. 2d 686; 1964 U.S. LEXIS 1655; 95 A.L.R.2d 1412; 1 Media L. Rep. 1527                                                                                                              |
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Argument                                                                                                                                                                     | Oral argument                                                                                                                                                                                              |
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Reargument                                                                                                                                                                   | Reargument                                                                                                                                                                                                 |
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Case history                                                                                                                                                                 |                                                                                                                                                                                                            |
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Prior                                                                                                                                                                        | Judgment for plaintiff, Circuit Court, Montgomery County, Alabama; motion for new trial denied, Circuit Court, Montgomery County; affirmed, 144 So. 2d 25 (Ala. 1962); cert. granted, 371 U.S. 946 (1963). |
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Holding                                                                                                                                                                      |                                                                                                                                                                                                            |
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| A newspaper cannot be held liable for making false defamatory statements about the official conduct of a public official unless the statements were made with actual malice. |                                                                                                                                                                                                            |
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Court membership                                                                                                                                                             |                                                                                                                                                                                                            |
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Chief Justice                                                                                                                                                                |                                                                                                                                                                                                            |
+|     Earl Warren                                                                                                                                                              |                                                                                                                                                                                                            |
+|                                                                                                                                                                              |                                                                                                                                                                                                            |
+| Associate Justices                                                                                                                                                           |                                                                                                                                                                                                            |
+|     Hugo Black · William O. Douglas                                                                                                                                          |                                                                                                                                                                                                            |
+|     Tom C. Clark · John M. Harlan II                                                                                                                                         |                                                                                                                                                                                                            |
+|     William J. Brennan Jr. · Potter Stewart                                                                                                                                  |                                                                                                                                                                                                            |
+|     Byron White · Arthur Goldberg                                                                                                                                            |                                                                                                                                                                                                            |
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Case opinions                                                                                                                                                                |                                                                                                                                                                                                            |
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Majority                                                                                                                                                                     | Brennan, joined by Warren, Clark, Harlan, Stewart, White                                                                                                                                                   |
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Concurrence                                                                                                                                                                  | Black, joined by Douglas                                                                                                                                                                                   |
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Concurrence                                                                                                                                                                  | Goldberg (in result), joined by Douglas                                                                                                                                                                    |
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Laws applied                                                                                                                                                                 |                                                                                                                                                                                                            |
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| U.S. Const. amends. I, XIV                                                                                                                                                   |                                                                                                                                                                                                            |
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+New York Times Co. v. Sullivan, 376 U.S. 254 (1964), is a landmark decision by the United States Supreme Court holding that the freedom of speech protections in the First Amendment to the U.S. Constitution limit the ability of public officials to sue for defamation.^([1][2]) The decision held that if a plaintiff in a defamation lawsuit is a public official or candidate for public office, then not only must they prove the normal elements of defamation—publication of a false defamatory statement to a third party—they must also prove that the statement was made with "actual malice", meaning the defendant either knew the statement was false or recklessly disregarded whether it might be false.^([2])
+
+The case began in 1960, when The New York Times published a full-page advertisement by supporters of Martin Luther King Jr. that criticized the police in Montgomery, Alabama, for their treatment of civil rights movement protesters.^([2]) The ad had several factual errors regarding the number of times King had been arrested during the protests, what song the protesters had sung, and whether students had been expelled for participating.^([2]) Based on the inaccuracies, Montgomery police commissioner L. B. Sullivan sued the Times for defamation in the local Alabama county court.^([2]) After the judge ruled that the advertisement's inaccuracies were defamatory per se, the jury returned a verdict in favor of Sullivan and awarded him $500,000 in damages.^([2]) The Times appealed first to the Supreme Court of Alabama, which affirmed the verdict, and then to the U.S. Supreme Court.
+
+In March 1964, the Supreme Court unanimously held that the Alabama court's verdict violated the First Amendment.^([1]) The Court reasoned that defending the principle of wide-open debate will inevitably include "vehement, caustic, and... unpleasantly sharp attacks on government and public officials." The Supreme Court's decision, and its adoption of the actual malice standard for defamation cases by public officials, reduced the financial exposure from potential defamation claims and frustrated efforts by public officials to use these claims to suppress political criticism.^([3][4]) The Supreme Court has since extended Sullivan's higher legal standard for defamation to all "public figures". This has made it extremely difficult for a public figure to win a defamation lawsuit in the United States.
+
+Background
+
+[edit]
+
+On March 29, 1960, The New York Times carried a full-page advertisement titled "Heed Their Rising Voices", paid for by the Committee to Defend Martin Luther King and the Struggle for Freedom in the South.^([5][6]) In the advertisement, the Committee solicited funds to defend Martin Luther King Jr. against an Alabama perjury indictment. The advertisement described actions against civil rights protesters, some inaccurately and some of which involved the police force of Montgomery, Alabama. Referring to Alabama "official authority and police power", the advertisement stated: "They have arrested [King] seven times. ... ", though he had been arrested four times; and that "truckloads of police ... ringed the Alabama State College Campus" after the demonstration at the State Capitol, though the police had been "deployed near" the campus but had not actually "ringed" it and had not gone there in connection with the State Capitol demonstration.^([1]) Although Montgomery Public Safety commissioner L. B. Sullivan was not named in the advertisement, he argued that the inaccurate criticism of actions by the police was defamatory to him as well because it was his duty to supervise the police department.^([1])
+
+[]
+
+The advertisement published in The New York Times on March 29, 1960, that led to Sullivan's defamation lawsuit
+
+Because Alabama law denied public officers recovery of punitive damages in a libel action on their official conduct unless they first made a written demand for a public retraction and the defendant failed or refused to comply, Sullivan sent such a request.^([1]) The Times did not publish a retraction in response to the demand. Instead, its lawyers wrote a letter stating that "we ... are somewhat puzzled as to how you think the statements in any way reflect on you," and "you might, if you desire, let us know in what respect you claim that the statements in the advertisement reflect on you."^([7][1]) Sullivan did not respond and filed a libel suit a few days later. He also sued four African-American ministers mentioned in the ad: Ralph Abernathy, S.S. Seay Sr., Fred Shuttlesworth, and Joseph Lowery.^([citation needed ])
+
+The Times subsequently published a retraction of the advertisement upon the demand of Governor John Patterson of Alabama, who alleged the publication charged him with "grave misconduct and ... improper actions and omissions as Governor of Alabama and ex officio chairman of the State Board of Education of Alabama."^([1]) When asked to explain why there had been a retraction for the Governor but not for Sullivan, the Secretary of the Times testified:
+
+  We did that because we didn't want anything that was published by the Times to be a reflection on the State of Alabama and the Governor was, as far as we could see, the embodiment of the State of Alabama and the proper representative of the state and we had by that time learned more of the facts which the ad purported to recite and, finally, the ad did refer to the action of the state authorities and the Board of Education presumably of which the Governor is the ex officio chairman  ...
+
+However, the Secretary also testified he did not think that "any of the languages in there referred to Mr. Sullivan."^([1])
+
+The jury returned a verdict for Sullivan and awarded him $500,000 in damages (equivalent to $5,390,000 in 2025). The Alabama Supreme Court affirmed on August 30, 1962, saying that "the First Amendment of the U.S. Constitution does not protect libelous publications."^([8]) The Times appealed to the United States Supreme Court.^([9][10])
+
+Constitutional law scholar Herbert Wechsler successfully argued the case before the United States Supreme Court.^([citation needed ]) Louis M. Loeb, a partner at the firm of Lord Day & Lord who served as chief counsel to the Times from 1948 to 1967,^([11]) was among the authors of the brief of the Times.^([citation needed ])
+
+Decision
+
+[edit]
+
+On March 9, 1964, the Supreme Court issued a unanimous 9–0 decision in favor of The New York Times that vacated the Alabama court's judgment and limited newspapers' liability for damages in defamation suits by public officials.
+
+Opinion
+
+[edit]
+
+[]
+
+Justice William J. Brennan Jr., the author of the Supreme Court's opinion in New York Times v. Sullivan
+
+Justice William J. Brennan Jr. authored the Court's opinion, joined by Chief Justice Earl Warren and Justices Tom C. Clark, John Marshall Harlan II, Potter Stewart, and Byron White. The Court began by explaining that the freedom to criticize public officials lay at the core of the freedom of speech and freedom of the press protected by the First Amendment.^([12])
+
+  The general proposition that freedom of expression upon public questions is secured by the First Amendment has long been settled by our decisions. The constitutional safeguard, we have said, "was fashioned to assure unfettered interchange of ideas for the bringing about of political and social changes desired by the people." ... "[I]t is a prized American privilege to speak one's mind, although not always with perfect taste, on all public institutions." ... The First Amendment, said Judge Learned Hand, "presupposes that right conclusions are more likely to be gathered out of a multitude of tongues, than through any kind of authoritative selection. To many, this is, and always will be, folly; but we have staked upon it our all."
+
+— Sullivan, 376 U.S. at 269–70 (citations omitted).^([13])
+
+The Court therefore concluded that it had to consider Sullivan's defamation claims "against the background of a profound national commitment to the principle that debate on public issues should be uninhibited, robust, and wide-open, and that it may well include vehement, caustic, and sometimes unpleasantly sharp attacks on government and public officials."^([14])
+
+With this background, the Court framed the case as turning on whether the United States' constitutional commitment to free speech required loosening the traditional common law rules for defamation.
+
+  The present advertisement, as an expression of grievance and protest on one of the major public issues of our time, would seem clearly to qualify for the constitutional protection. The question is whether it forfeits that protection by the falsity of some of its factual statements and by its alleged defamation of respondent.
+
+— Sullivan, 376 U.S. at 271.
+
+In answer, the Court held that the First Amendment requires limiting the traditional common-law rules of defamation when a public official sues over false statements concerning his or her official conduct. The Court reasoned that "erroneous statement is inevitable in free debate, and ... must be protected if the freedoms of expression are to have the breathing space that they need ... to survive."^([15]) It concluded that the importance of safeguarding the "breathing space" created by the First Amendment required giving constitutional protection to "erroneous statements honestly made".^([16]) The Court analogized Alabama's libel law to the infamous Alien and Sedition Acts passed in the 1790s during the presidency of John Adams.^([16]) It reasoned that a broad interpretation of libel laws that protected government officials from criticism would produce situations similar to those under the Alien and Sedition Acts, which had been historically criticized.^([16])
+
+Because of the importance of free debate about public officials, the Court held that it was not enough that Alabama's libel law, like most libel laws in the English common law tradition, allowed defendants to use the truth of their defamatory statements as a defense.^([12]) Instead, the Court held that under U.S. law, any public official suing for defamation must prove that the defendant made the defamatory statement with "actual malice".
+
+  The constitutional guarantees require, we think, a federal rule that prohibits a public official from recovering damages for a defamatory falsehood relating to his official conduct unless he proves that the statement was made with "actual malice" — that is, with knowledge that it was false or with reckless disregard of whether it was false or not.
+
+— Sullivan, 376 U.S. at 279–80.^([17])
+
+The Court said that besides proving "actual malice", the First Amendment's protections also imposed two other limitations on libel laws. First, a public official seeking damages must prove that the defendant's defamatory statement was about the official individually, not about government policy generally. Second, unlike in traditional common law defamation lawsuits where the defendant had the burden to prove that his or her statement was true, in defamation suits involving American public officials the officials must prove that the defendant's statement was false.^([16])
+
+Concurrences
+
+[edit]
+
++-----------------------------------+------------------------------------------------------------------------------------------+
+| [[icon]]                          | This section needs expansion. You can help by adding missing information. (October 2026) |
++-----------------------------------+------------------------------------------------------------------------------------------+
+
+Justices Hugo Black wrote a concurring opinion joined by Justice William O. Douglas. Justice Arthur Goldberg wrote a concurrence in the judgment also joined by Douglas.
+
+International comparisons
+
+[edit]
+
+The rule that somebody alleging defamation may have to prove untruth, rather than that the defendant should have to prove the truth of a statement, was a departure from English common law. The change was specifically rejected by England in Derbyshire County Council v Times Newspapers Ltd (1993)^([18]) and Canada in Hill v Church of Scientology of Toronto (1995) and Grant v Torstar Corp (2009). In Australia, the outcome of Sullivan was followed in Theophanous v Herald & Weekly Times Ltd (1994), which was overruled by the High Court of Australia in Lange v Australian Broadcasting Corporation (1997).
+
+50th anniversary
+
+[edit]
+
+In 2014, on the 50th anniversary of New York Times v. Sullivan, The New York Times released an editorial in which it stated the background of the case, laid out the rationale for the Supreme Court decision, critically reflected on the state of freedom of the press 50 years after the ruling and compared the state of freedom of the press in the United States with other nations. The editorial board of The New York Times heralded Sullivan not only as a ruling which "instantly changed libel law in the United States", but also as "the clearest and most forceful defense of press freedom in American history."^([19]) The board added:
+
+  The ruling was revolutionary because the court for the first time rejected virtually any attempt to squelch criticism of public officials—even if false—as antithetical to "the central meaning of the First Amendment." Today, our understanding of freedom of the press comes in large part from the Sullivan case. Its core observations and principles remain unchallenged, even as the Internet has turned everyone into a worldwide publisher—capable of calling public officials instantly to account for their actions and also of ruining reputations with the click of a mouse.^([19])
+
+In a 2015 Time magazine survey of over 50 law professors, Owen M. Fiss at Yale Law School and Steven Shiffrin at Cornell Law School named New York Times v. Sullivan the best Supreme Court decision since 1960, with Fiss saying that the decision helped cement "the free-speech traditions that have ensured the vibrancy of American democracy" and Schiffrin stating that the case "overturned the censorial aspects of the law of libel and made it far easier in what’s left of our democracy for citizens—including the Fourth Estate—to criticize the powerful."^([20])
+
+Later developments
+
+[edit]
+
+-   Curtis Publishing Co. v. Butts, 388 U.S. 130 (1967): Public figures who are not public officials may still sue news organizations if they disseminate information about them which is recklessly gathered and unchecked.
+-   Gertz v. Robert Welch, Inc., 418 U.S. 323 (1974): Actual malice is not necessary for defamation of a private person if negligence is present.
+-   Time, Inc. v. Hill, 385 U.S. 374 (1967). The actual malice standard extends to a false light invasion of privacy tort.
+-   Hustler Magazine v. Falwell, 485 U.S. 46 (1988): The actual malice standard extends to intentional infliction of emotional distress.
+-   Milkovich v. Lorain Journal Co., 497 U.S. 1 (1990): Existing law is sufficient to protect free speech without recognizing an opinion privilege against libel claims.
+
+Subsequent developments and legacy
+
+[edit]
+
+The potential for reconsideration of Sullivan has been raised from the late 2000s to the early 2020s.^([21]) In 2008, Rod Nachman, who had represented Sullivan before the Supreme Court, said that Sullivan and its progeny "have discouraged good people from running for office. The courts may have gone a little bit far for the First Amendment."^([22]) Leading into and during his first presidency from 2016 to 2020, Donald Trump called for changes in libel laws, taking issue with reporting from The New York Times and the content of Bob Woodward's book Fear: Trump in the White House in 2018.^([23][24])
+
+Trump's view has been seconded by United States Supreme Court Justice Clarence Thomas in several opinions.^([25]) Thomas advocated reevaluating Sullivan in an opinion attached to the court's 2019 denial to hear a libel case brought by Katherine McKee, one of the women that accused entertainer Bill Cosby of sexual assault. McKee claimed that Cosby had leaked a letter that permanently damaged her reputation. Lower courts rejected her case based on Sullivan, stating that she "thrust herself to the forefront of a public controversy", making her a limited public figure and requiring the higher standard of malice to be demonstrated. While Thomas wrote that the Court's decision to deny McKee's petition based on Sullivan was correct, he added that he believed Sullivan was wrongly decided and stated that "if the Constitution does not require public figures to satisfy an actual-malice standard in state-law defamation suits, then neither should we."^([26]) He also repeated calls to review Sullivan in his dissent in Berisha v. Lawson in 2021 and in his dissent to the court's denial to hear Don Blankenship's appeal, in the latter saying that Sullivan allows news agencies to "cast false aspersions on public figures with near impunity."^([27]) Justice Neil Gorsuch also joined Thomas in Berisha in expressing his concerns regarding how the media landscape had changed since Sullivan.^([28])
+
+Court of Appeals for the District of Columbia Circuit judge Laurence Silberman called on the Supreme Court to overturn Sullivan in a March 2021 dissent, stating that The New York Times and The Washington Post were "virtually Democratic Party broadsheets".^([21]) He also accused Big Tech companies of censoring conservatives and warned that "Democratic Party ideological control" of mainstream media could be a prelude to an "authoritarian or dictatorial regime" that would constitute "a threat to a viable democracy".^([29][30])
+
+Las Vegas casino owner Steve Wynn filed defamation lawsuits against the Associated Press in 2018, claiming that articles published by the agency that contained allegations related to Wynn and sexual assault in the 1970s. Wynn argued that the Associated Press had met the standard of actual malice in its reporting. The Nevada courts dismissed Wynn's suit, arguing he had failed to show actual malice. Wynn subsequently petitioned the Supreme Court to hear his case in February 2025, asking them to overturn the actual malice standard.^([31]) The Supreme Court declined to grant certiorari to Wynn's case in March 2025.^([32])
+
+On March 19, 2023, The New York Times published a story reviewing the original advertisement and the subsequent legal case.^([33])
+
+The Supreme Court declined to hear Alan Dershowitz's appeal in his defamation case against CNN in an unsigned order in June 2026. Justice Thomas wrote a dissent, joined by Justice Gorsuch, claiming that the actual malice standard set by Sullivan was inconsistent with the First Amendment.^([34][35])
+
+See also
+
+[edit]
+
+-   New York Times Co. v. United States (1971)
+-   New York Times Co. v. Tasini (2001)
+-   List of United States Supreme Court cases, volume 376
+-   Rod Nachman
+
+References
+
+[edit]
+
+Footnotes
+
+[edit]
+
+Citations
+
+[edit]
+
+1.  1 2 3 4 5 6 7 8 New York Times v. Sullivan, 376 U.S. 254 (1964)
+2.  1 2 3 4 5 6 Chemerinsky (2019), § 11.3.5.2, p. 1140.
+3.  ↑ Elena Kagan, "A Libel Story: Sullivan Then and Now" (reviewing Anthony Lewis, Make No Law: The Sullivan Case and the First Amendment (1991)), 18 Law and Social Inquiry 197 (1993).
+4.  ↑ Rick Schmitt, "Window to the Past: New York Times Co. v. Sullivan" Archived 2016-08-06 at the Wayback Machine, Washington Lawyer, October 2014.
+5.  ↑ "Heed Their Rising Voices" (advertisement). National Archives.
+6.  ↑
+    "Heed Their Rising Voices". The New York Times (advertisement). March 29, 1960. National Archives Identifier 2641477. Retrieved March 11, 2014 – via National Archives Atlanta, Records of District Courts of the United States.
+7.  ↑ Lewis, Anthony (April 20, 2011). Make No Law: The Sullivan Case and the First Amendment. Knopf Doubleday Publishing Group. p. 12. ISBN 978-0-307-78782-8.
+8.  ↑ New York Times Company v. Sullivan, 273 Ala. 656 (Supreme Court of Alabama August 30, 1962), archived from the original on December 15, 2018.
+9.  ↑ Carson, Clayborne; Armstrong, Tenisha; Carson, Susan; Cook, Erin; Englander, Susan, eds. (May 30, 2017). "New York Times Co. v Sullivan, 376 U.S. 254". Martin Luther King Jr., Encyclopedia. Stanford University: The Martin Luther King, Jr. Research and Education Institute. Retrieved December 14, 2018.
+10. ↑ "New York Times Co. v. Sullivan". Oyez.
+11. ↑ Who's Who in America 1978–1979
+12. 1 2 Chemerinsky (2019), § 11.5.3.2, p. 1140.
+13. ↑ Quoted in part in Nowak & Rotunda (2012), § 20.33(i).
+14. ↑ Chemerinsky (2019), § 11.5.3.2, p. 1140 (quoting Sullivan, 376 U.S. at 270).
+15. ↑ Chemerinsky (2019), § 11.5.3.2, p. 1140, quoting Sullivan, 376 U.S. at 271–72 (internal quotation marks omitted).
+16. 1 2 3 4 Nowak & Rotunda (2012), § 20.33(ii).
+17. ↑ Quoted in part in Chemerinsky (2019), § 11.5.3.2, p. 1141
+18. ↑ "Derbyshire County Council v Times Newspapers Ltd". www.uniset.ca. Retrieved October 2, 2026.
+19. 1 2 The New York Times Editorial Board (March 9, 2014). "The Uninhibited Press, 50 Years Later". The New York Times. Archived from the original on January 10, 2021. Retrieved March 11, 2014. “A version of this editorial appeared in print on March 9, 2014, on page SR10 of the New York edition with the headline: The Uninhibited Press, 50 Years Later.”
+20. ↑ Sachs, Andrea. "The Best Supreme Court Decisions Since 1960". Time. Archived from the original on February 10, 2021. Retrieved February 10, 2021.
+21. 1 2 Liptak, Adam (August 18, 2021). "A First Amendment Precedent". The New York Times. Retrieved February 9, 2025.
+22. ↑ Ellington, Coke (December 8, 2015). "Nachman won before he lost at Supreme Court". Montgomery Advertiser.
+23. ↑ Jacobs, Ben (September 17, 2016). "Donald Trump threatens to sue New York Times over 'irresponsible intent'". The Guardian. Retrieved February 9, 2025.
+24. ↑ Liptak, Adam; Sullivan, Eileen (September 5, 2018). "Trump, Angry Over Woodward Book, Renews Criticism of Libel Laws". The New York Times. Retrieved February 9, 2025.
+25. ↑ Vladeck, Steve (February 20, 2019). "Trump's attacks on the First Amendment and the press gain an ally in Supreme Court Justice Clarence Thomas". NBC News. Retrieved February 9, 2025.
+26. ↑ Williams, Pete (February 19, 2019). "Justice Clarence Thomas criticizes landmark Supreme Court press freedom ruling". NBC News. Retrieved February 19, 2019.
+27. ↑ Liptak, Adam (October 10, 2023). "Clarence Thomas Renews Call for Reconsideration of Landmark Libel Ruling". The New York Times. ISSN 0362-4331. Retrieved November 24, 2023.
+28. ↑ Liptak, Adam (July 2, 2021). "Two Justices Say Supreme Court Should Reconsider Landmark Libel Decision". The New York Times. Retrieved February 9, 2025.
+29. ↑ "Judge Laurence Silberman: New York Times v. Sullivan 'Must Go'". March 19, 2021.
+30. ↑ "Appeal document" (PDF). uscourts.gov. March 19, 2021. Retrieved April 18, 2023.
+31. ↑ Kruzel, John (February 7, 2025). "Casino mogul Wynn asks US Supreme Court to revisit Times v. Sullivan defamation rule". Reuters. Retrieved February 19, 2025.
+32. ↑ Schonfeld, Zach (March 24, 2025). "Supreme Court declines Steve Wynn's bid to loosen libel standard".
+33. ↑ David W. Dunlap (March 19, 2023). "The Ad in the First Amendment". The New York Times.
+34. ↑ "Supreme Court turns away Alan Dershowitz's defamation case against CNN". CBS News. Retrieved July 20, 2026.
+35. ↑ "Clarence Thomas wants Supreme Court to revisit 66-year-old opinion". Newsweek. June 29, 2026. Retrieved July 20, 2026.
+
+Works cited
+
+[edit]
+
+-   Chemerinsky, Erwin (2019). Constitutional Law: Principles and Policies (6th ed.). New York: Wolters Kluwer. ISBN 978-1-4548-4947-6.
+-   Nowak, John E.; Rotunda, Ronald D. (2012). Treatise on Constitutional Law: Substance and Procedure (5th ed.). Eagan, Minnesota: West. OCLC 798148265.
+
+Further reading
+
+[edit]
+
+-   Barbas, Samantha. Actual Malice: Civil Rights and Freedom of the Press in New York Times v. Sullivan. Oakland: University of California Press, 2023.
+-   Burnett, Nicholas F. (2003). "New York Times v. Sullivan". In Parker, Richard A. (ed.). Free Speech on Trial: Communication Perspectives on Landmark Supreme Court Decisions. Tuscaloosa, AL: University of Alabama Press. pp. 116–129. ISBN 0-8173-1301-X.
+-   Edmondson, Aimee. "Rearticulating New York Times v. Sullivan as a Social Duty to Journalists", Journalism Studies 18, no. 1 (Jan 2017): 86–101. response to Donald Trump's campaign promise to " "open up" libel laws to make it easier for officeholders to sue the media.
+-   Fireside, Harvey (1999). New York Times V. Sullivan: Affirming Freedom of the Press. Berkeley Heights, NJ: Enslow Publishers, Inc. ISBN 978-0-7660-1085-7.
+-   Lewis, Anthony (1991). Make No Law: The Sullivan Case and the First Amendment. New York: Random House. ISBN 0-394-58774-X.
+-   Lithwick, Dahlia (July 17, 2007). "Target Practice: Justice Scalia sets his sights on New York Times Co. v. Sullivan". Slate. Archived from the original on November 24, 2011. Retrieved March 25, 2013.
+-   Nachman Jr., M. Roland (Fall 1992). "Limits on Free Speech and Press". Presidential Studies Quarterly. 22 (4): 731–739. JSTOR 27551036.
+-   Schmidt, Christopher (2014). "New York Times v. Sullivan and the Legal Attack on the Civil Rights Movement" (PDF). Alabama Law Review. 66: 293–335.
+-   Smolla, Rodney A. Suing the Press: Libel, the Media, and Power. NY: Oxford University Press, 1986.
+-   Watson, John C. (2002). "Times v. Sullivan: Landmark or Land Mine on the Road to Ethical Journalism?". Journal of Mass Media Ethics. 17 (1): 3–19. doi:10.1207/S15327728JMME1701_02. S2CID 144013866.
+
+External links
+
+[edit]
+
+[]
+
+Wikiquote has quotations related to New York Times Co. v. Sullivan.
+
+-   [Wikisource logo] Works related to New York Times v. Sullivan (376 U.S. 254) at Wikisource
+-   Text of New York Times Co. v. Sullivan, 376 U.S. 254 (1964) is available from: CourtListener Findlaw Google Scholar Internet Archive (docket files) Justia Library of Congress Oyez (oral argument audio) Boston College
+-   Booknotes interview with Anthony Lewis on Make No Law: The Sullivan Case and the First Amendment, October 20, 1991.
+
++------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------+
+| -   v                                                |                                                                                                                      |
+| -   t                                                |                                                                                                                      |
+| -   e                                                |                                                                                                                      |
+|                                                      |                                                                                                                      |
+| U.S. Supreme Court Freedom of Speech Clause case law |                                                                                                                      |
++------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------+
+| First Amendment to the United States Constitution    |                                                                                                                      |
++------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------+
+| Unprotected speech                                   | +-----------------------------------+-----------------------------------------------------------------------+        |
+|                                                      | | Clear and                         | -   Schenck v. United States (1919)                                   |        |
+|                                                      | | present danger                    | -   Debs v. United States (1919)                                      |        |
+|                                                      | | and imminent                      | -   Abrams v. United States (1919)                                    |        |
+|                                                      | | lawless action                    | -   Gitlow v. New York (1925)                                         |        |
+|                                                      | |                                   | -   Whitney v. California (1927)                                      |        |
+|                                                      | |                                   | -   Fiske v. Kansas (1927)                                            |        |
+|                                                      | |                                   | -   Dennis v. United States (1951)                                    |        |
+|                                                      | |                                   | -   Communist Party v. Subversive Activities Control Bd. (1955; 1961) |        |
+|                                                      | |                                   | -   Yates v. United States (1957)                                     |        |
+|                                                      | |                                   | -   Bond v. Floyd (1966)                                              |        |
+|                                                      | |                                   | -   Brandenburg v. Ohio (1969)                                        |        |
+|                                                      | |                                   | -   Hess v. Indiana (1973)                                            |        |
+|                                                      | +-----------------------------------+-----------------------------------------------------------------------+        |
+|                                                      | | Defamation and                    | -   New York Times Co. v. Sullivan (1964)                             |        |
+|                                                      | | false speech                      | -   Hustler Magazine v. Falwell (1988)                                |        |
+|                                                      | |                                   | -   United States v. Alvarez (2012)                                   |        |
+|                                                      | |                                   | -   Susan B. Anthony List v. Driehaus (2014)                          |        |
+|                                                      | +-----------------------------------+-----------------------------------------------------------------------+        |
+|                                                      | | Fighting words and                | -   Cantwell v. Connecticut (1940)                                    |        |
+|                                                      | | the heckler's veto                | -   Chaplinsky v. New Hampshire (1942)                                |        |
+|                                                      | |                                   | -   Terminiello v. City of Chicago (1949)                             |        |
+|                                                      | |                                   | -   Feiner v. New York (1951)                                         |        |
+|                                                      | |                                   | -   Gregory v. City of Chicago (1969)                                 |        |
+|                                                      | |                                   | -   Cohen v. California (1971)                                        |        |
+|                                                      | |                                   | -   Nat'l Socialist Party v. Village of Skokie (1977)                 |        |
+|                                                      | |                                   | -   R.A.V. v. City of St. Paul (1992)                                 |        |
+|                                                      | |                                   | -   Snyder v. Phelps (2011)                                           |        |
+|                                                      | +-----------------------------------+-----------------------------------------------------------------------+        |
+|                                                      | | True threats                      | -   Virginia v. Black (2003)                                          |        |
+|                                                      | |                                   | -   Elonis v. United States (2015)                                    |        |
+|                                                      | |                                   | -   Counterman v. Colorado (2023)                                     |        |
+|                                                      | +-----------------------------------+-----------------------------------------------------------------------+        |
+|                                                      | | Obscenity                         | -   Rosen v. United States (1896)                                     |        |
+|                                                      | |                                   | -   Roth v. United States (1957)                                      |        |
+|                                                      | |                                   | -   One, Inc. v. Olesen (1958)                                        |        |
+|                                                      | |                                   | -   Smith v. California (1959)                                        |        |
+|                                                      | |                                   | -   Marcus v. Search Warrant (1961)                                   |        |
+|                                                      | |                                   | -   Manual Enterprises, Inc. v. Day (1962)                            |        |
+|                                                      | |                                   | -   Jacobellis v. Ohio (1964)                                         |        |
+|                                                      | |                                   | -   Quantity of Books v. Kansas (1964)                                |        |
+|                                                      | |                                   | -   Ginzburg v. United States (1966)                                  |        |
+|                                                      | |                                   | -   Memoirs v. Massachusetts (1966)                                   |        |
+|                                                      | |                                   | -   Redrup v. New York (1967)                                         |        |
+|                                                      | |                                   | -   Ginsberg v. New York (1968)                                       |        |
+|                                                      | |                                   | -   Stanley v. Georgia (1969)                                         |        |
+|                                                      | |                                   | -   United States v. Thirty-seven Photographs (1971)                  |        |
+|                                                      | |                                   | -   Kois v. Wisconsin (1972)                                          |        |
+|                                                      | |                                   | -   Miller v. California (1973)                                       |        |
+|                                                      | |                                   | -   Paris Adult Theatre I v. Slaton (1973)                            |        |
+|                                                      | |                                   | -   United States v. 12 200-ft. Reels of Film (1973)                  |        |
+|                                                      | |                                   | -   Jenkins v. Georgia (1974)                                         |        |
+|                                                      | |                                   | -   Erznoznik v. City of Jacksonville (1975)                          |        |
+|                                                      | |                                   | -   Young v. American Mini Theatres, Inc. (1976)                      |        |
+|                                                      | |                                   | -   People v. Freeman (Cal. 1988)                                     |        |
+|                                                      | |                                   | -   United States v. X-Citement Video, Inc. (1994)                    |        |
+|                                                      | |                                   | -   Reno v. ACLU (1997)                                               |        |
+|                                                      | |                                   | -   United States v. Playboy Entertainment Group, Inc. (2000)         |        |
+|                                                      | |                                   | -   City of Los Angeles v. Alameda Books, Inc. (2002)                 |        |
+|                                                      | |                                   | -   Ashcroft v. American Civil Liberties Union (2002)                 |        |
+|                                                      | |                                   | -   United States v. American Library Ass'n (2003)                    |        |
+|                                                      | |                                   | -   United States v. Williams (2008)                                  |        |
+|                                                      | |                                   | -   FCC v. Fox Television Stations, Inc. (2009)                       |        |
+|                                                      | |                                   | -   United States v. Stevens (2010)                                   |        |
+|                                                      | |                                   | -   Brown v. Entertainment Merchants Ass'n (2011)                     |        |
+|                                                      | |                                   | -   FCC v. Fox Television Stations, Inc. (2012)                       |        |
+|                                                      | |                                   | -   Free Speech Coalition v. Paxton (2025)                            |        |
+|                                                      | +-----------------------------------+-----------------------------------------------------------------------+        |
+|                                                      | | Speech integral                   | -   New York v. Ferber (1982)                                         |        |
+|                                                      | | to criminal conduct               | -   Osborne v. Ohio (1990)                                            |        |
+|                                                      | |                                   | -   Ashcroft v. Free Speech Coalition (2002)                          |        |
+|                                                      | |                                   | -   United States v. Hansen (2023)                                    |        |
+|                                                      | +-----------------------------------+-----------------------------------------------------------------------+        |
++------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------+
+| Strict scrutiny                                      | -   Holder v. Humanitarian Law Project (2010)                                                                        |
+|                                                      | -   Williams-Yulee v. Florida Bar (2015)                                                                             |
++------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------+
+| Overbreadth and                                      | -   Terminiello v. City of Chicago (1949)                                                                            |
+| Vagueness doctrines                                  | -   Smith v. Goguen (1974)                                                                                           |
+|                                                      | -   Board of Airport Commissioners v. Jews for Jesus (1987)                                                          |
+|                                                      | -   Minnesota Voters Alliance v. Mansky (2018)                                                                       |
++------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------+
+| Symbolic speech                                      | -   Stromberg v. California (1931)                                                                                   |
+| versus conduct                                       | -   United States v. O'Brien (1968)                                                                                  |
+|                                                      | -   Cohen v. California (1971)                                                                                       |
+|                                                      | -   Spence v. Washington (1974)                                                                                      |
+|                                                      | -   Clark v. Community for Creative Non-Violence (1984)                                                              |
+|                                                      | -   Dallas v. Stanglin (1989)                                                                                        |
+|                                                      | -   Texas v. Johnson (1989)                                                                                          |
+|                                                      | -   United States v. Eichman (1990)                                                                                  |
+|                                                      | -   Barnes v. Glen Theatre (1991)                                                                                    |
+|                                                      | -   City of Erie v. Pap's A. M. (2000)                                                                               |
+|                                                      | -   Virginia v. Black (2003)                                                                                         |
++------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------+
+| Content-based                                        | -   Lamont v. Postmaster General (1965)                                                                              |
+| restrictions                                         | -   Metromedia, Inc. v. San Diego (1981)                                                                             |
+|                                                      | -   Boos v. Barry (1988)                                                                                             |
+|                                                      | -   Simon & Schuster, Inc. v. Crime Victims Board (1991)                                                             |
+|                                                      | -   R.A.V. v. City of St. Paul (1992)                                                                                |
+|                                                      | -   Reed v. Town of Gilbert (2015)                                                                                   |
+|                                                      | -   Barr v. American Association of Political Consultants (2020)                                                     |
+|                                                      | -   City of Austin v. Reagan National Advertising of Austin, LLC (2022)                                              |
++------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------+
+| Content-neutral                                      | -   Schneider v. New Jersey (1939)                                                                                   |
+| restrictions                                         | -   United States v. Albertini (1985)                                                                                |
+|                                                      | -   Renton v. Playtime Theatres, Inc. (1986)                                                                         |
+|                                                      | -   Arcara v. Cloud Books, Inc. (1986)                                                                               |
+|                                                      | -   City of Ladue v. Gilleo (1994)                                                                                   |
+|                                                      | -   Packingham v. North Carolina (2017)                                                                              |
+|                                                      | -   TikTok v. Garland (2025)                                                                                         |
+|                                                      |                                                                                                                      |
+|                                                      | +-----------------------------------+------------------------------------------------------------------------------+ |
+|                                                      | | In the                            | -   Davis v. Massachusetts (1897)                                            | |
+|                                                      | | public forum                      | -   Hague v. CIO (1939)                                                      | |
+|                                                      | |                                   | -   Thornhill v. Alabama (1940)                                              | |
+|                                                      | |                                   | -   Martin v. City of Struthers (1943)                                       | |
+|                                                      | |                                   | -   Niemotko v. Maryland (1951)                                              | |
+|                                                      | |                                   | -   Edwards v. South Carolina (1963)                                         | |
+|                                                      | |                                   | -   Cox v. Louisiana (1965)                                                  | |
+|                                                      | |                                   | -   Brown v. Louisiana (1966)                                                | |
+|                                                      | |                                   | -   Adderley v. Florida (1966)                                               | |
+|                                                      | |                                   | -   Carroll v. Town of Princess Anne (1968)                                  | |
+|                                                      | |                                   | -   Coates v. City of Cincinnati (1971)                                      | |
+|                                                      | |                                   | -   Org. for a Better Austin v. Keefe (1971)                                 | |
+|                                                      | |                                   | -   Clark v. Community for Creative Non-Violence (1984)                      | |
+|                                                      | |                                   | -   Frisby v. Schultz (1988)                                                 | |
+|                                                      | |                                   | -   Ward v. Rock Against Racism (1989)                                       | |
+|                                                      | |                                   | -   Burson v. Freeman (1992)                                                 | |
+|                                                      | |                                   | -   Madsen v. Women's Health Center, Inc. (1994)                             | |
+|                                                      | |                                   | -   Schenck v. Pro-Choice Network of Western New York (1997)                 | |
+|                                                      | |                                   | -   Hill v. Colorado (2000)                                                  | |
+|                                                      | |                                   | -   McCullen v. Coakley (2014)                                               | |
+|                                                      | +-----------------------------------+------------------------------------------------------------------------------+ |
+|                                                      | | Designated                        | -   Widmar v. Vincent (1981)                                                 | |
+|                                                      | | public forum                      | -   Rosenberger v. Univ. of Virginia (1995)                                  | |
+|                                                      | |                                   | -   Uzuegbunam v. Preczewski (2021)                                          | |
+|                                                      | +-----------------------------------+------------------------------------------------------------------------------+ |
+|                                                      | | Nonpublic                         | -   Lehman v. Shaker Heights (1974)                                          | |
+|                                                      | | forum                             | -   Perry Education Association v. Perry Local Educators' Association (1983) | |
+|                                                      | |                                   | -   Cornelius v. NAACP Legal Defense Fund (1985)                             | |
+|                                                      | |                                   | -   Arkansas Educational Television Commission v. Forbes (1997)              | |
+|                                                      | |                                   | -   Minnesota Voters Alliance v. Mansky (2018)                               | |
+|                                                      | +-----------------------------------+------------------------------------------------------------------------------+ |
++------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------+
+| Compelled speech                                     | -   Minersville School District v. Gobitis (1940)                                                                    |
+|                                                      | -   West Virginia State Board of Ed. v. Barnette (1943)                                                              |
+|                                                      | -   Miami Herald Publishing Co. v. Tornillo (1974)                                                                   |
+|                                                      | -   Wooley v. Maynard (1977)                                                                                         |
+|                                                      | -   Pruneyard Shopping Center v. Robins (1980)                                                                       |
+|                                                      | -   Pacific Gas & Electric Co. v. Public Utilities Comm'n of California (1986)                                       |
+|                                                      | -   Hurley v. Irish-American Gay, Lesbian, and Bisexual Group of Boston (1995)                                       |
+|                                                      | -   Rumsfeld v. Forum for Academic & Institutional Rights, Inc. (2006)                                               |
+|                                                      | -   National Institute of Family and Life Advocates v. Becerra (2018)                                                |
+|                                                      | -   303 Creative LLC v. Elenis (2023)                                                                                |
+|                                                      | -   Moody v. NetChoice, LLC (2024)                                                                                   |
++------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------+
+| Compelled subsidy                                    | -   International Ass'n of Machinists v. Street (1961)                                                               |
+| of others' speech                                    | -   Abood v. Detroit Board of Education (1977)                                                                       |
+|                                                      | -   Minnesota Board for Community Colleges v. Knight (1984)                                                          |
+|                                                      | -   Communications Workers of America v. Beck (1988)                                                                 |
+|                                                      | -   Keller v. State Bar of California (1990)                                                                         |
+|                                                      | -   Lehnert v. Ferris Faculty Ass'n (1991)                                                                           |
+|                                                      | -   Board of Regents of the Univ. of Wisconsin System v. Southworth (2000)                                           |
+|                                                      | -   Johanns v. Livestock Marketing Ass'n (2005)                                                                      |
+|                                                      | -   Davenport v. Washington Education Ass'n (2007)                                                                   |
+|                                                      | -   Locke v. Karass (2008)                                                                                           |
+|                                                      | -   Knox v. SEIU, Local 1000 (2012)                                                                                  |
+|                                                      | -   Harris v. Quinn (2014)                                                                                           |
+|                                                      | -   Friedrichs v. California Teachers Association (2016)                                                             |
+|                                                      | -   Janus v. AFSCME (2018)                                                                                           |
++------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------+
+| Government grants                                    | -   Regan v. Taxation with Representation of Washington (1983)                                                       |
+| and subsidies                                        | -   Rust v. Sullivan (1991)                                                                                          |
+|                                                      | -   National Endowment for the Arts v. Finley (1998)                                                                 |
+|                                                      | -   Legal Services Corp. v. Velazquez (2001)                                                                         |
+|                                                      | -   USAID v. Alliance for Open Society International I (2013)                                                        |
+|                                                      | -   USAID v. Alliance for Open Society International II (2020)                                                       |
++------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------+
+| Government speech                                    | -   Pleasant Grove City v. Summum (2009)                                                                             |
+|                                                      | -   Walker v. Texas Div., Sons of Confederate Veterans (2015)                                                        |
+|                                                      | -   Matal v. Tam (2017)                                                                                              |
+|                                                      | -   Iancu v. Brunetti (2019)                                                                                         |
+|                                                      | -   Houston Community College System v. Wilson (2022)                                                                |
+|                                                      | -   Shurtleff v. City of Boston (2022)                                                                               |
+|                                                      | -   Vidal v. Elster (2024)                                                                                           |
++------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------+
+| Loyalty oaths                                        | -   American Communications Ass'n v. Douds (1950)                                                                    |
+|                                                      | -   Garner v. Board of Public Works (1951)                                                                           |
+|                                                      | -   Speiser v. Randall (1958)                                                                                        |
+|                                                      | -   Keyishian v. Board of Regents (1967)                                                                             |
+|                                                      | -   Communist Party of Indiana v. Whitcomb (1974)                                                                    |
++------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------+
+| School speech                                        | -   Minersville School District v. Gobitis (1940)                                                                    |
+|                                                      | -   West Virginia State Board of Education v. Barnette (1943)                                                        |
+|                                                      | -   Tinker v. Des Moines Ind. Community School Dist. (1969, substantial disruption)                                  |
+|                                                      | -   Healy v. James (1972)                                                                                            |
+|                                                      | -   Island Trees School District v. Pico (1982)                                                                      |
+|                                                      | -   Bethel School District v. Fraser (1986)                                                                          |
+|                                                      | -   Hazelwood School District v. Kuhlmeier (1988)                                                                    |
+|                                                      | -   Westside Community Board of Ed. v. Mergens (1990)                                                                |
+|                                                      | -   Rosenberger v. Univ. of Virginia (1995)                                                                          |
+|                                                      | -   Brentwood Academy v. Tennessee Secondary School Athletic Ass'n (2001)                                            |
+|                                                      | -   Morse v. Frederick (2007)                                                                                        |
+|                                                      | -   Uzuegbunam v. Preczewski (2021)                                                                                  |
+|                                                      | -   Mahanoy Area School District v. B.L. (2021)                                                                      |
++------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------+
+| Public employees                                     | -   Pickering v. Board of Education (1968)                                                                           |
+|                                                      | -   Perry v. Sindermann (1972)                                                                                       |
+|                                                      | -   Arnett v. Kennedy (1974)                                                                                         |
+|                                                      | -   Elrod v. Burns (1976)                                                                                            |
+|                                                      | -   Mt. Healthy City School Dist. Board of Ed. v. Doyle (1977)                                                       |
+|                                                      | -   Givhan v. Western Line Consol. School Dist. (1979)                                                               |
+|                                                      | -   Connick v. Myers (1983)                                                                                          |
+|                                                      | -   Rankin v. McPherson (1987)                                                                                       |
+|                                                      | -   Rutan v. Republican Party of Illinois (1990)                                                                     |
+|                                                      | -   Waters v. Churchill (1994)                                                                                       |
+|                                                      | -   United States v. National Treasury Employees Union (1995)                                                        |
+|                                                      | -   Brentwood Academy v. Tennessee Secondary School Athletic Ass'n (2001)                                            |
+|                                                      | -   Garcetti v. Ceballos (2006)                                                                                      |
+|                                                      | -   Borough of Duryea v. Guarnieri (2011)                                                                            |
+|                                                      | -   Lane v. Franks (2014)                                                                                            |
+|                                                      | -   Heffernan v. City of Paterson (2016)                                                                             |
+|                                                      | -   Kennedy v. Bremerton School Dist. (2022)                                                                         |
++------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------+
+| Hatch Act and                                        | -   Ex parte Curtis (1882)                                                                                           |
+| similar laws                                         | -   United Public Workers v. Mitchell (1947)                                                                         |
+|                                                      | -   U.S. Civil Service Comm'n v. National Ass'n of Letter Carriers (1973)                                            |
+|                                                      | -   Broadrick v. Oklahoma (1973)                                                                                     |
++------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------+
+| Licensing and                                        | -   Mutual Film Corp. v. Industrial Comm'n of Ohio (1915)                                                            |
+| restriction of speech                                | -   Cox v. New Hampshire (1941)                                                                                      |
+|                                                      | -   Murdock v. Pennsylvania (1943)                                                                                   |
+|                                                      | -   Kunz v. New York (1951)                                                                                          |
+|                                                      | -   Joseph Burstyn, Inc. v. Wilson (1952)                                                                            |
+|                                                      | -   Kingsley Books, Inc. v. Brown (1957)                                                                             |
+|                                                      | -   NAACP v. Button (1963)                                                                                           |
+|                                                      | -   Freedman v. Maryland (1965)                                                                                      |
+|                                                      | -   Hoffman Estates v. The Flipside, Hoffman Estates, Inc. (1982)                                                    |
+|                                                      | -   Forsyth County v. Nationalist Movement (1992)                                                                    |
++------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------+
+| Commercial speech                                    | -   Valentine v. Chrestensen (1942)                                                                                  |
+|                                                      | -   Rowan v. U.S. Post Office Dept. (1970)                                                                           |
+|                                                      | -   Pittsburgh Press Co. v. Pittsburgh Comm'n on Human Relations (1973)                                              |
+|                                                      | -   Lehman v. Shaker Heights (1974)                                                                                  |
+|                                                      | -   Goldfarb v. Virginia State Bar (1975)                                                                            |
+|                                                      | -   Bigelow v. Virginia (1975)                                                                                       |
+|                                                      | -   Virginia State Pharmacy Bd. v. Virginia Citizens Consumer Council (1976)                                         |
+|                                                      | -   Linmark Assoc., Inc. v. Township of Willingboro (1977)                                                           |
+|                                                      | -   Carey v. Population Services International (1977)                                                                |
+|                                                      | -   Bates v. State Bar of Arizona (1977)                                                                             |
+|                                                      | -   In re Primus (1978)                                                                                              |
+|                                                      | -   Ohralik v. Ohio State Bar Assn. (1978)                                                                           |
+|                                                      | -   Friedman v. Rogers (1979)                                                                                        |
+|                                                      | -   Consol. Edison Co. v. Public Serv. Comm'n (1980)                                                                 |
+|                                                      | -   Central Hudson Gas & Electric Corp. v. Public Service Commission (1980)                                          |
+|                                                      | -   Metromedia, Inc. v. San Diego (1981)                                                                             |
+|                                                      | -   Hoffman Estates v. The Flipside, Hoffman Estates, Inc. (1982)                                                    |
+|                                                      | -   Zauderer v. Off. of Disciplinary Counsel of Supreme Court of Ohio (1985)                                         |
+|                                                      | -   Pacific Gas & Electric Co. v. Public Utilities Comm'n of California (1986)                                       |
+|                                                      | -   Posadas de Puerto Rico Assoc. v. Tourism Co. of Puerto Rico (1986)                                               |
+|                                                      | -   San Francisco Arts & Athletics, Inc. v. U.S. Olympic Committee (1987)                                            |
+|                                                      | -   City of Cincinnati v. Discovery Network, Inc. (1993)                                                             |
+|                                                      | -   Lebron v. National Railroad Passenger Corp. (1995)                                                               |
+|                                                      | -   Florida Bar v. Went For It, Inc. (1995)                                                                          |
+|                                                      | -   44 Liquormart, Inc. v. Rhode Island (1996)                                                                       |
+|                                                      | -   Lorillard Tobacco Co. v. Reilly (2001)                                                                           |
+|                                                      | -   Johanns v. Livestock Marketing Ass'n (2005)                                                                      |
+|                                                      | -   Sorrell v. IMS Health Inc. (2011)                                                                                |
+|                                                      | -   Expressions Hair Design v. Schneiderman (2017)                                                                   |
+|                                                      | -   Matal v. Tam (2017)                                                                                              |
+|                                                      | -   Iancu v. Brunetti (2019)                                                                                         |
+|                                                      | -   Barr v. American Association of Political Consultants (2020)                                                     |
+|                                                      | -   Vidal v. Elster (2024)                                                                                           |
++------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------+
+| Campaign finance                                     | -   Buckley v. Valeo (1976)                                                                                          |
+| and political speech                                 | -   First National Bank of Boston v. Bellotti (1978)                                                                 |
+|                                                      | -   Citizens Against Rent Control v. City of Berkeley (1981)                                                         |
+|                                                      | -   FEC v. National Conservative PAC (1985)                                                                          |
+|                                                      | -   FEC v. Massachusetts Citizens for Life (1986)                                                                    |
+|                                                      | -   Austin v. Michigan Chamber of Commerce (1990)                                                                    |
+|                                                      | -   Colorado Republican Federal Campaign Committee v. FEC (1996)                                                     |
+|                                                      | -   Nixon v. Shrink Missouri Government PAC (2000)                                                                   |
+|                                                      | -   Republican Party of Minnesota v. White (2002)                                                                    |
+|                                                      | -   McConnell v. FEC (2003)                                                                                          |
+|                                                      | -   Randall v. Sorrell (2006)                                                                                        |
+|                                                      | -   FEC v. Wisconsin Right to Life, Inc. (2007)                                                                      |
+|                                                      | -   Davis v. FEC (2008)                                                                                              |
+|                                                      | -   Citizens United v. FEC (2010)                                                                                    |
+|                                                      | -   Nevada Commission on Ethics v. Carrigan (2011)                                                                   |
+|                                                      | -   Arizona Free Enterprise Club's Freedom Club PAC v. Bennett (2011)                                                |
+|                                                      | -   American Tradition Partnership, Inc. v. Bullock (2012)                                                           |
+|                                                      | -   McCutcheon v. FEC (2014)                                                                                         |
+|                                                      | -   Williams-Yulee v. Florida Bar (2015)                                                                             |
+|                                                      | -   Thompson v. Hebdon (2019)                                                                                        |
+|                                                      | -   FEC v. Ted Cruz for Senate (2022)                                                                                |
+|                                                      | -   National Republican Senatorial Committee v. FEC (2025)                                                           |
++------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------+
+| Anonymous speech                                     | -   NAACP v. Alabama (1958)                                                                                          |
+|                                                      | -   Bates v. City of Little Rock (1960)                                                                              |
+|                                                      | -   Talley v. California (1960)                                                                                      |
+|                                                      | -   Buckley v. Valeo (1976)                                                                                          |
+|                                                      | -   Brown v. Socialist Workers '74 Campaign Committee (1982)                                                         |
+|                                                      | -   McIntyre v. Ohio Elections Comm'n (1995)                                                                         |
+|                                                      | -   Doe v. Reed (2010)                                                                                               |
+|                                                      | -   Americans for Prosperity Foundation v. Bonta (2021)                                                              |
++------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------+
+| State action                                         | -   Marsh v. Alabama (1946)                                                                                          |
+|                                                      | -   Lloyd Corp. v. Tanner (1972)                                                                                     |
+|                                                      | -   Manhattan Community Access Corp. v. Halleck (2019)                                                               |
+|                                                      | -   Lindke v. Freed (2024)                                                                                           |
+|                                                      | -   Murthy v. Missouri (2024)                                                                                        |
+|                                                      | -   O'Connor-Ratcliff v. Garnier (2024)                                                                              |
++------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------+
+| Official retaliation                                 | -   Hartman v. Moore (2006)                                                                                          |
+|                                                      | -   Wood v. Moss (2014)                                                                                              |
+|                                                      | -   Lozman v. City of Riviera Beach (2018)                                                                           |
+|                                                      | -   Nieves v. Bartlett (2019)                                                                                        |
+|                                                      | -   Egbert v. Boule (2022)                                                                                           |
+|                                                      | -   Gonzalez v. Trevino (2024)                                                                                       |
+|                                                      | -   National Rifle Association of America v. Vullo (2024)                                                            |
++------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------+
+| Boycotts                                             | -   NAACP v. Claiborne Hardware Co. (1982)                                                                           |
++------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------+
+| Prisons                                              | -   Jones v. North Carolina Prisoners' Labor Union (1977)                                                            |
+|                                                      | -   Turner v. Safley (1987)                                                                                          |
+|                                                      | -   Shaw v. Murphy (2001)                                                                                            |
+|                                                      | -   Beard v. Banks (2006)                                                                                            |
++------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------+
+
++---------------------------------------------------------+--------------------------------------------------------------------+
+| -   v                                                   |                                                                    |
+| -   t                                                   |                                                                    |
+| -   e                                                   |                                                                    |
+|                                                         |                                                                    |
+| U.S. Supreme Court Freedom of the Press Clause case law |                                                                    |
++---------------------------------------------------------+--------------------------------------------------------------------+
+| First Amendment to the United States Constitution       |                                                                    |
++---------------------------------------------------------+--------------------------------------------------------------------+
+| Prior restraints                                        | -   Patterson v. Colorado (1907)                                   |
+| and censorship                                          | -   Near v. Minnesota (1931)                                       |
+|                                                         | -   Lovell v. City of Griffin (1938)                               |
+|                                                         | -   Tucker v. Texas (1946)                                         |
+|                                                         | -   Hannegan v. Esquire, Inc. (1946)                               |
+|                                                         | -   Lamont v. Postmaster General (1965)                            |
+|                                                         | -   Sheppard v. Maxwell (1966)                                     |
+|                                                         | -   New York Times Co. v. United States (1971)                     |
+|                                                         | -   Nebraska Press Ass'n v. Stuart (1976)                          |
+|                                                         | -   Landmark Communications, Inc. v. Virginia (1978)               |
+|                                                         | -   Tory v. Cochran (2005)                                         |
++---------------------------------------------------------+--------------------------------------------------------------------+
+| Privacy                                                 | -   Time, Inc. v. Hill (1967)                                      |
+|                                                         | -   Cox Broadcasting Corp. v. Cohn (1975)                          |
+|                                                         | -   Florida Star v. B. J. F. (1989)                                |
++---------------------------------------------------------+--------------------------------------------------------------------+
+| Privileges                                              | -   Branzburg v. Hayes (1972)                                      |
+|                                                         | -   Houchins v. KQED, Inc. (1978)                                  |
+|                                                         | -   Cohen v. Cowles Media Co. (1991)                               |
++---------------------------------------------------------+--------------------------------------------------------------------+
+| Taxation and                                            | -   Grosjean v. American Press Co. (1936)                          |
+| antitrust laws                                          | -   Associated Press v. United States (1945)                       |
+|                                                         | -   Minneapolis Star Tribune Co. v. Commissioner (1983)            |
++---------------------------------------------------------+--------------------------------------------------------------------+
+| Defamation                                              | -   Beauharnais v. Illinois (1952)                                 |
+| and obscenity                                           | -   Smith v. California (1959)                                     |
+|                                                         | -   New York Times Co. v. Sullivan (1964)                          |
+|                                                         | -   Curtis Publishing Co. v. Butts (1967)                          |
+|                                                         | -   Greenbelt Cooperative Publishing Ass'n, Inc. v. Bresler (1970) |
+|                                                         | -   Gertz v. Robert Welch, Inc. (1974)                             |
+|                                                         | -   Time, Inc. v. Firestone (1976)                                 |
+|                                                         | -   Bose Corp. v. Consumers Union of United States, Inc. (1984)    |
+|                                                         | -   Dun & Bradstreet, Inc. v. Greenmoss Builders, Inc. (1985)      |
+|                                                         | -   McDonald v. Smith (1985)                                       |
+|                                                         | -   Hustler Magazine v. Falwell (1988)                             |
+|                                                         | -   Harte-Hanks Communications, Inc. v. Connaughton (1989)         |
+|                                                         | -   Milkovich v. Lorain Journal Co. (1990)                         |
++---------------------------------------------------------+--------------------------------------------------------------------+
+| Broadcast media                                         | -   Red Lion Broadcasting Co. v. FCC (1969)                        |
+|                                                         | -   Miami Herald Publishing Co. v. Tornillo (1974)                 |
+|                                                         | -   FCC v. Pacifica Foundation (1978)                              |
+|                                                         | -   CBS, Inc. v. FCC (1981)                                        |
+|                                                         | -   Turner Broadcasting System, Inc. v. FCC (1994–1997)            |
+|                                                         | -   Bartnicki v. Vopper (2001)                                     |
++---------------------------------------------------------+--------------------------------------------------------------------+
+| Copyrighted materials                                   | -   Zacchini v. Scripps-Howard Broadcasting Co. (1977)             |
+|                                                         | -   Harper & Row v. Nation Enterprises (1985)                      |
+|                                                         | -   Eldred v. Ashcroft (2003)                                      |
++---------------------------------------------------------+--------------------------------------------------------------------+
+
++-----------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------+
+| -   v                                                           |                                                                                                                               |
+| -   t                                                           |                                                                                                                               |
+| -   e                                                           |                                                                                                                               |
+|                                                                 |                                                                                                                               |
+| The New York Times                                              |                                                                                                                               |
++-----------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------+
+| -   Online platforms                                            |                                                                                                                               |
++-----------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------+
+| History                                                         | -   1851–1896                                                                                                                 |
+|                                                                 | -   1896–1945                                                                                                                 |
+|                                                                 | -   1945–1998                                                                                                                 |
+|                                                                 | -   1998–present                                                                                                              |
++-----------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------+
+| Games                                                           | -   Crossword                                                                                                                 |
+|                                                                 |     -   Nintendo DS game                                                                                                      |
+|                                                                 | -   Spelling Bee                                                                                                              |
+|                                                                 | -   Wordle                                                                                                                    |
+|                                                                 | -   Connections                                                                                                               |
+|                                                                 | -   Letter Boxed                                                                                                              |
+|                                                                 | -   Strands                                                                                                                   |
++-----------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------+
+| Related                                                         | -   Awards                                                                                                                    |
+|                                                                 |     -   Pulitzer Prizes                                                                                                       |
+|                                                                 | -   Best Seller list                                                                                                          |
+|                                                                 | -   Controversies                                                                                                             |
+|                                                                 | -   Headquarters                                                                                                              |
+|                                                                 |     -   41 Park Row                                                                                                           |
+|                                                                 |     -   One Times Square                                                                                                      |
+|                                                                 |     -   229 West 43rd Street                                                                                                  |
+|                                                                 |     -   620 Eighth Avenue                                                                                                     |
+|                                                                 | -   Presidential endorsements                                                                                                 |
++-----------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------+
+| Company                                                         | +-----------------------------------+------------------------------------------------------------+                            |
+|                                                                 | | Publications                      | -   The New York Times                                     |                            |
+|                                                                 | |                                   | -   New York Times Index                                   |                            |
+|                                                                 | |                                   | -   The New York Times International Edition               |                            |
+|                                                                 | |                                   | -   The New York Times Magazine                            |                            |
+|                                                                 | |                                   | -   The New York Times Book Review                         |                            |
+|                                                                 | |                                   | -   T                                                      |                            |
+|                                                                 | |                                   | -   Play †                                                 |                            |
+|                                                                 | +-----------------------------------+------------------------------------------------------------+                            |
+|                                                                 | | Blogs and podcasts                | -   Caliphate                                              |                            |
+|                                                                 | |                                   | -   Dot Earth                                              |                            |
+|                                                                 | |                                   | -   Modern Love                                            |                            |
+|                                                                 | |                                   | -   Nice White Parents                                     |                            |
+|                                                                 | |                                   | -   Rabbit Hole                                            |                            |
+|                                                                 | |                                   | -   Still Processing                                       |                            |
+|                                                                 | |                                   | -   The Coldest Case in Laramie                            |                            |
+|                                                                 | |                                   | -   The Daily                                              |                            |
+|                                                                 | |                                   | -   The Improvement Association                            |                            |
+|                                                                 | |                                   | -   The Retrievals                                         |                            |
+|                                                                 | |                                   | -   The Stone                                              |                            |
+|                                                                 | |                                   | -   The Upshot                                             |                            |
+|                                                                 | |                                   | -   We Were Three                                          |                            |
+|                                                                 | +-----------------------------------+------------------------------------------------------------+                            |
+|                                                                 | | Assets                            | -   The Athletic                                           |                            |
+|                                                                 | |                                   | -   The Takeaway †                                         |                            |
+|                                                                 | |                                   | -   Times Books                                            |                            |
+|                                                                 | |                                   | -   Wirecutter                                             |                            |
+|                                                                 | +-----------------------------------+------------------------------------------------------------+                            |
+|                                                                 | | Litigation                        | -   New York Times Co. v. Sullivan (1964)                  |                            |
+|                                                                 | |                                   | -   New York Times Co. v. United States (1971)             |                            |
+|                                                                 | |                                   | -   United States v. Caldwell (1972)                       |                            |
+|                                                                 | |                                   | -   New York Times Co. v. Tasini (2001)                    |                            |
+|                                                                 | |                                   | -   New York Times Company v. Department of Defense (2026) |                            |
+|                                                                 | +-----------------------------------+------------------------------------------------------------+                            |
++-----------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------+
+| People                                                          | +-----------------------------------+---------------------------------------------------------------------------------------+ |
+|                                                                 | | Publishers                        | +-----------------------------------+-----------------------------------+             | |
+|                                                                 | |                                   | | Current                           | -   A. G. Sulzberger              |             | |
+|                                                                 | |                                   | +-----------------------------------+-----------------------------------+             | |
+|                                                                 | |                                   | | Former                            | -   Arthur Ochs Sulzberger Jr.    |             | |
+|                                                                 | |                                   | |                                   | -   Arthur Ochs Sulzberger        |             | |
+|                                                                 | |                                   | |                                   | -   Orvil Dryfoos                 |             | |
+|                                                                 | |                                   | |                                   | -   Arthur Hays Sulzberger        |             | |
+|                                                                 | |                                   | |                                   | -   Adolph Ochs                   |             | |
+|                                                                 | |                                   | |                                   | -   George Jones                  |             | |
+|                                                                 | |                                   | |                                   | -   Henry Jarvis Raymond          |             | |
+|                                                                 | |                                   | +-----------------------------------+-----------------------------------+             | |
+|                                                                 | +-----------------------------------+---------------------------------------------------------------------------------------+ |
+|                                                                 | | Executives                        | +-----------------------------------+-----------------------------------------------+ | |
+|                                                                 | |                                   | | Current                           | -   Meredith Kopit Levien (president and CEO) | | |
+|                                                                 | |                                   | |                                   | -   R. Anthony Benten (CAO)                   | | |
+|                                                                 | |                                   | |                                   | -   Joseph Kahn (executive editor)            | | |
+|                                                                 | |                                   | +-----------------------------------+-----------------------------------------------+ | |
+|                                                                 | |                                   | | Former                            | -   Mark Thompson (CEO)                       | | |
+|                                                                 | |                                   | |                                   | -   Janet L. Robinson (CEO)                   | | |
+|                                                                 | |                                   | |                                   | -   Russell T. Lewis (CEO)                    | | |
+|                                                                 | |                                   | |                                   | -   Louis M. Loeb (general counsel)           | | |
+|                                                                 | |                                   | |                                   | -   Dean Baquet (executive editor)            | | |
+|                                                                 | |                                   | |                                   | -   Jill Abramson (executive editor)          | | |
+|                                                                 | |                                   | |                                   | -   Bill Keller (executive editor)            | | |
+|                                                                 | |                                   | |                                   | -   Howell Raines (executive editor)          | | |
+|                                                                 | |                                   | |                                   | -   Joseph Lelyveld (executive editor)        | | |
+|                                                                 | |                                   | |                                   | -   Max Frankel (executive editor)            | | |
+|                                                                 | |                                   | |                                   | -   A. M. Rosenthal (executive editor)        | | |
+|                                                                 | |                                   | |                                   | -   James Reston (executive editor)           | | |
+|                                                                 | |                                   | |                                   | -   Turner Catledge (executive editor)        | | |
+|                                                                 | |                                   | +-----------------------------------+-----------------------------------------------+ | |
+|                                                                 | +-----------------------------------+---------------------------------------------------------------------------------------+ |
+|                                                                 | | Board of                          | +-----------------------------------+-----------------------------------------------+ | |
+|                                                                 | | directors                         | | Current                           | -   A. G. Sulzberger (chairman)               | | |
+|                                                                 | |                                   | |                                   | -   Beth Brooke-Marciniak                     | | |
+|                                                                 | |                                   | |                                   | -   Arthur Golden                             | | |
+|                                                                 | |                                   | |                                   | -   Meredith Kopit Levien (president and CEO) | | |
+|                                                                 | |                                   | |                                   | -   Brian McAndrews                           | | |
+|                                                                 | |                                   | |                                   | -   John W. Rogers Jr.                        | | |
+|                                                                 | |                                   | +-----------------------------------+-----------------------------------------------+ | |
+|                                                                 | |                                   | | Former                            | -   Michael Golden (vice chairman)            | | |
+|                                                                 | |                                   | |                                   | -   Robert Denham                             | | |
+|                                                                 | |                                   | |                                   | -   William Kennard                           | | |
+|                                                                 | |                                   | +-----------------------------------+-----------------------------------------------+ | |
+|                                                                 | +-----------------------------------+---------------------------------------------------------------------------------------+ |
+|                                                                 | | Founders                          | -   Henry Jarvis Raymond                                                              | |
+|                                                                 | |                                   | -   George Jones                                                                      | |
+|                                                                 | +-----------------------------------+---------------------------------------------------------------------------------------+ |
++-----------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------+
+| -   † indicates defunct companies or discontinued publications. |                                                                                                                               |
+| -   [] Category                                                 |                                                                                                                               |
++-----------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------+
+
+[]
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=New_York_Times_Co._v._Sullivan&oldid=1391230171"
+
+Categories:
+
+-   United States Supreme Court cases in 1964
+-   United States defamation case law
+-   United States Supreme Court cases
+-   United States Free Speech Clause case law
+-   False advertising law
+-   History of mass media in the United States
+-   United States tort case law
+-   The New York Times lawsuits
+-   American Civil Liberties Union litigation
+-   Civil rights movement case law
+-   African-American history of Alabama
+-   United States Supreme Court cases of the Warren Court
+
+Hidden categories:
+
+-   Use American English from September 2025
+-   All Wikipedia articles written in American English
+-   Use mdy dates from April 2023
+-   Articles with short description
+-   Short description is different from Wikidata
+-   Webarchive template wayback links
+-   All articles with unsourced statements
+-   Articles with unsourced statements from October 2026
+-   Pages with non-numeric formatnum arguments
+-   Articles to be expanded from October 2026
+-   All articles to be expanded
+
+-   This page was last edited on 13 December 2026, at 04:04 (UTC).
+-   Page was rendered with Parsoid.
+-   Text is available under the Creative Commons Attribution-ShareAlike 4.0 License; additional terms may apply. By using this site, you agree to the Terms of Use and Privacy Policy. Wikipedia® is a registered trademark of the Wikimedia Foundation, Inc., a non-profit organization.
+
+-   Privacy policy
+-   About Wikipedia
+-   Disclaimers
+-   Contact Wikipedia
+-   Legal & safety contacts
+-   Code of Conduct
+-   Developers
+-   Statistics
+-   Cookie statement
+-   Mobile view
+
+-   [Wikimedia Foundation]
+-   [Powered by MediaWiki]
+
+Search
+
+Search
+
+Toggle the table of contents
+
+New York Times Co. v. Sullivan
+
+6 languages
+
+Add topic
