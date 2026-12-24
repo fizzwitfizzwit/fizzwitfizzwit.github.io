@@ -1,0 +1,5 @@
+label,value_min,value_max,note,sources
+High,2,2,"Goals 4.1 and 4.3",output/goals-analysis.md
+High/Medium,1,1,"Goal 4.4 (STPP High; personal portfolio Medium)",output/goals-analysis.md
+Medium-High,2,2,"Goals 4.5 and 4.8",output/goals-analysis.md
+Medium,3,3,"Goals 4.2, 4.6 and 4.7",output/goals-analysis.md
