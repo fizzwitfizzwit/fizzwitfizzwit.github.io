@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1000" viewBox="0 0 1560 1000" font-family="Helvetica, Arial, sans-serif">
+<rect width="1560" height="1000" fill="#ffffff"/>
+<defs><marker id="aS" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker><marker id="aB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="aN" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker></defs>
+<text x="40" y="46" text-anchor="start" font-size="26" fill="#111827" font-weight="bold">PERPETUA — energy flow: day (charge) and night (discharge) modes</text>
+<text x="40" y="74" text-anchor="start" font-size="14.5" fill="#6b7280" font-weight="normal">One propeller, one storage path. All powers/energies from sizing-results.txt (section cited per label).</text>
+<path d="M 208 196 L 356 268" fill="none" stroke="#f59e0b" stroke-width="3.4" marker-end="url(#aS)"/>
+<path d="M 660 300 L 764 300" fill="none" stroke="#2563eb" stroke-width="3.4" marker-end="url(#aB)"/>
+<path d="M 984 282 L 1136 240" fill="none" stroke="#2563eb" stroke-width="3.4" marker-end="url(#aB)"/>
+<path d="M 874 356 L 874 560 L 1136 560" fill="none" stroke="#059669" stroke-width="3.4" marker-end="url(#aG)"/>
+<path d="M 1270 476 L 1270 348" fill="none" stroke="#4f46e5" stroke-width="3.4" stroke-dasharray="9 7" marker-end="url(#aN)"/>
+<path d="M 1180 476 L 1180 348" fill="none" stroke="#059669" stroke-width="3" stroke-dasharray="9 7" marker-end="url(#aG)"/>
+<path d="M 820 356 L 820 452" fill="none" stroke="#2563eb" stroke-width="2.4" marker-end="url(#aB)"/>
+<circle cx="150" cy="150" r="42" fill="#f59e0b" fill-opacity="0.25" stroke="#f59e0b" stroke-width="3"/>
+<circle cx="150" cy="150" r="24" fill="#f59e0b"/>
+<line x1="198.0" y1="150.0" x2="212.0" y2="150.0" stroke="#f59e0b" stroke-width="3"/>
+<line x1="183.9" y1="183.9" x2="193.8" y2="193.8" stroke="#f59e0b" stroke-width="3"/>
+<line x1="150.0" y1="198.0" x2="150.0" y2="212.0" stroke="#f59e0b" stroke-width="3"/>
+<line x1="116.1" y1="183.9" x2="106.2" y2="193.8" stroke="#f59e0b" stroke-width="3"/>
+<line x1="102.0" y1="150.0" x2="88.0" y2="150.0" stroke="#f59e0b" stroke-width="3"/>
+<line x1="116.1" y1="116.1" x2="106.2" y2="106.2" stroke="#f59e0b" stroke-width="3"/>
+<line x1="150.0" y1="102.0" x2="150.0" y2="88.0" stroke="#f59e0b" stroke-width="3"/>
+<line x1="183.9" y1="116.1" x2="193.8" y2="106.2" stroke="#f59e0b" stroke-width="3"/>
+<text x="150" y="246" text-anchor="middle" font-size="16" fill="#111827" font-weight="bold">SUN</text>
+<text x="230" y="176" text-anchor="start" font-size="13.5" fill="#6b7280" font-weight="normal">zenith DNI 1096 W/m² at 19 km (§B)</text>
+<text x="230" y="196" text-anchor="start" font-size="13.5" fill="#6b7280" font-weight="normal">GHI 5.04 kWh/m²·day — 20° N, Dec solstice (§B)</text>
+<rect x="356" y="240" width="304" height="128" rx="10" fill="#fef3c7" stroke="#fbbf24" stroke-width="2"/>
+<text x="508.0" y="266" text-anchor="middle" font-size="17" font-weight="bold" fill="#111827">SOLAR PANELS</text>
+<text x="508.0" y="289" text-anchor="middle" font-size="13.5" font-weight="normal" fill="#111827">198 m² on wing upper surface (90% coverage)</text>
+<text x="508.0" y="308.5" text-anchor="middle" font-size="13.5" font-weight="normal" fill="#111827">η = 30% STC · 300 W/m²-class cells (§C)</text>
+<text x="508.0" y="328.0" text-anchor="middle" font-size="13.5" font-weight="normal" fill="#111827">233 g/m², bonded to CF skin (§C/§J)</text>
+<text x="508" y="402" text-anchor="middle" font-size="14" fill="#2563eb" font-weight="bold">output: noon 52.9 kW peak (§J);</text>
+<text x="508" y="422" text-anchor="middle" font-size="14" fill="#2563eb" font-weight="bold">daily harvest 344 kWh (§J)</text>
+<rect x="764" y="244" width="220" height="112" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="874.0" y="270" text-anchor="middle" font-size="17" font-weight="bold" fill="#111827">MPPT + DC BUS</text>
+<text x="874.0" y="293" text-anchor="middle" font-size="13" font-weight="normal" fill="#111827">charge control, distribution</text>
+<text x="874.0" y="312" text-anchor="middle" font-size="13" font-weight="normal" fill="#111827">avionics tap 0.4 kW (§C)</text>
+<rect x="1136" y="168" width="344" height="176" rx="10" fill="#f3f4f6" stroke="#374151" stroke-width="2"/>
+<text x="1308.0" y="194" text-anchor="middle" font-size="17" font-weight="bold" fill="#111827">MOTOR + ONE PROPELLER</text>
+<text x="1308.0" y="217" text-anchor="middle" font-size="13.5" font-weight="normal" fill="#111827">direct-drive BLDC, rated 56 kW (§E)</text>
+<text x="1308.0" y="236.5" text-anchor="middle" font-size="13.5" font-weight="normal" fill="#111827">cruise: 12.4 kW elec → 298 N, 596 rpm (§D/§E)</text>
+<text x="1308.0" y="256.0" text-anchor="middle" font-size="13.5" font-weight="normal" fill="#111827">chain: prop 0.90 · motor 0.95 · ESC 0.97 (§C)</text>
+<text x="1308.0" y="275.5" text-anchor="middle" font-size="13.5" font-weight="normal" fill="#6b7280">56 kW rating = 3 m/s dawn climb margin (§E)</text>
+<text x="1308.0" y="295.0" text-anchor="middle" font-size="13" font-weight="normal" fill="#111827">→ thrust 298 N cruise; 33.5 / 19.4 m/s day/night (§D/§E)</text>
+<rect x="740" y="452" width="160" height="64" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="2"/>
+<text x="820.0" y="478" text-anchor="middle" font-size="14" font-weight="bold" fill="#111827">AVIONICS</text>
+<text x="820.0" y="498" text-anchor="middle" font-size="13" font-weight="normal" fill="#6b7280">0.4 kW continuous (§C)</text>
+<rect x="1136" y="476" width="344" height="150" rx="10" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text x="1308.0" y="502" text-anchor="middle" font-size="17" font-weight="bold" fill="#111827">STORAGE — Li–Si BATTERY</text>
+<text x="1308.0" y="525" text-anchor="middle" font-size="13.5" font-weight="normal" fill="#111827">354 kg pack · 111 kWh usable (§E/§J)</text>
+<text x="1308.0" y="544.5" text-anchor="middle" font-size="13.5" font-weight="normal" fill="#111827">435 Wh/kg cells, 370 Wh/kg pack level (§G)</text>
+<text x="1308.0" y="564.0" text-anchor="middle" font-size="13.5" font-weight="normal" fill="#111827">DoD 0.85 · RTE 97.5% (§C/§G)</text>
+<text x="1308.0" y="583.5" text-anchor="middle" font-size="13.5" font-weight="normal" fill="#4f46e5">night need 111.5 kWh incl. 15% reserve (§E)</text>
+<text x="676" y="268" text-anchor="start" font-size="14" fill="#2563eb" font-weight="bold">DC</text>
+<text x="1000" y="250" text-anchor="start" font-size="14" fill="#2563eb" font-weight="bold">cruise draw 12.4 kW</text>
+<text x="1000" y="268" text-anchor="start" font-size="12.5" fill="#6b7280" font-weight="normal">(§D)</text>
+<text x="930" y="540" text-anchor="start" font-size="14" fill="#059669" font-weight="bold">charge: 40.4 kW at noon;</text>
+<text x="930" y="558" text-anchor="start" font-size="13" fill="#6b7280" font-weight="normal">surplus refills pack in ~3 h of midday sun (§J)</text>
+<text x="1286" y="402" text-anchor="start" font-size="14.5" fill="#4f46e5" font-weight="bold">night loiter 7.3 kW</text>
+<text x="1286" y="420" text-anchor="start" font-size="13" fill="#4f46e5" font-weight="normal">13 km, 13.21 h → 112 kWh</text>
+<text x="1286" y="438" text-anchor="start" font-size="13" fill="#6b7280" font-weight="normal">incl. reserve (§B/§E)</text>
+<text x="1164" y="402" text-anchor="end" font-size="14" fill="#059669" font-weight="bold">dawn climb</text>
+<text x="1164" y="420" text-anchor="end" font-size="13" fill="#6b7280" font-weight="normal">13→19 km: 24.3 kWh (§E)</text>
+<text x="1164" y="438" text-anchor="end" font-size="12.5" fill="#6b7280" font-weight="normal">descent credit ~16 kWh not counted</text>
+<rect x="60" y="680" width="760" height="170" rx="8" fill="#f9fafb" stroke="#6b7280" stroke-width="2"/>
+<text x="440.0" y="706" text-anchor="middle" font-size="16" font-weight="bold" fill="#111827">DAILY ENERGY CLOSURE — design worst case (§J)</text>
+<text x="440.0" y="728" text-anchor="middle" font-size="14.5" font-weight="normal" fill="#111827">harvest 344 kWh  vs  demand 270 kWh  =  +27.4% margin (target ≥ 25%)</text>
+<text x="440.0" y="748.5" text-anchor="middle" font-size="13.5" font-weight="normal" fill="#6b7280">demand = cruise 134 + climb 24 + night 112 kWh (§J)</text>
+<text x="440.0" y="768.0" text-anchor="middle" font-size="13.5" font-weight="normal" fill="#6b7280">worst day: Dec solstice at 20° N — day 10.79 h / night 13.21 h (§B)</text>
+<text x="440.0" y="787.5" text-anchor="middle" font-size="13.5" font-weight="normal" fill="#6b7280">battery fraction 28.7% of MTOW ≈ Solar Impulse 2's 27.5% (§I)</text>
+<rect x="880" y="690" width="620" height="180" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text x="900" y="720" text-anchor="start" font-size="14" fill="#111827" font-weight="bold">LEGEND</text>
+<line x1="900" y1="746" x2="970" y2="746" stroke="#2563eb" stroke-width="3.4" marker-end="url(#aB)"/>
+<text x="984" y="751" text-anchor="start" font-size="13.5" fill="#111827" font-weight="normal">day: solar direct → flight and charge</text>
+<line x1="900" y1="776" x2="970" y2="776" stroke="#059669" stroke-width="3" stroke-dasharray="9 7" marker-end="url(#aG)"/>
+<text x="984" y="781" text-anchor="start" font-size="13.5" fill="#111827" font-weight="normal">battery-assisted: dawn climb (24.3 kWh/day, §E)</text>
+<line x1="900" y1="806" x2="970" y2="806" stroke="#4f46e5" stroke-width="3.4" stroke-dasharray="9 7" marker-end="url(#aN)"/>
+<text x="984" y="811" text-anchor="start" font-size="13.5" fill="#111827" font-weight="normal">night: battery → motor only (no solar input)</text>
+<line x1="900" y1="836" x2="970" y2="836" stroke="#059669" stroke-width="3.4" marker-end="url(#aG)"/>
+<text x="984" y="841" text-anchor="start" font-size="13.5" fill="#111827" font-weight="normal">day: surplus → charge (40.4 kW at noon, §J)</text>
+<text x="40" y="920" text-anchor="start" font-size="12.5" fill="#6b7280" font-weight="normal">Sources: research/sizing-results.txt §B (solar resource), §C (constants/efficiencies), §D (day power), §E (night strategy, prop check), §G (storage), §J (closure); reproducible via scripts/sizing.py.</text>
+<text x="40" y="942" text-anchor="start" font-size="12.5" fill="#6b7280" font-weight="normal">Cell hardware anchored on Airbus Zephyr 8/S [src-02]; GaAs cell efficiency [src-06]; motor/propeller efficiency [src-11, src-12]; battery RTE [src-07]. Diagram: stage 4 of project 2026-144.</text>
+</svg>
