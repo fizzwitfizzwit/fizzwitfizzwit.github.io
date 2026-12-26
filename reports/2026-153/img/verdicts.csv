@@ -1,0 +1,5 @@
+label,value_min,value_max,note,sources
+Supported,25,25,,project fact-check: 103-claim verdict tally
+Partially supported,4,4,,project fact-check: 103-claim verdict tally
+Wrong (as stated),1,1,,project fact-check: claim C62
+Unverifiable,73,73,,project fact-check: 103-claim verdict tally
