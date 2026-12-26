@@ -978,5 +978,12 @@
   "date": "2026-12-26",
   "summary": "What was asked: find the transcript of Royal Oak Mayor Michael Fournier's \"Progress with Purpose\" 2026 State of the City speech and fact-check it.",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-137",
+  "title": "Three routes between two points in Michigan, mapped on a 3D terrain model",
+  "date": "2026-12-26",
+  "summary": "What was made: a 3D terrain model built from real USGS LiDAR ground points, with three genuinely different routes from point A (44.9236603, \u221285.6950649) to point B (44.9251440, \u221285.6954049) draped on it in distinct colors \u2014 plus renders, an elevation-profile chart, a one-page\u2026",
+  "thumb": "_thumb.jpg"
  }
 ]
