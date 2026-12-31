@@ -1041,12 +1041,5 @@
   "date": "2026-12-30",
   "summary": "What was made. The YouTube tutorial \"Do You Still Need to Pay for AI Video? My RTX 3060 vs Seedance\" (thefrizzy1, youtu.be/bGTv9fySBck, 2026-12-21, 717 s) is fully studied and documented as a process guide for any 12 GB NVIDIA Ampere GPU (RTX 3060/3080 12 GB, or this studio's\u2026",
   "thumb": "_thumb.jpg"
- },
- {
-  "id": "2026-166",
-  "title": "Mastering genjutsu \u2014 an AI skill for designing illusions",
-  "date": "2026-12-30",
-  "summary": "What was made. An OpenClaw agent skill, genjutsu-master, that lets the agent \"master genjutsu\" (the Naruto-style illusion technique): it designs new illusion techniques, resolves escapes, critiques scenes against the lore rules, and translates genjutsu logic into real\u2026",
-  "thumb": "_thumb.jpg"
  }
 ]
