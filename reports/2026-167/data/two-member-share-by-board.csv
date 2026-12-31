@@ -1,0 +1,9 @@
+label,value_min,value_max,note,sources
+Oakland-Macomb Interceptor Drain (OMID) (0 of 699 votes),0,0,,data/vote-stats.csv; data/votes-verified.csv
+Evergreen-Farmington Sanitary Drain (165 of 455 votes),36,36,,data/vote-stats.csv; data/votes-verified.csv
+Clinton River WRRF (128 of 386 votes),33,33,,data/vote-stats.csv; data/votes-verified.csv
+George W. Kuhn Drain (121 of 334 votes),36,36,,data/vote-stats.csv; data/votes-verified.csv
+Red Run Drain (1 of 237 votes),0,0,,data/vote-stats.csv; data/votes-verified.csv
+Bloomfield Village CSO (83 of 222 votes),37,37,,data/vote-stats.csv; data/votes-verified.csv
+Birmingham CSO (74 of 185 votes),40,40,,data/vote-stats.csv; data/votes-verified.csv
+Acacia Park CSO (76 of 183 votes),42,42,,data/vote-stats.csv; data/votes-verified.csv

@@ -1,0 +1,6 @@
+label,value_min,value_max,note,sources
+2022,22,22,,data/donor-linked-work.csv
+2023,31,31,,data/donor-linked-work.csv
+2024,46,46,,data/donor-linked-work.csv
+2025,35,35,,data/donor-linked-work.csv
+2026,62,62,,data/donor-linked-work.csv

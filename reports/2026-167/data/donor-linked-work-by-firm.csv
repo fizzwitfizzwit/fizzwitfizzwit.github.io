@@ -1,0 +1,11 @@
+label,value_min,value_max,note,sources
+NTH Consultants,243,243,,data/donor-linked-work.csv; data/donor-ties.csv
+Applied Science,185,185,,data/donor-linked-work.csv; data/donor-ties.csv
+Pipeline Management Company,145,145,,data/donor-linked-work.csv; data/donor-ties.csv
+"Hubbell, Roth & Clark",136,136,,data/donor-linked-work.csv; data/donor-ties.csv
+HESCO,91,91,,data/donor-linked-work.csv; data/donor-ties.csv
+Jacobs,84,84,,data/donor-linked-work.csv; data/donor-ties.csv
+PMA Consultants,75,75,,data/donor-linked-work.csv; data/donor-ties.csv
+METCO Services,70,70,,data/donor-linked-work.csv; data/donor-ties.csv
+D'Angelo Brothers,62,62,,data/donor-linked-work.csv; data/donor-ties.csv
+DLZ,53,53,,data/donor-linked-work.csv; data/donor-ties.csv
