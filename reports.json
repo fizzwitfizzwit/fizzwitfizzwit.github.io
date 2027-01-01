@@ -1062,5 +1062,12 @@
   "date": "2026-12-31",
   "summary": "What was made: a nonpartisan, data-driven assessment of whether IRC \u00a725F (the Federal Scholarship Tax Credit) helps or harms the majority of K\u201312 students in Michigan (~92% in public schools), with a transparent scenario model, cited charts, a 22-page PDF report, and a public\u2026",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-170",
+  "title": "Recasting video with AI: swapping the person, the place or one object \u2014 while the motion stays",
+  "date": "2026-12-31",
+  "summary": "What was made: we learned how Higgsfield \"Genjutsu\"-style video recasting works (researched from ComfyUI/Higgsfield docs, saved sources), reproduced it fully locally with open models (MiniMax H3 Ref2VA + character-swap LoRA via ComfyUI/ai-gpu on the 12 GB card), produced three\u2026",
+  "thumb": "_thumb.jpg"
  }
 ]
