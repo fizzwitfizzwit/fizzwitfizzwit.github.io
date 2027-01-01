@@ -1069,5 +1069,12 @@
   "date": "2026-12-31",
   "summary": "What was made: we learned how Higgsfield \"Genjutsu\"-style video recasting works (researched from ComfyUI/Higgsfield docs, saved sources), reproduced it fully locally with open models (MiniMax H3 Ref2VA + character-swap LoRA via ComfyUI/ai-gpu on the 12 GB card), produced three\u2026",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-171",
+  "title": "Building a working protein-folding research workstation for POLR2A",
+  "date": "2027-01-01",
+  "summary": "Project 2026-171. A complete, locally operated computational-biology workstation for the human POLR2A gene / RPB1 protein, built and verified on 2027-01-01 inside an Ubuntu 24.04 container (8 vCPU, 16 GB RAM, no GPU).",
+  "thumb": "_thumb.jpg"
  }
 ]
