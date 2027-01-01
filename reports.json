@@ -1076,5 +1076,12 @@
   "date": "2027-01-01",
   "summary": "Project 2026-171. A complete, locally operated computational-biology workstation for the human POLR2A gene / RPB1 protein, built and verified on 2027-01-01 inside an Ubuntu 24.04 container (8 vCPU, 16 GB RAM, no GPU).",
   "thumb": "_thumb.jpg"
+ },
+ {
+  "id": "2026-172",
+  "title": "Terraced Kieffer Pear Orchard \u2014 LiDAR plan for a Leelanau County parcel",
+  "date": "2027-01-01",
+  "summary": "What was made: a complete, LiDAR-based plan to turn the south-facing slope of your ~6.4-acre ridge parcel (44.9247155 N, 85.6958491 W; tax parcel 001-112-010-51, per the corner coordinates you supplied earlier) into a terraced Kieffer pear orchard \u2014 including a tree-by-tree\u2026",
+  "thumb": "_thumb.jpg"
  }
 ]
