@@ -1,0 +1,84 @@
+/* Great Pyramid cross-section viewer — offline, phone-first. No external fonts. */
+:root{
+  --bg:#14100c; --panel:#1e1812ee; --line:#3a2f22; --text:#efe6d8; --dim:#b3a48d;
+  --accent:#e8b34b; --cyan:#1acce6; --mag:#e533b3;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--text);
+  font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  -webkit-text-size-adjust:100%;overscroll-behavior:none}
+#app{position:fixed;inset:0}
+#scene{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
+
+#topbar{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;flex-wrap:wrap;gap:8px;
+  align-items:center;padding:8px 10px;background:linear-gradient(#14100cee,#14100c00);pointer-events:none}
+#topbar>*{pointer-events:auto}
+#topbar h1{font-size:15px;margin:0 10px 0 0;font-weight:600;letter-spacing:.2px}
+#topbar h1 span{display:block;font-size:11px;font-weight:400;color:var(--dim)}
+#presets{display:flex;gap:6px;flex-wrap:wrap}
+button{background:#2a2116;color:var(--text);border:1px solid var(--line);border-radius:8px;
+  padding:7px 10px;font:inherit;font-size:13px;cursor:pointer}
+button:hover{border-color:var(--accent)}
+button:active{transform:translateY(1px)}
+#resetBtn{border-color:#5a3a2a}
+#panelToggle{display:none;margin-left:auto}
+
+#panel{position:absolute;top:0;right:0;bottom:0;width:320px;z-index:6;overflow-y:auto;
+  padding:64px 14px 20px;background:var(--panel);border-left:1px solid var(--line);
+  backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+#panel h2{font-size:12px;text-transform:uppercase;letter-spacing:.8px;color:var(--dim);
+  margin:18px 0 8px;border-bottom:1px solid var(--line);padding-bottom:4px}
+#panel h2:first-child{margin-top:0}
+#panel h2 small{text-transform:none;letter-spacing:0;font-weight:400}
+#panel footer{margin-top:22px;font-size:11px;color:var(--dim)}
+
+.cutrow{display:grid;grid-template-columns:auto 1fr 52px;grid-template-areas:"cb lb out" "rg rg rg";
+  gap:4px 8px;align-items:center;margin:10px 0}
+.cutrow input[type=checkbox]{grid-area:cb;width:18px;height:18px;accent-color:var(--accent)}
+.cutrow label{grid-area:lb;font-size:14px}
+.cutrow label small{color:var(--dim)}
+.cutrow output{grid-area:out;text-align:right;font-variant-numeric:tabular-nums;color:var(--accent);font-size:13px}
+.cutrow input[type=range]{grid-area:rg;width:100%;accent-color:var(--accent);height:28px}
+.hint{font-size:11.5px;color:var(--dim);margin:6px 0 0}
+
+.tog{display:flex;gap:8px;align-items:center;margin:8px 0;font-size:14px}
+.tog input{width:18px;height:18px;accent-color:var(--accent)}
+
+#legend ul{list-style:none;margin:0;padding:0}
+#legend li{display:flex;align-items:center;gap:8px;margin:6px 0;font-size:13px}
+.sw{width:16px;height:16px;border-radius:4px;flex:none;border:1px solid #0008}
+.sw-cyan,.sw-mag,.sw-case{opacity:.75}
+
+#featureList{display:flex;flex-direction:column;gap:2px}
+.fitem{display:flex;gap:8px;align-items:baseline;padding:6px 8px;border-radius:8px;cursor:pointer;
+  border:1px solid transparent;background:none;text-align:left;color:var(--text);font:inherit;font-size:13px;width:100%}
+.fitem:hover{background:#2a2116}
+.fitem.sel{border-color:var(--accent);background:#2a2116}
+.fitem .dot{width:10px;height:10px;border-radius:50%;flex:none;align-self:center}
+.fitem .fid{color:var(--dim);font-size:11px;min-width:52px;font-variant-numeric:tabular-nums}
+.fitem .fname{flex:1}
+.dot-known{background:#855c33}.dot-detected-void{background:var(--cyan)}
+.dot-confirmed-void{background:#0db4d9}.dot-hypothesised{background:var(--mag)}
+
+#loading{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:8;
+  background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 18px}
+#loading[hidden]{display:none}
+#fallback{position:absolute;inset:0;z-index:9;display:flex;align-items:center;justify-content:center;padding:20px}
+#fallback[hidden]{display:none}
+#fallback .card{max-width:420px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+#fallback code{color:var(--accent)}
+
+/* stage-6 visual review: keep the topbar clear of the docked panel between 761px and
+   desktop widths, otherwise the preset row slides under the panel and the last
+   button becomes partly unclickable (seen at 900x1400 in viewer-ui.png). */
+@media (min-width:761px){
+  #topbar{padding-right:340px}
+}
+
+@media (max-width:760px){
+  #panelToggle{display:block}
+  #panel{transform:translateX(100%);transition:transform .25s ease;width:min(86vw,340px);padding-top:12px}
+  body.panel-open #panel{transform:translateX(0)}
+  #topbar h1{font-size:13px}
+  #presets button{padding:6px 8px;font-size:12px}
+}

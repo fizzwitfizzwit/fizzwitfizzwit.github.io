@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>Great Pyramid of Giza — cross-section viewer</title>
+<link rel="stylesheet" href="viewer.css">
+<!-- Classic (non-module) scripts only: the page must work offline whether opened directly
+     from disk or served over HTTP. viewer.js is an esbuild bundle of src/viewer.js + vendor/.
+-->
+</head>
+<body>
+<div id="app">
+  <canvas id="scene" aria-label="3D model of the Great Pyramid with movable cut planes"></canvas>
+
+  <header id="topbar">
+    <h1>Great Pyramid of Giza <span>cross-section viewer</span></h1>
+    <nav id="presets" aria-label="Cut presets">
+      <button type="button" data-preset="none">No cut</button>
+      <button type="button" data-preset="long">Longitudinal N–S</button>
+      <button type="button" data-preset="cross">Cross E–W</button>
+      <button type="button" data-preset="plan">Horizontal plan</button>
+      <button type="button" id="resetBtn" title="Remove all cuts and reset the camera">Reset</button>
+    </nav>
+    <button type="button" id="panelToggle" aria-expanded="false" aria-controls="panel">Controls</button>
+  </header>
+
+  <aside id="panel" aria-label="Viewer controls">
+    <section id="cuts">
+      <h2>Cut planes</h2>
+      <div class="cutrow" data-axis="x">
+        <input type="checkbox" id="cutX" class="cutOn" aria-label="Enable X cut">
+        <label for="cutX">X <small>east–west</small></label>
+        <input type="range" id="rangeX" min="-165" max="165" step="0.5" value="165" aria-label="X cut position in metres">
+        <output id="valX">—</output>
+      </div>
+      <div class="cutrow" data-axis="y">
+        <input type="checkbox" id="cutY" class="cutOn" aria-label="Enable Y cut">
+        <label for="cutY">Y <small>north–south</small></label>
+        <input type="range" id="rangeY" min="-225" max="225" step="0.5" value="225" aria-label="Y cut position in metres">
+        <output id="valY">—</output>
+      </div>
+      <div class="cutrow" data-axis="z">
+        <input type="checkbox" id="cutZ" class="cutOn" aria-label="Enable Z cut">
+        <label for="cutZ">Z <small>height</small></label>
+        <input type="range" id="rangeZ" min="-40" max="150" step="0.5" value="150" aria-label="Z cut position in metres">
+        <output id="valZ">—</output>
+      </div>
+      <p class="hint">Drag a slider, or drag the coloured plane handle in the scene. Units: metres from the pyramid base centre.</p>
+    </section>
+
+    <section id="toggles">
+      <h2>Display</h2>
+      <label class="tog"><input type="checkbox" id="togSpec" checked> Speculative &amp; detected features</label>
+      <label class="tog"><input type="checkbox" id="togCasing"> Original casing (Old Kingdom)</label>
+      <label class="tog"><input type="checkbox" id="togRotate"> Auto-rotate</label>
+    </section>
+
+    <section id="legend">
+      <h2>Legend</h2>
+      <ul>
+        <li><i class="sw" style="background:#ccb38c"></i> Pyramid core (present state)</li>
+        <li><i class="sw" style="background:#855c33"></i> Known chamber / passage</li>
+        <li><i class="sw sw-cyan" style="background:#1acce6"></i> Detected void (muography)</li>
+        <li><i class="sw sw-cyan2" style="background:#0db4d9"></i> Confirmed void (2023 corridor)</li>
+        <li><i class="sw sw-mag" style="background:#e533b3"></i> Hypothesised (untested)</li>
+        <li><i class="sw" style="background:#8c7a61"></i> Bedrock / context</li>
+        <li><i class="sw sw-case" style="background:#ebf0f5"></i> Original Tura casing</li>
+      </ul>
+    </section>
+
+    <section id="features">
+      <h2>Features <small>(tap to frame &amp; highlight)</small></h2>
+      <div id="featureList" role="list"></div>
+    </section>
+
+    <footer>Model: stage 2-model, built from design/geometry.json (metres, +X east, +Y north, +Z up). Offline viewer — three.js r170 bundled locally.</footer>
+  </aside>
+
+  <div id="loading" role="status">Loading pyramid…</div>
+
+  <div id="fallback" hidden>
+    <div class="card">
+      <h2>3D view unavailable</h2>
+      <p>This viewer needs WebGL, which this browser or device did not provide.
+         The pyramid model itself (<code>pyramid.glb</code>) opens in any glTF viewer,
+         and the research report contains static cross-section drawings of every chamber.</p>
+    </div>
+  </div>
+</div>
+
+<script src="features.js"></script>
+<script src="pyramid-data.js"></script>
+<script src="viewer.js"></script>
+</body>
+</html>
